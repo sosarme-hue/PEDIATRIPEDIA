@@ -84,7 +84,7 @@ En el centro de salud se usan cuestionarios sencillos (como el BEARS) y una agen
 2. World Health Organization. Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age. Ginebra: OMS; 2019.
 3. Moon RY, Carlin RF, Hand I. Sleep-related infant deaths: updated 2022 recommendations for reducing infant deaths in the sleep environment. *Pediatrics*. 2022;150(1):e2022057990.
 4. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2024.
-5. Asociación Española de Pediatría. Plan Digital Familiar y recomendaciones sobre el uso de pantallas en la infancia. Madrid: AEP; 2024.
+5. Asociación Española de Pediatría. Plan Digital Familiar (2023; recomendaciones sobre pantallas actualizadas en diciembre de 2024). Madrid: AEP; 2024.
 6. Grupo de trabajo de la GPC sobre Trastornos del Sueño en la Infancia y Adolescencia en Atención Primaria. Madrid: Ministerio de Sanidad; 2011.
 7. Asociación Española de Pediatría. [En Familia: el sueño](https://enfamilia.aeped.es/) (consultado en diciembre de 2026).
 

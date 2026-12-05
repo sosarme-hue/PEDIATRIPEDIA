@@ -84,7 +84,7 @@ In primary care, simple questionnaires (such as BEARS) and a sleep diary kept fo
 2. World Health Organization. Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age. Geneva: WHO; 2019.
 3. Moon RY, Carlin RF, Hand I. Sleep-related infant deaths: updated 2022 recommendations for reducing infant deaths in the sleep environment. *Pediatrics*. 2022;150(1):e2022057990.
 4. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Philadelphia: Elsevier; 2024.
-5. Asociación Española de Pediatría. Plan Digital Familiar and recommendations on screen use in childhood. Madrid: AEP; 2024.
+5. Asociación Española de Pediatría. Plan Digital Familiar (2023; screen-use recommendations updated in December 2024). Madrid: AEP; 2024.
 6. NHS. [How much sleep do children need?](https://www.nhs.uk/) (accessed December 2026).
 7. The Lullaby Trust. Safer sleep advice (accessed December 2026).
 

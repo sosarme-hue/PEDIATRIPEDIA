@@ -163,7 +163,7 @@ With diagnosis and intervention **before 6 months**, most children with hearing 
 
 ## Sources
 
-1. World Health Organization. [Deafness and hearing loss: fact sheet](https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss) (updated 2025).
+1. World Health Organization. [Deafness and hearing loss: fact sheet](https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss) (accessed 2026).
 2. Lv J, Wang H, Cheng X, et al. AAV1-hOTOF gene therapy for autosomal recessive deafness 9: a single-arm trial. *Lancet*. 2024;403:2317-25.
 3. Leruez-Ville M, Chatzakis C, Lilleri D, et al. Consensus recommendation for prenatal, neonatal and postnatal management of congenital cytomegalovirus infection from the European congenital infection initiative (ECCI). *Lancet Reg Health Eur*. 2024;40:100892.
 4. Joint Committee on Infant Hearing. Year 2019 Position Statement: Principles and Guidelines for Early Hearing Detection and Intervention Programs. *J Early Hear Detect Interv*. 2019;4(2):1-44.

@@ -12,7 +12,7 @@ rel: enfermedades/enfermedad-meningococica, enfermedades/meningitis, enfermedade
 
 - **Qué es:** Un grupo de vacunas **inactivadas** que protegen frente a dos bacterias que causan **meningitis, sepsis y neumonía**: el **neumococo** (*Streptococcus pneumoniae*) y el **meningococo** (*Neisseria meningitidis*), en sus serogrupos B, C, W e Y (y A, en los viajes).
 - **Por qué importa:** La enfermedad meningocócica es poco frecuente pero puede matar en horas o dejar amputaciones y sordera: en España se notificaron **336 casos en 2024**, la mayoría por serogrupo B. El neumococo es la primera causa bacteriana de neumonía y de otitis en la infancia.
-- **Qué recomiendan las guías:** El calendario común 2026 del Ministerio de Sanidad y el Comité Asesor de Vacunas de la AEP incluyen la **vacuna antineumocócica conjugada a los 2, 4 y 11 meses**, la **MenB** en el primer y el segundo año de vida y a los **12 años**, y la **MenC o MenACWY** a los 4 meses, la **MenACWY** a los 12 meses y a los **12 años**, con rescate en adolescentes.
+- **Qué recomiendan las guías:** El calendario común 2026 del Ministerio de Sanidad y el Comité Asesor de Vacunas de la AEP incluyen la **vacuna antineumocócica conjugada a los 2, 4 y 11 meses**, la **MenB** en el primer y el segundo año de vida y a los **12 años**, y la **MenACWY** a los 4 meses (desde el 1 de enero de 2026 sustituye a la MenC), a los 12 meses y a los **12 años**, con rescate en adolescentes.
 - **Cuándo consultar:** Si tras la vacuna la fiebre es muy alta o dura más de 48 horas, o el bebé está muy decaído. Ante **fiebre con manchas que no desaparecen al presionar**, ve a urgencias o llama al **112** aunque el niño esté vacunado.
 
 ## Qué son y cómo funcionan
@@ -42,7 +42,7 @@ La VNC13 (Prevenar 13), usada durante años, se ha ido sustituyendo por vacunas 
 | Edad | Neumococo | Meningococo |
 |---|---|---|
 | **2 meses** | VNC | **MenB** |
-| **4 meses** | VNC | **MenB** · **MenC** (el CAV-AEP recomienda **MenACWY**) |
+| **4 meses** | VNC | **MenB** · **MenACWY** (sustituye a la MenC desde 2026) |
 | **11 meses** | VNC (refuerzo) | — |
 | **12 meses** | — | **MenACWY** |
 | **12-15 meses** | — | **MenB** (refuerzo; edad exacta según comunidad) |

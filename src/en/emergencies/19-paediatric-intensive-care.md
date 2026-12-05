@@ -38,7 +38,7 @@ In Spain the specialty is organised around the **Spanish Society of Paediatric I
 
 ## How common it is
 
-- In high-income countries, the great majority of children admitted to PICU **survive**: crude mortality is usually below **5%**, and in large registries such as **PICANet** in the UK and Ireland it is around **3 in every 100 admissions**.
+- In high-income countries, the great majority of children admitted to PICU **survive**: crude mortality is usually below **5%**, and in large registries such as **PICANet** in the UK and Ireland it is around **3-4 in every 100 admissions**.
 - The commonest reasons for admission are **respiratory failure** (especially winter [bronchiolitis](../../enfermedades/bronquiolitis/) in infants, pneumonia and severe [asthma attacks](../crisis-de-asma/)), recovery after cardiac surgery, neurosurgery and other major operations, [sepsis](../sepsis-en-la-infancia/) and [shock](../shock-pediatrico/), major trauma, prolonged seizures and [diabetic ketoacidosis](../cetoacidosis-diabetica/).
 - A growing share of children admitted have a **complex chronic condition** (heart disease, neuromuscular disease, extreme prematurity, technology dependence).
 - Universal immunisation with **nirsevimab** since the 2023-2024 season has markedly reduced admissions for RSV bronchiolitis in Spain, including to intensive care (see [nirsevimab and RSV prevention](../../nino-sano/nirsevimab-y-prevencion-del-vrs/)).
@@ -76,7 +76,7 @@ The child's comfort is a priority. The Society of Critical Care Medicine **PANDE
 
 ### Preventing complications
 
-Care bundles to prevent catheter- and ventilator-associated infections (in Spain, the **Bacteriemia Zero** and **Neumonía Zero** programmes adapted to children), pressure ulcers, thrombosis and medication errors.
+Care bundles to prevent catheter- and ventilator-associated infections (in Spain, the **Bacteriemia Zero** and **Neumonía Zero** programmes, also applied in many PICUs), pressure ulcers, thrombosis and medication errors.
 
 ## Family-centred care
 
@@ -141,7 +141,7 @@ More and more hospitals run **post-PICU follow-up clinics**. A gradual return to
 
 ## Sources
 
-1. European Resuscitation Council. ERC Guidelines 2025: Paediatric Life Support. *Resuscitation*. 2025.
+1. Djakow J, et al. European Resuscitation Council Guidelines 2025: Paediatric Life Support. *Resuscitation*. 2025;215(Suppl 1):110767.
 2. Schlapbach LJ, Watson RS, Sorce LR, et al. International consensus criteria for pediatric sepsis and septic shock. *JAMA*. 2024;331(8):665-74.
 3. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Philadelphia: Elsevier; 2024. Section on paediatric critical care.
 4. Emeriaud G, López-Fernández YM, Iyer NP, et al. Executive summary of the Second International Guidelines for the Diagnosis and Management of Pediatric Acute Respiratory Distress Syndrome (PALICC-2). *Pediatr Crit Care Med*. 2023;24(2):143-68.

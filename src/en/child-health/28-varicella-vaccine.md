@@ -12,7 +12,7 @@ rel: enfermedades/varicela, nino-sano/calendario-de-vacunacion-infantil, nino-sa
 
 - **What it is:** A **live attenuated** vaccine (Oka strain) that protects against **chickenpox (varicella)** and lowers the risk of **shingles (herpes zoster)** later in life.
 - **Why it matters:** Chickenpox is usually mild but can be complicated by serious skin infections, pneumonia, encephalitis or ataxia, and is dangerous for newborns, pregnant women and immunosuppressed people. Spain reported **10,687 cases in 2024** (22 per 100,000 population), far below the 300-600 per 100,000 a year seen before routine vaccination (RENAVE-ISCIII).
-- **What the guidelines recommend:** In Spain, the Ministry of Health's 2026 common schedule and the Spanish Paediatric Association's Vaccine Advisory Committee (CAV-AEP) recommend **two doses: at 15 months and at 3-4 years** (the second, in some regions, as MMRV), plus vaccination of teenagers and adults who have neither had the disease nor been vaccinated. In the UK, since **1 January 2026**, the NHS offers MMRV at **12 and 18 months**.
+- **What the guidelines recommend:** In Spain, the Ministry of Health's 2026 common schedule and the Spanish Paediatric Association's Vaccine Advisory Committee (CAV-AEP) recommend **two doses: the first at 15 months and the second in the pre-school years** (the CAV-AEP advises giving it at **2 years**, together with the second MMR dose, which the 2026 schedule moved to that age; many regions use MMRV), plus vaccination of teenagers and adults who have neither had the disease nor been vaccinated. In the UK, since **1 January 2026**, the NHS offers MMRV at **12 and 18 months**.
 - **When to get help:** If many blisters, a high fever that does not settle or marked drowsiness appear after the vaccine. Call **112 in Europe, or your local emergency number** (999 in the UK) for difficulty breathing, swelling of the face or lips, or a seizure.
 
 ## What it is
@@ -41,7 +41,7 @@ Chickenpox is not just a "rite of passage":
 | **12 months** | — (MMR alone) | **MMRV**, first dose |
 | **15 months** | **Varicella** (monovalent), first dose, separate from MMR to avoid increasing the risk of febrile seizure | — |
 | **18 months** | — | **MMRV**, second dose |
-| **3-4 years** | **Varicella** or **MMRV**, second dose, depending on the region | Catch-up arrangements for older children as set out by UKHSA |
+| **2-3 years** | **Varicella** or **MMRV**, second dose (CAV-AEP advises 2 years; exact age depends on the region) | Catch-up arrangements for older children as set out by UKHSA |
 | Teenagers and adults | Two doses at least 4 weeks apart if not immune (a blood test can help adults who are unsure) | Offered to non-immune close contacts of immunosuppressed people and some health workers |
 | Women of childbearing age | Two doses before pregnancy if not immune | Same principle |
 

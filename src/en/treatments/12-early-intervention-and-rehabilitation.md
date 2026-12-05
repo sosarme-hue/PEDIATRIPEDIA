@@ -58,7 +58,7 @@ The team usually includes a **physiotherapist, speech and language therapist, ps
 
 ## Effectiveness: what the studies show
 
-- **Preterm babies**: the Cochrane review by **Spittle and colleagues** on early intervention programmes after neonatal discharge finds **improvements in cognitive development** in infancy and the pre-school years and a smaller effect on motor skills; benefits at school age are less clear.
+- **Preterm babies**: the Cochrane review by **Orton, Spittle and colleagues** (updated in 2024) on early intervention programmes after neonatal discharge finds **improvements in cognitive development** in infancy and the pre-school years and a smaller effect on motor skills; benefits at school age are less clear.
 - **Cerebral palsy**: the review by **Novak and colleagues** (*JAMA Pediatr*, 2017) showed that an **early diagnosis** is now possible, before 6 months' corrected age, by combining the General Movements Assessment, MRI and a standardised neurological examination (HINE). The international guideline by **Morgan and colleagues** (*JAMA Pediatr*, 2021) recommends starting intervention as soon as cerebral palsy is suspected, with **task-specific motor training**, environmental enrichment and parent support.
 - **Autism**: the **PACT** trial (Green and colleagues, *Lancet*, 2010, with follow-up published in 2016) showed that a parent-mediated communication intervention reduced symptom severity years later. The **Project AIM** meta-analysis (Sandbank and colleagues, *BMJ*, 2023) notes that many interventions have modest effects and that study quality is often low, so promises of "recovery" should be treated with caution.
 - The **WHO and UNICEF** global report on children with developmental disabilities (2023) highlights early intervention and community inclusion as key to their health and participation.
@@ -103,7 +103,7 @@ The **paediatric nurse** (in the UK, the health visitor) has a central role: the
 
 ## Sources
 
-1. Spittle A, et al. Early developmental intervention programmes provided post hospital discharge to prevent motor and cognitive impairment in preterm infants. *Cochrane Database Syst Rev*. 2024.
+1. Orton J, Doyle LW, Tripathi T, Boyd R, Anderson PJ, Spittle A. Early developmental intervention programmes provided post hospital discharge to prevent motor and cognitive impairment in preterm infants. *Cochrane Database Syst Rev*. 2024;(2):CD005495.
 2. World Health Organization and UNICEF. [Global report on children with developmental disabilities: from the margins to the mainstream](https://www.who.int/publications). 2023.
 3. Novak I, et al. Early, accurate diagnosis and early intervention in cerebral palsy: advances in diagnosis and treatment. *JAMA Pediatr*. 2017;171:897-907.
 4. Morgan C, et al. Early intervention for children aged 0 to 2 years with or at high risk of cerebral palsy: international clinical practice guideline based on systematic reviews. *JAMA Pediatr*. 2021;175:846-58.

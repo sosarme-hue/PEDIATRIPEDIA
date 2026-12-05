@@ -43,7 +43,7 @@ The current classification is the WHO 5th edition (WHO-HAEM5, 2022), alongside t
 
 ## How common it is
 
-- **Spain**: RETI-SEHOP records around 1,100 cancers a year in under-15s; lymphomas account for about 12-13% of them, and their relative share rises in adolescence. Overall 5-year survival from childhood cancer in Spain is above 80%.
+- **Spain**: RETI-SEHOP records around a thousand cancers a year in under-15s; lymphomas account for about 12% of them, and their relative share rises in adolescence. Overall 5-year survival from childhood cancer in Spain is above 80%.
 - **Europe and the world**: Hodgkin lymphoma is one of the most common cancers in 15-19-year-olds in high-income countries (American Cancer Society statistics, 2025). In the UK, lymphomas are likewise the third commonest group of childhood cancers. Endemic Burkitt lymphoma is the commonest childhood cancer in parts of equatorial Africa.
 
 ## Causes and risk factors

@@ -1,6 +1,6 @@
 ---
 title: Vacuna triple vírica
-desc: La triple vírica protege frente a sarampión, rubeola y parotiditis con dos dosis, a los 12 meses y a los 3-4 años. Por qué es urgente con el regreso del sarampión, eficacia, efectos adversos, alergia al huevo, embarazo, tetravírica y el falso vínculo con el autismo.
+desc: La triple vírica protege frente a sarampión, rubeola y parotiditis con dos dosis, a los 12 meses y a los 2 años (calendario 2026). Por qué es urgente con el regreso del sarampión, eficacia, efectos adversos, alergia al huevo, embarazo, tetravírica y el falso vínculo con el autismo.
 img: nino-s-vacuna-triple-virica
 img_alt: Niño de un año en brazos de su madre mientras una enfermera prepara una vacuna
 img_pie: La primera dosis de triple vírica se pone a los 12 meses y la segunda en la edad preescolar.
@@ -12,7 +12,7 @@ rel: enfermedades/sarampion, nino-sano/calendario-de-vacunacion-infantil, noveda
 
 - **Qué es:** Una vacuna de **virus vivos atenuados** que protege frente a tres enfermedades víricas: **sarampión**, **rubeola** y **parotiditis** (paperas). En inglés se llama MMR.
 - **Por qué importa:** El sarampión es una de las infecciones más contagiosas que existen y vuelve a crecer: la Región Europea de la OMS registró **127.350 casos en 2024**, la cifra más alta desde 1997 (OMS/UNICEF, 2025), y en enero de 2026 España perdió el estatus de país libre de transmisión endémica.
-- **Qué recomiendan las guías:** El calendario común del Ministerio de Sanidad 2026 y el Comité Asesor de Vacunas de la AEP indican **dos dosis: a los 12 meses y a los 3-4 años** (la segunda, en algunas comunidades, como vacuna tetravírica con varicela). Se necesita una cobertura del **95 %** con dos dosis para frenar la transmisión; en España la segunda dosis se quedó en torno al **94 %** en 2024.
+- **Qué recomiendan las guías:** El calendario común del Ministerio de Sanidad 2026 y el Comité Asesor de Vacunas de la AEP indican **dos dosis: a los 12 meses y a los 2 años** (el calendario 2026 adelanta la segunda dosis, que antes se ponía a los 3 años; en algunas comunidades se administra como vacuna tetravírica con varicela y durante 2026 se vacuna también a los niños de 3 años que aún no la han recibido). Se necesita una cobertura del **95 %** con dos dosis para frenar la transmisión; en España la segunda dosis se quedó en torno al **94 %** en 2024.
 - **Cuándo consultar:** Si a los 7-12 días de la vacuna aparece fiebre alta que dura más de 2-3 días, manchas que no desaparecen al presionar o sangrado de encías, o si el niño parece muy enfermo. Llama al **112** ante dificultad para respirar o una convulsión que no cede.
 
 ## Qué es
@@ -38,7 +38,7 @@ Más información en [sarampión](../../enfermedades/sarampion/) y [exantemas de
 | Edad | Vacuna | Comentario |
 |---|---|---|
 | **12 meses** | **Triple vírica** | Primera dosis; puede coincidir con meningococo ACWY y neumococo |
-| **3-4 años** | **Triple vírica** o **tetravírica** | Segunda dosis; según la comunidad |
+| **2 años** | **Triple vírica** o **tetravírica** | Segunda dosis (adelantada desde los 3 años en el calendario 2026); según la comunidad |
 | Cualquier edad | Rescate | Niños, adolescentes y adultos nacidos desde 1978 sin dos dosis documentadas |
 | 6-11 meses | Dosis adicional | Solo en brotes o antes de viajar a zonas con circulación; **no cuenta** para el calendario |
 
@@ -87,7 +87,7 @@ Las personas vacunadas **no contagian** el sarampión ni la parotiditis a quiene
 
 ## Qué se hace en el centro de salud
 
-- La **enfermera de pediatría** revisa la cartilla en la visita de los 12 meses y en la de los 3-4 años, dentro del [programa del niño sano](../programa-del-nino-sano/), y aprovecha cualquier visita para **rescatar** dosis pendientes de hermanos y padres.
+- La **enfermera de pediatría** revisa la cartilla en la visita de los 12 meses y en la de los 2 años, dentro del [programa del niño sano](../programa-del-nino-sano/), y aprovecha cualquier visita para **rescatar** dosis pendientes de hermanos y padres.
 - Explica a la familia que la fiebre puede llegar una semana después, y qué hacer.
 - Observa al niño 15 minutos tras la vacuna y registra lote y fecha.
 - Ante un caso sospechoso de sarampión, la consulta lo **aísla**, lo **notifica de inmediato** a Salud Pública y se revisa la vacunación de los contactos.

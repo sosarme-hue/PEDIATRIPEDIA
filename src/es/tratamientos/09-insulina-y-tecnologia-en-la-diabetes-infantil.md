@@ -62,7 +62,7 @@ El sensor ha introducido nuevas métricas que complementan a la **hemoglobina gl
 | **Tiempo en rango** (70-180 mg/dl) | Más del 70 % |
 | **Tiempo por debajo de 70 mg/dl** | Menos del 4 % |
 | **Tiempo por debajo de 54 mg/dl** | Menos del 1 % |
-| **HbA1c** | ISPAD 2024: por debajo del 7 %, y más baja (en torno al 6,5 %) si se consigue sin hipoglucemias |
+| **HbA1c** | ISPAD 2024: 6,5 % o menos cuando se dispone de MCG y sistemas automatizados, y en general siempre que se consiga sin riesgo; 7 % o menos donde no hay esa tecnología |
 
 Los objetivos se **individualizan**.
 
@@ -114,7 +114,7 @@ El Sistema Nacional de Salud financia la insulina, el material de inyección y l
 
 ## Fuentes
 
-1. International Society for Pediatric and Adolescent Diabetes. [ISPAD Clinical Practice Consensus Guidelines 2024](https://www.ispad.org/). *Horm Res Paediatr*. 2024.
+1. International Society for Pediatric and Adolescent Diabetes. [ISPAD Clinical Practice Consensus Guidelines 2024](https://www.ispad.org/). *Horm Res Paediatr*. 2024;97 (capítulo de objetivos glucémicos: 2024;97:546-54).
 2. American Diabetes Association Professional Practice Committee. Standards of Care in Diabetes—2025. Children and adolescents; Diabetes technology. *Diabetes Care*. 2025;48(Suppl 1).
 3. National Institute for Health and Care Excellence. [Hybrid closed loop systems for managing blood glucose levels in type 1 diabetes (TA943)](https://www.nice.org.uk/guidance/ta943). 2023.
 4. National Institute for Health and Care Excellence. [Diabetes (type 1 and type 2) in children and young people: diagnosis and management (NG18)](https://www.nice.org.uk/guidance/ng18).

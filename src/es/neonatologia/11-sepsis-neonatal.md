@@ -77,7 +77,7 @@ La glucosa puede estar baja o alta. Ver [hipoglucemia neonatal](../hipoglucemia-
 En la maternidad se valora a cada bebé con **factores de riesgo** de sepsis precoz:
 
 - La guía británica **NICE NG195** propone una lista de factores de riesgo y «banderas rojas»: con una bandera roja o dos o más factores, se hacen pruebas y se empieza antibiótico en la primera hora.
-- La **calculadora de sepsis precoz de Kaiser Permanente**, usada en muchos hospitales españoles y aceptada por la AAP y, en su actualización, por NICE, combina los datos de la madre y la evolución del bebé para estimar el riesgo y ha reducido el uso de antibióticos sin aumentar los casos no detectados.
+- La **calculadora de sepsis precoz de Kaiser Permanente**, usada en muchos hospitales españoles y aceptada por la AAP (NICE solo admite su uso dentro de una auditoría prospectiva), combina los datos de la madre y la evolución del bebé para estimar el riesgo y ha reducido el uso de antibióticos sin aumentar los casos no detectados.
 - En bebés de bajo riesgo y buen aspecto, muchos protocolos usan la **observación clínica seriada** durante 24-48 horas.
 
 ### Pruebas
@@ -164,7 +164,7 @@ Llama al **112** si está **grisáceo, moteado o azulado**, tiene **pausas respi
 
 ## Fuentes
 
-1. National Institute for Health and Care Excellence (NICE). [Neonatal infection: antibiotics for prevention and treatment (NG195)](https://www.nice.org.uk/guidance/ng195). 2021, actualizada en 2024.
+1. National Institute for Health and Care Excellence (NICE). [Neonatal infection: antibiotics for prevention and treatment (NG195)](https://www.nice.org.uk/guidance/ng195). 2021, con actualizaciones posteriores.
 2. Puopolo KM, Benitz WE, Zaoutis TE; Committee on Fetus and Newborn; Committee on Infectious Diseases. Management of neonates born at ≥35 0/7 weeks' gestation with suspected or proven early-onset bacterial sepsis. *Pediatrics*. 2018;142:e20182894.
 3. Puopolo KM, Benitz WE, Zaoutis TE; Committee on Fetus and Newborn; Committee on Infectious Diseases. Management of neonates born at ≤34 6/7 weeks' gestation with suspected or proven early-onset bacterial sepsis. *Pediatrics*. 2018;142:e20182896.
 4. Stoll BJ, Puopolo KM, Hansen NI, et al. Early-onset neonatal sepsis 2015 to 2017, the rise of *Escherichia coli*, and the need for novel prevention strategies. *JAMA Pediatr*. 2020;174:e200593.

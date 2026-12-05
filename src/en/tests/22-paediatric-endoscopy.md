@@ -111,11 +111,11 @@ Primary care paediatricians and GPs do not perform endoscopies, but they decide 
 ## Sources
 
 1. Thomson M, Tringali A, Dall'Oglio L, et al. Paediatric Gastrointestinal Endoscopy: European Society for Paediatric Gastroenterology Hepatology and Nutrition and European Society of Gastrointestinal Endoscopy Guidelines. *J Pediatr Gastroenterol Nutr*. 2017;64(1):133-153.
-2. Tringali A, Thomson M, et al. Pediatric gastrointestinal endoscopy: ESGE and ESPGHAN guideline update. *Endoscopy*. 2024.
+2. Tringali A, Thomson M, Dumonceau JM, et al. Pediatric gastrointestinal endoscopy: European Society of Gastrointestinal Endoscopy (ESGE) and European Society for Paediatric Gastroenterology Hepatology and Nutrition (ESPGHAN) Guideline Executive summary. *Endoscopy*. 2017;49(1):83-91.
 3. Husby S, Koletzko S, Korponay-Szabó I, et al. European Society Paediatric Gastroenterology, Hepatology and Nutrition Guidelines for Diagnosing Coeliac Disease 2020. *J Pediatr Gastroenterol Nutr*. 2020;70(1):141-156.
 4. Levine A, Koletzko S, Turner D, et al. ESPGHAN revised Porto criteria for the diagnosis of inflammatory bowel disease in children and adolescents. *J Pediatr Gastroenterol Nutr*. 2014;58(6):795-806.
-5. Amil-Dias J, Oliva S, Papadopoulou A, et al. Diagnosis and management of eosinophilic esophagitis in children: an update from the ESPGHAN Eosinophilic Gastrointestinal Disorders Working Group. *J Pediatr Gastroenterol Nutr*. 2024.
-6. Homan M, Jones NL, Bontems P, et al. Updated joint ESPGHAN/NASPGHAN guidelines for management of *Helicobacter pylori* infection in children and adolescents (2023). *J Pediatr Gastroenterol Nutr*. 2024.
+5. Amil-Dias J, Oliva S, Papadopoulou A, et al. Diagnosis and management of eosinophilic esophagitis in children: an update from the ESPGHAN Eosinophilic Gastrointestinal Disorders Working Group. *J Pediatr Gastroenterol Nutr*. 2024;79(2):394-437.
+6. Homan M, Jones NL, Bontems P, et al. Updated joint ESPGHAN/NASPGHAN guidelines for management of *Helicobacter pylori* infection in children and adolescents (2023). *J Pediatr Gastroenterol Nutr*. 2024;79(3):758-785.
 7. Mubarak A, Benninga MA, Broekaert I, et al. Diagnosis, Management, and Prevention of Button Battery Ingestion in Childhood: A European Society for Paediatric Gastroenterology Hepatology and Nutrition Position Paper. *J Pediatr Gastroenterol Nutr*. 2021;73(1):129-136.
 8. Frykholm P, Disma N, Andersson H, et al. Pre-operative fasting in children: A guideline from the European Society of Anaesthesiology and Intensive Care. *Eur J Anaesthesiol*. 2022;39(1):4-25.
 9. Kliegman RM, St Geme JW, Blum NJ, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Elsevier; 2024.

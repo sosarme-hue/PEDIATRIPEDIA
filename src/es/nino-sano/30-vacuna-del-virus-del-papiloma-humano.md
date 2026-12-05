@@ -48,10 +48,10 @@ Las dos contienen **partículas parecidas al virus** (VLP, cápsides vacías), *
 | Inicio del programa | Chicas desde 2007-2008 | Chicas desde 2008 |
 | Chicos | Incluidos en el calendario común desde **2023** | Incluidos desde septiembre de **2019** |
 | Edad | **12 años** | 12-13 años (School Year 8), en el colegio |
-| Número de dosis | La OMS admite una sola dosis; las recomendaciones españolas recientes van en esa dirección para la vacunación a los 12 años. Comprueba la pauta vigente en tu comunidad | **Una dosis** desde septiembre de 2023 |
+| Número de dosis | **Una dosis** a los 12 años (Comisión de Salud Pública 2024; calendario común desde 2025) | **Una dosis** desde septiembre de 2023 |
 | Grupos de riesgo | Personas con **inmunodepresión**, infección por VIH, hombres que tienen sexo con hombres, personas en situación de prostitución, mujeres tratadas por lesiones de cuello de útero: pauta y edad específicas | Pauta de varias dosis para personas con inmunodepresión; programa para hombres que tienen sexo con hombres en clínicas de salud sexual |
 
-En España, el [calendario de vacunación infantil](../calendario-de-vacunacion-infantil/) incluye además el **rescate** de quienes no se vacunaron a los 12 años, con límites de edad que han ido ampliándose; el [CAV-AEP](../../guias/comite-asesor-de-vacunas-de-la-aep/) recomienda aprovechar cualquier visita para completar la vacunación. Las personas con **inmunodepresión** ([inmunodeficiencias](../../enfermedades/errores-innatos-de-la-inmunidad/), trasplante, tratamiento inmunosupresor, VIH) deben recibir **tres dosis** con independencia de la edad.
+En España, el [calendario de vacunación infantil](../calendario-de-vacunacion-infantil/) incluye además el **rescate** de quienes no se vacunaron a los 12 años, también con una sola dosis, **hasta los 18 años** inclusive (algunas comunidades amplían este margen); el [CAV-AEP](../../guias/comite-asesor-de-vacunas-de-la-aep/) recomienda aprovechar cualquier visita para completar la vacunación. Las personas con **inmunodepresión** ([inmunodeficiencias](../../enfermedades/errores-innatos-de-la-inmunidad/), trasplante, tratamiento inmunosupresor, VIH) deben recibir **tres dosis** con independencia de la edad.
 
 ## Eficacia demostrada
 

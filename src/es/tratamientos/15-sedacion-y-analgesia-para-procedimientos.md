@@ -78,7 +78,7 @@ Muchos de estos usos son **fuera de ficha técnica** en niños, algo frecuente y
 Las guías de la Academia Americana de Pediatría y de la Academia Americana de Odontopediatría (Coté y Wilson, *Pediatrics*, 2019), la guía NICE de sedación en menores de 19 años y los protocolos de la SEUP coinciden en lo esencial:
 
 1. **Valoración previa**: enfermedades (clasificación ASA), vía aérea, ronquido o apneas, alergias, medicación, última comida y bebida, sedaciones anteriores.
-2. **Ayuno**: hay que tenerlo en cuenta, pero en urgencias **no siempre es imprescindible esperar**: el consenso internacional de Green y colaboradores (*Ann Emerg Med*, 2020) propone valorar el riesgo de cada niño y de cada nivel de sedación, sin retrasar procedimientos necesarios. Para la sedación programada se siguen los tiempos de la anestesia (líquidos claros hasta 1 hora antes, según la guía europea de 2022).
+2. **Ayuno**: hay que tenerlo en cuenta, pero en urgencias **no siempre es imprescindible esperar**: el consenso internacional de Green y colaboradores (*Anaesthesia*, 2020) propone valorar el riesgo de cada niño y de cada nivel de sedación, sin retrasar procedimientos necesarios. Para la sedación programada se siguen los tiempos de la anestesia (líquidos claros hasta 1 hora antes, según la guía europea de 2022).
 3. **Personal**: al menos una persona dedicada solo a vigilar al niño, con formación en **soporte vital y manejo de la vía aérea** (ver [reanimación cardiopulmonar pediátrica](../../urgencias/reanimacion-cardiopulmonar-pediatrica/)).
 4. **Monitorización**: [pulsioximetría](../../pruebas/pulsioximetria/) continua, frecuencia cardiaca y, en sedación moderada o profunda, **capnografía** (mide el CO2 espirado y detecta la falta de respiración antes que el oxímetro).
 5. **Material**: oxígeno, aspirador, bolsa y mascarillas del tamaño adecuado, fármacos de rescate y antídotos (naloxona, flumazenilo).
@@ -118,11 +118,11 @@ El pediatra de primaria también trata el dolor de la otitis, las heridas o los 
 ## Fuentes
 
 1. Coté CJ, Wilson S; American Academy of Pediatrics, American Academy of Pediatric Dentistry. Guidelines for monitoring and management of pediatric patients before, during, and after sedation for diagnostic and therapeutic procedures. *Pediatrics*. 2019;143(6):e20191000.
-2. Green SM, et al. Pre-procedural fasting in emergency sedation: a multidisciplinary consensus practice guideline. *Ann Emerg Med*. 2020;75(3):334-49.
+2. Green SM, Leroy PL, Roback MG, et al. An international multidisciplinary consensus statement on fasting before procedural sedation in adults and children. *Anaesthesia*. 2020;75(3):374-85.
 3. Green SM, Roback MG, Kennedy RM, Krauss B. Clinical practice guideline for emergency department ketamine dissociative sedation: 2011 update. *Ann Emerg Med*. 2011;57:449-61.
 4. National Institute for Health and Care Excellence. [Sedation in under 19s: using sedation for diagnostic and therapeutic procedures (CG112)](https://www.nice.org.uk/guidance/cg112). 2010.
 5. Frykholm P, et al. Pre-operative fasting in children: a guideline from the European Society of Anaesthesiology and Intensive Care. *Eur J Anaesthesiol*. 2022;39(1):4-25.
-6. Organización Mundial de la Salud. Reducing pain at the time of vaccination: WHO position paper. *Wkly Epidemiol Rec*. 2015;90(39):505-10.
+6. Organización Mundial de la Salud. Reducing pain at the time of vaccination: WHO position paper. *Wkly Epidemiol Rec*. 2015;90(39).
 7. Sociedad Española de Urgencias de Pediatría. [Protocolos de analgesia y sedación en urgencias de pediatría](https://seup.org/). Consultado en 2026.
 8. European Resuscitation Council. [ERC Guidelines 2025: Paediatric Life Support](https://www.erc.edu/). 2025.
 9. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Elsevier; 2024.

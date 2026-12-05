@@ -119,8 +119,8 @@ En el centro de salud, el pediatra reconoce los [signos de alarma del niño enfe
 ## Fuentes
 
 1. National Institute for Health and Care Excellence. [Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management (NG240)](https://www.nice.org.uk/guidance/ng240). Londres: NICE; 2024.
-2. World Health Organization. [WHO guidelines on meningitis diagnosis, treatment and care](https://www.who.int/publications). Ginebra: OMS; 2025.
-3. Kliegman RM, St Geme JW, Blum NJ, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2024 (capítulos de meningitis y procedimientos).
+2. World Health Organization. [WHO guidelines on meningitis diagnosis, treatment and care](https://www.who.int/publications/i/item/9789240108042). Ginebra: OMS; 2025.
+3. Kliegman RM, St Geme JW, Blum NJ, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2025 (capítulos de meningitis y procedimientos).
 4. Pantell RH, Roberts KB, Adams WG, et al. Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old. *Pediatrics*. 2021;148(2):e2021052228.
 5. Gomez B, Mintegi S, Bressan S, et al. Validation of the "Step-by-Step" Approach in the Management of Young Febrile Infants. *Pediatrics*. 2016;138(2):e20154381.
 6. Arevalo-Rodriguez I, Ciapponi A, Roqué i Figuls M, et al. Posture and fluids for preventing post-dural puncture headache. *Cochrane Database Syst Rev*. 2016;(3):CD009199.

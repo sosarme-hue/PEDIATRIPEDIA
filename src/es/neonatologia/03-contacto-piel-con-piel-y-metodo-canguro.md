@@ -150,7 +150,7 @@ Retíralo del pecho, colócalo boca arriba sobre una superficie firme, estimúla
 4. Conde-Agudelo A, Díaz-Rosselló JL. Kangaroo mother care to reduce morbidity and mortality in low birthweight infants. *Cochrane Database Syst Rev*. 2016;(8):CD002771.
 5. Sivanandan S, Sankar MJ. Kangaroo mother care for preterm or low birth weight infants: a systematic review and meta-analysis. *BMJ Glob Health*. 2023;8:e010728.
 6. Johnston C, et al. Skin-to-skin care for procedural pain in neonates. *Cochrane Database Syst Rev*. 2017;(2):CD008435.
-7. European Resuscitation Council. ERC Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025.
+7. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025;215 Suppl 1:110766.
 8. Feldman-Winter L, Goldsmith JP; Committee on Fetus and Newborn; Task Force on Sudden Infant Death Syndrome. Safe sleep and skin-to-skin care in the neonatal period for healthy term newborns. *Pediatrics*. 2016;138:e20161889.
 9. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2024.
 10. IHAN España. [Iniciativa para la Humanización de la Asistencia al Nacimiento y la Lactancia](https://www.ihan.es/).

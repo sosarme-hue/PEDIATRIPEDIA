@@ -116,7 +116,7 @@ Se descongela en la nevera o con agua templada, **nunca en el microondas**, y no
 
 ## Qué se hace en el centro de salud
 
-En el [programa del niño sano](../programa-del-nino-sano/), la primera visita se hace entre el 3.º y el 5.º día de vida, con peso, valoración de la ictericia y **observación de una toma**. La **enfermera de pediatría** y la **matrona** son el pilar del apoyo: corrigen el agarre, enseñan la extracción y detectan pronto los problemas. Los **talleres y grupos de apoyo** entre madres son un recurso valioso.
+En el [programa del niño sano](../programa-del-nino-sano/), la primera visita se hace en los primeros días de vida, poco después del alta de la maternidad, con peso, valoración de la ictericia y **observación de una toma**. La **enfermera de pediatría** y la **matrona** son el pilar del apoyo: corrigen el agarre, enseñan la extracción y detectan pronto los problemas. Los **talleres y grupos de apoyo** entre madres son un recurso valioso.
 
 PrevInfad ([AEPap](../../guias/aepap-y-la-pediatria-de-atencion-primaria/)) recomienda **promocionar la lactancia** desde el embarazo y en todas las visitas.
 

@@ -125,7 +125,7 @@ There is no way to prevent it and no specific vaccine. Routine vaccines should c
 
 ## Follow-up and outlook
 
-- **Indicative urine monitoring schedule** (adapted from SHARE 2019): dipstick and blood pressure **weekly for the first month**, fortnightly in the second, then **monthly until 6 months**; if all is normal, one check at 12 months. If there are abnormalities, nephrology sets the plan.
+- **Indicative urine monitoring schedule** (a common practice schedule; each team adapts it): dipstick and blood pressure **weekly for the first month**, fortnightly in the second, then **monthly until 6 months**; if all is normal, one check at 12 months. If there are abnormalities, nephrology sets the plan.
 - **85% of kidney involvement appears within the first 4 weeks**, and almost all within 6 months.
 - **Relapses**: up to a third of children have one or more flares, usually milder and within the first months.
 - **Long-term outlook**: excellent for the great majority. Children who had nephrotic or nephritic syndrome need lifelong follow-up, because [chronic kidney disease](../enfermedad-renal-cronica-en-la-infancia/) can develop years later.
@@ -158,7 +158,7 @@ There is no way to prevent it and no specific vaccine. Routine vaccines should c
 
 ## Sources
 
-1. Kidney Disease: Improving Global Outcomes (KDIGO) IgAN and IgAV Work Group. KDIGO 2025 Clinical Practice Guideline for the Management of Immunoglobulin A Nephropathy (IgAN) and Immunoglobulin A Vasculitis (IgAV). *Kidney Int*. 2025. [kdigo.org](https://kdigo.org/guidelines/iga-nephropathy/).
+1. Kidney Disease: Improving Global Outcomes (KDIGO) IgAN and IgAV Work Group. KDIGO 2025 Clinical Practice Guideline for the Management of Immunoglobulin A Nephropathy (IgAN) and Immunoglobulin A Vasculitis (IgAV). *Kidney Int*. 2025;108(4S):S1-S71. [kdigo.org](https://kdigo.org/guidelines/iga-nephropathy/).
 2. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Philadelphia: Elsevier; 2024 (chapter on IgA vasculitis).
 3. Ozen S, Marks SD, Brogan P, et al. European consensus-based recommendations for diagnosis and treatment of immunoglobulin A vasculitis: the SHARE initiative. *Rheumatology (Oxford)*. 2019;58:1607-16.
 4. Ozen S, Pistorio A, Iusan SM, et al. EULAR/PRINTO/PRES criteria for Henoch-Schönlein purpura, childhood polyarteritis nodosa, childhood Wegener granulomatosis and childhood Takayasu arteritis. *Ann Rheum Dis*. 2010;69:798-806.

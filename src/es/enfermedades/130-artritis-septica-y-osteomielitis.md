@@ -86,7 +86,7 @@ El tratamiento se hace en el **hospital**, coordinado entre pediatría, infectol
 
 - **Empírico intravenoso** tras los cultivos, activo frente a *S. aureus* sensible y *Kingella*. En España se usan sobre todo **cefalosporinas de primera o segunda generación** (cefazolina, cefuroxima) o amoxicilina-clavulánico (ver [cefalosporinas](../../farmacos/cefalosporinas-en-pediatria/) y [amoxicilina-clavulánico](../../farmacos/amoxicilina-y-amoxicilina-clavulanico/)). Clindamicina o vancomicina se reservan para alergias, sospecha de SARM o formas graves; *Kingella* es resistente a ellas.
 - **Paso precoz a la vía oral**: en las formas no complicadas, cuando el niño mejora, se queda sin fiebre y la PCR baja de forma clara, habitualmente en **2-4 días**. Los ensayos finlandeses de Peltola (2009-2010) mostraron que pautas cortas con paso rápido a vía oral son tan eficaces como las largas.
-- **Duración total**: en la artritis séptica no complicada, en torno a **2-3 semanas**; en la osteomielitis, en torno a **3-4 semanas**; más en formas complicadas, por SARM o en recién nacidos. Las dosis por peso las fija el equipo médico.
+- **Duración total**: en la artritis séptica no complicada, la guía PIDS/IDSA propone en torno a **10-14 días**; en la osteomielitis, en torno a **3-4 semanas**; más en formas complicadas, por SARM o en recién nacidos. Las dosis por peso las fija el equipo médico.
 
 ### Cirugía
 

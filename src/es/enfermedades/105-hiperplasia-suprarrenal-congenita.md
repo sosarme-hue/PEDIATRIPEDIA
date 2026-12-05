@@ -12,7 +12,7 @@ rel: enfermedades/insuficiencia-suprarrenal, neonatologia/cribado-neonatal-de-me
 
 - **Qué es:** Un grupo de enfermedades genéticas, de herencia autosómica recesiva, en las que falla una de las enzimas que las **glándulas suprarrenales** necesitan para fabricar **cortisol** (y a menudo **aldosterona**). Para compensar, la glándula crece y produce un exceso de **andrógenos** (hormonas masculinas). En más del 95 % de los casos falla la enzima **21-hidroxilasa**.
 - **Cuánto afecta:** La forma clásica aparece en alrededor de **1 de cada 14.000-18.000 recién nacidos** en los países con cribado (Endocrine Society, 2018; revisión en *Endocrine Reviews*, 2022). La forma no clásica, más leve, es mucho más frecuente.
-- **Síntomas o cómo se detecta:** En las niñas, **genitales atípicos** al nacer; en ambos sexos, una **crisis de pérdida de sal** entre la primera y la tercera semana (vómitos, rechazo de tomas, pérdida de peso, deshidratación y shock). Se detecta con la **prueba del talón** (17-hidroxiprogesterona), incluida en el cribado neonatal común del Sistema Nacional de Salud desde 2025.
+- **Síntomas o cómo se detecta:** En las niñas, **genitales atípicos** al nacer; en ambos sexos, una **crisis de pérdida de sal** entre la primera y la tercera semana (vómitos, rechazo de tomas, pérdida de peso, deshidratación y shock). Se detecta con la **prueba del talón** (17-hidroxiprogesterona), incluida en el cribado neonatal común del Sistema Nacional de Salud desde 2024.
 - **Tratamiento y seguimiento:** **Hidrocortisona** de por vida, más **fludrocortisona** y sal en las formas con pérdida salina; **dosis extra en caso de enfermedad** (normas de estrés) y control en endocrinología pediátrica del crecimiento, la pubertad y la edad ósea.
 - **Cuándo consultar o ir a urgencias:** Ve a urgencias o llama al **112** si un niño con HSC vomita y no tolera la medicación oral, está muy decaído, pálido o sudoroso: necesita **hidrocortisona inyectable** sin demora. Un recién nacido que rechaza las tomas y pierde peso debe valorarse el mismo día.
 
@@ -39,7 +39,7 @@ En la **hiperplasia suprarrenal congénita (HSC)** falla una enzima de la cadena
 
 - **Mundo y Europa**: la forma clásica por déficit de 21-hidroxilasa se da en torno a **1 de cada 10.000-20.000 nacimientos**, con cifras más altas en algunas poblaciones aisladas (guía de la Endocrine Society, 2018; revisión de Claahsen-van der Grinten y colaboradores en *Endocrine Reviews*, 2022).
 - La forma **no clásica** es mucho más frecuente: se estima entre 1 de cada 200 y 1 de cada 1.000 personas, con grandes diferencias entre poblaciones; muchas nunca se diagnostican.
-- **España**: varias comunidades autónomas la cribaban desde hace años; la **Orden SND/454/2025** actualizó la cartera común del Sistema Nacional de Salud y la incluyó entre las enfermedades endocrino-metabólicas del cribado neonatal común. Ver [cribado neonatal de metabolopatías](../../neonatologia/cribado-neonatal-de-metabolopatias/).
+- **España**: varias comunidades autónomas la cribaban desde hace años; la **Orden SND/606/2024** la incorporó al cribado neonatal común del Sistema Nacional de Salud, y la **Orden SND/454/2025** la mantiene entre las 12 enfermedades endocrino-metabólicas del programa. Ver [cribado neonatal de metabolopatías](../../neonatologia/cribado-neonatal-de-metabolopatias/).
 
 ## Causas y factores de riesgo
 

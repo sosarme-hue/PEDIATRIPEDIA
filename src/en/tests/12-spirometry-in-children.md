@@ -112,7 +112,7 @@ Many Spanish primary care centres have a spirometer; children's nurses perform t
 
 1. National Institute for Health and Care Excellence, British Thoracic Society and SIGN. [Asthma: diagnosis, monitoring and chronic asthma management (NG245)](https://www.nice.org.uk/guidance/ng245). London: NICE; 2024.
 2. Global Initiative for Asthma. [Global Strategy for Asthma Management and Prevention, 2025 update](https://ginasthma.org/).
-3. GEMA. *Guía Española para el Manejo del Asma* (Spanish Guideline on the Management of Asthma), version 5.4. Madrid: GEMA; 2024 (with a chapter on childhood asthma).
+3. GEMA. *Guía Española para el Manejo del Asma* (Spanish Guideline on the Management of Asthma), version 5.5; 2025 (with a chapter on childhood asthma).
 4. Gaillard EA, Kuehni CE, Turner S, et al. European Respiratory Society clinical practice guidelines for the diagnosis of asthma in children aged 5-16 years. *Eur Respir J*. 2021;58(5):2004173.
 5. Graham BL, Steenbruggen I, Miller MR, et al. Standardization of Spirometry 2019 Update. An Official American Thoracic Society and European Respiratory Society Technical Statement. *Am J Respir Crit Care Med*. 2019;200(8):e70-e88.
 6. Stanojevic S, Kaminsky DA, Miller MR, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. *Eur Respir J*. 2022;60(1):2101499.

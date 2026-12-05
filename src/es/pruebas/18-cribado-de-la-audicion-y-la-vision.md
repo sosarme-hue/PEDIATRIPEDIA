@@ -49,7 +49,7 @@ Pasar el cribado neonatal **no garantiza** una buena audición para siempre. Por
 | Desde 5 años | **Audiometría tonal** | Levanta la mano o pulsa un botón al oír cada tono |
 | Cualquier edad | **Timpanometría** | Valora la movilidad del tímpano y detecta líquido en el oído medio |
 
-La Academia Americana de Pediatría (calendario Bright Futures 2025) recomienda una audiometría a los 4, 5, 6, 8 y 10 años y una valoración en la adolescencia con atención a las **frecuencias altas**, que es donde empieza el daño por ruido (auriculares, conciertos). Las palmadas o la voz susurrada no descartan una hipoacusia.
+La Academia Americana de Pediatría (calendario Bright Futures) recomienda una audiometría a los 4, 5, 6, 8 y 10 años y una valoración en la adolescencia con atención a las **frecuencias altas**, que es donde empieza el daño por ruido (auriculares, conciertos). Las palmadas o la voz susurrada no descartan una hipoacusia.
 
 ## Cribado de la visión
 
@@ -112,7 +112,7 @@ No hay riesgos físicos ni radiación. En la exploración oftalmológica complet
 1. Joint Committee on Infant Hearing. Year 2019 Position Statement: Principles and Guidelines for Early Hearing Detection and Intervention Programs. *J Early Hear Detect Interv*. 2019;4(2):1-44.
 2. Organización Mundial de la Salud. [Informe mundial sobre la audición](https://www.who.int/publications/i/item/9789240020481). Ginebra: OMS; 2021.
 3. Organización Mundial de la Salud. [Sordera y pérdida de la audición. Nota descriptiva](https://www.who.int/es/news-room/fact-sheets/detail/deafness-and-hearing-loss), actualización 2025.
-4. American Academy of Pediatrics / Bright Futures. [Recommendations for Preventive Pediatric Health Care (Periodicity Schedule)](https://www.aap.org/en/practice-management/care-delivery-approaches/periodicity-schedule/), actualización 2025.
+4. American Academy of Pediatrics / Bright Futures. [Recommendations for Preventive Pediatric Health Care (Periodicity Schedule)](https://www.aap.org/en/practice-management/care-delivery-approaches/periodicity-schedule/), versión vigente (consultada en 2026).
 5. Donahue SP, Baker CN; Committee on Practice and Ambulatory Medicine, et al. Procedures for the Evaluation of the Visual System by Pediatricians. *Pediatrics*. 2016;137(1):e20153597.
 6. US Preventive Services Task Force. Vision Screening in Children Aged 6 Months to 5 Years: Recommendation Statement. *JAMA*. 2017;318(9):836-844.
 7. Grupo PrevInfad (AEPap). [Cribado de la hipoacusia y de las alteraciones visuales en la infancia](https://previnfad.aepap.org/). Recomendaciones PrevInfad/PAPPS (consultado en diciembre de 2026).

@@ -77,7 +77,7 @@ No se mide la glucosa de forma sistemática a los recién nacidos sanos a térmi
 
 | Referencia | Umbral operativo orientativo |
 |---|---|
-| Práctica en Reino Unido, Australia y Nueva Zelanda (BAPM, estudios de Auckland), y muchos hospitales españoles | Actuar por debajo de **2,6 mmol/L (47 mg/dL)**; umbrales más bajos (2,0 mmol/L) para intervenir en bebés sin síntomas en las primeras horas en algunos protocolos |
+| Reino Unido (marco de práctica de la BAPM, 2017, revisado en 2024); Australia y Nueva Zelanda (estudios de Auckland) | La BAPM fija como umbral operativo para intervenir en bebés a término de riesgo **sin síntomas** una glucosa **inferior a 2,0 mmol/L (36 mg/dL)** en dos mediciones, con umbrales más altos si hay signos clínicos; en Australia y Nueva Zelanda muchos protocolos actúan por debajo de **2,6 mmol/L (47 mg/dL)** |
 | AAP (Adamkin, 2011), primeras 24 horas en bebés de 34 semanas o más sin síntomas | Intervenir por debajo de unos **25 mg/dL (1,4 mmol/L) en las primeras 4 horas** y de **35 mg/dL (1,9 mmol/L) entre las 4 y las 24 horas**, buscando valores de 40-45 mg/dL o más |
 | Sociedad de Endocrinología Pediátrica (PES, 2015) | Mantener más de **50 mg/dL** en las primeras 48 horas y más de **60 mg/dL** después; más de 70 mg/dL si se sospecha un trastorno persistente |
 
@@ -184,5 +184,6 @@ Llama al **112** si tiene una **convulsión**, no responde o se pone azulado.
 10. National Institute for Health and Care Excellence (NICE). [Diabetes in pregnancy: management from preconception to the postnatal period (NG3)](https://www.nice.org.uk/guidance/ng3).
 11. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2024.
 12. European Resuscitation Council. Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025.
+13. British Association of Perinatal Medicine (BAPM). [Identification and management of neonatal hypoglycaemia in the full term infant: a framework for practice](https://www.bapm.org/resources/identification-and-management-of-neonatal-hypoglycaemia-in-the-full-term-infant-birth-72-hours). 2017, revisado en 2024.
 
 *Fuentes revisadas en diciembre de 2026.*

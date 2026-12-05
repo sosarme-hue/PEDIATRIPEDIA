@@ -139,7 +139,7 @@ The **midwife** and the **paediatric nurse** (in the UK, the midwife and then th
 3. Dennis CL, Jackson K, Watson J. Interventions for treating painful nipples among breastfeeding women. *Cochrane Database Syst Rev*. 2014;(12):CD007366.
 4. O'Shea JE, et al. Frenotomy for tongue-tie in newborn infants. *Cochrane Database Syst Rev*. 2017;(3):CD011065.
 5. Meek JY, Noble L; Section on Breastfeeding. Policy statement: Breastfeeding and the use of human milk. *Pediatrics*. 2022;150(1):e2022057988.
-6. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Philadelphia: Elsevier; 2024.
+6. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Philadelphia: Elsevier; 2025.
 7. Agencia Española de Medicamentos y Productos Sanitarios. Domperidone and cardiac risk: restrictions of use. Safety note; 2014.
 8. NICE. [Division of ankyloglossia (tongue-tie) for breastfeeding (IPG149)](https://www.nice.org.uk/guidance/ipg149).
 9. APILAM. [e-lactancia: compatibility of medicines with breastfeeding](https://www.e-lactancia.org/) (accessed November 2026).

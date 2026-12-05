@@ -164,7 +164,7 @@ Muy variable: algunas enfermedades raras tienen una esperanza de vida normal con
 1. Wojcik MH, Lemire G, Berger E, et al. Genome sequencing for diagnosing rare diseases. *N Engl J Med*. 2024;390:1985-97.
 2. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2024.
 3. Nguengang Wakap S, Lambert DM, Olry A, et al. Estimating cumulative point prevalence of rare diseases: analysis of the Orphanet database. *Eur J Hum Genet*. 2020;28:165-73.
-4. Ministerio de Sanidad. Estrategia en Enfermedades Raras del Sistema Nacional de Salud. Madrid.
+4. Ministerio de Sanidad. Estrategia en Enfermedades Raras del Sistema Nacional de Salud. Madrid; 2009 (actualización de 2014).
 5. Real Decreto 1091/2015, de 4 de diciembre, por el que se crea y regula el Registro Estatal de Enfermedades Raras. *BOE*.
 6. Orphanet. [Portal de información sobre enfermedades raras y medicamentos huérfanos](https://www.orpha.net/).
 7. Comisión Europea. [European Reference Networks](https://health.ec.europa.eu/european-reference-networks_en).

@@ -49,7 +49,7 @@ Passing the newborn screen **does not guarantee** good hearing for life. At [wel
 | From 5 years | **Pure-tone audiometry** | The child raises a hand or presses a button for each tone |
 | Any age | **Tympanometry** | Measures eardrum movement and detects fluid in the middle ear |
 
-The American Academy of Pediatrics (Bright Futures schedule, 2025) recommends audiometry at 4, 5, 6, 8 and 10 years and an assessment in adolescence with attention to **high frequencies**, where noise damage (headphones, concerts) begins. Clapping or a whispered voice cannot rule out hearing loss.
+The American Academy of Pediatrics (Bright Futures schedule) recommends audiometry at 4, 5, 6, 8 and 10 years and an assessment in adolescence with attention to **high frequencies**, where noise damage (headphones, concerts) begins. Clapping or a whispered voice cannot rule out hearing loss.
 
 ## Vision screening
 
@@ -112,7 +112,7 @@ There are no physical risks and no radiation. In a full eye examination, the dro
 1. Joint Committee on Infant Hearing. Year 2019 Position Statement: Principles and Guidelines for Early Hearing Detection and Intervention Programs. *J Early Hear Detect Interv*. 2019;4(2):1-44.
 2. World Health Organization. [World report on hearing](https://www.who.int/publications/i/item/9789240020481). Geneva: WHO; 2021.
 3. World Health Organization. [Deafness and hearing loss. Fact sheet](https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss), 2025 update.
-4. American Academy of Pediatrics / Bright Futures. [Recommendations for Preventive Pediatric Health Care (Periodicity Schedule)](https://www.aap.org/en/practice-management/care-delivery-approaches/periodicity-schedule/), 2025 update.
+4. American Academy of Pediatrics / Bright Futures. [Recommendations for Preventive Pediatric Health Care (Periodicity Schedule)](https://www.aap.org/en/practice-management/care-delivery-approaches/periodicity-schedule/), current version (accessed 2026).
 5. Donahue SP, Baker CN; Committee on Practice and Ambulatory Medicine, et al. Procedures for the Evaluation of the Visual System by Pediatricians. *Pediatrics*. 2016;137(1):e20153597.
 6. US Preventive Services Task Force. Vision Screening in Children Aged 6 Months to 5 Years: Recommendation Statement. *JAMA*. 2017;318(9):836-844.
 7. PrevInfad group (AEPap). [Screening for hearing loss and visual disorders in childhood](https://previnfad.aepap.org/). PrevInfad/PAPPS recommendations (accessed December 2026).

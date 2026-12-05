@@ -31,7 +31,7 @@ Las recomendaciones internacionales las armonizan el **International Late Effect
 
 ## Cuánto afecta
 
-- **España**: el Registro Español de Tumores Infantiles (RETI-SEHOP) registra en torno a 1.100 casos al año en menores de 15 años, con una **supervivencia a 5 años superior al 80 %**. Ver [leucemia](../leucemia-en-la-infancia/), [linfoma](../linfoma-infantil/), [tumores cerebrales](../tumores-cerebrales-infantiles/) y [neuroblastoma y tumor de Wilms](../neuroblastoma-y-tumor-de-wilms/).
+- **España**: el Registro Español de Tumores Infantiles (RETI-SEHOP) registra alrededor de un millar de casos al año en menores de 15 años, con una **supervivencia a 5 años superior al 80 %**. Ver [leucemia](../leucemia-en-la-infancia/), [linfoma](../linfoma-infantil/), [tumores cerebrales](../tumores-cerebrales-infantiles/) y [neuroblastoma y tumor de Wilms](../neuroblastoma-y-tumor-de-wilms/).
 - **Europa**: la red PanCare estima que viven varios cientos de miles de supervivientes de cáncer infantil, la mayoría ya adultos.
 - **Carga de efectos tardíos**: en el Childhood Cancer Survivor Study (CCSS; Oeffinger y colaboradores, *N Engl J Med*, 2006), el **62 %** de los supervivientes tenía al menos una enfermedad crónica 30 años después del diagnóstico y el **28 %** una grave o potencialmente mortal. En la cohorte St. Jude Lifetime (Hudson y colaboradores, *JAMA*, 2013), con evaluación clínica sistemática, a los 45 años casi todos tenían algún problema crónico, a menudo no diagnosticado.
 - **Buena noticia**: la mortalidad tardía ha bajado en quienes se trataron en décadas más recientes, gracias a tratamientos menos tóxicos y al seguimiento (Armstrong y colaboradores, *N Engl J Med*, 2016).
@@ -43,7 +43,7 @@ El riesgo depende sobre todo del **tratamiento recibido** y de la **edad** a la 
 | Tratamiento | Posibles efectos tardíos | Cómo se vigila |
 |---|---|---|
 | **Antraciclinas** (doxorrubicina, daunorrubicina) y radioterapia sobre el corazón | Miocardiopatía, insuficiencia cardiaca, arritmias | [Ecocardiograma](../../pruebas/ecocardiografia/) periódico, cada 2-5 años según la dosis; ECG |
-| **Radioterapia de tórax** | Cáncer de mama, pulmón, corazón, tiroides | Mujeres: mamografía y resonancia anuales desde los 25 años o 8 años después de la radioterapia |
+| **Radioterapia de tórax** | Cáncer de mama, pulmón, corazón, tiroides | Mujeres: mamografía y resonancia anuales desde los 25 años o desde 8 años después de la radioterapia (lo que ocurra más tarde) |
 | **Radioterapia craneal** | Déficit de hormona de crecimiento, pubertad precoz, problemas de aprendizaje y memoria, tumores cerebrales | Talla, pubertad, análisis hormonales, valoración neuropsicológica |
 | **Radioterapia de cuello** | Hipotiroidismo, nódulos y cáncer de tiroides | TSH y T4 libre; exploración o [ecografía](../../pruebas/ecografia-pediatrica/) del tiroides |
 | **Agentes alquilantes** (ciclofosfamida, ifosfamida, busulfán), radioterapia pélvica, irradiación corporal total | Infertilidad, insuficiencia ovárica o testicular | Desarrollo puberal, hormonas sexuales, AMH, seminograma |

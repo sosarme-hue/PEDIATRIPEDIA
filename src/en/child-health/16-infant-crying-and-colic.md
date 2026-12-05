@@ -85,7 +85,7 @@ There is no magic solution, and what soothes one baby may not soothe another. Tr
 
 ### Treatments with some evidence
 
-- **Probiotic *Limosilactobacillus reuteri* DSM 17938**: an individual participant data meta-analysis (Sung and colleagues, *JAMA Pediatrics*, 2018) showed a **modest reduction** in crying time in **breastfed** babies, but **not** in formula-fed babies. It may be considered after discussion with the doctor.
+- **Probiotic *Limosilactobacillus reuteri* DSM 17938**: an individual participant data meta-analysis (Sung and colleagues, *Pediatrics*, 2018) showed a **modest reduction** in crying time in **breastfed** babies, but there is **not enough evidence** in formula-fed babies. It may be considered after discussion with the doctor.
 - **Breastfeeding**: stopping breastfeeding because of colic is not recommended.
 - **Removing cow's milk protein**: only if there is reasonable suspicion of allergy. It is done as a **time-limited trial** (2-4 weeks) with an extensively hydrolysed formula or a supervised dairy-free maternal diet, and milk is reintroduced if there is no improvement (ESPGHAN, 2024). Switching formula again and again is not advised.
 
@@ -144,7 +144,7 @@ Colic **resolves on its own**, usually by 3-4 months, and leaves no lasting effe
 
 1. Benninga MA, et al. Childhood functional gastrointestinal disorders: neonate/toddler (Rome IV). *Gastroenterology*. 2016;150(6):1443-55.
 2. Wolke D, Bilgin A, Samara M. Systematic review and meta-analysis: fussing and crying durations and prevalence of colic in infants. *J Pediatr*. 2017;185:55-61.
-3. Sung V, et al. Probiotics to prevent or treat excessive infant crying: systematic review and meta-analysis of individual participant data. *JAMA Pediatr*. 2018;172(1):68-77.
+3. Sung V, D'Amico F, Cabana MD, et al. *Lactobacillus reuteri* to treat infant colic: a meta-analysis. *Pediatrics*. 2018;141(1):e20171811.
 4. Freedman SB, et al. The crying infant: diagnostic testing and frequency of serious underlying disease. *Pediatrics*. 2009;123(3):841-8.
 5. Barr RG, et al. Age-related incidence curve of hospitalized shaken baby syndrome cases: convergent evidence for crying as a trigger to shaking. *Child Abuse Negl*. 2006;30(1):7-16.
 6. Vandenplas Y, et al. Management of cow's milk protein allergy in infants and young children: an ESPGHAN position paper. *J Pediatr Gastroenterol Nutr*. 2024;78(2):386-413.

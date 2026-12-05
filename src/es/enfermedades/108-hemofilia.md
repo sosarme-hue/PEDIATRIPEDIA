@@ -165,7 +165,7 @@ Las revisiones en el centro de hemofilia (al menos una o dos veces al año) incl
 
 1. Srivastava A, et al. WFH Guidelines for the Management of Hemophilia, 3rd edition. *Haemophilia*. 2020;26 Suppl 6:1-158.
 2. Iorio A, et al. Establishing the prevalence and prevalence at birth of hemophilia in males: a meta-analytic approach using national registries. *Ann Intern Med*. 2019;171:540-6.
-3. World Federation of Hemophilia. [Report on the Annual Global Survey](https://wfh.org/research-and-data-collection/annual-global-survey/). Edición publicada en 2024.
+3. World Federation of Hemophilia. [Report on the Annual Global Survey](https://wfh.org/research-and-data-collection/annual-global-survey/). Edición más reciente.
 4. Mahlangu J, et al. Emicizumab prophylaxis in patients who have hemophilia A without inhibitors. *N Engl J Med*. 2018;379:811-22.
 5. European Medicines Agency. [Hympavzi (marstacimab) y Alhemo (concizumab): EPAR](https://www.ema.europa.eu/). 2024.
 6. U.S. Food and Drug Administration. [Aprobación de fitusiran (Qfitlia) para la profilaxis de la hemofilia A o B](https://www.fda.gov/). 2025.

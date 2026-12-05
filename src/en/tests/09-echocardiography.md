@@ -127,8 +127,8 @@ In primary care, the paediatrician or GP **listens to the heart** at routine [ch
 ## Sources
 
 1. Jone PN, Tremoulet A, Choueiter N, et al. Update on Diagnosis and Management of Kawasaki Disease: A Scientific Statement From the American Heart Association. *Circulation*. 2024;150(23):e481-e500.
-2. World Health Organization. [WHO guideline on the prevention and diagnosis of rheumatic fever and rheumatic heart disease](https://www.who.int/publications). Geneva: WHO; 2024.
-3. Kliegman RM, St Geme JW, Blum NJ, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Philadelphia: Elsevier; 2024 (cardiology and congenital heart disease chapters).
+2. World Health Organization. [WHO guideline on the prevention and diagnosis of rheumatic fever and rheumatic heart disease](https://www.who.int/publications/i/item/9789240100077). Geneva: WHO; 2024.
+3. Kliegman RM, St Geme JW, Blum NJ, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Philadelphia: Elsevier; 2025 (cardiology and congenital heart disease chapters).
 4. Lopez L, Colan SD, Frommelt PC, et al. Recommendations for Quantification Methods During the Performance of a Pediatric Echocardiogram. *J Am Soc Echocardiogr*. 2010;23(5):465-495.
 5. Bull MJ, Trotter T, Santoro SL, et al. Health Supervision for Children and Adolescents With Down Syndrome. *Pediatrics*. 2022;149(5):e2022057010.
 6. Spanish Paediatric Association (AEP) and Spanish Society of Paediatric Cardiology and Congenital Heart Disease (SECPCC). *Protocolos diagnósticos y terapéuticos en Cardiología Pediátrica*. Available at aeped.es.

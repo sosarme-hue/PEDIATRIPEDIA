@@ -103,7 +103,7 @@ The GP or primary care paediatrician picks up the signs that suggest a genetic c
 
 1. Manickam K, McClain MR, Demmer LA, et al. Exome and genome sequencing for pediatric patients with congenital anomalies or intellectual disability: an evidence-based clinical guideline of the American College of Medical Genetics and Genomics (ACMG). *Genet Med*. 2021;23(11):2029-2037.
 2. Richards S, Aziz N, Bale S, et al. Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the ACMG and AMP. *Genet Med*. 2015;17(5):405-424.
-3. Spanish Ministry of Health. Order SND/606/2024 of 13 June updating the common portfolio of services of the National Health System in the field of genetics. *Boletín Oficial del Estado*; 2024.
+3. Spanish Ministry of Health. Order SND/606/2024 of 13 June creating the Advisory Committee for the Common Portfolio of Services in Genetics and amending annexes I, II, III, VI and VII of Royal Decree 1030/2006. *Boletín Oficial del Estado*, no. 147, 18 June 2024 (BOE-A-2024-12290).
 4. Spanish Act 14/2007 of 3 July on Biomedical Research. *Boletín Oficial del Estado*; 2007.
 5. Genomics England. Generation Study: sequencing the genomes of newborn babies (programme launched in 2024). [genomicsengland.co.uk](https://www.genomicsengland.co.uk/).
 6. Kliegman RM, St Geme JW, Blum NJ, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Philadelphia: Elsevier; 2024. Chapters on medical genetics.

@@ -44,7 +44,7 @@ La **ecografía clínica o POCUS** (*point-of-care ultrasound*) la realiza el pr
 
 Es sobre todo una **prueba diagnóstica**. Su uso como **cribado** se limita a situaciones concretas:
 
-- **Cadera**: en España, el grupo PrevInfad de la AEPap recomienda la ecografía de cadera **selectiva** a las 4-6 semanas en lactantes con factores de riesgo (presentación de nalgas en el tercer trimestre o antecedentes familiares) o con una exploración dudosa, no a todos los recién nacidos. En el Reino Unido, el programa de exploración del recién nacido (NIPE) sigue un criterio similar.
+- **Cadera**: en España, el grupo PrevInfad de la AEPap recomienda la ecografía de cadera **selectiva** a las 4-8 semanas en lactantes con factores de riesgo (presentación de nalgas en el tercer trimestre o antecedentes familiares) o con una exploración dudosa, no a todos los recién nacidos. En el Reino Unido, el programa de exploración del recién nacido (NIPE) sigue un criterio similar.
 - **Prematuros muy pequeños**: ecografías cerebrales seriadas según los protocolos de la unidad neonatal.
 - **Hidronefrosis prenatal**: ecografía de control tras el nacimiento según el grado.
 
@@ -105,7 +105,7 @@ El pediatra de atención primaria solicita ecografías regladas (cadera en lacta
 4. Doria AS, Moineddin R, Kellenberger CJ, et al. US or CT for diagnosis of appendicitis in children and adults? A meta-analysis. *Radiology*. 2006;241(1):83-94.
 5. Pereda MA, Chavez MA, Hooper-Miele CC, et al. Lung ultrasound for the diagnosis of pneumonia in children: a meta-analysis. *Pediatrics*. 2015;135(4):714-22.
 6. National Institute for Health and Care Excellence (NICE). [Urinary tract infection in under 16s: diagnosis and management (NG224)](https://www.nice.org.uk/guidance/ng224). 2022.
-7. PrevInfad (AEPap). [Cribado de la displasia evolutiva de cadera](https://previnfad.aepap.org/).
+7. PrevInfad (AEPap). [Cribado de la displasia evolutiva de cadera](https://previnfad.aepap.org/). Actualización de 2026.
 8. Kolon TF, Herndon CDA, Baker LA, et al. Evaluation and treatment of cryptorchidism: AUA guideline. *J Urol*. 2014;192(2):337-45.
 
 *Fuentes revisadas en diciembre de 2026.*

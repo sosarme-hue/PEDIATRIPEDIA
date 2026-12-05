@@ -93,7 +93,7 @@ The aims are to **control disease activity**, prevent flares and **accumulated d
 | **Rituximab** | Refractory cases, especially blood and kidney disease |
 | **Anifrolumab, voclosporin** | Licensed in adults; under study in children |
 
-**Under research**: **obinutuzumab** improved kidney response in adults with lupus nephritis (REGENCY trial, *N Engl J Med*, 2025), and **anti-CD19 CAR-T cells**, known from [childhood leukaemia](../../novedades/terapias-car-t-en-la-leucemia-infantil/), have produced lasting remission in adults with refractory lupus (Müller and colleagues, *N Engl J Med*, 2024) and have been used in a teenager with severe nephritis (*Lancet*, 2024). They remain experimental.
+**New developments and research**: **obinutuzumab** improved kidney response in adults with lupus nephritis (REGENCY trial, *N Engl J Med*, 2025) and was licensed in 2025 in the United States and the European Union for adult lupus nephritis; it is not licensed for children. **Anti-CD19 CAR-T cells**, known from [childhood leukaemia](../../novedades/terapias-car-t-en-la-leucemia-infantil/), have produced lasting remission in adults with refractory lupus (Müller and colleagues, *N Engl J Med*, 2024) and have been used in a teenager with severe nephritis (*Lancet*, 2024). They remain experimental.
 
 Also: control of **blood pressure** and proteinuria, vitamin D and calcium, cardiovascular prevention, anticoagulation if clots occur with antiphospholipid antibodies and, in the most severe cases, dialysis or [kidney transplant](../../tratamientos/trasplante-en-la-infancia/) (see [chronic kidney disease](../enfermedad-renal-cronica-en-la-infancia/)).
 

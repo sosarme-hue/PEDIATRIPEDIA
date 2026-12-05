@@ -11,7 +11,7 @@ rel: enfermedades/fallo-de-medro, nino-sano/curvas-de-crecimiento-y-percentiles,
 **In brief**
 
 - **What it is:** A state in which a child does not get, or cannot use, the energy and nutrients needed to grow. It includes **wasting** (extreme thinness for height, acute malnutrition), **stunting** (low height for age, chronic malnutrition), **underweight** and **micronutrient deficiencies** (iron, vitamin A, iodine, zinc).
-- **Why it matters:** Undernutrition underlies **nearly half of all deaths in children under 5** worldwide (Black and colleagues, *Lancet*, 2013) and leaves lasting effects on growth, brain development and adult health. According to the joint UNICEF, WHO and World Bank estimates (2023 edition), in 2022 about **148 million** children under 5 were stunted and **45 million** were wasted.
+- **Why it matters:** Undernutrition underlies **nearly half of all deaths in children under 5** worldwide (Black and colleagues, *Lancet*, 2013) and leaves lasting effects on growth, brain development and adult health. According to the joint UNICEF, WHO and World Bank estimates (2025 edition), in 2024 about **150 million** children under 5 were stunted and nearly **43 million** were wasted.
 - **What the guidelines recommend:** Monitor growth at every check, detect illness-related undernutrition early, treat the cause and refeed carefully; for severe acute malnutrition, follow the **WHO (2023 guideline)** protocols. Prevent it with breastfeeding, good complementary feeding, vaccines, safe water and social protection.
 - **When to get help:** If the child loses weight, flattens off on the charts, is listless, has swelling (oedema) of the feet, changes in skin or hair, repeated infections or prolonged diarrhoea. **Go to A&E** if they also stop eating or drinking, are very drowsy, cold, or show signs of dehydration.
 
@@ -40,7 +40,7 @@ Z-scores and centiles are explained in [growth charts and centiles](../curvas-de
 
 ### Worldwide
 
-- **UNICEF-WHO-World Bank Joint Child Malnutrition Estimates** (2023 edition, 2022 data): **148.1 million** children under 5 stunted (22.3%), **45 million** wasted (6.8%), of whom **13.7 million** severely wasted, and **37 million** overweight (5.6%).
+- **UNICEF-WHO-World Bank Joint Child Malnutrition Estimates** (2025 edition, 2024 data): **150.2 million** children under 5 stunted (23.2%), **42.8 million** wasted (6.6%), of whom **12.2 million** severely wasted (1.9%), and **35.5 million** overweight (5.5%).
 - **UNICEF (2024)** estimated that **181 million** children under 5 (about one in four) live in **severe child food poverty**, eating at most two food groups.
 - The **UN Inter-agency Group for Child Mortality Estimation** (UN IGME, 2024 report) put deaths among children under 5 at about **4.8 million** in 2023; undernutrition multiplies the lethality of diarrhoea, pneumonia, measles and malaria.
 - According to **UNICEF (2025)**, **obesity** now exceeds **underweight** among children and adolescents aged 5-19 worldwide: undernutrition has not disappeared, but it coexists with excess.
@@ -140,7 +140,7 @@ The paediatric nurse or health visitor **measures with correct technique**, spot
 
 ## Sources
 
-1. UNICEF, WHO, World Bank. Levels and trends in child malnutrition: Joint Child Malnutrition Estimates, key findings of the 2023 edition. New York: UNICEF; 2023.
+1. UNICEF, WHO, World Bank. Levels and trends in child malnutrition: Joint Child Malnutrition Estimates, key findings of the 2025 edition. New York: UNICEF; 2025.
 2. World Health Organization. WHO guideline on the prevention and management of wasting and nutritional oedema (acute malnutrition) in infants and children under 5 years. Geneva: WHO; 2023.
 3. UNICEF. Child Food Poverty: Nutrition Deprivation in Early Childhood. Child Nutrition Report 2024. New York: UNICEF; 2024.
 4. UNICEF. Feeding Profit: How Food Environments are Failing Children. Child Nutrition Report 2025. New York: UNICEF; 2025.

@@ -103,7 +103,7 @@ El pediatra de atención primaria detecta las señales que hacen pensar en una c
 
 1. Manickam K, McClain MR, Demmer LA, et al. Exome and genome sequencing for pediatric patients with congenital anomalies or intellectual disability: an evidence-based clinical guideline of the American College of Medical Genetics and Genomics (ACMG). *Genet Med*. 2021;23(11):2029-2037.
 2. Richards S, Aziz N, Bale S, et al. Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the ACMG and AMP. *Genet Med*. 2015;17(5):405-424.
-3. Ministerio de Sanidad. Orden SND/606/2024, de 13 de junio, por la que se actualiza la cartera común de servicios del Sistema Nacional de Salud en el ámbito de la genética. *Boletín Oficial del Estado*; 2024.
+3. Ministerio de Sanidad. Orden SND/606/2024, de 13 de junio, por la que se crea el Comité Asesor para la Cartera Común de Servicios en el Área de Genética y por la que se modifican los anexos I, II, III, VI y VII del Real Decreto 1030/2006. *Boletín Oficial del Estado*, núm. 147, de 18 de junio de 2024 (BOE-A-2024-12290).
 4. Ley 14/2007, de 3 de julio, de Investigación Biomédica. *Boletín Oficial del Estado*; 2007.
 5. Genomics England. Generation Study: sequencing the genomes of newborn babies (programa iniciado en 2024). [genomicsengland.co.uk](https://www.genomicsengland.co.uk/).
 6. Kliegman RM, St Geme JW, Blum NJ, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2024. Capítulos de genética médica.

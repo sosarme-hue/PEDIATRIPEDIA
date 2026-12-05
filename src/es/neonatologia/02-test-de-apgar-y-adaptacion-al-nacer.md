@@ -33,7 +33,7 @@ Durante el embarazo el feto no respira aire: recibe el oxígeno por la placenta,
 | 5 | 85 % |
 | 10 | 90 % |
 
-Valores orientativos de las guías del European Resuscitation Council (ERC) para el recién nacido a término.
+Valores orientativos clásicos de las guías del European Resuscitation Council (ERC 2021) para el recién nacido a término. Las guías ERC 2025 han revisado los objetivos de saturación incorporando datos de prematuros, por lo que los rangos exactos que se usan en la sala de partos pueden variar ligeramente según la guía y el protocolo de cada hospital.
 
 ## El test de Apgar
 
@@ -135,7 +135,7 @@ Conocer estos factores permite que el equipo esté preparado antes de que nazca 
 
 ## Fuentes
 
-1. European Resuscitation Council. ERC Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025. [erc.edu](https://www.erc.edu/).
+1. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025;215 Suppl 1:110766. [erc.edu](https://www.erc.edu/).
 2. International Liaison Committee on Resuscitation (ILCOR). 2025 International Consensus on Cardiopulmonary Resuscitation and Emergency Cardiovascular Care Science With Treatment Recommendations: Neonatal Life Support. *Resuscitation* y *Circulation*. 2025.
 3. American Heart Association, American Academy of Pediatrics. 2025 Guidelines for Neonatal Resuscitation. *Circulation* y *Pediatrics*. 2025.
 4. American Academy of Pediatrics Committee on Fetus and Newborn; American College of Obstetricians and Gynecologists Committee on Obstetric Practice. The Apgar score. *Pediatrics*. 2015;136:819-22.

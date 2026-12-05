@@ -165,7 +165,7 @@ Llama al **112** si llora de forma aguda e inconsolable, arquea el cuello o la e
 ## Fuentes
 
 1. Kemper AR, Newman TB, Slaughter JL, et al. Clinical practice guideline revision: management of hyperbilirubinemia in the newborn infant 35 or more weeks of gestation. *Pediatrics*. 2022;150:e2022058859.
-2. National Institute for Health and Care Excellence (NICE). [Jaundice in newborn babies under 28 days (CG98)](https://www.nice.org.uk/guidance/cg98).
+2. National Institute for Health and Care Excellence (NICE). [Jaundice in newborn babies under 28 days (CG98)](https://www.nice.org.uk/guidance/cg98). 2010, actualizada en 2023.
 3. Bhutani VK, Johnson L, Sivieri EM. Predictive ability of a predischarge hour-specific serum bilirubin for subsequent significant hyperbilirubinemia in healthy term and near-term newborns. *Pediatrics*. 1999;103:6-14.
 4. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2024.
 5. Hansen TWR, Wong RJ, Stevenson DK. Molecular physiology and pathophysiology of bilirubin handling by the blood, liver, intestine, and brain in the newborn. *Physiol Rev*. 2020;100:1291-346.

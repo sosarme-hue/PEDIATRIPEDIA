@@ -86,7 +86,7 @@ El objetivo es devolver el oxígeno a los tejidos **en minutos**, siguiendo el o
 - **Vía aérea y respiración:** oxígeno de alto flujo; ventilación si el niño está agotado.
 - **Acceso vascular rápido:** vía venosa o, si no se consigue en pocos minutos, **vía intraósea**.
 - **Líquidos:** bolos de cristaloides (preferentemente soluciones balanceadas), con un volumen calculado según el peso, **reevaluando tras cada bolo** (frecuencia cardiaca, relleno, conciencia, hígado y pulmones). El exceso de líquido es perjudicial: el ensayo **FEAST** (Maitland y colaboradores, *N Engl J Med*, 2011) en África sin cuidados intensivos disponibles mostró **más mortalidad con bolos rápidos**, y las guías actuales ajustan la estrategia a los recursos disponibles. Ver [fluidoterapia intravenosa](../../tratamientos/fluidoterapia-intravenosa/).
-- **Antibióticos** en la primera hora si se sospecha shock séptico (Surviving Sepsis Campaign pediátrica, 2020).
+- **Antibióticos** en la primera hora si se sospecha shock séptico (Surviving Sepsis Campaign pediátrica, 2020 y 2026).
 - **Fármacos vasoactivos** (adrenalina o noradrenalina) si el shock persiste tras los líquidos; pueden iniciarse por una vía periférica mientras se coloca una central.
 - **Corrección** de la glucosa, el calcio y la acidosis; **hidrocortisona** en el shock que no responde a vasoactivos.
 - **Según la causa:** adrenalina intramuscular en la anafilaxia; control de la hemorragia y transfusión precoz en el traumatismo; drenaje del neumotórax o del taponamiento; prostaglandina para reabrir el ductus en el recién nacido con cardiopatía dependiente de él; inotrópicos y, en casos extremos, **ECMO** en el shock cardiogénico.
@@ -141,8 +141,8 @@ El pronóstico depende de la **causa** y, sobre todo, de la **rapidez** del trat
 
 1. Schlapbach LJ, Watson RS, Sorce LR, et al. International consensus criteria for pediatric sepsis and septic shock. *JAMA*. 2024;331(8):665-74.
 2. Sanchez-Pinto LN, Bennett TD, DeWitt PE, et al. Development and validation of the Phoenix criteria for pediatric sepsis and septic shock. *JAMA*. 2024;331(8):675-86.
-3. European Resuscitation Council. ERC Guidelines 2025: Paediatric Life Support. *Resuscitation*. 2025.
-4. Weiss SL, Peters MJ, Alhazzani W, et al. Surviving Sepsis Campaign international guidelines for the management of septic shock and sepsis-associated organ dysfunction in children. *Pediatr Crit Care Med*. 2020;21(2):e52-e106.
+3. Djakow J, et al. European Resuscitation Council Guidelines 2025: Paediatric Life Support. *Resuscitation*. 2025;215(Suppl 1):110767.
+4. Surviving Sepsis Campaign. Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children 2026. *Pediatr Crit Care Med*. 2026;27(4). Actualiza la edición de 2020 (Weiss SL, et al. *Pediatr Crit Care Med*. 2020;21(2):e52-e106).
 5. Sociedad Española de Urgencias de Pediatría (SEUP). Shock; Sepsis y shock séptico. En: Protocolos diagnósticos y terapéuticos en urgencias de pediatría. 4.ª ed. Madrid: SEUP-AEP; 2024.
 6. Maitland K, Kiguli S, Opoka RO, et al. Mortality after fluid bolus in African children with severe infection. *N Engl J Med*. 2011;364(26):2483-95.
 7. Rudd KE, Johnson SC, Agesa KM, et al. Global, regional, and national sepsis incidence and mortality, 1990-2017. *Lancet*. 2020;395(10219):200-11.

@@ -51,7 +51,7 @@ In Europe the decline began with better food, housing, **clean water** and sewer
 
 | Intervention | What it prevents | Comment |
 |---|---|---|
-| **[Vaccines](../../nino-sano/calendario-de-vacunacion-infantil/)** | Measles, whooping cough, diphtheria, tetanus, polio, pneumococcus, rotavirus, *Haemophilus*… | According to Shattuck and colleagues (*Lancet*, 2024), 50 years of the Expanded Programme averted about **154 million deaths**, mostly of infants; measles vaccine has saved the most lives |
+| **[Vaccines](../../nino-sano/calendario-de-vacunacion-infantil/)** | Measles, whooping cough, diphtheria, tetanus, polio, pneumococcus, rotavirus, *Haemophilus*… | According to Shattock and colleagues (*Lancet*, 2024), 50 years of the Expanded Programme averted about **154 million deaths**, mostly of infants; measles vaccine has saved the most lives |
 | **Oral rehydration** | Death from dehydration in [gastroenteritis](../../enfermedades/gastroenteritis-aguda/) | Cheap salts that a family can prepare and give at home |
 | **[Breastfeeding](../../nino-sano/lactancia-materna/)** | Diarrhoea and respiratory infections, especially where water is unsafe | Promoted by the Baby-Friendly Hospital Initiative (1991) |
 | **Care at birth and for the newborn** | Asphyxia, infection, complications of [prematurity](../../neonatologia/prematuridad/) | Skilled birth attendance, basic resuscitation, kangaroo care, antibiotics for [neonatal sepsis](../../neonatologia/sepsis-neonatal/) |
@@ -67,6 +67,7 @@ According to the **UN IGME 2024 report** (published in March 2025):
 - In 2023, **4.8 million** children under 5 died; **2.3 million** were newborns in their first month. On top of these are about 1.9 million **stillbirths**.
 - The global under-5 mortality rate has fallen by **59%** since 1990, and neonatal mortality by just over half (from 37 to 17 per 1,000).
 - More than half of deaths occur in **sub-Saharan Africa** and about a quarter in **southern Asia**. A child born in the country with the highest mortality is dozens of times more likely to die before age 5 than one born in the country with the lowest.
+- The **UN IGME 2025 report** (published in March 2026) estimates about **4.9 million** under-5 deaths in 2024, 2.3 million of them neonatal, and warns that the pace of decline has slowed sharply since 2015.
 - The main causes are still **complications of preterm birth**, problems during labour, pneumonia, diarrhoea and malaria, most of them preventable or treatable.
 
 ### Spain and the United Kingdom
@@ -89,12 +90,13 @@ The fall in child mortality is probably the **greatest achievement of modern pub
 ## Sources
 
 1. United Nations Inter-agency Group for Child Mortality Estimation (UN IGME). *Levels and Trends in Child Mortality: Report 2024*. New York: UNICEF; 2025.
-2. Shattuck AJ, et al. Contribution of vaccination to improved survival and health: modelling 50 years of the Expanded Programme on Immunization. *Lancet*. 2024;403:2307-16.
+2. Shattock AJ, et al. Contribution of vaccination to improved survival and health: modelling 50 years of the Expanded Programme on Immunization. *Lancet*. 2024;403:2307-16.
 3. UNICEF. *The State of the World's Children 2024: The Future of Childhood in a Changing World*. New York: UNICEF; 2024.
 4. Perin J, Mulick A, Yeung D, et al. Global, regional, and national causes of under-5 mortality in 2000-19. *Lancet Child Adolesc Health*. 2022;6(2):106-15.
 5. You D, Hug L, Ejdemyr S, et al. Global, regional, and national levels and trends in under-5 mortality between 1990 and 2015. *Lancet*. 2015;386:2275-86.
 6. Black RE, Morris SS, Bryce J. Where and why are 10 million children dying every year? *Lancet*. 2003;361:2226-34.
 7. Instituto Nacional de Estadística. Vital statistics: basic demographic indicators (accessed 2026).
 8. Office for National Statistics. Child and infant mortality in England and Wales (accessed 2026).
+9. United Nations Inter-agency Group for Child Mortality Estimation (UN IGME). [Levels and Trends in Child Mortality: Report 2025](https://data.unicef.org/resources/levels-and-trends-in-child-mortality-2025/). New York: UNICEF; 2026.
 
 *Sources reviewed in December 2026.*

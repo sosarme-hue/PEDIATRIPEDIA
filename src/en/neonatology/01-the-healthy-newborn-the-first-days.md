@@ -143,7 +143,7 @@ In Spain, discharge after an uncomplicated vaginal birth usually happens at **24
 
 ## Sources
 
-1. European Resuscitation Council. ERC Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025. [erc.edu](https://www.erc.edu/).
+1. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025;215 Suppl 1:110766. [erc.edu](https://www.erc.edu/).
 2. World Health Organization. WHO recommendations on maternal and newborn care for a positive postnatal experience. Geneva: WHO; 2022.
 3. United Nations Inter-agency Group for Child Mortality Estimation (UN IGME). [Levels and trends in child mortality. Report 2023](https://childmortality.org/). New York: UNICEF; 2024.
 4. Instituto Nacional de Estadística. [Vital statistics: births](https://www.ine.es/). 2023-2024 data.

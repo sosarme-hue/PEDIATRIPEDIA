@@ -38,7 +38,7 @@ En España la especialidad se organiza en torno a la **Sociedad Española de Cui
 
 ## Cuánto afecta
 
-- En los países de ingresos altos, la gran mayoría de los niños que ingresan en una UCIP **sobreviven**: la mortalidad bruta suele situarse por debajo del **5 %**, y en las grandes redes de registro, como **PICANet** en el Reino Unido e Irlanda, ronda los **3 de cada 100 ingresos**.
+- En los países de ingresos altos, la gran mayoría de los niños que ingresan en una UCIP **sobreviven**: la mortalidad bruta suele situarse por debajo del **5 %**, y en las grandes redes de registro, como **PICANet** en el Reino Unido e Irlanda, ronda los **3-4 de cada 100 ingresos**.
 - Los motivos de ingreso más frecuentes son la **insuficiencia respiratoria** (sobre todo la [bronquiolitis](../../enfermedades/bronquiolitis/) del lactante en invierno, la neumonía y la [crisis de asma](../crisis-de-asma/) grave), el **postoperatorio** de cirugía cardiaca, neurocirugía y otras intervenciones mayores, la [sepsis](../sepsis-en-la-infancia/) y el [shock](../shock-pediatrico/), los traumatismos graves, las convulsiones prolongadas y la [cetoacidosis diabética](../cetoacidosis-diabetica/).
 - Una proporción creciente de los niños ingresados tiene una **enfermedad crónica compleja** (cardiopatías, enfermedades neuromusculares, prematuridad extrema, dependencia de tecnología).
 - La inmunización universal con **nirsevimab** desde la temporada 2023-2024 ha reducido de forma notable los ingresos por bronquiolitis por VRS en España, también en cuidados intensivos (ver [nirsevimab y prevención del VRS](../../nino-sano/nirsevimab-y-prevencion-del-vrs/)).
@@ -76,7 +76,7 @@ El confort del niño es prioritario. Las guías **PANDEM** de la Society of Crit
 
 ### Prevención de complicaciones
 
-Paquetes de medidas para evitar infecciones asociadas a catéteres y a la ventilación (programas **Bacteriemia Zero** y **Neumonía Zero** adaptados a pediatría en España), úlceras por presión, trombosis y errores de medicación.
+Paquetes de medidas para evitar infecciones asociadas a catéteres y a la ventilación (en España, los programas **Bacteriemia Zero** y **Neumonía Zero**, aplicados también en muchas UCIP), úlceras por presión, trombosis y errores de medicación.
 
 ## Cuidados centrados en la familia
 
@@ -141,7 +141,7 @@ Cada vez más hospitales tienen **consultas de seguimiento post-UCIP**. Ayudan l
 
 ## Fuentes
 
-1. European Resuscitation Council. ERC Guidelines 2025: Paediatric Life Support. *Resuscitation*. 2025.
+1. Djakow J, et al. European Resuscitation Council Guidelines 2025: Paediatric Life Support. *Resuscitation*. 2025;215(Suppl 1):110767.
 2. Schlapbach LJ, Watson RS, Sorce LR, et al. International consensus criteria for pediatric sepsis and septic shock. *JAMA*. 2024;331(8):665-74.
 3. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2024. Sección de cuidados intensivos pediátricos.
 4. Emeriaud G, López-Fernández YM, Iyer NP, et al. Executive summary of the Second International Guidelines for the Diagnosis and Management of Pediatric Acute Respiratory Distress Syndrome (PALICC-2). *Pediatr Crit Care Med*. 2023;24(2):143-68.

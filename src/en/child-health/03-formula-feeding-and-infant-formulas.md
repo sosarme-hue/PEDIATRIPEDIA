@@ -139,7 +139,7 @@ The **paediatric nurse** (in the UK, the health visitor) teaches how to make up 
 6. Rollins N, et al. Marketing of commercial milk formula: a system to capture parents, communities, science, and policy. *Lancet*. 2023;401:486-502.
 7. World Health Organization, UNICEF, IBFAN. Marketing of breast-milk substitutes: national implementation of the International Code. Status report 2024. Geneva: WHO; 2024.
 8. Halken S, et al. EAACI guideline: Preventing the development of food allergy in infants and young children (2020 update). *Pediatr Allergy Immunol*. 2021;32:843-58.
-9. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Philadelphia: Elsevier; 2024.
+9. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Philadelphia: Elsevier; 2025.
 10. NHS. How to make up baby formula. NHS website, Start for Life (accessed November 2026).
 
 *Sources reviewed in December 2026.*

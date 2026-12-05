@@ -10,7 +10,7 @@ rel: nino-sano/muerte-subita-del-lactante-y-sueno-seguro, nino-sano/sueno-infant
 **In brief**
 
 - **What happened:** From the 1960s to the 1980s, advice to put babies to sleep **on their front** spread widely. In the late 1980s, several case-control studies showed that this position **multiplied the risk of sudden infant death**. Campaigns to put babies to sleep **on their back** cut deaths by more than half within a few years.
-- **When and where:** The Netherlands (1987), the United Kingdom (*Reduce the Risk*, December 1991), New Zealand and Australia (1991), the United States (*Back to Sleep*, 1994) and, in the second half of the 1990s, Spain and the rest of Europe.
+- **When and where:** The Netherlands (1987), the United Kingdom (*Reduce the Risk*, December 1991), New Zealand and Australia (1991), the United States (*Back to Sleep*, 1994) and, during the 1990s, Spain and the rest of Europe.
 - **Who:** Epidemiologists and paediatricians such as **Peter Fleming** (Bristol), **Ed Mitchell** (New Zealand) and Dutch and Australian groups; British television presenter **Anne Diamond**, who lost her son in 1991; the **AAP** and the US National Institutes of Health.
 - **What changed:** It was one of the **most effective and cheapest** public health interventions in paediatrics. It also left an uncomfortable lesson: advice without solid evidence cost, according to a 2005 review, tens of thousands of lives.
 
@@ -33,7 +33,7 @@ Over the following decades, putting babies down **on their front** was increasin
 | 1992 | The American Academy of Pediatrics advises against front sleeping |
 | 1994 | The United States launches *Back to Sleep* |
 | 1994 | Filiano and Kinney propose the triple-risk model |
-| Late 1990s | The Spanish Paediatric Association and other European societies spread the advice |
+| 1990s | The Spanish Paediatric Association and other European societies spread the advice |
 | 2005 | The AAP recommends back only (not side) |
 | 2012 | *Back to Sleep* becomes *Safe to Sleep*, covering the whole sleep environment |
 | 2022 | Updated AAP safe sleep recommendations |

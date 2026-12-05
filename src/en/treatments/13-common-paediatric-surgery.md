@@ -27,7 +27,7 @@ In Spain, as in the UK, most common planned procedures are done as **day-case su
 |---|---|---|
 | **[Inguinal hernia](../../enfermedades/hernias-inguinal-y-umbilical/)** | Soon after diagnosis, as a planned procedure | Does not resolve and can become **incarcerated**, especially in the first year and in preterm babies |
 | **Umbilical hernia** | If it persists at about 4-5 years or is very large | Most close by themselves in the early years |
-| **[Undescended testis](../../enfermedades/criptorquidia/)** | Ideally between 6 and 18 months | Orchidopexy protects fertility and makes the testis easier to check |
+| **[Undescended testis](../../enfermedades/criptorquidia/)** | Ideally between 6 and 12 months (18 months at the latest) | Orchidopexy protects fertility and makes the testis easier to check |
 | **Hydrocele** | If it persists beyond 1-2 years or behaves like a hernia | Newborn hydroceles usually disappear |
 | **[Phimosis](../../enfermedades/fimosis-y-cuidados-del-pene/)** | If steroid cream fails, with recurrent infections or scarring (lichen sclerosus) | Phimosis in young boys is **physiological** |
 | **[Appendicitis](../../enfermedades/apendicitis-en-la-infancia/)** | Urgent | Almost always laparoscopic |

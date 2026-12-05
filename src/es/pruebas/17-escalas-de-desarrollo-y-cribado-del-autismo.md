@@ -111,7 +111,7 @@ No tienen riesgos físicos. Los inconvenientes son la **ansiedad** de un resulta
 ## Fuentes
 
 1. Shaw KA, Williams S, Patrick ME, et al. Prevalence and Early Identification of Autism Spectrum Disorder Among Children Aged 4 and 8 Years — Autism and Developmental Disabilities Monitoring Network, 16 Sites, United States, 2022. *MMWR Surveill Summ*. 2025;74(2).
-2. American Academy of Pediatrics / Bright Futures. [Recommendations for Preventive Pediatric Health Care (Periodicity Schedule)](https://www.aap.org/en/practice-management/care-delivery-approaches/periodicity-schedule/), actualización 2025.
+2. American Academy of Pediatrics / Bright Futures. [Recommendations for Preventive Pediatric Health Care (Periodicity Schedule)](https://www.aap.org/en/practice-management/care-delivery-approaches/periodicity-schedule/), versión vigente (consultada en 2026).
 3. Hyman SL, Levy SE, Myers SM; Council on Children With Disabilities. Identification, Evaluation, and Management of Children With Autism Spectrum Disorder. *Pediatrics*. 2020;145(1):e20193447.
 4. Lipkin PH, Macias MM; Council on Children With Disabilities. Promoting Optimal Development: Identifying Infants and Young Children With Developmental Disorders Through Developmental Surveillance and Screening. *Pediatrics*. 2020;145(1):e20193449.
 5. Robins DL, Casagrande K, Barton M, et al. Validation of the Modified Checklist for Autism in Toddlers, Revised With Follow-up (M-CHAT-R/F). *Pediatrics*. 2014;133(1):37-45.

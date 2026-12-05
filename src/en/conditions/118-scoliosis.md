@@ -134,8 +134,8 @@ In **neuromuscular scoliosis**, adapted seating, physiotherapy and, for severe c
 
 Idiopathic scoliosis **cannot be prevented**: it does not depend on posture or the weight of a school bag. What can be done is to **detect it in time**:
 
-- **PrevInfad (AEPap)**, the Spanish primary care preventive group, considers the evidence insufficient to recommend for or against systematic screening of children without symptoms; in practice, the back is examined at school-age checks.
-- The US **USPSTF** (2018) reached the same conclusion, and the UK does not run school screening; by contrast, several North American orthopaedic societies and the AAP argued in 2015 for examining girls at 10 and 12 years and boys at 13 or 14.
+- **PrevInfad (AEPap)**, the Spanish primary care preventive group, in its 2026 update **suggests screening** for adolescent idiopathic scoliosis by the paediatrician, using the Adams forward bend test and a scoliometer with clear follow-up and referral criteria (weak recommendation in favour), while acknowledging that evidence of long-term benefit is of low quality. The Spanish family medicine PAPPS programme, by contrast, suggests not screening.
+- The US **USPSTF** (2018) found the evidence insufficient to recommend it, and the UK does not run school screening; by contrast, several North American orthopaedic societies and the AAP argued in 2015 for examining girls at 10 and 12 years and boys at 13 or 14.
 
 ## Follow-up and outlook
 
@@ -172,7 +172,7 @@ Idiopathic scoliosis **cannot be prevented**: it does not depend on posture or t
 5. US Preventive Services Task Force. Screening for adolescent idiopathic scoliosis: US Preventive Services Task Force recommendation statement. *JAMA*. 2018;319:165-72.
 6. Hresko MT, Talwalkar V, Schwend R. Early detection of idiopathic scoliosis in adolescents. *J Bone Joint Surg Am*. 2016;98:e67.
 7. Kuznia AL, Hernandez AK, Lee LU. Adolescent idiopathic scoliosis: common questions and answers. *Am Fam Physician*. 2020;101:19-23.
-8. PrevInfad (AEPap). Recommendations on screening for adolescent idiopathic scoliosis. [previnfad.aepap.org](https://previnfad.aepap.org/).
+8. PrevInfad (AEPap). Screening for adolescent idiopathic scoliosis. 2026 update. [previnfad.aepap.org](https://previnfad.aepap.org/).
 9. UK National Screening Committee. Adolescent idiopathic scoliosis: screening recommendation.
 
 *Sources reviewed in December 2026; specific 2024-2026 reviews still to be added.*

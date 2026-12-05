@@ -45,7 +45,7 @@ The updated AAP algorithm (Martin and colleagues, *Pediatrics*, 2020), adopted w
 | SpO₂ < 90% in the right hand or foot | Screen failed: immediate assessment and echocardiography |
 | SpO₂ 90-94% in both, or a difference > 3% | Repeated once; if it persists, screen failed |
 
-In Spain, the Spanish Society of Neonatology recommends this screening and most maternity units perform it, although protocols vary between regions. In the UK it is not part of the national newborn examination (NIPE) programme, although some units offer it. A passed screen **does not rule out** every heart defect: if fast breathing, sweating during feeds, a bluish colour or poor weight gain appear later, seek advice. The diagnostic test is [echocardiography](../ecocardiografia/).
+In Spain, **Order SND/454/2025** added newborn pulse oximetry screening for critical congenital heart disease to the common services portfolio of the National Health System for all newborns, with one year for implementation; exact protocols may vary between regions. In the UK it is not part of the national newborn examination (NIPE) programme, although some units offer it. A passed screen **does not rule out** every heart defect: if fast breathing, sweating during feeds, a bluish colour or poor weight gain appear later, seek advice. The diagnostic test is [echocardiography](../ecocardiografia/).
 
 ## How the child is prepared and how it is done
 
@@ -72,7 +72,7 @@ Approximate values at sea level, breathing room air:
 Some guideline thresholds:
 
 - **Bronchiolitis (NICE NG9)**: refer to hospital if saturation is persistently **< 92%** in air; give oxygen if **< 90%** in children aged 6 weeks and over, or **< 92%** in babies under 6 weeks or with underlying conditions. The AAP accepts saturations above 90% without oxygen in otherwise stable infants.
-- **Asthma attack**: a saturation **< 92%** before treatment is associated with a severe attack and a higher chance of admission (BTS/NICE/SIGN 2024, GINA).
+- **Asthma attack**: a saturation **< 92%** before treatment is associated with a severe attack and a higher chance of admission (British BTS/SIGN guideline; GINA).
 - **Newborn in the delivery room**: saturation rises slowly over the first 10 minutes of life; low values in the first minutes are normal and are interpreted with specific charts.
 - **Cyanotic heart disease and altitude**: some children have low baseline saturations that are "their normal".
 
@@ -101,7 +101,7 @@ The pulse oximeter is a basic tool in primary care paediatrics: doctors and nurs
 ## Sources
 
 1. National Institute for Health and Care Excellence (NICE). [Bronchiolitis in children: diagnosis and management (NG9)](https://www.nice.org.uk/guidance/ng9). 2015, updated 2021.
-2. National Institute for Health and Care Excellence, British Thoracic Society, Scottish Intercollegiate Guidelines Network. [Asthma: diagnosis, monitoring and chronic asthma management (NG245)](https://www.nice.org.uk/guidance/ng245). 2024.
+2. British Thoracic Society, Scottish Intercollegiate Guidelines Network. British guideline on the management of asthma (SIGN 158). 2019. Its acute asthma sections remain in use after the 2024 joint NICE/BTS/SIGN guideline (NG245), which covers chronic asthma.
 3. Martin GR, Ewer AK, Gaviglio A, et al. Updated strategies for pulse oximetry screening for critical congenital heart disease. *Pediatrics*. 2020;146(1):e20191650.
 4. Plana MN, Zamora J, Suresh G, et al. Pulse oximetry screening for critical congenital heart defects. *Cochrane Database Syst Rev*. 2018;3:CD011912.
 5. Sjoding MW, Dickson RP, Iwashyna TJ, et al. Racial bias in pulse oximetry measurement. *N Engl J Med*. 2020;383:2477-8.
@@ -110,5 +110,6 @@ The pulse oximeter is a basic tool in primary care paediatrics: doctors and nurs
 8. US Food and Drug Administration. Pulse oximeters for medical purposes: non-clinical and clinical performance testing, labeling, and premarket submission recommendations. Draft guidance. January 2025.
 9. Moon RY, Carlin RF, Hand I; Task Force on Sudden Infant Death Syndrome. Sleep-related infant deaths: updated 2022 recommendations for reducing infant deaths in the sleep environment. *Pediatrics*. 2022;150(1):e2022057990.
 10. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2025](https://ginasthma.org/).
+11. Order SND/454/2025 of 9 May updating the common services portfolio of the Spanish NHS. [BOE no. 115, 13 May 2025](https://www.boe.es/boe/dias/2025/05/13/pdfs/BOE-A-2025-9277.pdf).
 
 *Sources reviewed in December 2026.*

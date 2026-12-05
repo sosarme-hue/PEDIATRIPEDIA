@@ -31,7 +31,7 @@ International recommendations are harmonised by the **International Late Effects
 
 ## How common it is
 
-- **Spain**: the Spanish Registry of Childhood Tumours (RETI-SEHOP) records around 1,100 cases a year in under-15s, with **5-year survival above 80%**. See [leukaemia](../leucemia-en-la-infancia/), [lymphoma](../linfoma-infantil/), [brain tumours](../tumores-cerebrales-infantiles/) and [neuroblastoma and Wilms tumour](../neuroblastoma-y-tumor-de-wilms/).
+- **Spain**: the Spanish Registry of Childhood Tumours (RETI-SEHOP) records around a thousand cases a year in under-15s, with **5-year survival above 80%**. See [leukaemia](../leucemia-en-la-infancia/), [lymphoma](../linfoma-infantil/), [brain tumours](../tumores-cerebrales-infantiles/) and [neuroblastoma and Wilms tumour](../neuroblastoma-y-tumor-de-wilms/).
 - **Europe**: the PanCare network estimates that several hundred thousand childhood cancer survivors are alive, most of them now adults.
 - **Burden of late effects**: in the Childhood Cancer Survivor Study (CCSS; Oeffinger and colleagues, *N Engl J Med*, 2006), **62%** of survivors had at least one chronic condition 30 years after diagnosis and **28%** a severe or life-threatening one. In the St. Jude Lifetime cohort (Hudson and colleagues, *JAMA*, 2013), with systematic clinical assessment, almost everyone had some chronic problem by age 45, often undiagnosed.
 - **Good news**: late mortality has fallen in those treated in more recent decades, thanks to less toxic treatment and follow-up (Armstrong and colleagues, *N Engl J Med*, 2016).
@@ -43,7 +43,7 @@ The risk depends mainly on the **treatment received** and the **age** at which i
 | Treatment | Possible late effects | How it is monitored |
 |---|---|---|
 | **Anthracyclines** (doxorubicin, daunorubicin) and radiotherapy to the heart | Cardiomyopathy, heart failure, arrhythmias | Regular [echocardiogram](../../pruebas/ecocardiografia/), every 2-5 years depending on dose; ECG |
-| **Chest radiotherapy** | Breast, lung, heart and thyroid problems | Women: yearly mammography and MRI from age 25 or 8 years after radiotherapy |
+| **Chest radiotherapy** | Breast, lung, heart and thyroid problems | Women: yearly mammography and MRI from age 25 or 8 years after radiotherapy, whichever is later |
 | **Cranial radiotherapy** | Growth hormone deficiency, early puberty, learning and memory problems, brain tumours | Height, puberty, hormone tests, neuropsychological assessment |
 | **Neck radiotherapy** | Hypothyroidism, thyroid nodules and cancer | TSH and free T4; examination or [ultrasound](../../pruebas/ecografia-pediatrica/) of the thyroid |
 | **Alkylating agents** (cyclophosphamide, ifosfamide, busulfan), pelvic radiotherapy, total body irradiation | Infertility, ovarian or testicular failure | Pubertal development, sex hormones, AMH, semen analysis |

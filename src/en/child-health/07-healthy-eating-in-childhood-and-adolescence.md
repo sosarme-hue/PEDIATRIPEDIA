@@ -64,7 +64,7 @@ Excess weight **is not a matter of willpower**: genetics, sleep, screens, advert
 
 - **Having breakfast**: a simple breakfast (unsweetened dairy, wholemeal bread or porridge, fruit) is better than biscuits, sugary cereals or pastries. Habitually skipping breakfast is associated with poorer diet quality.
 - **Eating together**, at the table and without screens: linked to more varied diets and less excess weight.
-- **Water first**: fizzy drinks, packaged juices, "sports" drinks and **energy drinks** are not needed. Because of their caffeine, energy drinks **are not recommended for under-18s**; in England, a ban on their sale to under-16s has been announced.
+- **Water first**: fizzy drinks, packaged juices, "sports" drinks and **energy drinks** are not needed. Because of their caffeine, energy drinks **are not recommended for under-18s**; in England, the government announced in 2026 a ban on selling high-caffeine energy drinks to under-16s, planned from April 2027 subject to Parliament's approval.
 - **Snacks and packed lunches** with fruit, a wholemeal sandwich, nuts, plain yoghurt; avoid juice and pastries as a routine.
 - **Involve children** in shopping and cooking: they learn to recognise foods and to cook.
 - **Read labels**: front-of-pack labels (traffic lights in the UK, Nutri-Score in Spain and other European countries) help compare products in the same category but do not replace a diet based on fresh foods.
@@ -72,7 +72,7 @@ Excess weight **is not a matter of willpower**: genetics, sleep, screens, advert
 
 ## School meals
 
-For many children, school lunch is the main meal of the day. In Spain, national rules on healthy and sustainable school canteens adopted in **2025** require, among other things, frequent fresh fruit and vegetables, more pulses and fish, fewer fried and pre-cooked foods, and water as the drink; in England, the School Food Standards set similar requirements. Families can ask for the monthly menu and **balance it at home**: if lunch included pulses and meat, dinner can be vegetables and fish or egg, with fruit.
+For many children, school lunch is the main meal of the day. In Spain, national rules on healthy and sustainable school canteens adopted in **2025** (Royal Decree 315/2025 of 15 April) require, among other things, frequent fresh fruit and vegetables, more pulses and fish, fewer fried and pre-cooked foods, and water as the drink; in England, the School Food Standards set similar requirements. Families can ask for the monthly menu and **balance it at home**: if lunch included pulses and meat, dinner can be vegetables and fish or egg, with fruit.
 
 ## Special needs in adolescence
 

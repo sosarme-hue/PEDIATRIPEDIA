@@ -159,7 +159,7 @@ With timely diagnosis the outlook is **excellent**. Perforated appendicitis need
 1. Sociedad Española de Urgencias de Pediatría (SEUP). Dolor abdominal agudo; Apendicitis aguda; Invaginación intestinal. In: Protocolos diagnósticos y terapéuticos en urgencias de pediatría. 4th ed. Madrid: SEUP-AEP; 2024.
 2. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Philadelphia: Elsevier; 2024. Chapters on acute abdomen, appendicitis, intussusception and malrotation.
 3. Schlapbach LJ, Watson RS, Sorce LR, et al. International consensus criteria for pediatric sepsis and septic shock. *JAMA*. 2024;331(8):665-74.
-4. European Resuscitation Council. ERC Guidelines 2025: Paediatric Life Support. *Resuscitation*. 2025.
+4. Djakow J, et al. European Resuscitation Council Guidelines 2025: Paediatric Life Support. *Resuscitation*. 2025;215(Suppl 1):110767.
 5. Minneci PC, Hade EM, Lawrence AE, et al. Association of nonoperative management using antibiotic therapy vs laparoscopic appendectomy with treatment success and disability days in children with uncomplicated appendicitis. *JAMA*. 2020;324(6):581-93.
 6. NHS. [Appendicitis](https://www.nhs.uk/conditions/appendicitis/).
 

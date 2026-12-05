@@ -77,7 +77,7 @@ Healthy term babies without risk factors do not have routine glucose checks. **A
 
 | Reference | Indicative operational threshold |
 |---|---|
-| Practice in the UK, Australia and New Zealand (BAPM, Auckland studies) and many Spanish hospitals | Act below **2.6 mmol/L (47 mg/dL)**; some protocols use a lower intervention threshold (2.0 mmol/L) for asymptomatic babies in the first hours |
+| UK (BAPM framework for practice, 2017, revised 2024); Australia and New Zealand (Auckland studies) | BAPM sets an operational intervention threshold for **asymptomatic** at-risk term babies of glucose **below 2.0 mmol/L (36 mg/dL)** on two readings, with higher thresholds if there are clinical signs; in Australia and New Zealand many protocols act below **2.6 mmol/L (47 mg/dL)** |
 | AAP (Adamkin, 2011), first 24 hours, asymptomatic babies of 34 weeks or more | Intervene below about **25 mg/dL (1.4 mmol/L) in the first 4 hours** and **35 mg/dL (1.9 mmol/L) between 4 and 24 hours**, aiming for 40-45 mg/dL or more |
 | Pediatric Endocrine Society (PES, 2015) | Keep above **50 mg/dL** in the first 48 hours and above **60 mg/dL** thereafter; above 70 mg/dL if a persistent disorder is suspected |
 
@@ -184,5 +184,6 @@ Call **112 in Europe, or your local emergency number**, if the baby has a **seiz
 10. National Institute for Health and Care Excellence (NICE). [Diabetes in pregnancy: management from preconception to the postnatal period (NG3)](https://www.nice.org.uk/guidance/ng3).
 11. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Philadelphia: Elsevier; 2024.
 12. European Resuscitation Council. Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025.
+13. British Association of Perinatal Medicine (BAPM). [Identification and management of neonatal hypoglycaemia in the full term infant: a framework for practice](https://www.bapm.org/resources/identification-and-management-of-neonatal-hypoglycaemia-in-the-full-term-infant-birth-72-hours). 2017, revised 2024.
 
 *Sources reviewed in December 2026.*

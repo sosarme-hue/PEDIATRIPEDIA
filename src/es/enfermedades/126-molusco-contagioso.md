@@ -27,7 +27,7 @@ El sistema inmunitario acaba reconociendo el virus. Cuando eso ocurre, las lesio
 ## Cuánto afecta
 
 - Es una infección muy común en todo el mundo. En la revisión sistemática de **Olsen y colaboradores** (*Fam Pract*, 2014), la prevalencia en niños de 0 a 16 años oscilaba aproximadamente entre el **5 % y el 11 %**, con un pico entre los 2 y los 10 años.
-- En un estudio de cohortes en el Reino Unido (Olsen y colaboradores, *Lancet Infect Dis*, 2015), la **duración media** fue de unos **13 meses**; alrededor de un 30 % de los niños seguían con lesiones a los 18 meses y una minoría a los 2 años. En ese estudio la mitad de los niños contagió a algún hermano o hermana.
+- En un estudio de cohortes en el Reino Unido (Olsen y colaboradores, *Lancet Infect Dis*, 2015), la **duración media** fue de unos **13 meses**; alrededor de un 30 % de los niños seguían con lesiones a los 18 meses y una minoría a los 2 años. En ese estudio el contagio a hermanos fue frecuente.
 - Es más frecuente y extenso en niños con **[dermatitis atópica](../dermatitis-atopica/)**, en climas cálidos y en niños que comparten baño, toallas o piscina.
 - En adolescentes y adultos puede transmitirse por **contacto sexual** (lesiones en genitales y pubis); en un niño pequeño las lesiones genitales casi siempre se deben a autoinoculación desde otras zonas.
 - En España no es una enfermedad de declaración obligatoria y no hay cifras nacionales; es un motivo de consulta muy habitual en atención primaria.

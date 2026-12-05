@@ -48,10 +48,10 @@ Both contain **virus-like particles** (VLPs, empty viral shells) with **no genet
 | Programme start | Girls since 2007-2008 | Girls since 2008 |
 | Boys | Included in the common schedule since **2023** | Included since September **2019** |
 | Age | **12 years** | 12-13 years (School Year 8), in school |
-| Number of doses | The WHO accepts a single dose; recent Spanish recommendations are moving in that direction for routine vaccination at 12. Check the current schedule in your region | **One dose** since September 2023 |
+| Number of doses | **One dose** at 12 (Public Health Commission 2024; national schedule since 2025) | **One dose** since September 2023 |
 | Risk groups | People with **immunosuppression**, HIV infection, men who have sex with men, people involved in sex work, women treated for cervical lesions: specific schedules and ages | Multi-dose schedule for immunosuppressed people; programme for gay, bisexual and other men who have sex with men at sexual health clinics |
 
-In Spain, the [childhood vaccination schedule](../calendario-de-vacunacion-infantil/) also includes **catch-up** for those not vaccinated at 12, with age limits that have been extended over time; the [CAV-AEP](../../guias/comite-asesor-de-vacunas-de-la-aep/) recommends using any visit to complete vaccination. In the UK, eligibility remains until the 25th birthday for those who missed it at school. People with **immunosuppression** ([immunodeficiencies](../../enfermedades/errores-innatos-de-la-inmunidad/), transplant, immunosuppressive treatment, HIV) should receive **three doses** regardless of age.
+In Spain, the [childhood vaccination schedule](../calendario-de-vacunacion-infantil/) also includes **catch-up** for those not vaccinated at 12, also with a single dose, **up to and including age 18** (some regions extend this); the [CAV-AEP](../../guias/comite-asesor-de-vacunas-de-la-aep/) recommends using any visit to complete vaccination. In the UK, eligibility remains until the 25th birthday for those who missed it at school. People with **immunosuppression** ([immunodeficiencies](../../enfermedades/errores-innatos-de-la-inmunidad/), transplant, immunosuppressive treatment, HIV) should receive **three doses** regardless of age.
 
 ## Proven effectiveness
 

@@ -12,7 +12,7 @@ rel: enfermedades/enfermedad-meningococica, enfermedades/meningitis, enfermedade
 
 - **What it is:** A group of **inactivated** vaccines that protect against two bacteria that cause **meningitis, sepsis and pneumonia**: **pneumococcus** (*Streptococcus pneumoniae*) and **meningococcus** (*Neisseria meningitidis*), groups B, C, W and Y (and A, for travel).
 - **Why it matters:** Meningococcal disease is uncommon but can kill within hours or leave amputations and deafness: Spain reported **336 cases in 2024**, most of them group B. Pneumococcus is the leading bacterial cause of pneumonia and ear infections in childhood.
-- **What the guidelines recommend:** Spain's 2026 common schedule and the Spanish Paediatric Association's Vaccine Advisory Committee (CAV-AEP) include **pneumococcal conjugate vaccine at 2, 4 and 11 months**, **MenB** in the first and second years of life and at **12 years**, and **MenC or MenACWY** at 4 months and **MenACWY** at 12 months and **12 years**, with catch-up for teenagers. In the UK, the NHS gives MenB at 8 and 16 weeks and 1 year, PCV at 16 weeks and 1 year, and MenACWY at about 14 years.
+- **What the guidelines recommend:** Spain's 2026 common schedule and the Spanish Paediatric Association's Vaccine Advisory Committee (CAV-AEP) include **pneumococcal conjugate vaccine at 2, 4 and 11 months**, **MenB** in the first and second years of life and at **12 years**, and **MenACWY** at 4 months (replacing MenC since 1 January 2026), 12 months and **12 years**, with catch-up for teenagers. In the UK, the NHS gives MenB at 8 and 12 weeks and 1 year, PCV at 16 weeks and 1 year, and MenACWY at about 14 years.
 - **When to get help:** If after the vaccine the fever is very high or lasts more than 48 hours, or the baby is very drowsy. With **fever and spots that do not fade when pressed**, go to A&E or call **112 in Europe, or your local emergency number** (999 in the UK), even if the child is vaccinated.
 
 ## What they are and how they work
@@ -35,14 +35,14 @@ None contains live bacteria: **they cannot cause the disease**.
 | **MenC conjugate** | Meningococcal group C | From 2 months | NeisVac-C, Menjugate |
 | **MenACWY conjugate** | Meningococcal groups A, C, W and Y | From 6 weeks or 12 months depending on product | Nimenrix, MenQuadfi, Menveo |
 
-PCV13 (Prevenar 13), used for years, is being replaced by higher-valency vaccines in Spain; the UK programme uses PCV13 for infants at the time of writing. There are more than 100 pneumococcal serotypes: vaccines include those that cause the most serious disease.
+PCV13 (Prevenar 13), used for years, is being replaced by higher-valency vaccines in Spain; in the UK, check the current Green Book for the product in use. There are more than 100 pneumococcal serotypes: vaccines include those that cause the most serious disease.
 
 ## Schedule in Spain (2026)
 
 | Age | Pneumococcus | Meningococcus |
 |---|---|---|
 | **2 months** | PCV | **MenB** |
-| **4 months** | PCV | **MenB** · **MenC** (CAV-AEP recommends **MenACWY**) |
+| **4 months** | PCV | **MenB** · **MenACWY** (replacing MenC since 2026) |
 | **11 months** | PCV (booster) | — |
 | **12 months** | — | **MenACWY** |
 | **12-15 months** | — | **MenB** (booster; exact age depends on the region) |
@@ -51,7 +51,7 @@ PCV13 (Prevenar 13), used for years, is being replaced by higher-valency vaccine
 
 Source: Spain's 2026 common lifelong immunisation schedule (Ministry of Health, approved on 12 December 2025) and the CAV-AEP 2026 schedule. Regions choose PCV15 or PCV20 and may differ slightly: check the [childhood immunisation schedule](../calendario-de-vacunacion-infantil/). The CAV-AEP prefers PCV20 for its broader serotype coverage.
 
-In the **UK**, since July 2025 the routine schedule gives MenB at 8 weeks, 16 weeks and 1 year; PCV at 16 weeks and 1 year; and MenACWY at about 14 years (school year 9), with catch-up for first-time university students up to age 25 (UKHSA).
+In the **UK**, since July 2025 the routine schedule gives MenB at 8 weeks, 12 weeks and 1 year; PCV at 16 weeks and 1 year; and MenACWY at about 14 years (school year 9), with catch-up for first-time university students up to age 25 (UKHSA).
 
 Pneumococcal vaccine has been part of Spain's national schedule since **2016**; meningococcal C since **2000**; teenage MenACWY since **2019-2020**; and MenB was publicly funded region by region until it joined the common schedule.
 

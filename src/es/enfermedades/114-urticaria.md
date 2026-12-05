@@ -107,7 +107,7 @@ Picaduras de insectos (lesiones fijas, con punto central, en zonas descubiertas)
 | 3 | **Omalizumab** (anticuerpo anti-IgE, inyección subcutánea mensual) | Autorizado en la Unión Europea a partir de los **12 años**; muy eficaz y seguro |
 | 4 | **Ciclosporina** | En casos resistentes; exige controles de tensión arterial y función renal |
 
-**Novedades**: en abril de **2025** la FDA autorizó el **dupilumab** para la urticaria crónica espontánea a partir de los 12 años que no se controla con antihistamínicos, tras los ensayos LIBERTY-CSU CUPID (Maurer y colaboradores, *J Allergy Clin Immunol*, 2024). El **remibrutinib**, un inhibidor oral de la tirosina cinasa de Bruton, mostró eficacia en adultos en los ensayos de fase 3 REMIX-1 y REMIX-2 (Metz y colaboradores, *N Engl J Med*, 2025). Su autorización y financiación en España para menores debe consultarse en CIMA (AEMPS).
+**Novedades**: en abril de **2025** la FDA autorizó el **dupilumab** para la urticaria crónica espontánea a partir de los 12 años que no se controla con antihistamínicos, tras los ensayos LIBERTY-CSU CUPID (Maurer y colaboradores, *J Allergy Clin Immunol*, 2024). La Comisión Europea lo autorizó en noviembre de 2025 a partir de los 12 años en pacientes no tratados antes con anti-IgE, y en 2026 la indicación se amplió en la Unión Europea y en Estados Unidos a niños de 2 a 11 años. El **remibrutinib**, un inhibidor oral de la tirosina cinasa de Bruton, mostró eficacia en adultos en los ensayos de fase 3 REMIX-1 y REMIX-2 (Metz y colaboradores, *N Engl J Med*, 2025). Su autorización y financiación en España para menores debe consultarse en CIMA (AEMPS).
 
 ## En el centro de salud y cuándo derivar
 

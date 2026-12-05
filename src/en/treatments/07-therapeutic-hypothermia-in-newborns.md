@@ -58,7 +58,7 @@ During treatment, parents **can touch and talk to** their baby, take part in car
 - **Colder or longer is not better:** the NICHD trial (Shankaran and colleagues, *JAMA*, 2014 and 2017) compared 32 °C or 120 hours with the standard protocol and found no benefit; it was stopped for futility and possible harm.
 - **Late start (6-24 hours):** an NICHD trial (Laptook and colleagues, *JAMA*, 2017) suggested a possible but uncertain benefit.
 - **Low- and middle-income countries:** the **HELIX** trial (Thayyil and colleagues, *Lancet Global Health*, 2021), in India, Sri Lanka and Bangladesh, **did not reduce** death or disability and **increased mortality**. The causes and timing of injury are thought to differ, and intensive care resources are fewer.
-- **Preterm babies of 33-35 weeks:** an NICHD trial (Faix and colleagues, *JAMA Pediatrics*, 2025) showed no benefit.
+- **Preterm babies of 33-35 weeks:** an NICHD trial (Faix and colleagues, *JAMA Pediatrics*, 2025) showed no benefit and even found more deaths in the cooled group, so it is not recommended outside trials.
 - **Add-on drugs:** **erythropoietin** (HEAL trial, *N Engl J Med*, 2022) did not improve outcomes. Melatonin, caffeine, stem cells and other strategies remain under investigation.
 
 **Important:** hypothermia **improves** the outlook but does not remove the risk. In the major trials, around 4 to 5 in every 10 treated babies died or were left with a major disability, with worse results in severe HIE; many others develop normally or with mild difficulties.
@@ -104,7 +104,7 @@ The **primary care nurse or health visitor** plays a key role at the first visit
 5. Shankaran S, et al. Effect of depth and duration of cooling on deaths in the NICU among neonates with hypoxic ischemic encephalopathy. *JAMA*. 2014;312:2629-39.
 6. Laptook AR, et al. Effect of therapeutic hypothermia initiated after 6 hours of age on death or disability among newborns with hypoxic-ischemic encephalopathy. *JAMA*. 2017;318:1550-60.
 7. Thayyil S, et al. Hypothermia for moderate or severe neonatal encephalopathy in low-income and middle-income countries (HELIX). *Lancet Glob Health*. 2021;9:e1273-85.
-8. Faix RG, et al. Whole-body hypothermia for neonatal encephalopathy in preterm infants 33 to 35 weeks' gestation: a randomized clinical trial. *JAMA Pediatr*. 2025.
+8. Faix RG, et al. Whole-body hypothermia for neonatal encephalopathy in preterm infants 33 to 35 weeks' gestation: a randomized clinical trial. *JAMA Pediatr*. 2025;179(4):396-406.
 9. Wu YW, et al. Trial of erythropoietin for hypoxic-ischemic encephalopathy in newborns (HEAL). *N Engl J Med*. 2022;387:148-59.
 10. Lee AC, et al. Intrapartum-related neonatal encephalopathy incidence and impairment at regional and global levels for 2010 with trends from 1990. *Pediatr Res*. 2013;74(Suppl 1):50-72.
 11. National Institute for Health and Care Excellence. [Therapeutic hypothermia with intracorporeal temperature monitoring for hypoxic perinatal brain injury (IPG347)](https://www.nice.org.uk/guidance/ipg347). 2010.

@@ -17,7 +17,7 @@ rel: nino-sano/seguridad-de-las-vacunas-y-dudas-de-las-familias, nino-sano/calen
 
 ## Why vaccinate
 
-Vaccines teach the immune system to recognise a germ without having to go through the disease. A model published in *The Lancet* in 2024 (Shattuck and colleagues) estimated that the WHO Expanded Programme on Immunization has prevented around **154 million deaths over 50 years**, the great majority in infants and young children. Diseases such as diphtheria, polio and [*Haemophilus* meningitis](../../enfermedades/meningitis/) are now extremely rare in Spain and the UK thanks to vaccines.
+Vaccines teach the immune system to recognise a germ without having to go through the disease. A model published in *The Lancet* in 2024 (Shattock and colleagues) estimated that the WHO Expanded Programme on Immunization has prevented around **154 million deaths over 50 years**, the great majority in infants and young children. Diseases such as diphtheria, polio and [*Haemophilus* meningitis](../../enfermedades/meningitis/) are now extremely rare in Spain and the UK thanks to vaccines.
 
 When coverage falls, they come back. In 2024 the WHO European Region recorded more than **127,000 cases of [measles](../../enfermedades/sarampion/)**, the highest figure in over 25 years, and [whooping cough](../../enfermedades/tos-ferina/) surged across Europe, with deaths of babies too young to be vaccinated ([the resurgence of measles and whooping cough](../../novedades/resurgimiento-del-sarampion-y-la-tos-ferina/)).
 
@@ -61,7 +61,7 @@ The children's nurse checks the schedule, explains each vaccine, answers questio
 
 ## Sources
 
-1. Shattuck AJ, et al. Contribution of vaccination to improved survival and health: modelling 50 years of the Expanded Programme on Immunization. *Lancet*. 2024;403.
+1. Shattock AJ, et al. Contribution of vaccination to improved survival and health: modelling 50 years of the Expanded Programme on Immunization. *Lancet*. 2024;403:2307-16.
 2. Comité Asesor de Vacunas de la AEP (CAV-AEP). Calendario de vacunaciones e inmunizaciones de la AEP: recomendaciones 2026. [vacunasaep.org](https://vacunasaep.org/). Madrid: AEP; 2026.
 3. Spanish Ministry of Health. Calendario común de vacunación e inmunización a lo largo de toda la vida 2026. Madrid; 2026.
 4. Andersson NW, et al. Aluminum-adsorbed vaccines and chronic diseases in childhood: a nationwide cohort study. *Ann Intern Med*. 2025.

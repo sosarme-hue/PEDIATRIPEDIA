@@ -134,8 +134,8 @@ El papel de **enfermería** incluye detectar asimetrías en las revisiones escol
 
 La escoliosis idiopática **no se puede prevenir**: no depende de la postura ni del peso de la mochila. Lo que sí se puede hacer es **detectarla a tiempo**:
 
-- **PrevInfad (AEPap)** considera que no hay pruebas suficientes para recomendar a favor o en contra del cribado sistemático en población asintomática; en la práctica, se explora la espalda en las revisiones de la edad escolar.
-- El **USPSTF** estadounidense (2018) concluyó lo mismo, y el Reino Unido no hace cribado escolar; en cambio, varias sociedades ortopédicas norteamericanas y la AAP defendieron en 2015 explorar a las chicas a los 10 y 12 años y a los chicos a los 13 o 14.
+- **PrevInfad (AEPap)**, en su actualización de 2026, **sugiere el cribado** de la escoliosis idiopática del adolescente por el pediatra, con la prueba de Adams y escoliómetro y criterios claros de seguimiento y derivación (recomendación débil a favor), aunque reconoce que la evidencia de beneficio a largo plazo es de baja calidad. El PAPPS de semFYC, en cambio, sugiere no hacerlo.
+- El **USPSTF** estadounidense (2018) consideró la evidencia insuficiente para recomendarlo, y el Reino Unido no hace cribado escolar; en cambio, varias sociedades ortopédicas norteamericanas y la AAP defendieron en 2015 explorar a las chicas a los 10 y 12 años y a los chicos a los 13 o 14.
 
 ## Seguimiento y pronóstico
 
@@ -172,7 +172,7 @@ La escoliosis idiopática **no se puede prevenir**: no depende de la postura ni 
 5. US Preventive Services Task Force. Screening for adolescent idiopathic scoliosis: US Preventive Services Task Force recommendation statement. *JAMA*. 2018;319:165-72.
 6. Hresko MT, Talwalkar V, Schwend R. Early detection of idiopathic scoliosis in adolescents. *J Bone Joint Surg Am*. 2016;98:e67.
 7. Kuznia AL, Hernandez AK, Lee LU. Adolescent idiopathic scoliosis: common questions and answers. *Am Fam Physician*. 2020;101:19-23.
-8. PrevInfad (AEPap). Recomendaciones sobre el cribado de la escoliosis idiopática del adolescente. [previnfad.aepap.org](https://previnfad.aepap.org/).
+8. PrevInfad (AEPap). Cribado de la escoliosis idiopática del adolescente. Actualización 2026. [previnfad.aepap.org](https://previnfad.aepap.org/).
 9. UK National Screening Committee. Adolescent idiopathic scoliosis: screening recommendation.
 
 *Fuentes revisadas en diciembre de 2026; pendiente de añadir revisiones 2024-2026 específicas.*

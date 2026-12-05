@@ -12,7 +12,7 @@ rel: enfermedades/insuficiencia-suprarrenal, neonatologia/cribado-neonatal-de-me
 
 - **What it is:** A group of genetic conditions, inherited in an autosomal recessive way, in which one of the enzymes the **adrenal glands** need to make **cortisol** (and often **aldosterone**) does not work. To compensate, the gland enlarges and produces too many **androgens** (male-type hormones). In more than 95% of cases the faulty enzyme is **21-hydroxylase**.
 - **How common it is:** The classic form affects about **1 in 14,000-18,000 newborns** in countries with screening (Endocrine Society, 2018; review in *Endocrine Reviews*, 2022). The milder non-classic form is much more common.
-- **Symptoms or how it is found:** In girls, **atypical genitalia** at birth; in both sexes, a **salt-wasting crisis** between the first and third week (vomiting, poor feeding, weight loss, dehydration and shock). It is detected by the **heel-prick test** (17-hydroxyprogesterone), included in the Spanish common newborn screening programme since 2025.
+- **Symptoms or how it is found:** In girls, **atypical genitalia** at birth; in both sexes, a **salt-wasting crisis** between the first and third week (vomiting, poor feeding, weight loss, dehydration and shock). It is detected by the **heel-prick test** (17-hydroxyprogesterone), included in the Spanish common newborn screening programme since 2024.
 - **Treatment and follow-up:** Lifelong **hydrocortisone**, plus **fludrocortisone** and salt in salt-wasting forms; **extra doses during illness** (sick-day rules) and paediatric endocrinology follow-up of growth, puberty and bone age.
 - **When to get help:** Go to A&E or call **112** (in Europe, or your local emergency number) if a child with CAH is vomiting and cannot keep down their medicine, or is very drowsy, pale or sweaty: they need **injectable hydrocortisone** without delay. A newborn who is feeding poorly and losing weight should be seen the same day.
 
@@ -39,7 +39,7 @@ In **congenital adrenal hyperplasia (CAH)** one enzyme in the cortisol pathway f
 
 - **Worldwide and Europe**: classic 21-hydroxylase deficiency occurs in about **1 in 10,000-20,000 births**, with higher figures in some isolated populations (Endocrine Society guideline, 2018; Claahsen-van der Grinten and colleagues, *Endocrine Reviews*, 2022).
 - The **non-classic** form is far more common: estimates range from 1 in 200 to 1 in 1,000 people, with wide differences between populations; many are never diagnosed.
-- **Spain**: several regions had screened for it for years; **Order SND/454/2025** updated the common services portfolio of the Spanish NHS and included it among the endocrine-metabolic conditions of the common newborn screening programme. See [newborn screening for metabolic disorders](../../neonatologia/cribado-neonatal-de-metabolopatias/).
+- **Spain**: several regions had screened for it for years; **Order SND/606/2024** added it to the Spanish NHS common newborn screening programme, and **Order SND/454/2025** keeps it among the programme's 12 endocrine-metabolic conditions. See [newborn screening for metabolic disorders](../../neonatologia/cribado-neonatal-de-metabolopatias/).
 - **UK**: CAH is not part of the standard NHS newborn blood spot test, so diagnosis relies on clinical recognition; check the current UK National Screening Committee position.
 
 ## Causes and risk factors

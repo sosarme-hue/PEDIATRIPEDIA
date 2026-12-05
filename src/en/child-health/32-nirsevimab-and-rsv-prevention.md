@@ -83,7 +83,7 @@ In trials and millions of doses given, the safety profile has been **very good**
 |---|---|---|
 | **Maternal vaccine** (Abrysvo®) | The pregnant woman is vaccinated in the third trimester and antibodies cross the placenta to the baby | Licensed in Europe; used to a limited extent in Spain, while the **UK** chose it as its main strategy from 2024. If the mother was vaccinated at least 2 weeks before birth, a healthy baby generally does not need nirsevimab. See [maternal RSV vaccine](../../novedades/vacuna-materna-frente-al-vrs/) |
 | **Palivizumab** | Monthly antibody during the season | Largely replaced by nirsevimab |
-| **Clesrovimab** | Another long-acting, single-dose antibody | According to the CAV-AEP, introduced in Spain as an additional option in the 2026-2027 season |
+| **Clesrovimab** | Another long-acting, single-dose antibody | Approved in the United States in 2025; its use in Spain depends on each season's and region's recommendations |
 
 The choice between a maternal vaccine and an antibody for the baby depends on each country and on individual circumstances; both strategies greatly reduce admissions.
 

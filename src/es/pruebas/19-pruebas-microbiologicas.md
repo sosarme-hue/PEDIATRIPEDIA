@@ -84,7 +84,7 @@ Algunos ejemplos prácticos: en menores de 2 años no se busca *Clostridioides d
 - Los **test rápidos de estreptococo** tienen una sensibilidad en torno al 86 % y una especificidad en torno al 95 % (revisión Cochrane, 2016). En España y en Europa un resultado negativo no suele confirmarse con cultivo; en EE. UU. sí se recomienda en niños.
 - El **hemocultivo** es la prueba de referencia de la bacteriemia, pero su rendimiento depende del volumen de sangre; la mayoría de los positivos aparece en las primeras 36-48 horas.
 - Las **técnicas moleculares** son rápidas y muy sensibles, pero no distinguen bien entre microbio vivo y restos, ni entre colonización e infección, y algunos paneles son caros.
-- En **tuberculosis infantil**, el cultivo es positivo en una minoría de casos porque hay pocos bacilos; el diagnóstico combina contacto, prueba de infección, imagen y clínica. La OMS recomienda en niños las pruebas moleculares rápidas, también en heces (actualización 2024).
+- En **tuberculosis infantil**, el cultivo es positivo en una minoría de casos porque hay pocos bacilos; el diagnóstico combina contacto, prueba de infección, imagen y clínica. La OMS recomienda en niños las pruebas moleculares rápidas, también en heces (guías consolidadas de la OMS sobre tuberculosis).
 - Ninguna prueba sustituye al juicio clínico: un resultado se pide **para responder a una pregunta**, y la [proteína C reactiva y la procalcitonina](../proteina-c-reactiva-y-procalcitonina/) no identifican el microbio.
 
 ## Riesgos
@@ -102,7 +102,7 @@ Las pruebas en sí son muy seguras; las molestias dependen de cómo se obtiene l
 
 1. Miller JM, Binnicker MJ, Campbell S, et al. Guide to Utilization of the Microbiology Laboratory for Diagnosis of Infectious Diseases: 2024 Update by the Infectious Diseases Society of America (IDSA) and the American Society for Microbiology (ASM). *Clin Infect Dis*. 2024.
 2. American Academy of Pediatrics. *Red Book: 2024-2027 Report of the Committee on Infectious Diseases*. 33.ª ed. Itasca (IL): AAP; 2024.
-3. World Health Organization. [WHO consolidated guidelines on tuberculosis. Module 3: diagnosis. Rapid diagnostics for tuberculosis detection, 2024 update](https://www.who.int/publications). Ginebra: OMS; 2024.
+3. World Health Organization. [WHO consolidated guidelines on tuberculosis. Module 3: diagnosis](https://www.who.int/publications). 3.ª ed. Ginebra: OMS; 2024.
 4. Cohen JF, Bertille N, Cohen R, Chalumeau M. Rapid antigen detection test for group A streptococcus in children with pharyngitis. *Cochrane Database Syst Rev*. 2016;7:CD010502.
 5. Shaikh N, Leonard E, Martin JM. Prevalence of streptococcal pharyngitis and streptococcal carriage in children: a meta-analysis. *Pediatrics*. 2010;126(3):e557-e564.
 6. Piñeiro Pérez R, Álvez González F, Baquero-Artigao F, et al. Actualización del documento de consenso sobre el diagnóstico y tratamiento de la faringoamigdalitis aguda. *An Pediatr (Barc)*. 2020;93(3):206.e1-206.e8.

@@ -112,7 +112,7 @@ Muchos centros de salud tienen acceso a radiología convencional. El pediatra de
 
 ## Fuentes
 
-1. Smith-Bindman R, Chu PW, Azman Firdaus H, et al. Projected lifetime cancer risks from current computed tomography imaging. *JAMA Intern Med*. 2025.
+1. Smith-Bindman R, Chu PW, Azman Firdaus H, et al. Projected lifetime cancer risks from current computed tomography imaging. *JAMA Intern Med*. 2025;185(6):710-9.
 2. Hauptmann M, Byrnes G, Cardis E, et al. Brain cancer after radiation exposure from CT examinations of children and young adults: results from the EPI-CT cohort study. *Lancet Oncol*. 2023;24(1):45-53.
 3. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2024.
 4. National Institute for Health and Care Excellence (NICE). [Head injury: assessment and early management (NG232)](https://www.nice.org.uk/guidance/ng232). 2023.

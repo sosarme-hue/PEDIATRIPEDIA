@@ -71,7 +71,7 @@ El exceso de peso **no es una cuestión de fuerza de voluntad**: influyen la gen
 
 ## El comedor escolar
 
-Para muchos niños españoles el comedor escolar es la comida principal del día. La normativa estatal sobre comedores escolares saludables y sostenibles aprobada en **2025** exige, entre otras cosas, fruta fresca y verdura con frecuencia, más legumbres y pescado, menos fritos y precocinados, y agua como bebida. Las familias pueden pedir el menú mensual y **completar en casa** lo que falte: si al mediodía hubo legumbre y carne, la cena puede ser verdura y pescado o huevo, con fruta.
+Para muchos niños españoles el comedor escolar es la comida principal del día. La normativa estatal sobre comedores escolares saludables y sostenibles aprobada en **2025** (Real Decreto 315/2025, de 15 de abril) exige, entre otras cosas, fruta fresca y verdura con frecuencia, más legumbres y pescado, menos fritos y precocinados, y agua como bebida. Las familias pueden pedir el menú mensual y **completar en casa** lo que falte: si al mediodía hubo legumbre y carne, la cena puede ser verdura y pescado o huevo, con fruta.
 
 ## Necesidades especiales en la adolescencia
 

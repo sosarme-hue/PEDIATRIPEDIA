@@ -96,7 +96,7 @@ Every dioptre of myopia avoided **reduces the risk of complications** in adultho
 | Measure | What is known |
 |---|---|
 | **Time outdoors** | In a school trial in Guangzhou (He and colleagues, *JAMA*, 2015), 40 extra minutes a day of outdoor activity reduced new myopia over 3 years (30% versus 40%). **At least 2 hours a day** outdoors is advised |
-| **Low-dose atropine eye drops** | The LAMP trial (Yam and colleagues, 2019) showed a concentration-dependent effect, greatest with 0.05%; LAMP2 (*JAMA*, 2023) showed this concentration **delays the onset** of myopia in at-risk children. Few side effects (some light sensitivity). A low-concentration atropine eye drop for childhood myopia has recently been authorised in the European Union; check its status with your specialist (and, in the UK, with the MHRA) |
+| **Low-dose atropine eye drops** | The LAMP trial (Yam and colleagues, 2019) showed a concentration-dependent effect, greatest with 0.05%; LAMP2 (*JAMA*, 2023) showed this concentration **delays the onset** of myopia in at-risk children. Few side effects (some light sensitivity). In June 2025 the European Union authorised a 0.01% (0.1 mg/ml) atropine eye drop to slow progressing myopia in children aged 3-14; check its status with your specialist (and, in the UK, with the MHRA) |
 | **Peripheral defocus glasses** (multiple segments, microlenses) | Reduce progression by roughly half in 2-year trials, mainly in Asian children; variable results in Europe |
 | **Myopia-control soft contact lenses** | Reduced progression in 3-year trials; good hygiene needed |
 | **Orthokeratology** (rigid lenses worn overnight) | Slows eye elongation; low but real risk of infectious keratitis |

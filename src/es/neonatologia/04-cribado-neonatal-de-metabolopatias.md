@@ -33,7 +33,7 @@ El microbiólogo estadounidense **[Robert Guthrie](../../personajes/robert-guthr
 
 ## Qué enfermedades se criban en España
 
-El **Sistema Nacional de Salud** fija una **cartera común** mínima para todas las comunidades, que estas pueden ampliar. La **Orden SSI/2065/2014** estableció siete enfermedades; en los últimos años (2023-2025) el Ministerio de Sanidad y el Consejo Interterritorial han acordado ampliarla de forma progresiva con nuevas enfermedades, y otras están en evaluación.
+El **Sistema Nacional de Salud** fija una **cartera común** mínima para todas las comunidades, que estas pueden ampliar. La **Orden SSI/2065/2014** estableció siete enfermedades (las de la tabla). La **Orden SND/606/2024** añadió cuatro más y la **Orden SND/454/2025** sumó la **tirosinemia tipo I** (además del cribado de cardiopatías congénitas críticas con pulsioximetría), de modo que la cartera común incluye hoy **doce** enfermedades endocrino-metabólicas; otras están en evaluación.
 
 | Enfermedad | Qué es | Si no se trata | Tratamiento |
 |---|---|---|---|
@@ -45,7 +45,7 @@ El **Sistema Nacional de Salud** fija una **cartera común** mínima para todas 
 | **Acidemia glutárica tipo I** | Acumulación de metabolitos tóxicos | Lesión cerebral en una crisis | Dieta, suplementos y plan de urgencias |
 | **[Anemia falciforme](../../enfermedades/drepanocitosis/)** | Hemoglobina anómala | Infecciones graves, crisis de dolor, anemia | Vacunas, antibiótico preventivo, hidroxiurea |
 
-Entre las enfermedades **incorporadas o en proceso de incorporación** a la cartera común en los últimos años figuran la **[hiperplasia suprarrenal congénita](../../enfermedades/hiperplasia-suprarrenal-congenita/)**, la **enfermedad de la orina con olor a jarabe de arce**, la **homocistinuria** y la **deficiencia de biotinidasa**. La **[atrofia muscular espinal](../../enfermedades/atrofia-muscular-espinal/)**, cuyo tratamiento precoz cambia radicalmente el pronóstico (ver [terapia génica en la AME](../../novedades/terapia-genica-en-la-atrofia-muscular-espinal/)), y la **inmunodeficiencia combinada grave** (ver [errores innatos de la inmunidad](../../enfermedades/errores-innatos-de-la-inmunidad/)) ya se criban en algunas comunidades.
+Las enfermedades **incorporadas** a la cartera común en 2024 son la **[hiperplasia suprarrenal congénita](../../enfermedades/hiperplasia-suprarrenal-congenita/)**, la **enfermedad de la orina con olor a jarabe de arce**, la **homocistinuria** y la **deficiencia de biotinidasa**; en 2025 se añadió la **tirosinemia tipo I**, con un año de plazo para que las comunidades la implanten. La **[atrofia muscular espinal](../../enfermedades/atrofia-muscular-espinal/)**, cuyo tratamiento precoz cambia radicalmente el pronóstico (ver [terapia génica en la AME](../../novedades/terapia-genica-en-la-atrofia-muscular-espinal/)), y la **inmunodeficiencia combinada grave** (ver [errores innatos de la inmunidad](../../enfermedades/errores-innatos-de-la-inmunidad/)) no forman parte de la cartera común, pero algunas comunidades las criban o las están evaluando en sus programas.
 
 **Importante:** la lista **varía entre comunidades autónomas**. Algunas criban más de veinte o treinta enfermedades con espectrometría de masas en tándem; otras se ajustan más a la cartera común. El centro de salud o la maternidad pueden informar de qué incluye el programa de cada comunidad (ver [programas de salud infantil en España](../../guias/programas-de-salud-infantil-en-espana/)).
 
@@ -132,12 +132,13 @@ Ante un positivo, la **confirmación** se hace con otras pruebas: análisis de s
 
 1. Ministerio de Sanidad. [Programa de cribado neonatal del Sistema Nacional de Salud](https://www.sanidad.gob.es/).
 2. Orden SSI/2065/2014, de 31 de octubre, por la que se modifican los anexos I, II y III del Real Decreto 1030/2006 (cartera común de servicios del SNS). *Boletín Oficial del Estado*. 2014.
-3. UK Health Security Agency / NHS England. [Newborn blood spot screening: programme overview](https://www.gov.uk/topic/population-screening-programmes/newborn-blood-spot).
-4. Genomics England. [The Generation Study](https://www.genomicsengland.co.uk/). 2024.
-5. Loeber JG, et al. Neonatal screening in Europe revisited: an ISNS perspective on the current state and developments since 2010. *Int J Neonatal Screen*. 2021;7:15.
-6. Guthrie R, Susi A. A simple phenylalanine method for detecting phenylketonuria in large populations of newborn infants. *Pediatrics*. 1963;32:338-43.
-7. Shah VS, Ohlsson A. Venepuncture versus heel lance for blood sampling in term neonates. *Cochrane Database Syst Rev*. 2011;(10):CD001452.
-8. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2024.
-9. Asociación Española de Pediatría. [En Familia: la prueba del talón](https://enfamilia.aeped.es/).
+3. Orden SND/454/2025, de 9 de mayo, por la que se modifican los anexos del Real Decreto 1030/2006 (incorpora la tirosinemia tipo I y el cribado de cardiopatías congénitas críticas). *Boletín Oficial del Estado*. 13 de mayo de 2025 (BOE-A-2025-9277).
+4. UK Health Security Agency / NHS England. [Newborn blood spot screening: programme overview](https://www.gov.uk/topic/population-screening-programmes/newborn-blood-spot).
+5. Genomics England. [The Generation Study](https://www.genomicsengland.co.uk/). 2024.
+6. Loeber JG, et al. Neonatal screening in Europe revisited: an ISNS perspective on the current state and developments since 2010. *Int J Neonatal Screen*. 2021;7:15.
+7. Guthrie R, Susi A. A simple phenylalanine method for detecting phenylketonuria in large populations of newborn infants. *Pediatrics*. 1963;32:338-43.
+8. Shah VS, Ohlsson A. Venepuncture versus heel lance for blood sampling in term neonates. *Cochrane Database Syst Rev*. 2011;(10):CD001452.
+9. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2024.
+10. Asociación Española de Pediatría. [En Familia: la prueba del talón](https://enfamilia.aeped.es/).
 
 *Fuentes revisadas en diciembre de 2026.*

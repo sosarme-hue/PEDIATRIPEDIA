@@ -86,7 +86,7 @@ Treatment takes place in **hospital**, shared between paediatrics, infectious di
 
 - **Empirical intravenous treatment** after cultures, active against sensitive *S. aureus* and *Kingella*. In Spain and the UK, **first- or second-generation cephalosporins** (cefazolin, cefuroxime) or co-amoxiclav are widely used (see [cephalosporins](../../farmacos/cefalosporinas-en-pediatria/) and [co-amoxiclav](../../farmacos/amoxicilina-y-amoxicilina-clavulanico/)). Clindamycin or vancomycin are reserved for allergy, suspected MRSA or severe disease; *Kingella* is resistant to them.
 - **Early switch to oral treatment**: in uncomplicated cases, once the child improves, the fever settles and CRP falls clearly, usually after **2-4 days**. Finnish trials by Peltola (2009-2010) showed that short courses with an early oral switch work as well as long ones.
-- **Total duration**: around **2-3 weeks** for uncomplicated septic arthritis and around **3-4 weeks** for osteomyelitis; longer for complicated disease, MRSA or newborns. Weight-based doses are set by the medical team.
+- **Total duration**: around **10-14 days** for uncomplicated septic arthritis according to the PIDS/IDSA guideline and around **3-4 weeks** for osteomyelitis; longer for complicated disease, MRSA or newborns. Weight-based doses are set by the medical team.
 
 ### Surgery
 

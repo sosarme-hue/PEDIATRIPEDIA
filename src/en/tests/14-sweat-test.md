@@ -32,7 +32,7 @@ It is a **diagnostic** test. Screening is the heel-prick blood test; the sweat t
 
 ## How the child is prepared and how it is done
 
-No fasting is needed and usual medicines do not have to be stopped; the child should be well hydrated and without fever. Creams should not be applied to the forearms that day. In newborns it is usually done from **two weeks of age** and above **2 kg**, because earlier it is more likely that not enough sweat will be collected; the team decides whether to wait in preterm babies.
+No fasting is needed and usual medicines do not have to be stopped; the child should be well hydrated and without fever. Creams should not be applied to the forearms that day. In newborns it is done once the baby weighs more than **2 kg** and is at least **36 weeks' corrected gestational age**, ideally from **10 days of age** (Cystic Fibrosis Foundation guideline, Farrell 2017), because earlier it is more likely that not enough sweat will be collected; the team decides whether to wait in preterm babies.
 
 Usual steps (pilocarpine iontophoresis, following international technical standards):
 

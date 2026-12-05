@@ -45,7 +45,7 @@ El algoritmo actualizado de la AAP (Martin y colaboradores, *Pediatrics*, 2020),
 | SpO₂ < 90 % en la mano derecha o en el pie | Cribado no superado: valoración inmediata y ecocardiografía |
 | SpO₂ 90-94 % en ambos, o diferencia > 3 % | Se repite una vez; si persiste, no superado |
 
-En España, la Sociedad Española de Neonatología recomienda este cribado y la mayoría de las maternidades lo realizan, aunque los protocolos varían entre comunidades. Un cribado superado **no descarta** todas las cardiopatías: si después aparecen respiración rápida, sudor con las tomas, color azulado o mala ganancia de peso, hay que consultar. La prueba diagnóstica es la [ecocardiografía](../ecocardiografia/).
+En España, la **Orden SND/454/2025** incorporó el cribado neonatal de cardiopatías congénitas críticas con pulsioximetría a la cartera común del Sistema Nacional de Salud para todos los recién nacidos, con un año de plazo para su implantación; los protocolos concretos pueden variar entre comunidades. Un cribado superado **no descarta** todas las cardiopatías: si después aparecen respiración rápida, sudor con las tomas, color azulado o mala ganancia de peso, hay que consultar. La prueba diagnóstica es la [ecocardiografía](../ecocardiografia/).
 
 ## Cómo se prepara al niño y cómo se hace
 
@@ -72,7 +72,7 @@ Valores orientativos a nivel del mar, en aire ambiente:
 Algunos umbrales de las guías:
 
 - **Bronquiolitis (NICE NG9)**: derivar al hospital si la saturación es persistentemente **< 92 %** respirando aire; dar oxígeno si es **< 90 %** en niños de 6 semanas o más, o **< 92 %** en menores de 6 semanas o con enfermedades de base. La AAP acepta saturaciones por encima del 90 % sin oxígeno en lactantes por lo demás estables.
-- **Crisis de asma**: una saturación **< 92 %** antes del tratamiento se asocia a crisis grave y mayor necesidad de ingreso (BTS/NICE/SIGN 2024, GINA).
+- **Crisis de asma**: una saturación **< 92 %** antes del tratamiento se asocia a crisis grave y mayor necesidad de ingreso (guía británica BTS/SIGN; GINA).
 - **Recién nacido en paritorio**: la saturación sube lentamente durante los primeros 10 minutos de vida; valores bajos en los primeros minutos son normales y se interpretan con tablas específicas.
 - **Cardiopatías cianosantes y altitud**: algunos niños tienen saturaciones basales bajas que son «su normal».
 
@@ -101,7 +101,7 @@ El pulsioxímetro es una herramienta básica en la consulta de pediatría de ate
 ## Fuentes
 
 1. National Institute for Health and Care Excellence (NICE). [Bronchiolitis in children: diagnosis and management (NG9)](https://www.nice.org.uk/guidance/ng9). 2015, actualizada en 2021.
-2. National Institute for Health and Care Excellence, British Thoracic Society, Scottish Intercollegiate Guidelines Network. [Asthma: diagnosis, monitoring and chronic asthma management (NG245)](https://www.nice.org.uk/guidance/ng245). 2024.
+2. British Thoracic Society, Scottish Intercollegiate Guidelines Network. British guideline on the management of asthma (SIGN 158). 2019. Las secciones sobre la crisis aguda siguen vigentes tras la guía conjunta NICE/BTS/SIGN de 2024 (NG245), centrada en el asma crónica.
 3. Martin GR, Ewer AK, Gaviglio A, et al. Updated strategies for pulse oximetry screening for critical congenital heart disease. *Pediatrics*. 2020;146(1):e20191650.
 4. Plana MN, Zamora J, Suresh G, et al. Pulse oximetry screening for critical congenital heart defects. *Cochrane Database Syst Rev*. 2018;3:CD011912.
 5. Sjoding MW, Dickson RP, Iwashyna TJ, et al. Racial bias in pulse oximetry measurement. *N Engl J Med*. 2020;383:2477-8.
@@ -110,5 +110,6 @@ El pulsioxímetro es una herramienta básica en la consulta de pediatría de ate
 8. US Food and Drug Administration. Pulse oximeters for medical purposes: non-clinical and clinical performance testing, labeling, and premarket submission recommendations. Borrador de guía. Enero de 2025.
 9. Moon RY, Carlin RF, Hand I; Task Force on Sudden Infant Death Syndrome. Sleep-related infant deaths: updated 2022 recommendations for reducing infant deaths in the sleep environment. *Pediatrics*. 2022;150(1):e2022057990.
 10. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2025](https://ginasthma.org/).
+11. Orden SND/454/2025, de 9 de mayo, de actualización de la cartera común de servicios del SNS. [BOE núm. 115, 13 de mayo de 2025](https://www.boe.es/boe/dias/2025/05/13/pdfs/BOE-A-2025-9277.pdf).
 
 *Fuentes revisadas en diciembre de 2026.*

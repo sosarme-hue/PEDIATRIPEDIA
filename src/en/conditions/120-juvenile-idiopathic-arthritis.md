@@ -40,7 +40,7 @@ The PRINTO network proposed a new classification in 2019, which is still being v
 
 - In **Europe**, a systematic review (Thierry and colleagues, *Joint Bone Spine*, 2014) found incidences of **1.6 to 23 per 100,000** children a year and prevalences of **3.8 to 400 per 100,000**, varying widely with the method.
 - The **oligoarticular** form predominates in Europe and in young girls; the **systemic** form is proportionally more common in Asia and the Middle East.
-- In **Spain** there is no national population registry of reference; children are followed in hospital paediatric rheumatology units. In the **UK**, care is delivered through paediatric rheumatology networks.
+- In **Spain** there are no precise national population-based figures; children are followed in hospital paediatric rheumatology units. In the **UK**, care is delivered through paediatric rheumatology networks.
 
 ## Causes and risk factors
 

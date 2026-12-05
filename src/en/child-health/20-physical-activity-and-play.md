@@ -125,7 +125,7 @@ Physical activity **is recommended for almost everyone**, with adaptations:
 7. Stricker PR, Faigenbaum AD, McCambridge TM; AAP Council on Sports Medicine and Fitness. Resistance training for children and adolescents. *Pediatrics*. 2020;145:e20201011.
 8. He M, Xiang F, Zeng Y, et al. Effect of time spent outdoors at school on the development of myopia among children in China: a randomized clinical trial. *JAMA*. 2015;314:1142-8.
 9. Patricios JS, et al. Consensus statement on concussion in sport: the 6th International Conference on Concussion in Sport, Amsterdam, October 2022. *Br J Sports Med*. 2023;57:695-711.
-10. Ministerio de Sanidad. *Actividad física para la salud y reducción del sedentarismo. Recomendaciones para la población*. Madrid; 2015.
+10. Ministerio de Sanidad. *Actividad física para la salud y reducción del sedentarismo. Recomendaciones para la población*. Estrategia de Promoción de la Salud y Prevención en el SNS. Madrid; 2022 (update of the 2015 recommendations).
 11. UK Chief Medical Officers. *Physical activity guidelines*. London: Department of Health and Social Care; 2019.
 12. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Philadelphia: Elsevier; 2024.
 

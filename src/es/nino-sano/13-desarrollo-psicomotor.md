@@ -135,7 +135,7 @@ En España, los **Centros de Desarrollo Infantil y Atención Temprana (CDIAT)** 
 3. WHO Multicentre Growth Reference Study Group. WHO Motor Development Study: windows of achievement for six gross motor development milestones. *Acta Paediatr Suppl*. 2006;450:86-95.
 4. Shaw KA, et al. Prevalence and early identification of autism spectrum disorder among children aged 4 and 8 years — ADDM Network, 11 sites, United States, 2022. *MMWR Surveill Summ*. 2025;74(2).
 5. Zablotsky B, et al. Prevalence and trends of developmental disabilities among children in the United States: 2009-2017. *Pediatrics*. 2019;144(4):e20190811.
-6. American Academy of Pediatrics / Bright Futures. [Recommendations for Preventive Pediatric Health Care (periodicity schedule)](https://www.aap.org/periodicityschedule), edición vigente 2025.
+6. American Academy of Pediatrics / Bright Futures. [Recommendations for Preventive Pediatric Health Care (periodicity schedule)](https://www.aap.org/periodicityschedule) (consultada en 2026).
 7. Centers for Disease Control and Prevention. [Learn the Signs. Act Early: milestones](https://www.cdc.gov/act-early/) (consultado en 2026).
 8. World Health Organization, UNICEF, World Bank Group. Nurturing care for early childhood development: a framework for helping children survive and thrive to transform health and human potential. Ginebra: OMS; 2018.
 9. Gobierno Vasco y Generalitat de Catalunya. Tabla de desarrollo Haizea-Llevant (0-5 años). Vitoria-Gasteiz: Servicio Central de Publicaciones del Gobierno Vasco; 1991.

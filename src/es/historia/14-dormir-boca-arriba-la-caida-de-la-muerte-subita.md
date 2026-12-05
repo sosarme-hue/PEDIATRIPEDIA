@@ -10,7 +10,7 @@ rel: nino-sano/muerte-subita-del-lactante-y-sueno-seguro, nino-sano/sueno-infant
 **En resumen**
 
 - **Qué pasó:** Entre los años sesenta y ochenta se extendió el consejo de acostar a los bebés **boca abajo**. A finales de los ochenta, varios estudios de casos y controles demostraron que esa postura **multiplicaba el riesgo de muerte súbita del lactante**. Las campañas para dormir **boca arriba** hicieron caer las muertes a menos de la mitad en pocos años.
-- **Cuándo y dónde:** Países Bajos (1987), Reino Unido (campaña *Reduce the Risk*, diciembre de 1991), Nueva Zelanda y Australia (1991), Estados Unidos (*Back to Sleep*, 1994) y, en la segunda mitad de los noventa, España y el resto de Europa.
+- **Cuándo y dónde:** Países Bajos (1987), Reino Unido (campaña *Reduce the Risk*, diciembre de 1991), Nueva Zelanda y Australia (1991), Estados Unidos (*Back to Sleep*, 1994) y, a lo largo de los noventa, España y el resto de Europa.
 - **Quiénes:** Epidemiólogos y pediatras como **Peter Fleming** (Bristol), **Ed Mitchell** (Nueva Zelanda) y los grupos holandeses y australianos; la presentadora británica **Anne Diamond**, que perdió a su hijo en 1991; la **AAP** y los institutos de salud de Estados Unidos.
 - **Qué cambió:** Fue una de las intervenciones de salud pública **más eficaces y baratas** de la pediatría. Dejó también una lección incómoda: un consejo sin pruebas sólidas costó, según una revisión de 2005, decenas de miles de vidas.
 
@@ -33,7 +33,7 @@ En las décadas siguientes se recomendó cada vez más acostar a los bebés **bo
 | 1992 | La Academia Americana de Pediatría recomienda no acostar a los bebés boca abajo |
 | 1994 | Estados Unidos lanza la campaña *Back to Sleep* |
 | 1994 | Filiano y Kinney proponen el modelo del triple riesgo |
-| Segunda mitad de los 90 | La AEP y otras sociedades europeas difunden la recomendación |
+| Años 90 | La AEP y otras sociedades europeas difunden la recomendación |
 | 2005 | La AAP recomienda solo boca arriba (no de lado) |
 | 2012 | *Back to Sleep* pasa a llamarse *Safe to Sleep* e incluye todo el entorno de sueño |
 | 2022 | Recomendaciones actualizadas de la AAP sobre sueño seguro |

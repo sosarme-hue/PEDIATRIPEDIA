@@ -129,8 +129,8 @@ El pediatra de atención primaria recoge la historia, pide a la familia que **gr
 
 ## Fuentes
 
-1. Beniczky S, Trinka E, Wirrell E, et al. Updated classification of epileptic seizures: Position paper of the International League Against Epilepsy. *Epilepsia*. 2025.
-2. Kliegman RM, St Geme JW, Blum NJ, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2024 (capítulos de crisis y epilepsia en la infancia).
+1. Beniczky S, Trinka E, Wirrell E, et al. Updated classification of epileptic seizures: Position paper of the International League Against Epilepsy. *Epilepsia*. 2025;66(6):1804-1823.
+2. Kliegman RM, St Geme JW, Blum NJ, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2025 (capítulos de crisis y epilepsia en la infancia).
 3. Peltola ME, Leitinger M, Halford JJ, et al. Routine and sleep EEG: Minimum recording standards of the International Federation of Clinical Neurophysiology and the International League Against Epilepsy. *Epilepsia*. 2023;64(3):602-618.
 4. Specchio N, Wirrell EC, Scheffer IE, et al. International League Against Epilepsy classification and definition of epilepsy syndromes with onset in childhood: Position paper by the ILAE Task Force on Nosology and Definitions. *Epilepsia*. 2022;63(6):1398-1442.
 5. National Institute for Health and Care Excellence. [Epilepsies in children, young people and adults (NG217)](https://www.nice.org.uk/guidance/ng217). Londres: NICE; 2022.

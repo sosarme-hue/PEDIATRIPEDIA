@@ -51,7 +51,7 @@ En Europa el descenso comenzó con la mejora de la alimentación, la vivienda, e
 
 | Intervención | Qué evita | Comentario |
 |---|---|---|
-| **[Vacunas](../../nino-sano/calendario-de-vacunacion-infantil/)** | Sarampión, tos ferina, difteria, tétanos, polio, neumococo, rotavirus, *Haemophilus*… | Según Shattuck y colaboradores (*Lancet*, 2024), en 50 años de programa ampliado se evitaron unos **154 millones de muertes**, la mayoría de lactantes; la del sarampión es la que más vidas ha salvado |
+| **[Vacunas](../../nino-sano/calendario-de-vacunacion-infantil/)** | Sarampión, tos ferina, difteria, tétanos, polio, neumococo, rotavirus, *Haemophilus*… | Según Shattock y colaboradores (*Lancet*, 2024), en 50 años de programa ampliado se evitaron unos **154 millones de muertes**, la mayoría de lactantes; la del sarampión es la que más vidas ha salvado |
 | **Rehidratación oral** | Muerte por deshidratación en la [gastroenteritis](../../enfermedades/gastroenteritis-aguda/) | Sales baratas que una familia puede preparar y administrar en casa |
 | **[Lactancia materna](../../nino-sano/lactancia-materna/)** | Diarreas e infecciones respiratorias, sobre todo donde el agua no es segura | Promovida por la iniciativa Hospital Amigo de los Niños (1991) |
 | **Atención al parto y al recién nacido** | Asfixia, infecciones, complicaciones de la [prematuridad](../../neonatologia/prematuridad/) | Parto atendido, reanimación básica, método canguro, antibióticos para la [sepsis neonatal](../../neonatologia/sepsis-neonatal/) |
@@ -67,6 +67,7 @@ Según el **informe 2024 de UN IGME** (publicado en marzo de 2025):
 - En 2023 murieron **4,8 millones** de menores de 5 años; **2,3 millones** eran recién nacidos en su primer mes de vida. A ellos se suman unos 1,9 millones de **mortinatos**.
 - La tasa mundial de mortalidad de menores de 5 años bajó un **59 %** desde 1990, y la neonatal, algo más de la mitad (de 37 a 17 por 1.000).
 - Más de la mitad de las muertes se producen en el **África subsahariana** y cerca de una cuarta parte en **Asia meridional**. Un niño nacido en el país con mayor mortalidad tiene un riesgo de morir antes de los 5 años decenas de veces mayor que uno nacido en el país con menor mortalidad.
+- El **informe 2025 de UN IGME** (publicado en marzo de 2026) estima unos **4,9 millones** de muertes de menores de 5 años en 2024, 2,3 millones de ellas neonatales, y advierte de que el ritmo de descenso se ha frenado mucho desde 2015.
 - Las principales causas siguen siendo las **complicaciones de la prematuridad**, los problemas durante el parto, la neumonía, la diarrea y la malaria, la mayoría evitables o tratables.
 
 ### España y Reino Unido
@@ -89,12 +90,13 @@ La caída de la mortalidad infantil es probablemente el **mayor logro de la salu
 ## Fuentes
 
 1. United Nations Inter-agency Group for Child Mortality Estimation (UN IGME). *Levels and Trends in Child Mortality: Report 2024*. Nueva York: UNICEF; 2025.
-2. Shattuck AJ, et al. Contribution of vaccination to improved survival and health: modelling 50 years of the Expanded Programme on Immunization. *Lancet*. 2024;403:2307-16.
+2. Shattock AJ, et al. Contribution of vaccination to improved survival and health: modelling 50 years of the Expanded Programme on Immunization. *Lancet*. 2024;403:2307-16.
 3. UNICEF. *Estado Mundial de la Infancia 2024: el futuro de la infancia en un mundo en transformación*. Nueva York: UNICEF; 2024.
 4. Perin J, Mulick A, Yeung D, et al. Global, regional, and national causes of under-5 mortality in 2000-19. *Lancet Child Adolesc Health*. 2022;6(2):106-15.
 5. You D, Hug L, Ejdemyr S, et al. Global, regional, and national levels and trends in under-5 mortality between 1990 and 2015. *Lancet*. 2015;386:2275-86.
 6. Black RE, Morris SS, Bryce J. Where and why are 10 million children dying every year? *Lancet*. 2003;361:2226-34.
 7. Instituto Nacional de Estadística. Movimiento Natural de la Población: indicadores demográficos básicos (consultado en 2026).
 8. Organización Mundial de la Salud. Child mortality (under 5 years): nota descriptiva (consultada en 2026).
+9. United Nations Inter-agency Group for Child Mortality Estimation (UN IGME). [Levels and Trends in Child Mortality: Report 2025](https://data.unicef.org/resources/levels-and-trends-in-child-mortality-2025/). Nueva York: UNICEF; 2026.
 
 *Fuentes revisadas en diciembre de 2026.*

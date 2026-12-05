@@ -12,7 +12,7 @@ rel: enfermedades/sarampion, nino-sano/calendario-de-vacunacion-infantil, noveda
 
 - **What it is:** A **live attenuated** vaccine that protects against three viral diseases: **measles**, **mumps** and **rubella**.
 - **Why it matters:** Measles is one of the most contagious infections known and it is rising again: the WHO European Region recorded **127,350 cases in 2024**, the highest figure since 1997 (WHO/UNICEF, 2025), and in January 2026 Spain lost its status as a country free of endemic transmission.
-- **What the guidelines recommend:** In Spain, the Ministry of Health's 2026 common schedule and the Spanish Paediatric Association's Vaccine Advisory Committee (CAV-AEP) recommend **two doses: at 12 months and at 3-4 years** (the second, in some regions, as MMRV with varicella). In the UK, since January 2026, the NHS gives **MMRV at 12 and 18 months**. Two-dose coverage of **95%** is needed to stop transmission; in Spain second-dose coverage was around **94%** in 2024.
+- **What the guidelines recommend:** In Spain, the Ministry of Health's 2026 common schedule and the Spanish Paediatric Association's Vaccine Advisory Committee (CAV-AEP) recommend **two doses: at 12 months and at 2 years** (the 2026 schedule brought the second dose forward from 3 years; some regions give it as MMRV with varicella, and during 2026 children aged 3 who have not yet had it are also vaccinated). In the UK, since January 2026, the NHS gives **MMRV at 12 and 18 months**. Two-dose coverage of **95%** is needed to stop transmission; in Spain second-dose coverage was around **94%** in 2024.
 - **When to get help:** If 7-12 days after the vaccine there is a high fever lasting more than 2-3 days, spots that do not fade when pressed or bleeding gums, or if the child seems very unwell. Call **112 in Europe, or your local emergency number** (999 in the UK) for difficulty breathing or a seizure that does not stop.
 
 ## What it is
@@ -39,7 +39,8 @@ More in [measles](../../enfermedades/sarampion/) and [childhood rashes](../../en
 |---|---|---|
 | **12 months** | **MMR**, first dose | **MMRV**, first dose |
 | **18 months** | — | **MMRV**, second dose (from January 2026) |
-| **3-4 years** | **MMR** or **MMRV**, second dose, depending on the region | Pre-school catch-up for children born before the change, as UKHSA indicates |
+| **2 years** | **MMR** or **MMRV**, second dose (brought forward from 3 years in 2026), depending on the region | — |
+| **3-4 years** | Catch-up in 2026 for children who missed the second dose | Pre-school catch-up for children born before the change, as UKHSA indicates |
 | Any age | Catch-up for anyone born since 1978 without two documented doses | Catch-up for anyone without two documented doses |
 | 6-11 months | Extra dose only in outbreaks or before travel to affected areas; **does not count** towards the schedule | Same |
 

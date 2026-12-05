@@ -55,7 +55,7 @@ Por eso conviene **no retrasar** la primera dosis, que suele coincidir con la vi
 
 ## Situación en España y en otros países
 
-- **España.** Durante años la vacuna estuvo recomendada por el CAV-AEP pero no financiada en la mayoría de comunidades, así que las familias la compraban en la farmacia. El Ministerio de Sanidad la incorporó al **calendario común** con pauta a los **2 y 4 meses** (Rotarix®) o a los **2, 3 y 4 meses** o **2, 4 y 6 meses** (RotaTeq®), según la vacuna que elige cada comunidad. La implantación ha sido **progresiva**: algunas comunidades, como Galicia, empezaron antes. El **calendario 2026 del CAV-AEP** la recomienda de forma sistemática para todos los lactantes. Pregunta en tu centro de salud qué vacuna y qué pauta usa tu comunidad.
+- **España.** Durante años la vacuna estuvo recomendada por el CAV-AEP pero no financiada en la mayoría de comunidades, así que las familias la compraban en la farmacia. La Comisión de Salud Pública aprobó en enero de 2024 incorporarla al **calendario común**, con implantación en todas las comunidades a lo largo de 2025. Se dan **2 dosis** de Rotarix® o **3 dosis** de RotaTeq® a partir de los 2 meses (por ejemplo, 2 y 3 meses, o 2, 3 y 4 meses), según la vacuna y el calendario de cada comunidad. La implantación ha sido **progresiva**: algunas comunidades, como Galicia, empezaron antes. El **calendario 2026 del CAV-AEP** la recomienda de forma sistemática para todos los lactantes. Pregunta en tu centro de salud qué vacuna y qué pauta usa tu comunidad.
 - **Reino Unido.** Se ofrece Rotarix® a las **8 y 12 semanas**; la primera dosis no se pone después de las 15 semanas ni la segunda después de las 24 (UKHSA, *Green Book*, capítulo 27b).
 
 ## Eficacia

@@ -1,8 +1,8 @@
 ---
 title: Andreu Martínez Vargas
-desc: Barcelona physician who held one of the first chairs of Diseases of Childhood in Spain (Granada, 1888; Barcelona, 1892), founded the journal La Medicina de los Niños and organised the first Spanish Congress of Paediatrics (1914).
+desc: Aragonese physician, born in Barbastro, who held one of the first chairs of Diseases of Childhood in Spain (Granada, 1888; Barcelona, 1892), founded the journal La Medicina de los Niños and organised the first Spanish Congress of Paediatrics (1914).
 vida: 1861–1948
-pais: Spain (Barcelona)
+pais: Spain (Barbastro, Huesca)
 campo: Paediatrics, university teaching, child protection
 aporte: Played a decisive role in making paediatrics an academic specialty in Spain
 premio: —
@@ -12,15 +12,15 @@ rel: historia/el-nacimiento-de-la-pediatria-como-especialidad, historia/las-gota
 ---
 **In brief**
 
-- **Who he was:** a Catalan physician and university teacher for more than four decades, regarded as one of the founders of academic paediatrics in Spain.
+- **Who he was:** an Aragonese physician based in Barcelona and university teacher for more than four decades, regarded as one of the founders of academic paediatrics in Spain.
 - **His main contribution:** in **1888** he won the chair of Diseases of Childhood in **Granada** and in **1892** the one in **Barcelona**; in **1900** he founded the journal ***La Medicina de los Niños*** ("Children's Medicine") and promoted the **first Spanish Congress of Paediatrics** (Palma de Mallorca, **1914**).
 - **Why it matters today:** he helped children gain their own doctors, lecture halls, journals and congresses, the foundation of the specialty now organised by the [Spanish Association of Paediatrics](../../guias/asociacion-espanola-de-pediatria/).
 
 ## Who he was
 
-**Andreu (Andrés) Martínez Vargas** was born in **1861** in **Barcelona**, where he studied medicine. He trained at a time when, in Spain, children were cared for by general physicians, surgeons and midwives, and when roughly **one in five** live-born babies died before their first birthday, with even worse figures in large cities and among foundlings in the [foundling hospitals](../../historia/las-inclusas-y-el-abandono-infantil/).
+**Andreu (Andrés) Martínez Vargas** was born in **1861** in **Barbastro** (Huesca, Aragon) and spent almost all his career in Barcelona. He trained at a time when, in Spain, children were cared for by general physicians, surgeons and midwives, and when roughly **one in five** live-born babies died before their first birthday, with even worse figures in large cities and among foundlings in the [foundling hospitals](../../historia/las-inclusas-y-el-abandono-infantil/).
 
-In the late 19th century Spanish universities created the first **chairs of Diseases of Childhood**, at last separating children's medicine from obstetrics and internal medicine. Martínez Vargas was one of the first to win one: first in **Granada (1888)** and, a few years later, in his home city of **Barcelona (1892)**, where he taught until he retired. He died in Barcelona in **1948**.
+In the late 19th century Spanish universities created the first **chairs of Diseases of Childhood**, at last separating children's medicine from obstetrics and internal medicine. Martínez Vargas was one of the first to win one: first in **Granada (1888)** and, a few years later, in **Barcelona (1892)**, where he taught until he retired. He died in Barcelona in **1948**.
 
 ## His main contribution: paediatrics as an academic specialty
 
@@ -49,9 +49,9 @@ The **First Spanish Congress of Paediatrics**, held in **Palma de Mallorca in 19
 ## Other contributions
 
 - **Fighting infant mortality.** He championed [breastfeeding](../../nino-sano/lactancia-materna/), milk hygiene and the education of mothers, in line with the [milk station](../../historia/las-gotas-de-leche-y-la-lucha-contra-la-mortalidad-infantil/) movement that spread across Spain in the early 20th century, when summer diarrhoea and [dehydration](../../enfermedades/deshidratacion/) were the leading cause of death in infants.
-- **Child protection.** He took part in the hygienist movement that led to Spain's first Child Protection Act (1904) and to medical supervision of children in schools, wet-nursing and institutions.
-- **His own textbook.** He wrote an extensive *Tratado de Pediatría* ("Treatise on Paediatrics") used by his students.
-- **University life.** He played a prominent role at the University of Barcelona, where he became rector.
+- **Child protection.** He belonged to the hygienist movement of the time, which drove Spain's first Child Protection Act (1904) and medical supervision of children in schools, wet-nursing and institutions.
+- **His own textbook.** In 1915 he published a *Tratado de Pediatría* ("Treatise on Paediatrics") aimed at his students.
+- **University life.** He played a prominent role at the University of Barcelona, of which he was rector from 1923 to 1927.
 
 ## Verified anecdotes and myths debunked
 
@@ -70,6 +70,6 @@ Today every child in Spain is assigned a paediatrician or paediatric nurse at th
 
 1. Granjel LS. *Historia de la pediatría española*. Salamanca: Universidad de Salamanca; 1965.
 2. Real Academia de la Historia. *Diccionario Biográfico electrónico* (DB~e). Martínez Vargas, Andrés.
-3. Martínez Vargas A. *Tratado de Pediatría*. Barcelona.
+3. Martínez Vargas A. *Tratado de Pediatría*. Barcelona; 1915.
 4. *La Medicina de los Niños*. Barcelona; 1900-.
 5. Instituto Nacional de Estadística (INE). Basic demographic indicators: infant mortality rate (accessed 2026).

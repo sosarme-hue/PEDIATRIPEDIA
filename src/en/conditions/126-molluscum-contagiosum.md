@@ -27,7 +27,7 @@ The immune system eventually recognises the virus. When it does, the spots becom
 ## How common it is
 
 - It is very common worldwide. In the systematic review by **Olsen and colleagues** (*Fam Pract*, 2014), prevalence in children aged 0-16 ranged roughly from **5% to 11%**, peaking between 2 and 10 years.
-- In a UK community cohort study (Olsen and colleagues, *Lancet Infect Dis*, 2015), the **average duration** was about **13 months**; around 30% of children still had spots at 18 months and a minority at 2 years. Half of the children in that study passed it on to a brother or sister.
+- In a UK community cohort study (Olsen and colleagues, *Lancet Infect Dis*, 2015), the **average duration** was about **13 months**; around 30% of children still had spots at 18 months and a minority at 2 years. Passing it on to brothers and sisters was common in that study.
 - It is more frequent and more extensive in children with **[atopic eczema](../dermatitis-atopica/)**, in warm climates and in children who share baths, towels or swimming pools.
 - In teenagers and adults it can be spread by **sexual contact** (spots on the genitals and pubic area); in a young child, genital spots are almost always due to self-spread from other areas.
 - It is not a notifiable disease in Spain or the UK and there are no national figures; it is a very common reason for primary care visits.

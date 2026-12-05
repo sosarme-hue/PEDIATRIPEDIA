@@ -32,11 +32,11 @@ En 1959, **[Mary Ellen Avery](../../personajes/mary-ellen-avery/)** y Jere Mead 
 
 ## Indicaciones
 
-Las **Guías del Consenso Europeo sobre el síndrome de dificultad respiratoria** (Sweet y colaboradores, actualización de 2022 publicada en *Neonatology* en 2023), las guías del **ERC 2025** para la estabilización al nacer y los protocolos de la **SENeo** coinciden en la secuencia:
+Las **Guías del Consenso Europeo sobre el síndrome de dificultad respiratoria** (Sweet y colaboradores, actualización de 2022 publicada en *Neonatology* en 2023; existe una nueva versión de 2025, publicada en 2026), las guías del **ERC 2025** para la estabilización al nacer y los protocolos de la **SENeo** coinciden en la secuencia:
 
 1. **Antes de nacer:** traslado de la madre a un hospital con unidad neonatal de nivel adecuado y **corticoides prenatales** si se prevé un parto prematuro (revisión Cochrane de McGoldrick y colaboradores, 2020: menos mortalidad, menos dificultad respiratoria y menos hemorragia cerebral).
 2. **En la sala de partos:** **pinzamiento tardío del cordón** cuando sea posible, prevención de la hipotermia (bolsa de plástico, calor), y **CPAP desde el inicio** en el prematuro que respira, en lugar de intubar de forma sistemática. Las insuflaciones sostenidas de rutina no se recomiendan (ensayo SAIL, *JAMA*, 2019). El oxígeno se ajusta a la saturación.
-3. **Surfactante de rescate** si, pese a una CPAP adecuada, el bebé necesita **cada vez más oxígeno** (el consenso europeo usa un umbral de oxígeno inspirado en torno al 30 %), con apoyo creciente de la **ecografía pulmonar** para decidir antes. Se usa surfactante **natural** (de origen porcino o bovino). A veces se necesita una segunda o tercera dosis.
+3. **Surfactante de rescate** si, pese a una CPAP adecuada, el bebé necesita **cada vez más oxígeno** (la actualización europea de 2022 usaba un umbral de oxígeno inspirado en torno al 30 %), con apoyo creciente de la **ecografía pulmonar** para decidir antes. Se usa surfactante **natural** (de origen porcino o bovino). A veces se necesita una segunda o tercera dosis.
 4. **Ventilación mecánica** si fracasa la CPAP (apneas, acidosis, agotamiento), con modos que protegen el pulmón: **volumen garantizado**, la menor duración posible y extubación precoz a CPAP o ventilación no invasiva.
 
 El surfactante también se usa a veces en otros recién nacidos (síndrome de aspiración de meconio, neumonía o hemorragia pulmonar), con menos evidencia. No se usa en la [taquipnea transitoria](../../neonatologia/taquipnea-transitoria-del-recien-nacido/).
@@ -111,5 +111,6 @@ Muchos prematuros que recibieron surfactante y ventilación se van a casa sanos.
 11. Avery ME, Mead J. Surface properties in relation to atelectasis and hyaline membrane disease. *AMA J Dis Child*. 1959;97:517-23.
 12. National Institute for Health and Care Excellence. [Specialist neonatal respiratory care for babies born preterm (NG124)](https://www.nice.org.uk/guidance/ng124). 2019.
 13. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2024.
+14. European Consensus Guidelines on the Management of Respiratory Distress Syndrome: 2025. *Neonatology*. 2026.
 
 *Fuentes revisadas en diciembre de 2026.*

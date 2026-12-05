@@ -35,7 +35,7 @@ In the early 1960s the American microbiologist **[Robert Guthrie](../../personaj
 
 ### In Spain
 
-The **Spanish National Health System** sets a minimum **common list** for all regions, which they may extend. **Order SSI/2065/2014** set seven conditions; in recent years (2023-2025) the Ministry of Health and the Interterritorial Council have agreed to expand it gradually, and other conditions are under evaluation.
+The **Spanish National Health System** sets a minimum **common list** for all regions, which they may extend. **Order SSI/2065/2014** set seven conditions (those in the table). **Order SND/606/2024** added four more and **Order SND/454/2025** added **tyrosinaemia type 1** (as well as pulse oximetry screening for critical congenital heart disease), so the common list now includes **twelve** endocrine and metabolic conditions; others are under evaluation.
 
 | Condition | What it is | If untreated | Treatment |
 |---|---|---|---|
@@ -47,7 +47,7 @@ The **Spanish National Health System** sets a minimum **common list** for all re
 | **Glutaric aciduria type 1** | Build-up of toxic metabolites | Brain injury during a crisis | Diet, supplements and emergency plan |
 | **[Sickle cell disease](../../enfermedades/drepanocitosis/)** | Abnormal haemoglobin | Serious infections, pain crises, anaemia | Vaccines, preventive antibiotic, hydroxycarbamide |
 
-Conditions **added or being added** to the common list in recent years include **[congenital adrenal hyperplasia](../../enfermedades/hiperplasia-suprarrenal-congenita/)**, **maple syrup urine disease**, **homocystinuria** and **biotinidase deficiency**. **[Spinal muscular atrophy](../../enfermedades/atrofia-muscular-espinal/)**, where early treatment radically changes the outlook (see [gene therapy in SMA](../../novedades/terapia-genica-en-la-atrofia-muscular-espinal/)), and **severe combined immunodeficiency** (see [inborn errors of immunity](../../enfermedades/errores-innatos-de-la-inmunidad/)) are already screened in some regions.
+The conditions **added** to the common list in 2024 are **[congenital adrenal hyperplasia](../../enfermedades/hiperplasia-suprarrenal-congenita/)**, **maple syrup urine disease**, **homocystinuria** and **biotinidase deficiency**; **tyrosinaemia type 1** followed in 2025, with regions given a year to introduce it. **[Spinal muscular atrophy](../../enfermedades/atrofia-muscular-espinal/)**, where early treatment radically changes the outlook (see [gene therapy in SMA](../../novedades/terapia-genica-en-la-atrofia-muscular-espinal/)), and **severe combined immunodeficiency** (see [inborn errors of immunity](../../enfermedades/errores-innatos-de-la-inmunidad/)) are not on the common list, but some regions screen for them or are evaluating them in their programmes.
 
 **Important:** the list **varies between Spanish regions**. Some screen for more than twenty or thirty conditions using tandem mass spectrometry; others stay closer to the common list. The health centre or maternity unit can say what the local programme includes (see [child health programmes in Spain](../../guias/programas-de-salud-infantil-en-espana/)).
 
@@ -138,12 +138,13 @@ After a positive result, **confirmation** uses other tests: specific blood and u
 
 1. Ministerio de Sanidad. [Newborn screening programme of the Spanish National Health System](https://www.sanidad.gob.es/).
 2. Orden SSI/2065/2014, de 31 de octubre (common services portfolio of the Spanish National Health System). *Boletín Oficial del Estado*. 2014.
-3. UK Health Security Agency / NHS England. [Newborn blood spot screening: programme overview](https://www.gov.uk/topic/population-screening-programmes/newborn-blood-spot).
-4. Genomics England. [The Generation Study](https://www.genomicsengland.co.uk/). 2024.
-5. Loeber JG, et al. Neonatal screening in Europe revisited: an ISNS perspective on the current state and developments since 2010. *Int J Neonatal Screen*. 2021;7:15.
-6. Guthrie R, Susi A. A simple phenylalanine method for detecting phenylketonuria in large populations of newborn infants. *Pediatrics*. 1963;32:338-43.
-7. Shah VS, Ohlsson A. Venepuncture versus heel lance for blood sampling in term neonates. *Cochrane Database Syst Rev*. 2011;(10):CD001452.
-8. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Philadelphia: Elsevier; 2024.
-9. NHS. [Newborn blood spot test](https://www.nhs.uk/conditions/baby/newborn-screening/blood-spot-test/).
+3. Orden SND/454/2025, de 9 de mayo (adds tyrosinaemia type 1 and critical congenital heart disease screening to the common services portfolio). *Boletín Oficial del Estado*. 13 May 2025 (BOE-A-2025-9277).
+4. UK Health Security Agency / NHS England. [Newborn blood spot screening: programme overview](https://www.gov.uk/topic/population-screening-programmes/newborn-blood-spot).
+5. Genomics England. [The Generation Study](https://www.genomicsengland.co.uk/). 2024.
+6. Loeber JG, et al. Neonatal screening in Europe revisited: an ISNS perspective on the current state and developments since 2010. *Int J Neonatal Screen*. 2021;7:15.
+7. Guthrie R, Susi A. A simple phenylalanine method for detecting phenylketonuria in large populations of newborn infants. *Pediatrics*. 1963;32:338-43.
+8. Shah VS, Ohlsson A. Venepuncture versus heel lance for blood sampling in term neonates. *Cochrane Database Syst Rev*. 2011;(10):CD001452.
+9. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Philadelphia: Elsevier; 2024.
+10. NHS. [Newborn blood spot test](https://www.nhs.uk/conditions/baby/newborn-screening/blood-spot-test/).
 
 *Sources reviewed in December 2026.*

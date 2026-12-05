@@ -93,7 +93,7 @@ El objetivo es **controlar la actividad**, evitar brotes y **daño acumulado** y
 | **Rituximab** | Casos refractarios, sobre todo hematológicos y renales |
 | **Anifrolumab, voclosporina** | Autorizados en adultos; en niños, en estudio |
 
-**En investigación**: el **obinutuzumab** mejoró la respuesta renal en adultos con nefritis lúpica (ensayo REGENCY, *N Engl J Med*, 2025), y las **células CAR-T anti-CD19**, conocidas por la [leucemia infantil](../../novedades/terapias-car-t-en-la-leucemia-infantil/), han logrado remisiones prolongadas en adultos con lupus refractario (Müller y colaboradores, *N Engl J Med*, 2024) y se han usado en una adolescente con nefritis grave (*Lancet*, 2024). Son experimentales.
+**Novedades y líneas de investigación**: el **obinutuzumab** mejoró la respuesta renal en adultos con nefritis lúpica (ensayo REGENCY, *N Engl J Med*, 2025) y en 2025 se autorizó en Estados Unidos y en la Unión Europea para la nefritis lúpica del adulto; en niños no está autorizado. Las **células CAR-T anti-CD19**, conocidas por la [leucemia infantil](../../novedades/terapias-car-t-en-la-leucemia-infantil/), han logrado remisiones prolongadas en adultos con lupus refractario (Müller y colaboradores, *N Engl J Med*, 2024) y se han usado en una adolescente con nefritis grave (*Lancet*, 2024). Son experimentales.
 
 Además: control de la **tensión arterial** y de la proteinuria, vitamina D y calcio, prevención cardiovascular, anticoagulación si hay trombosis por anticuerpos antifosfolípido y, en los casos más graves, diálisis o [trasplante renal](../../tratamientos/trasplante-en-la-infancia/) (ver [enfermedad renal crónica](../enfermedad-renal-cronica-en-la-infancia/)).
 

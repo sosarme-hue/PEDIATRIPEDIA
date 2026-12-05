@@ -96,7 +96,7 @@ The 2016 consensus classifies vitamin D status as **sufficient** above 50 nmol/L
 ### X-linked hypophosphataemia
 
 - Traditionally, **oral phosphate** several times a day and **calcitriol** (active vitamin D), monitored to avoid nephrocalcinosis.
-- **Burosumab**, a monoclonal antibody against FGF23 given by subcutaneous injection; in a trial against conventional therapy (Imel and colleagues, *Lancet*, 2019) it improved rickets healing and growth more. It is authorised in the European Union for children and recommended by NICE for children with XLH; in Spain its use is decided in specialist units. Updated international recommendations (Haffner and colleagues, 2025) place it as a preferred option in children with significant disease.
+- **Burosumab**, a monoclonal antibody against FGF23 given by subcutaneous injection; in a trial against conventional therapy (Imel and colleagues, *Lancet*, 2019) it improved rickets healing and growth more. It is authorised in the European Union for children and recommended by NICE for children with XLH; in Spain its use is decided in specialist units. Updated international recommendations (Haffner and colleagues, 2025, as later corrected) advise treating children and adolescents aged 1-17 years with XLH and signs of rickets with burosumab from diagnosis.
 - Follow-up with orthopaedics, dentistry (dental abscesses) and nephrology.
 
 ## What happens in primary care
@@ -161,7 +161,7 @@ With treatment, blood tests improve within weeks and X-ray changes in about thre
 ## Sources
 
 1. Munns CF, et al. Global consensus recommendations on prevention and management of nutritional rickets. *J Clin Endocrinol Metab*. 2016;101:394-415.
-2. Haffner D, et al. Clinical practice recommendations for the diagnosis and management of X-linked hypophosphataemia. *Nat Rev Nephrol*. 2025.
+2. Haffner D, et al. Clinical practice recommendations for the diagnosis and management of X-linked hypophosphataemia. *Nat Rev Nephrol*. 2025;21(5):330-54.
 3. Imel EA, et al. Burosumab versus conventional therapy in children with X-linked hypophosphataemia: a randomised, active-controlled, open-label, phase 3 trial. *Lancet*. 2019;393:2416-27.
 4. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Philadelphia: Elsevier; 2024. Chapter on rickets and hypervitaminosis D.
 5. PrevInfad (AEPap). [Prevention of vitamin D deficiency in childhood](https://previnfad.aepap.org/).

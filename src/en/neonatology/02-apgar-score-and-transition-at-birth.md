@@ -33,7 +33,7 @@ During pregnancy the fetus does not breathe air: oxygen comes through the placen
 | 5 | 85% |
 | 10 | 90% |
 
-Indicative values from the European Resuscitation Council (ERC) guidelines for term newborns.
+Classic indicative values from the European Resuscitation Council (ERC 2021) guidelines for term newborns. The ERC 2025 guidelines revised the saturation targets to include data from preterm infants, so the exact ranges used in the delivery room may differ slightly depending on the guideline and local protocol.
 
 ## The Apgar score
 
@@ -135,7 +135,7 @@ Knowing these factors allows the team to be ready before the baby is born.
 
 ## Sources
 
-1. European Resuscitation Council. ERC Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025. [erc.edu](https://www.erc.edu/).
+1. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025;215 Suppl 1:110766. [erc.edu](https://www.erc.edu/).
 2. International Liaison Committee on Resuscitation (ILCOR). 2025 International Consensus on Cardiopulmonary Resuscitation and Emergency Cardiovascular Care Science With Treatment Recommendations: Neonatal Life Support. *Resuscitation* and *Circulation*. 2025.
 3. American Heart Association, American Academy of Pediatrics. 2025 Guidelines for Neonatal Resuscitation. *Circulation* and *Pediatrics*. 2025.
 4. American Academy of Pediatrics Committee on Fetus and Newborn; American College of Obstetricians and Gynecologists Committee on Obstetric Practice. The Apgar score. *Pediatrics*. 2015;136:819-22.

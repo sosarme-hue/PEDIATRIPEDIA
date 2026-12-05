@@ -127,8 +127,8 @@ En el centro de salud el pediatra **ausculta el corazón** en las revisiones del
 ## Fuentes
 
 1. Jone PN, Tremoulet A, Choueiter N, et al. Update on Diagnosis and Management of Kawasaki Disease: A Scientific Statement From the American Heart Association. *Circulation*. 2024;150(23):e481-e500.
-2. World Health Organization. [WHO guideline on the prevention and diagnosis of rheumatic fever and rheumatic heart disease](https://www.who.int/publications). Ginebra: OMS; 2024.
-3. Kliegman RM, St Geme JW, Blum NJ, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2024 (capítulos de cardiología y cardiopatías congénitas).
+2. World Health Organization. [WHO guideline on the prevention and diagnosis of rheumatic fever and rheumatic heart disease](https://www.who.int/publications/i/item/9789240100077). Ginebra: OMS; 2024.
+3. Kliegman RM, St Geme JW, Blum NJ, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2025 (capítulos de cardiología y cardiopatías congénitas).
 4. Lopez L, Colan SD, Frommelt PC, et al. Recommendations for Quantification Methods During the Performance of a Pediatric Echocardiogram. *J Am Soc Echocardiogr*. 2010;23(5):465-495.
 5. Bull MJ, Trotter T, Santoro SL, et al. Health Supervision for Children and Adolescents With Down Syndrome. *Pediatrics*. 2022;149(5):e2022057010.
 6. Asociación Española de Pediatría y Sociedad Española de Cardiología Pediátrica y Cardiopatías Congénitas (SECPCC). *Protocolos diagnósticos y terapéuticos en Cardiología Pediátrica*. Disponibles en aeped.es.

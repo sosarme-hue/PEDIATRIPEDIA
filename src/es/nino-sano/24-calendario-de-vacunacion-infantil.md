@@ -12,7 +12,7 @@ rel: nino-sano/vacuna-hexavalente, nino-sano/vacuna-triple-virica, nino-sano/vac
 
 - **Qué es:** El **calendario de vacunación** es la secuencia de vacunas e inmunizaciones, con sus edades, que se ofrece a todos los niños de forma gratuita. En España lo aprueba cada año el Consejo Interterritorial del Sistema Nacional de Salud (**calendario común de vacunación e inmunización a lo largo de toda la vida 2026**) y lo aplican las comunidades autónomas, que pueden añadir vacunas.
 - **Por qué importa:** Las vacunas han hecho casi desaparecer la difteria, la poliomielitis, el tétanos neonatal, la meningitis por *Haemophilus influenzae* tipo b o la rubéola congénita. Pero si las coberturas bajan, las enfermedades vuelven: en 2024 el sarampión y la tos ferina tuvieron en Europa sus cifras más altas en décadas, y según la OMS y UNICEF (2025) unos **14 millones de niños** en el mundo no recibieron ninguna dosis de vacuna en 2024.
-- **Qué recomiendan las guías:** Vacunar **en plazo**, empezando a los **2 meses** (y desde el embarazo), con las dosis del calendario común 2026: hexavalente, neumococo, meningococos B, C y ACWY, rotavirus, triple vírica, varicela, VPH, gripe anual de 6 a 59 meses y el anticuerpo **nirsevimab** frente al VRS. El **Comité Asesor de Vacunas de la AEP** (CAV-AEP) publica cada año su propio calendario 2026, muy parecido, con algunas recomendaciones adicionales.
+- **Qué recomiendan las guías:** Vacunar **en plazo**, empezando a los **2 meses** (y desde el embarazo), con las dosis del calendario común 2026: hexavalente, neumococo, meningococos B y ACWY, rotavirus, triple vírica, varicela, VPH, gripe anual de 6 a 59 meses y el anticuerpo **nirsevimab** frente al VRS. El **Comité Asesor de Vacunas de la AEP** (CAV-AEP) publica cada año su propio calendario 2026, muy parecido, con algunas recomendaciones adicionales.
 - **Cuándo consultar:** Si falta alguna dosis o se ha retrasado (casi nunca hay que empezar de nuevo), si el niño es prematuro, tiene una enfermedad crónica o inmunodepresión, si va a viajar o si tienes dudas. Tras una vacuna, llama al **112** si hay dificultad para respirar, hinchazón de cara o labios o una convulsión.
 
 ## Qué es un calendario de vacunación
@@ -33,22 +33,22 @@ Desde 2023, el calendario común incluye **inmunizaciones** que no son vacunas, 
 | **Al nacer / primera temporada de VRS** | **Nirsevimab** a los nacidos durante la temporada (octubre-marzo) y a los menores de 6 meses al inicio de esta; **hepatitis B** al nacer solo si la madre es portadora |
 | **2 meses** | **[Hexavalente](../vacuna-hexavalente/)** (difteria, tétanos, tos ferina, polio, Hib, hepatitis B) + **neumococo** + **meningococo B** + **[rotavirus](../vacuna-del-rotavirus/)** (oral) |
 | **3 meses** | Rotavirus (solo con las pautas de 3 dosis) |
-| **4 meses** | Hexavalente + neumococo + meningococo B + **meningococo C** (o ACWY, según comunidad) + rotavirus |
+| **4 meses** | Hexavalente + neumococo + meningococo B + **meningococo ACWY** (desde 2026 sustituye a la vacuna frente al meningococo C) + rotavirus |
 | **6 meses en adelante** | **[Gripe](../vacuna-de-la-gripe-en-la-infancia/)** cada otoño hasta los 59 meses (dos dosis la primera vez en menores de 9 años, según ficha técnica) |
 | **11 meses** | Hexavalente + neumococo (dosis de refuerzo) |
 | **12 meses** | **[Triple vírica](../vacuna-triple-virica/)** (sarampión, rubéola, parotiditis) + **meningococo ACWY**; refuerzo de **meningococo B** en el segundo año (edad según comunidad) |
 | **15 meses** | **[Varicela](../vacuna-de-la-varicela/)** |
 | **Segunda temporada de VRS** | Nirsevimab en menores de 24 meses con alto riesgo (cardiopatías, enfermedad pulmonar crónica, inmunodepresión y otras) |
-| **3-4 años** | Triple vírica + varicela (o **tetravírica**, que combina ambas) |
+| **2 años** | Triple vírica (segunda dosis, adelantada desde los 3 años en 2026) + varicela, o **tetravírica**; durante 2026 también se vacuna a los niños de 3 años pendientes |
 | **6 años** | Difteria, tétanos, tos ferina y polio (DTPa-VPI o dTpa-VPI) |
-| **12 años** | **[VPH](../vacuna-del-virus-del-papiloma-humano/)** (chicas y chicos) + **meningococo ACWY** + **meningococo B** (incorporado en 2026); varicela de rescate si no la ha pasado ni está vacunado |
+| **12 años** | **[VPH](../vacuna-del-virus-del-papiloma-humano/)** (chicas y chicos) + **meningococo ACWY** + **meningococo B** (novedad del calendario 2026); varicela de rescate si no la ha pasado ni está vacunado |
 | **14 años** | Tétanos y difteria (Td) |
 
 Fuente: calendario común de vacunación e inmunización a lo largo de toda la vida 2026 (Ministerio de Sanidad) y fichas de cada vacuna en Pediatripedia. Las vacunas frente al neumococo y el meningococo se detallan en [vacunas frente al neumococo y el meningococo](../vacunas-frente-al-neumococo-y-el-meningococo/). **Comprueba siempre el calendario de tu comunidad**: las edades exactas del meningococo B, el número de dosis de rotavirus y la vacuna antineumocócica elegida pueden variar.
 
 ### Qué añade o matiza el CAV-AEP en 2026
 
-El calendario de la AEP coincide en lo esencial con el común. Entre sus matices habituales figuran la preferencia por vacunas antimeningocócicas **ACWY** también en el primer año, la dosis de **tos ferina** (dTpa) en la adolescencia en lugar de solo tétanos y difteria, las vacunas antineumocócicas de **mayor valencia**, la vacunación antigripal de todos los niños de 6 a 59 meses y de los mayores con factores de riesgo, y la inmunización frente al VRS. Incluye además calendarios para **niños con enfermedades crónicas o inmunodepresión** y calendarios acelerados.
+El calendario de la AEP coincide en lo esencial con el común. Entre sus matices habituales figuran la dosis de **tos ferina** (dTpa) en la adolescencia en lugar de solo tétanos y difteria, las vacunas antineumocócicas de **mayor valencia**, la vacunación antigripal de todos los niños de 6 a 59 meses y de los mayores con factores de riesgo, y la inmunización frente al VRS. Incluye además calendarios para **niños con enfermedades crónicas o inmunodepresión** y calendarios acelerados.
 
 ## Por qué empezar a los 2 meses (y en el embarazo)
 
@@ -126,7 +126,7 @@ La **enfermera de pediatría** es la protagonista de la vacunación en atención
 3. WHO/UNICEF. Estimates of National Immunization Coverage (WUENIC), datos de 2024. Ginebra: OMS; julio de 2025.
 4. Comité Asesor de Vacunas de la AEP. [Manual de inmunizaciones en línea de la AEP](https://vacunasaep.org/documentos/manual/manual-de-vacunas): capítulos de calendarios, vacunación acelerada, prematuros e inmunodeprimidos (consultado en diciembre de 2026).
 5. Organización Mundial de la Salud. WHO recommendations for routine immunization: summary tables. Ginebra: OMS; actualización vigente consultada en 2026. [who.int](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/who-recommendations-for-routine-immunization---summary-tables).
-6. Ministerio de Sanidad. Recomendaciones de vacunación frente a la gripe y de inmunización frente al VRS, temporada 2026-2027. Madrid; 2026.
+6. Ministerio de Sanidad. Documentos de recomendaciones de vacunación frente a la gripe y de inmunización frente al VRS para la temporada 2026-2027 (consultados en diciembre de 2026). [sanidad.gob.es](https://www.sanidad.gob.es/).
 7. Taddio A, McMurtry CM, Shah V, et al. Reducing pain during vaccine injections: clinical practice guideline. *CMAJ*. 2015;187(13):975-82.
 
 *Fuentes revisadas en diciembre de 2026.*

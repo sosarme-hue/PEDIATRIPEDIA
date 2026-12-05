@@ -122,7 +122,7 @@ Más en [¿es seguro vacunar a mi hijo?](../../preguntas-frecuentes/es-seguro-va
 
 ## Fuentes
 
-1. Shattuck AJ, et al. Contribution of vaccination to improved survival and health: modelling 50 years of the Expanded Programme on Immunization. *Lancet*. 2024;403.
+1. Shattock AJ, et al. Contribution of vaccination to improved survival and health: modelling 50 years of the Expanded Programme on Immunization. *Lancet*. 2024;403.
 2. Comité Asesor de Vacunas de la AEP (CAV-AEP). Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026. Madrid: AEP; 2026. Manual de vacunas en línea de la AEP: [vacunasaep.org](https://vacunasaep.org/).
 3. Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida 2026. Madrid; 2026.
 4. Andersson NW, et al. Aluminum-adsorbed vaccines and chronic diseases in childhood: a nationwide cohort study. *Ann Intern Med*. 2025.

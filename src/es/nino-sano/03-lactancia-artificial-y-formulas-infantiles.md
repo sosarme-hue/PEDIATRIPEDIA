@@ -138,6 +138,6 @@ La **enfermera de pediatría** enseña a preparar los biberones, revisa la técn
 7. World Health Organization, UNICEF, IBFAN. Marketing of breast-milk substitutes: national implementation of the International Code. Status report 2024. Ginebra: OMS; 2024.
 8. Halken S, et al. EAACI guideline: Preventing the development of food allergy in infants and young children (2020 update). *Pediatr Allergy Immunol*. 2021;32:843-58.
 9. Meek JY, Noble L; Section on Breastfeeding. Policy statement: Breastfeeding and the use of human milk. *Pediatrics*. 2022;150(1):e2022057988.
-10. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2024.
+10. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2025.
 
 *Fuentes revisadas en diciembre de 2026.*

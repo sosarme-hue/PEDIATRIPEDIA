@@ -78,7 +78,7 @@ Se recomienda **no prolongar los purés finos** más allá de los 8-9 meses: ret
 | **Bebidas de arroz** | Evitar en menores de 6 años (AESAN) | Arsénico inorgánico |
 | **Huevo poco cocido, leche cruda, carnes poco hechas** | Primeros años | Infecciones (*Salmonella*, *Listeria*, *E. coli*) |
 | **Algas** | Primeros años | Exceso de yodo |
-| **Frutos secos enteros**, palomitas, uvas o tomates cherry enteros, salchichas en rodajas, manzana o zanahoria crudas en trozos duros | Frutos secos enteros, al menos hasta los 5 años | **Atragantamiento** |
+| **Frutos secos enteros**, palomitas, uvas o tomates cherry enteros, salchichas en rodajas, manzana o zanahoria crudas en trozos duros | Frutos secos enteros, al menos hasta los 5-6 años | **Atragantamiento** |
 
 Muchas **papillas y bolsitas comerciales** («pouches») tienen un contenido alto en azúcares, según informes de la Oficina Regional de la OMS para Europa; además, la bolsita para chupar no ayuda a aprender a masticar. La comida casera sencilla es la mejor opción.
 
@@ -135,6 +135,6 @@ En la revisión de los 4-6 meses del [programa del niño sano](../programa-del-n
 7. UNICEF. Child Food Poverty: Nutrition Deprivation in Early Childhood. Child Nutrition Report 2024. Nueva York: UNICEF; 2024.
 8. Comité de Lactancia Materna y Comité de Nutrición de la AEP. Recomendaciones de la Asociación Española de Pediatría sobre la alimentación complementaria. Madrid: AEP; 2018.
 9. Agencia Española de Seguridad Alimentaria y Nutrición (AESAN). Recomendaciones de consumo por la presencia de mercurio, nitratos y arsénico en alimentos (consultado en noviembre de 2026).
-10. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2024.
+10. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2025.
 
 *Fuentes revisadas en diciembre de 2026.*

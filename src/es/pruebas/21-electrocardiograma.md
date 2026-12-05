@@ -117,10 +117,10 @@ El ECG **no tiene riesgos**; como mucho, un enrojecimiento leve por el adhesivo 
 ## Fuentes
 
 1. Kliegman RM, St Geme JW, Blum NJ, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Elsevier; 2024. Capítulos de evaluación cardiovascular y arritmias.
-2. European Resuscitation Council. [European Resuscitation Council Guidelines 2025: Paediatric Life Support](https://www.erc.edu/). *Resuscitation*. 2025.
-3. Ommen SR, Ho CY, Asif IM, et al. 2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy. *Circulation*. 2024.
+2. Djakow J, Turner NMcB, Skellett S, et al. European Resuscitation Council Guidelines 2025 Paediatric Life Support. *Resuscitation*. 2025;215(Suppl 1):110767.
+3. Ommen SR, Ho CY, Asif IM, et al. 2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy. *Circulation*. 2024;149(23):e1239-e1311.
 4. Zeppenfeld K, Tfelt-Hansen J, de Riva M, et al. 2022 ESC Guidelines for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death. *Eur Heart J*. 2022;43(40):3997-4126.
 5. Schwartz PJ, Stramba-Badiale M, Crotti L, et al. Prevalence of the congenital long-QT syndrome. *Circulation*. 2009;120(18):1761-1767.
-6. Erickson CC, Salerno JC, Berger S, et al. Sudden Death in the Young: Information for the Primary Care Provider. *Pediatrics*. 2021;148(1).
+6. Erickson CC, Salerno JC, Berger S, et al. Sudden Death in the Young: Information for the Primary Care Provider. *Pediatrics*. 2021;148(1):e2021052044.
 7. Drezner JA, Sharma S, Baggish A, et al. International criteria for electrocardiographic interpretation in athletes: consensus statement. *Br J Sports Med*. 2017;51(9):704-731.
 8. National Institute for Health and Care Excellence. [Attention deficit hyperactivity disorder: diagnosis and management (NG87)](https://www.nice.org.uk/guidance/ng87). Actualizada en 2019.

@@ -11,7 +11,7 @@ rel: enfermedades/fallo-de-medro, nino-sano/curvas-de-crecimiento-y-percentiles,
 **En resumen**
 
 - **Qué es:** Un estado en el que el niño no recibe o no aprovecha la energía y los nutrientes que necesita para crecer. Incluye la **emaciación** (delgadez extrema para su talla, desnutrición aguda), el **retraso del crecimiento** (talla baja para la edad, desnutrición crónica), el **bajo peso** y los **déficits de micronutrientes** (hierro, vitamina A, yodo, zinc).
-- **Por qué importa:** La desnutrición está detrás de **cerca de la mitad de las muertes de menores de 5 años** en el mundo (Black y colaboradores, *Lancet*, 2013) y deja secuelas en el crecimiento, el desarrollo cerebral y la salud adulta. Según la estimación conjunta de UNICEF, OMS y Banco Mundial (edición de 2023), en 2022 había unos **148 millones** de menores de 5 años con retraso del crecimiento y **45 millones** con emaciación.
+- **Por qué importa:** La desnutrición está detrás de **cerca de la mitad de las muertes de menores de 5 años** en el mundo (Black y colaboradores, *Lancet*, 2013) y deja secuelas en el crecimiento, el desarrollo cerebral y la salud adulta. Según la estimación conjunta de UNICEF, OMS y Banco Mundial (edición de 2025), en 2024 había unos **150 millones** de menores de 5 años con retraso del crecimiento y casi **43 millones** con emaciación.
 - **Qué recomiendan las guías:** Vigilar el crecimiento en cada revisión, detectar pronto la desnutrición asociada a enfermedades, tratar la causa y repletar con cuidado; en la desnutrición aguda grave, seguir los protocolos de la **OMS (guía de 2023)**. Prevenirla con lactancia materna, buena alimentación complementaria, vacunas, agua segura y protección social.
 - **Cuándo consultar:** Si el niño pierde peso, se estanca en las gráficas, está apático, tiene edemas (hinchazón) en los pies, piel o pelo alterados, infecciones repetidas o diarrea prolongada. **Acude a urgencias** si además deja de comer o beber, está muy decaído, frío o tiene signos de deshidratación.
 
@@ -40,7 +40,7 @@ Las puntuaciones z y los percentiles se explican en [curvas de crecimiento y per
 
 ### En el mundo
 
-- **Estimaciones conjuntas UNICEF-OMS-Banco Mundial** (edición de 2023, datos de 2022): **148,1 millones** de menores de 5 años con retraso del crecimiento (22,3 %), **45 millones** con emaciación (6,8 %), de ellos **13,7 millones** con emaciación grave, y **37 millones** con sobrepeso (5,6 %).
+- **Estimaciones conjuntas UNICEF-OMS-Banco Mundial** (edición de 2025, datos de 2024): **150,2 millones** de menores de 5 años con retraso del crecimiento (23,2 %), **42,8 millones** con emaciación (6,6 %), de ellos **12,2 millones** con emaciación grave (1,9 %), y **35,5 millones** con sobrepeso (5,5 %).
 - **UNICEF (2024)** estimó que **181 millones** de menores de 5 años (alrededor de uno de cada cuatro) viven en **pobreza alimentaria infantil grave**, con dietas de como mucho dos grupos de alimentos.
 - El **Grupo Interinstitucional de las Naciones Unidas para la Estimación de la Mortalidad Infantil** (UN IGME, informe de 2024) cifró en unos **4,8 millones** las muertes de menores de 5 años en 2023; la desnutrición multiplica la letalidad de la diarrea, la neumonía, el sarampión y la malaria.
 - Según **UNICEF (2025)**, la **obesidad** ya supera al **bajo peso** en los niños y adolescentes de 5 a 19 años en el mundo: la desnutrición no desaparece, pero convive con el exceso.
@@ -140,7 +140,7 @@ La enfermera de pediatría **mide con técnica correcta**, detecta a tiempo el c
 
 ## Fuentes
 
-1. UNICEF, OMS, Banco Mundial. Levels and trends in child malnutrition: Joint Child Malnutrition Estimates, key findings of the 2023 edition. Nueva York: UNICEF; 2023.
+1. UNICEF, OMS, Banco Mundial. Levels and trends in child malnutrition: Joint Child Malnutrition Estimates, key findings of the 2025 edition. Nueva York: UNICEF; 2025.
 2. World Health Organization. WHO guideline on the prevention and management of wasting and nutritional oedema (acute malnutrition) in infants and children under 5 years. Ginebra: OMS; 2023.
 3. UNICEF. Child Food Poverty: Nutrition Deprivation in Early Childhood. Child Nutrition Report 2024. Nueva York: UNICEF; 2024.
 4. UNICEF. Feeding Profit: How Food Environments are Failing Children. Child Nutrition Report 2025. Nueva York: UNICEF; 2025.

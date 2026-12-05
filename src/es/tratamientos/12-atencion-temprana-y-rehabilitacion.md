@@ -58,7 +58,7 @@ El equipo suele incluir **fisioterapeuta, logopeda, psicólogo, terapeuta ocupac
 
 ## Eficacia: qué dicen los estudios
 
-- **Prematuros**: la revisión Cochrane de **Spittle y colaboradores** sobre programas de intervención temprana tras el alta neonatal encuentra **mejoras en el desarrollo cognitivo** en la lactancia y la edad preescolar y un efecto más pequeño sobre la motricidad; los beneficios a la edad escolar son menos claros.
+- **Prematuros**: la revisión Cochrane de **Orton, Spittle y colaboradores** (actualizada en 2024) sobre programas de intervención temprana tras el alta neonatal encuentra **mejoras en el desarrollo cognitivo** en la lactancia y la edad preescolar y un efecto más pequeño sobre la motricidad; los beneficios a la edad escolar son menos claros.
 - **Parálisis cerebral**: la revisión de **Novak y colaboradores** (*JAMA Pediatr*, 2017) mostró que hoy es posible un **diagnóstico precoz**, antes de los 6 meses de edad corregida, combinando la evaluación de los movimientos generales, la resonancia y la exploración neurológica estandarizada (HINE). La guía internacional de **Morgan y colaboradores** (*JAMA Pediatr*, 2021) recomienda empezar la intervención en cuanto se sospecha, con **entrenamiento motor orientado a tareas**, enriquecimiento ambiental y apoyo a los padres.
 - **Autismo**: el ensayo **PACT** (Green y colaboradores, *Lancet*, 2010, con seguimiento publicado en 2016) mostró que una intervención en la comunicación mediada por los padres reducía la intensidad de los síntomas años después. El metaanálisis del proyecto **AIM** (Sandbank y colaboradores, *BMJ*, 2023) señala que muchas intervenciones tienen efectos modestos y que la calidad de los estudios es a menudo baja, por lo que conviene desconfiar de promesas de «recuperación».
 - La **OMS y UNICEF** subrayan en su informe mundial sobre niños con discapacidades del desarrollo (2023) que la intervención temprana y la inclusión en la comunidad son claves para su salud y participación.
@@ -103,7 +103,7 @@ La **enfermera de pediatría** tiene un papel central: es quien más ve al niño
 
 ## Fuentes
 
-1. Spittle A, et al. Early developmental intervention programmes provided post hospital discharge to prevent motor and cognitive impairment in preterm infants. *Cochrane Database Syst Rev*. 2024.
+1. Orton J, Doyle LW, Tripathi T, Boyd R, Anderson PJ, Spittle A. Early developmental intervention programmes provided post hospital discharge to prevent motor and cognitive impairment in preterm infants. *Cochrane Database Syst Rev*. 2024;(2):CD005495.
 2. Organización Mundial de la Salud y UNICEF. [Global report on children with developmental disabilities: from the margins to the mainstream](https://www.who.int/publications). 2023.
 3. Novak I, et al. Early, accurate diagnosis and early intervention in cerebral palsy: advances in diagnosis and treatment. *JAMA Pediatr*. 2017;171:897-907.
 4. Morgan C, et al. Early intervention for children aged 0 to 2 years with or at high risk of cerebral palsy: international clinical practice guideline based on systematic reviews. *JAMA Pediatr*. 2021;175:846-58.

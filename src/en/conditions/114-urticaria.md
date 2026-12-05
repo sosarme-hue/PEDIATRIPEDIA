@@ -107,7 +107,7 @@ Insect bites (fixed lesions with a central punctum on exposed skin), [viral rash
 | 3 | **Omalizumab** (anti-IgE antibody, monthly injection under the skin) | Licensed in the European Union and the UK from **12 years**; very effective and safe |
 | 4 | **Ciclosporin** | For resistant cases; requires blood pressure and kidney function monitoring |
 
-**What is new**: in April **2025** the FDA approved **dupilumab** for chronic spontaneous urticaria from 12 years of age not controlled with antihistamines, after the LIBERTY-CSU CUPID trials (Maurer and colleagues, *J Allergy Clin Immunol*, 2024). **Remibrutinib**, an oral Bruton's tyrosine kinase inhibitor, was effective in adults in the phase 3 REMIX-1 and REMIX-2 trials (Metz and colleagues, *N Engl J Med*, 2025). Check the current licensing and availability for under-18s with the MHRA, NICE or, in Spain, CIMA (AEMPS).
+**What is new**: in April **2025** the FDA approved **dupilumab** for chronic spontaneous urticaria from 12 years of age not controlled with antihistamines, after the LIBERTY-CSU CUPID trials (Maurer and colleagues, *J Allergy Clin Immunol*, 2024). The European Commission approved it in November 2025 from 12 years in patients not previously treated with anti-IgE, and in 2026 the indication was extended in the European Union and the United States to children aged 2 to 11. **Remibrutinib**, an oral Bruton's tyrosine kinase inhibitor, was effective in adults in the phase 3 REMIX-1 and REMIX-2 trials (Metz and colleagues, *N Engl J Med*, 2025). Check the current licensing and availability for under-18s with the MHRA, NICE or, in Spain, CIMA (AEMPS).
 
 ## In primary care and when to refer
 

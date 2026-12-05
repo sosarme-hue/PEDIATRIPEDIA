@@ -12,7 +12,7 @@ rel: nino-sano/vacuna-hexavalente, nino-sano/vacuna-triple-virica, nino-sano/vac
 
 - **What it is:** The **immunisation schedule** is the sequence of vaccines and immunisations, with their ages, offered free to every child. In Spain it is approved each year by the Interterritorial Council of the National Health System (**common vaccination and immunisation schedule throughout life, 2026**) and delivered by the regions, which may add vaccines. In the UK it is set by the NHS on the advice of the Joint Committee on Vaccination and Immunisation (JCVI) and UKHSA.
 - **Why it matters:** Vaccines have almost eliminated diphtheria, polio, neonatal tetanus, *Haemophilus influenzae* type b meningitis and congenital rubella. But when coverage falls, diseases return: in 2024 measles and whooping cough reached their highest levels in Europe for decades, and according to the WHO and UNICEF (2025) about **14 million children** worldwide received no vaccine doses at all in 2024.
-- **What guidelines recommend:** Vaccinate **on time**, starting at **2 months** (and in pregnancy), with the doses in the 2026 common schedule: hexavalent, pneumococcal, meningococcal B, C and ACWY, rotavirus, MMR, varicella, HPV, yearly flu vaccine from 6 to 59 months and the antibody **nirsevimab** against RSV. The **Spanish Paediatric Association's Vaccine Advisory Committee** (CAV-AEP) publishes its own very similar 2026 schedule with some extra recommendations.
+- **What guidelines recommend:** Vaccinate **on time**, starting at **2 months** (and in pregnancy), with the doses in the 2026 common schedule: hexavalent, pneumococcal, meningococcal B and ACWY, rotavirus, MMR, varicella, HPV, yearly flu vaccine from 6 to 59 months and the antibody **nirsevimab** against RSV. The **Spanish Paediatric Association's Vaccine Advisory Committee** (CAV-AEP) publishes its own very similar 2026 schedule with some extra recommendations.
 - **When to get help:** If a dose is missing or late (you almost never need to start again), if your child was born preterm, has a long-term condition or a weakened immune system, is going to travel, or if you have questions. After a vaccine, call **112 (in Europe, or your local emergency number; 999 in the UK)** if there is difficulty breathing, swelling of the face or lips, or a seizure.
 
 ## What an immunisation schedule is
@@ -33,26 +33,26 @@ Since 2023 the common schedule has included **immunisations** that are not vacci
 | **Birth / first RSV season** | **Nirsevimab** for babies born during the season (October-March) and those under 6 months at its start; **hepatitis B** at birth only if the mother is a carrier |
 | **2 months** | **[Hexavalent](../vacuna-hexavalente/)** (diphtheria, tetanus, whooping cough, polio, Hib, hepatitis B) + **pneumococcal** + **meningococcal B** + **[rotavirus](../vacuna-del-rotavirus/)** (oral) |
 | **3 months** | Rotavirus (only with 3-dose products) |
-| **4 months** | Hexavalent + pneumococcal + meningococcal B + **meningococcal C** (or ACWY, depending on region) + rotavirus |
+| **4 months** | Hexavalent + pneumococcal + meningococcal B + **meningococcal ACWY** (replacing the meningococcal C vaccine from 2026) + rotavirus |
 | **From 6 months** | **[Flu](../vacuna-de-la-gripe-en-la-infancia/)** every autumn up to 59 months (two doses the first time in under-9s, as per the product information) |
 | **11 months** | Hexavalent + pneumococcal (booster) |
 | **12 months** | **[MMR](../vacuna-triple-virica/)** (measles, mumps, rubella) + **meningococcal ACWY**; **meningococcal B** booster in the second year (age depends on region) |
 | **15 months** | **[Varicella](../vacuna-de-la-varicela/)** (chickenpox) |
 | **Second RSV season** | Nirsevimab for under-24-month-olds at high risk (heart disease, chronic lung disease, immunosuppression and others) |
-| **3-4 years** | MMR + varicella (or **MMRV**, combining both) |
+| **2 years** | MMR second dose (moved forward from age 3 in 2026) + varicella, or **MMRV**; during 2026, 3-year-olds still due are also vaccinated |
 | **6 years** | Diphtheria, tetanus, whooping cough and polio booster |
-| **12 years** | **[HPV](../vacuna-del-virus-del-papiloma-humano/)** (girls and boys) + **meningococcal ACWY** + **meningococcal B** (added in 2026); varicella catch-up if never had chickenpox or the vaccine |
+| **12 years** | **[HPV](../vacuna-del-virus-del-papiloma-humano/)** (girls and boys) + **meningococcal ACWY** + **MenB** (new in the 2026 schedule); varicella catch-up if never had chickenpox or the vaccine |
 | **14 years** | Tetanus and diphtheria (Td) |
 
 Source: 2026 common vaccination and immunisation schedule (Spanish Ministry of Health) and Pediatripedia's individual vaccine pages. Pneumococcal and meningococcal vaccines are covered in detail in [pneumococcal and meningococcal vaccines](../vacunas-frente-al-neumococo-y-el-meningococo/). **Always check your region's schedule**: the exact ages for MenB, the number of rotavirus doses and the pneumococcal vaccine used may vary.
 
 ### What the CAV-AEP adds in 2026
 
-The paediatricians' schedule matches the common one in essentials. Its usual differences include a preference for **ACWY** meningococcal vaccines also in the first year, a **whooping cough** booster (Tdap) in adolescence rather than tetanus-diphtheria alone, **higher-valency** pneumococcal vaccines, flu vaccination for all children aged 6-59 months and older children with risk factors, and RSV immunisation. It also provides schedules for **children with long-term conditions or immunosuppression** and accelerated catch-up schedules.
+The paediatricians' schedule matches the common one in essentials. Its usual differences include a **whooping cough** booster (Tdap) in adolescence rather than tetanus-diphtheria alone, **higher-valency** pneumococcal vaccines, flu vaccination for all children aged 6-59 months and older children with risk factors, and RSV immunisation. It also provides schedules for **children with long-term conditions or immunosuppression** and accelerated catch-up schedules.
 
 ### The UK schedule in outline
 
-The NHS routine schedule follows the same principles with different timings: the **6-in-1** vaccine at 8, 12 and 16 weeks, **rotavirus**, **MenB** and **pneumococcal** vaccines in the first months with boosters around the first birthday, **MMR** (and, since January 2026, **MMRV** including chickenpox) in the second year, a pre-school booster at about 3 years 4 months, **HPV** at 12-13 years, and the teenage booster (Td/IPV) with **MenACWY** at around 14. Yearly **nasal flu vaccine** is offered from age 2 and through primary and secondary school, and an **RSV vaccine** is offered in pregnancy. The schedule was revised in 2025-2026, so check the current NHS version.
+The NHS routine schedule follows the same principles with different timings: the **6-in-1** vaccine at 8, 12 and 16 weeks, **rotavirus**, **MenB** and **pneumococcal** vaccines in the first months with boosters around the first birthday, and, since January 2026, **MMRV** (which adds chickenpox protection) at 12 and 18 months, with a new 18-month appointment that also includes a further 6-in-1 dose for younger children; a pre-school booster at about 3 years 4 months, **HPV** at 12-13 years, and the teenage booster (Td/IPV) with **MenACWY** at around 14. Yearly **nasal flu vaccine** is offered from age 2 and through primary and secondary school, and an **RSV vaccine** is offered in pregnancy. The schedule was revised in 2025-2026, so check the current NHS version.
 
 ## Why start at 2 months (and in pregnancy)
 

@@ -125,7 +125,7 @@ No hay forma de prevenirla ni vacuna específica. Las vacunas del calendario deb
 
 ## Seguimiento y pronóstico
 
-- **Calendario orientativo de vigilancia urinaria** (adaptado de SHARE 2019): tira de orina y tensión arterial **semanales el primer mes**, cada 2 semanas el segundo y después **mensuales hasta los 6 meses**; si todo es normal, un control a los 12 meses. Si hay alteraciones, la pauta la marca nefrología.
+- **Calendario orientativo de vigilancia urinaria** (pauta habitual en la práctica; cada equipo la adapta): tira de orina y tensión arterial **semanales el primer mes**, cada 2 semanas el segundo y después **mensuales hasta los 6 meses**; si todo es normal, un control a los 12 meses. Si hay alteraciones, la pauta la marca nefrología.
 - El **85 % de las afectaciones renales aparece en las primeras 4 semanas** y casi todas en los primeros 6 meses.
 - **Recaídas**: hasta un tercio de los niños tiene uno o más brotes, normalmente más leves y en los primeros meses.
 - **Pronóstico a largo plazo**: excelente para la gran mayoría. Los niños que tuvieron síndrome nefrótico o nefrítico necesitan seguimiento de por vida, porque pueden desarrollar [enfermedad renal crónica](../enfermedad-renal-cronica-en-la-infancia/) años después.
@@ -158,7 +158,7 @@ No hay forma de prevenirla ni vacuna específica. Las vacunas del calendario deb
 
 ## Fuentes
 
-1. Kidney Disease: Improving Global Outcomes (KDIGO) IgAN and IgAV Work Group. KDIGO 2025 Clinical Practice Guideline for the Management of Immunoglobulin A Nephropathy (IgAN) and Immunoglobulin A Vasculitis (IgAV). *Kidney Int*. 2025. [kdigo.org](https://kdigo.org/guidelines/iga-nephropathy/).
+1. Kidney Disease: Improving Global Outcomes (KDIGO) IgAN and IgAV Work Group. KDIGO 2025 Clinical Practice Guideline for the Management of Immunoglobulin A Nephropathy (IgAN) and Immunoglobulin A Vasculitis (IgAV). *Kidney Int*. 2025;108(4S):S1-S71. [kdigo.org](https://kdigo.org/guidelines/iga-nephropathy/).
 2. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2024 (capítulo de vasculitis IgA).
 3. Ozen S, Marks SD, Brogan P, et al. European consensus-based recommendations for diagnosis and treatment of immunoglobulin A vasculitis: the SHARE initiative. *Rheumatology (Oxford)*. 2019;58:1607-16.
 4. Ozen S, Pistorio A, Iusan SM, et al. EULAR/PRINTO/PRES criteria for Henoch-Schönlein purpura, childhood polyarteritis nodosa, childhood Wegener granulomatosis and childhood Takayasu arteritis. *Ann Rheum Dis*. 2010;69:798-806.

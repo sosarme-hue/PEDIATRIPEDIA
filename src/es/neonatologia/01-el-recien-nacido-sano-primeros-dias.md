@@ -143,7 +143,7 @@ En España el alta tras un parto vaginal sin complicaciones suele darse a las **
 
 ## Fuentes
 
-1. European Resuscitation Council. ERC Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025. [erc.edu](https://www.erc.edu/).
+1. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025;215 Suppl 1:110766. [erc.edu](https://www.erc.edu/).
 2. Organización Mundial de la Salud. WHO recommendations on maternal and newborn care for a positive postnatal experience. Ginebra: OMS; 2022.
 3. United Nations Inter-agency Group for Child Mortality Estimation (UN IGME). [Levels and trends in child mortality. Report 2023](https://childmortality.org/). Nueva York: UNICEF; 2024.
 4. Instituto Nacional de Estadística. [Movimiento natural de la población: nacimientos](https://www.ine.es/). Datos 2023-2024.

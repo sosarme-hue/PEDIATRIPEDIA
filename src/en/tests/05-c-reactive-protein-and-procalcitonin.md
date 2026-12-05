@@ -71,7 +71,7 @@ In the **well-appearing febrile infant**, guidelines use specific cut-offs:
 | **AAP 2021** (Pantell and colleagues) | 8-60 days | PCT > 0.5 ng/mL; CRP > 20 mg/L; absolute neutrophils > 4,000-5,200/µL; temperature > 38.5 °C |
 | **PECARN** (Kuppermann and colleagues, *JAMA Pediatrics*, 2019) | Up to 60 days | PCT > 1.7 ng/mL; neutrophils > 4,090/µL; abnormal urinalysis |
 
-In all of them, **procalcitonin is the best-performing marker** in the early hours, and its value is combined with age, appearance and urine testing. In the UK, NICE guidance on fever in under-5s also uses CRP and procalcitonin in the assessment of young febrile babies. A baby who looks unwell is treated as seriously ill **whatever the number**.
+In all of them, **procalcitonin is the best-performing marker** in the early hours, and its value is combined with age, appearance and urine testing. In the UK, NICE guidance on fever in under-5s also includes blood tests such as CRP in the assessment of young febrile babies. A baby who looks unwell is treated as seriously ill **whatever the number**.
 
 **Important**: a normal value in the first hours of fever **does not rule out** a bacterial infection. If the child gets worse or new signs appear, they need to be reassessed even if the test was normal.
 

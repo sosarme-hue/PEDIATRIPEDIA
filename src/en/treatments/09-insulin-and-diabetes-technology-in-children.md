@@ -62,7 +62,7 @@ The sensor has introduced new metrics that complement **glycated haemoglobin (Hb
 | **Time in range** (3.9-10 mmol/l; 70-180 mg/dl) | More than 70% |
 | **Time below 3.9 mmol/l (70 mg/dl)** | Less than 4% |
 | **Time below 3.0 mmol/l (54 mg/dl)** | Less than 1% |
-| **HbA1c** | ISPAD 2024: below 7% (53 mmol/mol), and lower (around 6.5%, 48 mmol/mol) if achievable without hypoglycaemia |
+| **HbA1c** | ISPAD 2024: 6.5% (48 mmol/mol) or lower where CGM and automated insulin delivery are available, and for everyone when safely achievable; 7.0% (53 mmol/mol) or lower where that technology is not available |
 
 Targets are **individualised**: no child or family should be judged by a number.
 
@@ -114,7 +114,7 @@ In **Spain**, the National Health System funds insulin, injection supplies and *
 
 ## Sources
 
-1. International Society for Pediatric and Adolescent Diabetes. [ISPAD Clinical Practice Consensus Guidelines 2024](https://www.ispad.org/). *Horm Res Paediatr*. 2024.
+1. International Society for Pediatric and Adolescent Diabetes. [ISPAD Clinical Practice Consensus Guidelines 2024](https://www.ispad.org/). *Horm Res Paediatr*. 2024;97 (glycaemic targets chapter: 2024;97:546-54).
 2. American Diabetes Association Professional Practice Committee. Standards of Care in Diabetes—2025. Children and adolescents; Diabetes technology. *Diabetes Care*. 2025;48(Suppl 1).
 3. National Institute for Health and Care Excellence. [Hybrid closed loop systems for managing blood glucose levels in type 1 diabetes (TA943)](https://www.nice.org.uk/guidance/ta943). 2023.
 4. National Institute for Health and Care Excellence. [Diabetes (type 1 and type 2) in children and young people: diagnosis and management (NG18)](https://www.nice.org.uk/guidance/ng18).

@@ -43,7 +43,7 @@ La clasificación vigente es la 5.ª edición de la OMS (WHO-HAEM5, 2022), junto
 
 ## Cuánto afecta
 
-- **España**: el RETI-SEHOP registra en torno a 1.100 cánceres al año en menores de 15 años; los linfomas suponen aproximadamente el 12-13 % de ellos, y su peso relativo aumenta en la adolescencia. La supervivencia global del cáncer infantil en España a 5 años supera el 80 %.
+- **España**: el RETI-SEHOP registra alrededor de un millar de cánceres al año en menores de 15 años; los linfomas suponen en torno al 12 % de ellos, y su peso relativo aumenta en la adolescencia. La supervivencia global del cáncer infantil en España a 5 años supera el 80 %.
 - **Europa y mundo**: el linfoma de Hodgkin es uno de los cánceres más frecuentes entre los 15 y los 19 años en los países de ingresos altos (American Cancer Society, 2025); el Burkitt endémico es el cáncer infantil más frecuente en zonas de África ecuatorial.
 
 ## Causas y factores de riesgo

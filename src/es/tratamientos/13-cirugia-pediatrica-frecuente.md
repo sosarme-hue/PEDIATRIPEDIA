@@ -27,7 +27,7 @@ En España la mayoría de los procedimientos programados frecuentes se hacen en 
 |---|---|---|
 | **[Hernia inguinal](../../enfermedades/hernias-inguinal-y-umbilical/)** | Pronto tras el diagnóstico, de forma programada | No se cura sola y puede **incarcerarse**, sobre todo en el primer año y en prematuros |
 | **Hernia umbilical** | Si persiste hacia los 4-5 años o es muy grande | La mayoría se cierra sola en los primeros años |
-| **[Testículo no descendido](../../enfermedades/criptorquidia/)** | Idealmente entre los 6 y los 18 meses | Orquidopexia: protege la fertilidad y facilita vigilar el testículo |
+| **[Testículo no descendido](../../enfermedades/criptorquidia/)** | Idealmente entre los 6 y los 12 meses (como muy tarde, hacia los 18) | Orquidopexia: protege la fertilidad y facilita vigilar el testículo |
 | **Hidrocele** | Si persiste más allá de 1-2 años o se comporta como una hernia | El del recién nacido suele desaparecer solo |
 | **[Fimosis](../../enfermedades/fimosis-y-cuidados-del-pene/)** | Si no responde a corticoide tópico, hay infecciones de repetición o cicatriz (liquen escleroso) | La fimosis del niño pequeño es **fisiológica** |
 | **[Apendicitis](../../enfermedades/apendicitis-en-la-infancia/)** | Urgente | Casi siempre por laparoscopia |

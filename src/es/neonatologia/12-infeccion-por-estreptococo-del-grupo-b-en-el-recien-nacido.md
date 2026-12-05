@@ -80,7 +80,7 @@ Suele aparecer en un bebé que estaba bien en casa:
 
 ### Cribado en la embarazada
 
-- **España**: se recomienda el **cribado universal** con un cultivo de una muestra **vaginal y rectal** (con la misma torunda o dos) entre las **semanas 35 y 37** de gestación, según el documento de consenso de las sociedades españolas de obstetricia, neonatología y microbiología (SEGO, SENeo, SEIMC). Muchos centros ya lo realizan entre las 36 y las 37 semanas, como recomienda el **Colegio Americano de Obstetras y Ginecólogos** desde 2020, porque el resultado predice mejor la colonización en las 5 semanas siguientes. El cultivo de ese periodo se considera válido unas 5 semanas.
+- **España**: se recomienda el **cribado universal** con un cultivo de una muestra **vaginal y rectal** (con la misma torunda o dos) entre las **semanas 35 y 37** de gestación, según el documento de consenso de las sociedades españolas de obstetricia, neonatología y microbiología (SEGO, SENeo, SEIMC). Algunos centros lo realizan entre las 36 y las 37 semanas, como recomienda el **Colegio Americano de Obstetras y Ginecólogos** desde 2020, porque el resultado predice mejor la colonización en las 5 semanas siguientes. El cultivo de ese periodo se considera válido unas 5 semanas.
 - **Reino Unido**: no hay cribado universal; se usa un **enfoque basado en factores de riesgo** (RCOG, NICE). El ensayo **GBS3**, financiado por el NIHR, compara el cribado universal frente al enfoque por riesgo, y sus resultados orientarán la política británica.
 - Existen **pruebas rápidas de PCR** en el parto para mujeres con resultado desconocido, disponibles en algunos hospitales.
 
@@ -147,7 +147,7 @@ Las dosis dependen del peso y la edad y las fija el equipo hospitalario.
 
 - **Cribado y profilaxis en el parto**: reducen la forma precoz en más de un 80 % en los países que los aplican, según la experiencia de Estados Unidos y Europa.
 - **No previenen la forma tardía** ni la muerte fetal por EGB: por eso se investigan **vacunas maternas**.
-- **Vacunas en investigación**: vacunas conjugadas frente a varios serotipos (como la hexavalente **GBS6** de Pfizer, con datos de fase 2 publicados en *N Engl J Med* en 2023) y vacunas de proteínas (de la empresa Minervax). La **OMS** las considera una prioridad. A diciembre de 2026 **no hay ninguna vacuna autorizada**; los estudios buscan demostrar que los anticuerpos transferidos al bebé protegen frente a la enfermedad precoz y tardía.
+- **Vacunas en investigación**: vacunas conjugadas frente a varios serotipos (como la hexavalente **GBS6** de Pfizer, con datos de fase 2 publicados en *N Engl J Med* en 2023) y vacunas de proteínas (de la empresa Minervax). La **OMS** las considera una prioridad. La GBS6 está en ensayos de fase 3, pero **todavía no hay ninguna vacuna autorizada**; los estudios buscan demostrar que los anticuerpos transferidos al bebé protegen frente a la enfermedad precoz y tardía.
 - Los antibióticos orales, los probióticos o las duchas vaginales antes del parto **no** sustituyen a la profilaxis: la bacteria vuelve a colonizar.
 
 ## Seguimiento y pronóstico
@@ -183,8 +183,8 @@ Llama al **112** si **no responde**, está **grisáceo o moteado**, hace pausas 
 2. O'Sullivan CP, Lamagni T, Patel D, et al. Group B streptococcal disease in UK and Irish infants younger than 90 days, 2014-15: a prospective surveillance study. *Lancet Infect Dis*. 2019;19:83-90.
 3. American College of Obstetricians and Gynecologists. Prevention of group B streptococcal early-onset disease in newborns. Committee Opinion No. 797. *Obstet Gynecol*. 2020;135:e51-72.
 4. Puopolo KM, Lynfield R, Cummings JJ; Committee on Fetus and Newborn; Committee on Infectious Diseases. Management of infants at risk for group B streptococcal disease. *Pediatrics*. 2019;144:e20191881.
-5. Sociedad Española de Obstetricia y Ginecología, Sociedad Española de Neonatología, Sociedad Española de Enfermedades Infecciosas y Microbiología Clínica, et al. Prevención de la infección perinatal por estreptococo del grupo B. Recomendaciones revisadas. 2012.
-6. National Institute for Health and Care Excellence (NICE). [Neonatal infection: antibiotics for prevention and treatment (NG195)](https://www.nice.org.uk/guidance/ng195). 2021, actualizada en 2024.
+5. Sociedad Española de Obstetricia y Ginecología, Sociedad Española de Neonatología, Sociedad Española de Enfermedades Infecciosas y Microbiología Clínica, et al. Prevención de la infección perinatal por estreptococo del grupo B. Recomendaciones españolas. Actualización 2012. *Enferm Infecc Microbiol Clin*. 2013;31:159-72.
+6. National Institute for Health and Care Excellence (NICE). [Neonatal infection: antibiotics for prevention and treatment (NG195)](https://www.nice.org.uk/guidance/ng195). 2021, con actualizaciones posteriores.
 7. Royal College of Obstetricians and Gynaecologists. Prevention of early-onset group B streptococcal disease. Green-top Guideline No. 36. 2017.
 8. Madhi SA, Anderson AS, Absalon J, et al. Potential for maternally administered vaccine for infant group B streptococcus. *N Engl J Med*. 2023;389:215-27.
 9. American Academy of Pediatrics. *Red Book: 2024-2027 Report of the Committee on Infectious Diseases*. 33.ª ed. Itasca (IL): AAP; 2024.

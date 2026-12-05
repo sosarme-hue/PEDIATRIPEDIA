@@ -32,7 +32,7 @@ Es una prueba **diagnóstica**. El cribado es el análisis de sangre del talón;
 
 ## Cómo se prepara al niño y cómo se hace
 
-No hace falta ayuno ni suspender medicamentos habituales; conviene que el niño esté bien hidratado y sin fiebre. No se deben aplicar cremas en los antebrazos ese día. En recién nacidos se suele hacer a partir de las **dos semanas de vida** y con más de **2 kg** de peso, porque antes es más fácil que no se recoja suficiente sudor; el equipo decide si conviene esperar en prematuros.
+No hace falta ayuno ni suspender medicamentos habituales; conviene que el niño esté bien hidratado y sin fiebre. No se deben aplicar cremas en los antebrazos ese día. En recién nacidos se hace cuando el bebé pesa más de **2 kg** y tiene al menos **36 semanas de edad gestacional corregida**, idealmente a partir de los **10 días de vida** (guía de la Cystic Fibrosis Foundation, Farrell 2017), porque antes es más fácil que no se recoja suficiente sudor; el equipo decide si conviene esperar en prematuros.
 
 Pasos habituales (método de iontoforesis con pilocarpina, según las normas técnicas internacionales):
 

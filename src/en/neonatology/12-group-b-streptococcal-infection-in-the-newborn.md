@@ -80,7 +80,7 @@ Usually in a baby who was well at home:
 
 ### Screening in pregnancy
 
-- **Spain**: **universal screening** is recommended with a **vaginal and rectal** swab culture between **35 and 37 weeks**, according to the consensus of the Spanish obstetric, neonatal and microbiology societies (SEGO, SENeo, SEIMC). Many centres now take it at 36-37 weeks, as recommended by the **American College of Obstetricians and Gynecologists** since 2020, because it better predicts colonisation over the following 5 weeks.
+- **Spain**: **universal screening** is recommended with a **vaginal and rectal** swab culture between **35 and 37 weeks**, according to the consensus of the Spanish obstetric, neonatal and microbiology societies (SEGO, SENeo, SEIMC). Some centres take it at 36-37 weeks, as recommended by the **American College of Obstetricians and Gynecologists** since 2020, because it better predicts colonisation over the following 5 weeks.
 - **UK**: there is no universal screening; a **risk-based approach** is used (RCOG, NICE). The NIHR-funded **GBS3** trial is comparing universal testing with the risk-based approach, and its results will inform UK policy. Women can ask about private testing (the enriched culture medium test).
 - **Rapid PCR tests** in labour for women with unknown status are available in some hospitals.
 
@@ -147,7 +147,7 @@ Doses depend on weight and age and are set by the hospital team.
 
 - **Screening and intrapartum prophylaxis**: reduce early-onset disease by more than 80% in countries that use them, based on experience in the United States and Europe.
 - They **do not prevent late-onset disease** or GBS stillbirth: that is why **maternal vaccines** are being developed.
-- **Vaccines in development**: multivalent conjugate vaccines (such as Pfizer's hexavalent **GBS6**, with phase 2 data published in the *N Engl J Med* in 2023) and protein vaccines (from the company Minervax). The **WHO** considers them a priority. As of December 2026 **no vaccine is licensed**; studies aim to show that antibodies passed to the baby protect against early- and late-onset disease.
+- **Vaccines in development**: multivalent conjugate vaccines (such as Pfizer's hexavalent **GBS6**, with phase 2 data published in the *N Engl J Med* in 2023) and protein vaccines (from the company Minervax). The **WHO** considers them a priority. GBS6 is in phase 3 trials, but **no vaccine is licensed yet**; studies aim to show that antibodies passed to the baby protect against early- and late-onset disease.
 - Oral antibiotics, probiotics or vaginal douches before labour do **not** replace prophylaxis: the bacterium recolonises.
 
 ## Follow-up and outlook
@@ -183,8 +183,8 @@ Call **112 in Europe, or your local emergency number**, if the baby **does not r
 2. O'Sullivan CP, Lamagni T, Patel D, et al. Group B streptococcal disease in UK and Irish infants younger than 90 days, 2014-15: a prospective surveillance study. *Lancet Infect Dis*. 2019;19:83-90.
 3. American College of Obstetricians and Gynecologists. Prevention of group B streptococcal early-onset disease in newborns. Committee Opinion No. 797. *Obstet Gynecol*. 2020;135:e51-72.
 4. Puopolo KM, Lynfield R, Cummings JJ; Committee on Fetus and Newborn; Committee on Infectious Diseases. Management of infants at risk for group B streptococcal disease. *Pediatrics*. 2019;144:e20191881.
-5. Sociedad Española de Obstetricia y Ginecología, Sociedad Española de Neonatología, Sociedad Española de Enfermedades Infecciosas y Microbiología Clínica, et al. Prevención de la infección perinatal por estreptococo del grupo B. Recomendaciones revisadas. 2012.
-6. National Institute for Health and Care Excellence (NICE). [Neonatal infection: antibiotics for prevention and treatment (NG195)](https://www.nice.org.uk/guidance/ng195). 2021, updated 2024.
+5. Sociedad Española de Obstetricia y Ginecología, Sociedad Española de Neonatología, Sociedad Española de Enfermedades Infecciosas y Microbiología Clínica, et al. Prevención de la infección perinatal por estreptococo del grupo B. Recomendaciones españolas. Actualización 2012. *Enferm Infecc Microbiol Clin*. 2013;31:159-72.
+6. National Institute for Health and Care Excellence (NICE). [Neonatal infection: antibiotics for prevention and treatment (NG195)](https://www.nice.org.uk/guidance/ng195). 2021, with later updates.
 7. Royal College of Obstetricians and Gynaecologists. Prevention of early-onset group B streptococcal disease. Green-top Guideline No. 36. 2017.
 8. Madhi SA, Anderson AS, Absalon J, et al. Potential for maternally administered vaccine for infant group B streptococcus. *N Engl J Med*. 2023;389:215-27.
 9. American Academy of Pediatrics. *Red Book: 2024-2027 Report of the Committee on Infectious Diseases*. 33rd ed. Itasca (IL): AAP; 2024.

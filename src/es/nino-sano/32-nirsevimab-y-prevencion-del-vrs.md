@@ -79,7 +79,7 @@ En los ensayos y en millones de dosis administradas, el perfil de seguridad ha s
 |---|---|---|
 | **Vacuna materna** (Abrysvo®) | Se vacuna a la embarazada en el tercer trimestre y los anticuerpos pasan al feto por la placenta | Autorizada en Europa; en España se usa de forma limitada, mientras que el **Reino Unido** la eligió como estrategia principal desde 2024. Si la madre se vacunó al menos 2 semanas antes del parto, en general el bebé sano no necesita nirsevimab. Ver [vacuna materna frente al VRS](../../novedades/vacuna-materna-frente-al-vrs/) |
 | **Palivizumab** | Anticuerpo mensual durante la temporada | Prácticamente sustituido por el nirsevimab |
-| **Clesrovimab** | Otro anticuerpo de acción prolongada, de dosis única | Según el CAV-AEP, se incorpora en España como opción adicional en la temporada 2026-2027 |
+| **Clesrovimab** | Otro anticuerpo de acción prolongada, de dosis única | Autorizado en Estados Unidos en 2025; su uso en España depende de las recomendaciones de cada temporada y comunidad |
 
 La elección entre vacuna materna y anticuerpo para el bebé depende de cada país y de la situación individual; ambas estrategias reducen mucho los ingresos.
 

@@ -32,11 +32,11 @@ In 1959 **[Mary Ellen Avery](../../personajes/mary-ellen-avery/)** and Jere Mead
 
 ## Indications
 
-The **European Consensus Guidelines on respiratory distress syndrome** (Sweet and colleagues, 2022 update published in *Neonatology* in 2023), the **ERC 2025** guidelines on stabilisation at birth and the protocols of the **Spanish Society of Neonatology (SENeo)** agree on the sequence:
+The **European Consensus Guidelines on respiratory distress syndrome** (Sweet and colleagues, 2022 update published in *Neonatology* in 2023; a new 2025 version was published in 2026), the **ERC 2025** guidelines on stabilisation at birth and the protocols of the **Spanish Society of Neonatology (SENeo)** agree on the sequence:
 
 1. **Before birth:** transfer of the mother to a hospital with an appropriate-level neonatal unit and **antenatal corticosteroids** if preterm birth is expected (Cochrane review by McGoldrick and colleagues, 2020: lower mortality, less respiratory distress and less brain haemorrhage).
 2. **In the delivery room:** **delayed cord clamping** where possible, prevention of hypothermia (plastic bag, warmth) and **CPAP from the start** in preterm babies who are breathing, rather than routine intubation. Routine sustained inflations are not recommended (SAIL trial, *JAMA*, 2019). Oxygen is adjusted to the saturation.
-3. **Rescue surfactant** if, despite adequate CPAP, the baby needs **increasing oxygen** (the European consensus uses a threshold of inspired oxygen around 30%), increasingly guided by **lung ultrasound** to decide earlier. **Natural** surfactant (porcine or bovine) is used. Sometimes a second or third dose is needed.
+3. **Rescue surfactant** if, despite adequate CPAP, the baby needs **increasing oxygen** (the 2022 European update used a threshold of inspired oxygen around 30%), increasingly guided by **lung ultrasound** to decide earlier. **Natural** surfactant (porcine or bovine) is used. Sometimes a second or third dose is needed.
 4. **Mechanical ventilation** if CPAP fails (apnoeas, acidosis, exhaustion), with lung-protective modes: **volume-targeted** ventilation, the shortest possible duration and early extubation to CPAP or non-invasive ventilation.
 
 Surfactant is also sometimes used in other newborns (meconium aspiration syndrome, pneumonia or pulmonary haemorrhage), with weaker evidence. It is not used in [transient tachypnoea](../../neonatologia/taquipnea-transitoria-del-recien-nacido/).
@@ -111,5 +111,6 @@ Many preterm babies who received surfactant and ventilation go home healthy. The
 11. Avery ME, Mead J. Surface properties in relation to atelectasis and hyaline membrane disease. *AMA J Dis Child*. 1959;97:517-23.
 12. National Institute for Health and Care Excellence. [Specialist neonatal respiratory care for babies born preterm (NG124)](https://www.nice.org.uk/guidance/ng124). 2019.
 13. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Philadelphia: Elsevier; 2024.
+14. European Consensus Guidelines on the Management of Respiratory Distress Syndrome: 2025. *Neonatology*. 2026.
 
 *Sources reviewed in December 2026.*

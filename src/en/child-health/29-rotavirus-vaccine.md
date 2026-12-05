@@ -55,7 +55,7 @@ So it is best **not to delay** the first dose, which usually coincides with the 
 
 ## The situation in Spain and other countries
 
-- **Spain.** For years the vaccine was recommended by the CAV-AEP but not funded in most regions, so families bought it at the pharmacy. The Ministry of Health added it to the **common schedule**, at **2 and 4 months** (Rotarix®) or **2, 3 and 4 months** or **2, 4 and 6 months** (RotaTeq®), depending on the vaccine each region chooses. Implementation has been **gradual**, with some regions such as Galicia starting earlier. The **CAV-AEP 2026 schedule** recommends it routinely for all infants.
+- **Spain.** For years the vaccine was recommended by the CAV-AEP but not funded in most regions, so families bought it at the pharmacy. In January 2024 the Public Health Commission approved adding it to the **common schedule**, with all regions implementing it during 2025. Infants receive **2 doses** of Rotarix® or **3 doses** of RotaTeq® from 2 months (for example, at 2 and 3 months, or 2, 3 and 4 months), depending on the vaccine and each region's schedule. Implementation has been **gradual**, with some regions such as Galicia starting earlier. The **CAV-AEP 2026 schedule** recommends it routinely for all infants.
 - **United Kingdom.** Rotarix® is offered at **8 and 12 weeks**; the first dose is not given after 15 weeks or the second after 24 weeks (UKHSA, *Green Book*, chapter 27b). Ask your GP practice or health visitor if you have questions.
 
 ## Effectiveness

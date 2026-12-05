@@ -77,7 +77,7 @@ Blood glucose may be low or high. See [neonatal hypoglycaemia](../hipoglucemia-n
 On the maternity unit every baby with **risk factors** for early-onset sepsis is assessed:
 
 - The UK **NICE NG195** guideline lists risk factors and "red flags": with one red flag or two or more risk factors, tests are done and antibiotics started within the first hour.
-- The **Kaiser Permanente early-onset sepsis calculator**, used in many Spanish hospitals and accepted by the AAP and, in its update, by NICE, combines maternal data and the baby's progress to estimate risk; it has reduced antibiotic use without increasing missed cases.
+- The **Kaiser Permanente early-onset sepsis calculator**, used in many Spanish hospitals and accepted by the AAP (NICE allows it only within a prospective audit), combines maternal data and the baby's progress to estimate risk; it has reduced antibiotic use without increasing missed cases.
 - In low-risk, well-appearing babies, many protocols use **serial clinical observation** for 24-48 hours.
 
 ### Tests
@@ -164,7 +164,7 @@ Call **112 in Europe, or your local emergency number**, if the baby is **grey, m
 
 ## Sources
 
-1. National Institute for Health and Care Excellence (NICE). [Neonatal infection: antibiotics for prevention and treatment (NG195)](https://www.nice.org.uk/guidance/ng195). 2021, updated 2024.
+1. National Institute for Health and Care Excellence (NICE). [Neonatal infection: antibiotics for prevention and treatment (NG195)](https://www.nice.org.uk/guidance/ng195). 2021, with later updates.
 2. Puopolo KM, Benitz WE, Zaoutis TE; Committee on Fetus and Newborn; Committee on Infectious Diseases. Management of neonates born at ≥35 0/7 weeks' gestation with suspected or proven early-onset bacterial sepsis. *Pediatrics*. 2018;142:e20182894.
 3. Puopolo KM, Benitz WE, Zaoutis TE; Committee on Fetus and Newborn; Committee on Infectious Diseases. Management of neonates born at ≤34 6/7 weeks' gestation with suspected or proven early-onset bacterial sepsis. *Pediatrics*. 2018;142:e20182896.
 4. Stoll BJ, Puopolo KM, Hansen NI, et al. Early-onset neonatal sepsis 2015 to 2017, the rise of *Escherichia coli*, and the need for novel prevention strategies. *JAMA Pediatr*. 2020;174:e200593.

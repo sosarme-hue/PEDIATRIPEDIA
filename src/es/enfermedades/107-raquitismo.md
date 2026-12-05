@@ -95,7 +95,7 @@ El consenso de 2016 clasifica el estado de vitamina D como **suficiente** por en
 ### Raquitismo hipofosfatémico ligado al X
 
 - Clásicamente, **fósforo oral** varias veces al día y **calcitriol** (vitamina D activa), con controles para evitar la nefrocalcinosis.
-- **Burosumab**, un anticuerpo monoclonal contra el FGF23 que se administra por vía subcutánea; en un ensayo frente al tratamiento convencional (Imel y colaboradores, *Lancet*, 2019) mejoró más la curación del raquitismo y el crecimiento. Está autorizado en la Unión Europea en niños; su uso en España se decide en unidades especializadas. Las recomendaciones internacionales actualizadas (Haffner y colaboradores, 2025) lo sitúan como opción preferente en niños con enfermedad significativa.
+- **Burosumab**, un anticuerpo monoclonal contra el FGF23 que se administra por vía subcutánea; en un ensayo frente al tratamiento convencional (Imel y colaboradores, *Lancet*, 2019) mejoró más la curación del raquitismo y el crecimiento. Está autorizado en la Unión Europea en niños; su uso en España se decide en unidades especializadas. Las recomendaciones internacionales actualizadas (Haffner y colaboradores, 2025, con su corrección posterior) aconsejan tratar con burosumab desde el diagnóstico a los niños y adolescentes de 1 a 17 años con XLH y signos de raquitismo.
 - Seguimiento con ortopedia, odontología (abscesos dentales) y nefrología.
 
 ## Qué se hace en el centro de salud
@@ -160,7 +160,7 @@ En el **XLH**, la enfermedad es crónica: el seguimiento en unidades de referenc
 ## Fuentes
 
 1. Munns CF, et al. Global consensus recommendations on prevention and management of nutritional rickets. *J Clin Endocrinol Metab*. 2016;101:394-415.
-2. Haffner D, et al. Clinical practice recommendations for the diagnosis and management of X-linked hypophosphataemia. *Nat Rev Nephrol*. 2025.
+2. Haffner D, et al. Clinical practice recommendations for the diagnosis and management of X-linked hypophosphataemia. *Nat Rev Nephrol*. 2025;21(5):330-54.
 3. Imel EA, et al. Burosumab versus conventional therapy in children with X-linked hypophosphataemia: a randomised, active-controlled, open-label, phase 3 trial. *Lancet*. 2019;393:2416-27.
 4. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2024. Capítulo de raquitismo e hipervitaminosis D.
 5. PrevInfad (AEPap). [Prevención del déficit de vitamina D en la infancia](https://previnfad.aepap.org/).

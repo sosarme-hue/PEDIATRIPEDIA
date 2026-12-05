@@ -79,7 +79,7 @@ It is advisable **not to keep to smooth purées** beyond 8-9 months: delaying lu
 | **Rice drinks** | Avoid under 5 (UK Food Standards Agency) or under 6 (AESAN) | Inorganic arsenic |
 | **Undercooked egg (unless produced under a recognised safety scheme), raw milk, undercooked meat** | Early years | Infections (*Salmonella*, *Listeria*, *E. coli*) |
 | **Seaweed** | Early years | Excess iodine |
-| **Whole nuts**, popcorn, whole grapes or cherry tomatoes, sausage rounds, hard pieces of raw apple or carrot | Whole nuts, at least until 5 years | **Choking** |
+| **Whole nuts**, popcorn, whole grapes or cherry tomatoes, sausage rounds, hard pieces of raw apple or carrot | Whole nuts, at least until 5-6 years | **Choking** |
 
 Reports from the WHO Regional Office for Europe have found that many **commercial baby foods and pouches** are high in sugars; sucking from a pouch also does not help the baby learn to chew. Simple home-cooked food is the best option.
 
@@ -137,6 +137,6 @@ At the 4-6 month check of the [well-child programme](../programa-del-nino-sano/)
 8. UNICEF. Child Food Poverty: Nutrition Deprivation in Early Childhood. Child Nutrition Report 2024. New York: UNICEF; 2024.
 9. Comité de Lactancia Materna y Comité de Nutrición de la AEP. Recomendaciones de la Asociación Española de Pediatría sobre la alimentación complementaria. Madrid: AEP; 2018.
 10. Agencia Española de Seguridad Alimentaria y Nutrición (AESAN). Consumption recommendations for mercury, nitrates and arsenic in food (accessed November 2026).
-11. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Philadelphia: Elsevier; 2024.
+11. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Philadelphia: Elsevier; 2025.
 
 *Sources reviewed in December 2026.*

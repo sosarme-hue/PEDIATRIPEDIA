@@ -44,7 +44,7 @@ The heart is studied with a specific ultrasound scan, [echocardiography](../ecoc
 
 It is mainly a **diagnostic test**. Its use for **screening** is limited to specific situations:
 
-- **Hip**: in Spain, the PrevInfad group of the Spanish Association of Primary Care Paediatrics recommends **selective** hip ultrasound at 4-6 weeks for babies with risk factors (breech presentation in the third trimester or a family history) or an uncertain examination, not for every newborn. In the UK, the Newborn and Infant Physical Examination (NIPE) programme follows a similar approach.
+- **Hip**: in Spain, the PrevInfad group of the Spanish Association of Primary Care Paediatrics recommends **selective** hip ultrasound at 4-8 weeks for babies with risk factors (breech presentation in the third trimester or a family history) or an uncertain examination, not for every newborn. In the UK, the Newborn and Infant Physical Examination (NIPE) programme follows a similar approach.
 - **Very premature babies**: serial cranial ultrasound according to neonatal unit protocols.
 - **Antenatal hydronephrosis**: follow-up scan after birth depending on the degree.
 
@@ -105,7 +105,7 @@ The family doctor or paediatrician requests formal scans (hips in babies with ri
 4. Doria AS, Moineddin R, Kellenberger CJ, et al. US or CT for diagnosis of appendicitis in children and adults? A meta-analysis. *Radiology*. 2006;241(1):83-94.
 5. Pereda MA, Chavez MA, Hooper-Miele CC, et al. Lung ultrasound for the diagnosis of pneumonia in children: a meta-analysis. *Pediatrics*. 2015;135(4):714-22.
 6. National Institute for Health and Care Excellence (NICE). [Urinary tract infection in under 16s: diagnosis and management (NG224)](https://www.nice.org.uk/guidance/ng224). 2022.
-7. PrevInfad (AEPap). [Cribado de la displasia evolutiva de cadera](https://previnfad.aepap.org/).
+7. PrevInfad (AEPap). [Cribado de la displasia evolutiva de cadera](https://previnfad.aepap.org/). 2026 update.
 8. Kolon TF, Herndon CDA, Baker LA, et al. Evaluation and treatment of cryptorchidism: AUA guideline. *J Urol*. 2014;192(2):337-45.
 
 *Sources reviewed in December 2026.*

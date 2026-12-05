@@ -84,7 +84,7 @@ Some practical examples: *Clostridioides difficile* is not tested for in childre
 - **Rapid strep tests** have a sensitivity of around 86% and a specificity of around 95% (Cochrane review, 2016). In Spain, the UK and the rest of Europe a negative result is not usually confirmed by culture; in the USA it is recommended in children.
 - The **blood culture** is the reference test for bacteraemia, but its yield depends on blood volume; most positives appear within the first 36-48 hours.
 - **Molecular methods** are fast and very sensitive, but cannot easily distinguish live germs from remnants, or colonisation from infection, and some panels are expensive.
-- In **childhood tuberculosis**, culture is positive in only a minority of cases because there are few bacilli; diagnosis combines contact history, an infection test, imaging and clinical findings. The WHO recommends rapid molecular tests in children, including on stool (2024 update).
+- In **childhood tuberculosis**, culture is positive in only a minority of cases because there are few bacilli; diagnosis combines contact history, an infection test, imaging and clinical findings. The WHO recommends rapid molecular tests in children, including on stool (WHO consolidated tuberculosis guidelines).
 - No test replaces clinical judgement: a result is requested **to answer a question**, and [C-reactive protein and procalcitonin](../proteina-c-reactiva-y-procalcitonina/) do not identify the germ.
 
 ## Risks
@@ -102,7 +102,7 @@ The tests themselves are very safe; discomfort depends on how the sample is obta
 
 1. Miller JM, Binnicker MJ, Campbell S, et al. Guide to Utilization of the Microbiology Laboratory for Diagnosis of Infectious Diseases: 2024 Update by the Infectious Diseases Society of America (IDSA) and the American Society for Microbiology (ASM). *Clin Infect Dis*. 2024.
 2. American Academy of Pediatrics. *Red Book: 2024-2027 Report of the Committee on Infectious Diseases*. 33rd ed. Itasca (IL): AAP; 2024.
-3. World Health Organization. [WHO consolidated guidelines on tuberculosis. Module 3: diagnosis. Rapid diagnostics for tuberculosis detection, 2024 update](https://www.who.int/publications). Geneva: WHO; 2024.
+3. World Health Organization. [WHO consolidated guidelines on tuberculosis. Module 3: diagnosis](https://www.who.int/publications). 3rd ed. Geneva: WHO; 2024.
 4. Cohen JF, Bertille N, Cohen R, Chalumeau M. Rapid antigen detection test for group A streptococcus in children with pharyngitis. *Cochrane Database Syst Rev*. 2016;7:CD010502.
 5. Shaikh N, Leonard E, Martin JM. Prevalence of streptococcal pharyngitis and streptococcal carriage in children: a meta-analysis. *Pediatrics*. 2010;126(3):e557-e564.
 6. Piñeiro Pérez R, Álvez González F, Baquero-Artigao F, et al. Actualización del documento de consenso sobre el diagnóstico y tratamiento de la faringoamigdalitis aguda. *An Pediatr (Barc)*. 2020;93(3):206.e1-206.e8.
