@@ -1,0 +1,26 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 3 de Pediatripedia (parte 3 de 4). Lee primero /home/user/pediatripedia/tools/prompt-exam-ped.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/pediatripedia/tools/exam/out/lote3/q3.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/neonatologia/11-sepsis-neonatal.md  → ref `neonatologia/sepsis-neonatal/`  → cat `neonatologia`  (Sepsis neonatal)
+- src/es/neonatologia/31-atresia-de-esofago.md  → ref `neonatologia/atresia-de-esofago/`  → cat `neonatologia`  (Atresia de esófago)
+- src/es/nino-sano/17-control-de-esfinteres.md  → ref `nino-sano/control-de-esfinteres/`  → cat `nino-sano-vacunas`  (Control de esfínteres)
+- src/es/nino-sano/37-seguridad-vial-infantil-y-sillas-de-coche.md  → ref `nino-sano/seguridad-vial-infantil-y-sillas-de-coche/`  → cat `nino-sano-vacunas`  (Seguridad vial infantil y sillas de coche)
+- src/es/enfermedades/07-laringitis-aguda.md  → ref `enfermedades/laringitis-aguda/`  → cat `infecciones`  (Laringitis aguda (crup))
+- src/es/enfermedades/27-sibilancias-recurrentes-del-preescolar.md  → ref `enfermedades/sibilancias-recurrentes-del-preescolar/`  → cat `resp-digestivo`  (Sibilancias recurrentes del preescolar)
+- src/es/enfermedades/47-apendicitis-en-la-infancia.md  → ref `enfermedades/apendicitis-en-la-infancia/`  → cat `resp-digestivo`  (Apendicitis en la infancia)
+- src/es/enfermedades/67-comunicacion-interauricular.md  → ref `enfermedades/comunicacion-interauricular/`  → cat `cardio-renal-endo-hemato`  (Comunicación interauricular)
+- src/es/enfermedades/87-hipotonia.md  → ref `enfermedades/hipotonia/`  → cat `neuro-desarrollo`  (Hipotonía)
+- src/es/enfermedades/107-raquitismo.md  → ref `enfermedades/raquitismo/`  → cat `cardio-renal-endo-hemato`  (Raquitismo)
+- src/es/enfermedades/127-escabiosis.md  → ref `enfermedades/escabiosis/`  → cat `piel-huesos`  (Escabiosis (sarna))
+- src/es/urgencias/16-dolor-en-el-nino-valoracion-y-alivio.md  → ref `urgencias/dolor-en-el-nino-valoracion-y-alivio/`  → cat `urgencias`  (Dolor en el niño: valoración y alivio)
+- src/es/pruebas/17-escalas-de-desarrollo-y-cribado-del-autismo.md  → ref `pruebas/escalas-de-desarrollo-y-cribado-del-autismo/`  → cat `pruebas-tratamientos-farmacos`  (Escalas de desarrollo y cribado del autismo)
+- src/es/tratamientos/15-sedacion-y-analgesia-para-procedimientos.md  → ref `tratamientos/sedacion-y-analgesia-para-procedimientos/`  → cat `pruebas-tratamientos-farmacos`  (Sedación y analgesia para procedimientos)
+- src/es/farmacos/11-antihistaminicos-en-la-infancia.md  → ref `farmacos/antihistaminicos-en-la-infancia/`  → cat `pruebas-tratamientos-farmacos`  (Antihistamínicos en la infancia)
+- src/es/novedades/01-nirsevimab-primeros-anos-de-inmunizacion-frente-al-vrs.md  → ref `novedades/nirsevimab-primeros-anos-de-inmunizacion-frente-al-vrs/`  → cat `guias-historia`  (Nirsevimab: primeros años de inmunización frente al VRS)
+- src/es/historia/09-la-insulina-y-los-ninos-con-diabetes.md  → ref `historia/la-insulina-y-los-ninos-con-diabetes/`  → cat `guias-historia`  (La insulina y los niños con diabetes)
+- src/es/personajes/14-helen-taussig.md  → ref `personajes/helen-taussig/`  → cat `guias-historia`  (Helen Taussig)
+- src/es/preguntas-frecuentes/08-puede-ir-a-la-guarderia-o-al-colegio-si-esta-malo.md  → ref `preguntas-frecuentes/puede-ir-a-la-guarderia-o-al-colegio-si-esta-malo/`  → cat `guias-historia`  (¿Puede ir a la guardería o al colegio si está malo?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de enfermería y atención primaria (cat `enfermeria-ap`, nivel `enf`), sacadas de estas mismas fichas (cuidados, educación sanitaria a familias, vacunación, cribados, derivación, seguridad). Las otras 40 llevan nivel `est` y la cat indicada en cada ficha.

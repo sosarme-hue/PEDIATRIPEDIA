@@ -1,0 +1,26 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 4 de Pediatripedia (parte 3 de 4). Lee primero /home/user/pediatripedia/tools/prompt-exam-ped.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/pediatripedia/tools/exam/out/lote4/q3.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/neonatologia/15-cefalohematoma-y-traumatismos-del-parto.md  → ref `neonatologia/cefalohematoma-y-traumatismos-del-parto/`  → cat `neonatologia`  (Cefalohematoma y traumatismos del parto)
+- src/es/nino-sano/01-lactancia-materna.md  → ref `nino-sano/lactancia-materna/`  → cat `nino-sano-vacunas`  (Lactancia materna)
+- src/es/nino-sano/21-crianza-positiva-y-rabietas.md  → ref `nino-sano/crianza-positiva-y-rabietas/`  → cat `nino-sano-vacunas`  (Crianza positiva y rabietas)
+- src/es/nino-sano/41-viajar-con-ninos.md  → ref `nino-sano/viajar-con-ninos/`  → cat `nino-sano-vacunas`  (Viajar con niños)
+- src/es/enfermedades/11-gripe-y-covid-19-en-la-infancia.md  → ref `enfermedades/gripe-y-covid-19-en-la-infancia/`  → cat `infecciones`  (Gripe y COVID-19 en la infancia)
+- src/es/enfermedades/31-rinitis-alergica.md  → ref `enfermedades/rinitis-alergica/`  → cat `resp-digestivo`  (Rinitis alérgica)
+- src/es/enfermedades/51-deshidratacion.md  → ref `enfermedades/deshidratacion/`  → cat `resp-digestivo`  (Deshidratación)
+- src/es/enfermedades/71-miocarditis-en-la-infancia.md  → ref `enfermedades/miocarditis-en-la-infancia/`  → cat `cardio-renal-endo-hemato`  (Miocarditis en la infancia)
+- src/es/enfermedades/91-trastorno-del-desarrollo-de-la-coordinacion.md  → ref `enfermedades/trastorno-del-desarrollo-de-la-coordinacion/`  → cat `neuro-desarrollo`  (Trastorno del desarrollo de la coordinación)
+- src/es/enfermedades/111-dermatitis-atopica.md  → ref `enfermedades/dermatitis-atopica/`  → cat `piel-huesos`  (Dermatitis atópica)
+- src/es/enfermedades/131-errores-de-refraccion.md  → ref `enfermedades/errores-de-refraccion/`  → cat `piel-huesos`  (Errores de refracción)
+- src/es/pruebas/01-exploracion-fisica-del-nino.md  → ref `pruebas/exploracion-fisica-del-nino/`  → cat `pruebas-tratamientos-farmacos`  (Exploración física del niño)
+- src/es/pruebas/21-electrocardiograma.md  → ref `pruebas/electrocardiograma/`  → cat `pruebas-tratamientos-farmacos`  (Electrocardiograma)
+- src/es/tratamientos/19-fluidoterapia-intravenosa.md  → ref `tratamientos/fluidoterapia-intravenosa/`  → cat `pruebas-tratamientos-farmacos`  (Fluidoterapia intravenosa)
+- src/es/farmacos/15-vitamina-d-y-vitamina-k.md  → ref `farmacos/vitamina-d-y-vitamina-k/`  → cat `pruebas-tratamientos-farmacos`  (Vitamina D y vitamina K)
+- src/es/novedades/05-teplizumab-y-prevencion-de-la-diabetes-tipo-1.md  → ref `novedades/teplizumab-y-prevencion-de-la-diabetes-tipo-1/`  → cat `guias-historia`  (Teplizumab y prevención de la diabetes tipo 1)
+- src/es/historia/13-la-convencion-sobre-los-derechos-del-nino.md  → ref `historia/la-convencion-sobre-los-derechos-del-nino/`  → cat `guias-historia`  (La Convención sobre los Derechos del Niño)
+- src/es/personajes/18-cicely-williams.md  → ref `personajes/cicely-williams/`  → cat `guias-historia`  (Cicely Williams)
+- src/es/preguntas-frecuentes/12-que-hacer-si-se-da-un-golpe-en-la-cabeza.md  → ref `preguntas-frecuentes/que-hacer-si-se-da-un-golpe-en-la-cabeza/`  → cat `guias-historia`  (¿Qué hacer si se da un golpe en la cabeza?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de enfermería y atención primaria (cat `enfermeria-ap`, nivel `enf`), sacadas de estas mismas fichas (cuidados, educación sanitaria a familias, vacunación, cribados, derivación, seguridad). Las otras 40 llevan nivel `est` y la cat indicada en cada ficha.

@@ -1,0 +1,26 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 3 de Pediatripedia (parte 2 de 4). Lee primero /home/user/pediatripedia/tools/prompt-exam-ped.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/pediatripedia/tools/exam/out/lote3/q2.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/neonatologia/10-hipoglucemia-neonatal.md  → ref `neonatologia/hipoglucemia-neonatal/`  → cat `neonatologia`  (Hipoglucemia neonatal)
+- src/es/neonatologia/30-labio-leporino-y-fisura-palatina.md  → ref `neonatologia/labio-leporino-y-fisura-palatina/`  → cat `neonatologia`  (Labio leporino y fisura palatina)
+- src/es/nino-sano/16-llanto-del-lactante-y-colico.md  → ref `nino-sano/llanto-del-lactante-y-colico/`  → cat `nino-sano-vacunas`  (Llanto del lactante y cólico)
+- src/es/nino-sano/36-prevencion-de-accidentes-en-casa.md  → ref `nino-sano/prevencion-de-accidentes-en-casa/`  → cat `nino-sano-vacunas`  (Prevención de accidentes en casa)
+- src/es/enfermedades/06-sinusitis-en-la-infancia.md  → ref `enfermedades/sinusitis-en-la-infancia/`  → cat `infecciones`  (Sinusitis en la infancia)
+- src/es/enfermedades/26-asma-infantil.md  → ref `enfermedades/asma-infantil/`  → cat `resp-digestivo`  (Asma infantil)
+- src/es/enfermedades/46-invaginacion-intestinal.md  → ref `enfermedades/invaginacion-intestinal/`  → cat `resp-digestivo`  (Invaginación intestinal)
+- src/es/enfermedades/66-comunicacion-interventricular.md  → ref `enfermedades/comunicacion-interventricular/`  → cat `cardio-renal-endo-hemato`  (Comunicación interventricular)
+- src/es/enfermedades/86-trastornos-del-sueno-en-la-infancia.md  → ref `enfermedades/trastornos-del-sueno-en-la-infancia/`  → cat `neuro-desarrollo`  (Trastornos del sueño en la infancia)
+- src/es/enfermedades/106-errores-innatos-del-metabolismo.md  → ref `enfermedades/errores-innatos-del-metabolismo/`  → cat `cardio-renal-endo-hemato`  (Errores innatos del metabolismo)
+- src/es/enfermedades/126-molusco-contagioso.md  → ref `enfermedades/molusco-contagioso/`  → cat `piel-huesos`  (Molusco contagioso)
+- src/es/urgencias/15-episodio-breve-resuelto-inexplicado.md  → ref `urgencias/episodio-breve-resuelto-inexplicado/`  → cat `urgencias`  (Episodio breve resuelto inexplicado (BRUE))
+- src/es/pruebas/16-pruebas-geneticas-en-pediatria.md  → ref `pruebas/pruebas-geneticas-en-pediatria/`  → cat `pruebas-tratamientos-farmacos`  (Pruebas genéticas en pediatría)
+- src/es/tratamientos/14-amigdalectomia-y-drenajes-timpanicos.md  → ref `tratamientos/amigdalectomia-y-drenajes-timpanicos/`  → cat `pruebas-tratamientos-farmacos`  (Amigdalectomía y drenajes timpánicos)
+- src/es/farmacos/10-adrenalina-autoinyectable.md  → ref `farmacos/adrenalina-autoinyectable/`  → cat `pruebas-tratamientos-farmacos`  (Adrenalina autoinyectable)
+- src/es/guias/10-programas-de-salud-infantil-en-espana.md  → ref `guias/programas-de-salud-infantil-en-espana/`  → cat `guias-historia`  (Programas de salud infantil en España)
+- src/es/historia/08-las-incubadoras-y-el-nacimiento-de-la-neonatologia.md  → ref `historia/las-incubadoras-y-el-nacimiento-de-la-neonatologia/`  → cat `guias-historia`  (Las incubadoras y el nacimiento de la neonatología)
+- src/es/personajes/13-martin-couney.md  → ref `personajes/martin-couney/`  → cat `guias-historia`  (Martin Couney)
+- src/es/preguntas-frecuentes/07-cuando-debe-empezar-a-hablar-y-a-andar.md  → ref `preguntas-frecuentes/cuando-debe-empezar-a-hablar-y-a-andar/`  → cat `guias-historia`  (¿Cuándo debe empezar a hablar y a andar?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de enfermería y atención primaria (cat `enfermeria-ap`, nivel `enf`), sacadas de estas mismas fichas (cuidados, educación sanitaria a familias, vacunación, cribados, derivación, seguridad). Las otras 40 llevan nivel `est` y la cat indicada en cada ficha.

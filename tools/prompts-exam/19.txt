@@ -1,0 +1,25 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 5 de Pediatripedia (parte 3 de 4). Lee primero /home/user/pediatripedia/tools/prompt-exam-ped.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/pediatripedia/tools/exam/out/lote5/q3.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/neonatologia/19-prematuridad.md  → ref `neonatologia/prematuridad/`  → cat `neonatologia`  (Prematuridad)
+- src/es/nino-sano/05-baby-led-weaning.md  → ref `nino-sano/baby-led-weaning/`  → cat `nino-sano-vacunas`  (Baby-led weaning)
+- src/es/nino-sano/25-vacuna-hexavalente.md  → ref `nino-sano/vacuna-hexavalente/`  → cat `nino-sano-vacunas`  (Vacuna hexavalente)
+- src/es/nino-sano/45-consumo-de-alcohol-tabaco-vapeo-y-drogas-en-adolescentes.md  → ref `nino-sano/consumo-de-alcohol-tabaco-vapeo-y-drogas-en-adolescentes/`  → cat `nino-sano-vacunas`  (Consumo de alcohol, tabaco, vapeo y drogas en adolescentes)
+- src/es/enfermedades/15-enfermedad-meningococica.md  → ref `enfermedades/enfermedad-meningococica/`  → cat `infecciones`  (Enfermedad meningocócica)
+- src/es/enfermedades/35-discinesia-ciliar-primaria.md  → ref `enfermedades/discinesia-ciliar-primaria/`  → cat `resp-digestivo`  (Discinesia ciliar primaria)
+- src/es/enfermedades/55-enfermedad-de-kawasaki.md  → ref `enfermedades/enfermedad-de-kawasaki/`  → cat `cardio-renal-endo-hemato`  (Enfermedad de Kawasaki)
+- src/es/enfermedades/75-epilepsia-infantil.md  → ref `enfermedades/epilepsia-infantil/`  → cat `neuro-desarrollo`  (Epilepsia infantil)
+- src/es/enfermedades/95-pubertad-precoz-y-retrasada.md  → ref `enfermedades/pubertad-precoz-y-retrasada/`  → cat `cardio-renal-endo-hemato`  (Pubertad precoz y retrasada)
+- src/es/enfermedades/115-hemangiomas-infantiles.md  → ref `enfermedades/hemangiomas-infantiles/`  → cat `piel-huesos`  (Hemangiomas infantiles)
+- src/es/urgencias/04-crisis-de-asma.md  → ref `urgencias/crisis-de-asma/`  → cat `urgencias`  (Crisis de asma)
+- src/es/pruebas/05-proteina-c-reactiva-y-procalcitonina.md  → ref `pruebas/proteina-c-reactiva-y-procalcitonina/`  → cat `pruebas-tratamientos-farmacos`  (Proteína C reactiva y procalcitonina)
+- src/es/tratamientos/03-rehidratacion-oral.md  → ref `tratamientos/rehidratacion-oral/`  → cat `pruebas-tratamientos-farmacos`  (Rehidratación oral)
+- src/es/tratamientos/23-intervenciones-psicologicas.md  → ref `tratamientos/intervenciones-psicologicas/`  → cat `pruebas-tratamientos-farmacos`  (Intervenciones psicológicas)
+- src/es/farmacos/19-emolientes-y-corticoides-topicos.md  → ref `farmacos/emolientes-y-corticoides-topicos/`  → cat `pruebas-tratamientos-farmacos`  (Emolientes y corticoides tópicos)
+- src/es/novedades/09-farmacos-glp-1-en-la-obesidad-adolescente.md  → ref `novedades/farmacos-glp-1-en-la-obesidad-adolescente/`  → cat `guias-historia`  (Fármacos GLP-1 en la obesidad adolescente)
+- src/es/personajes/02-rhazes.md  → ref `personajes/rhazes/`  → cat `guias-historia`  (Rhazes (al-Razi))
+- src/es/personajes/22-henry-kempe.md  → ref `personajes/henry-kempe/`  → cat `guias-historia`  (Henry Kempe)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de enfermería y atención primaria (cat `enfermeria-ap`, nivel `enf`), sacadas de estas mismas fichas (cuidados, educación sanitaria a familias, vacunación, cribados, derivación, seguridad). Las otras 40 llevan nivel `est` y la cat indicada en cada ficha.

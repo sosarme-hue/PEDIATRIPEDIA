@@ -1,0 +1,26 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 2 de Pediatripedia (parte 4 de 4). Lee primero /home/user/pediatripedia/tools/prompt-exam-ped.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/pediatripedia/tools/exam/out/lote2/q4.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/neonatologia/08-perdida-de-peso-y-deposiciones-del-recien-nacido.md  → ref `neonatologia/perdida-de-peso-y-deposiciones-del-recien-nacido/`  → cat `neonatologia`  (Pérdida de peso y deposiciones del recién nacido)
+- src/es/neonatologia/28-la-unidad-neonatal-y-los-cuidados-centrados-en-la-familia.md  → ref `neonatologia/la-unidad-neonatal-y-los-cuidados-centrados-en-la-familia/`  → cat `neonatologia`  (La unidad neonatal y los cuidados centrados en la familia)
+- src/es/nino-sano/14-desarrollo-del-lenguaje.md  → ref `nino-sano/desarrollo-del-lenguaje/`  → cat `nino-sano-vacunas`  (Desarrollo del lenguaje)
+- src/es/nino-sano/34-programa-del-nino-sano.md  → ref `nino-sano/programa-del-nino-sano/`  → cat `nino-sano-vacunas`  (Programa del niño sano)
+- src/es/enfermedades/04-faringoamigdalitis.md  → ref `enfermedades/faringoamigdalitis/`  → cat `infecciones`  (Faringoamigdalitis)
+- src/es/enfermedades/24-tuberculosis-en-la-infancia.md  → ref `enfermedades/tuberculosis-en-la-infancia/`  → cat `infecciones`  (Tuberculosis en la infancia)
+- src/es/enfermedades/44-enfermedad-inflamatoria-intestinal-pediatrica.md  → ref `enfermedades/enfermedad-inflamatoria-intestinal-pediatrica/`  → cat `resp-digestivo`  (Enfermedad inflamatoria intestinal pediátrica)
+- src/es/enfermedades/64-fimosis-y-cuidados-del-pene.md  → ref `enfermedades/fimosis-y-cuidados-del-pene/`  → cat `cardio-renal-endo-hemato`  (Fimosis y cuidados del pene)
+- src/es/enfermedades/84-trastornos-de-la-conducta-alimentaria.md  → ref `enfermedades/trastornos-de-la-conducta-alimentaria/`  → cat `neuro-desarrollo`  (Trastornos de la conducta alimentaria)
+- src/es/enfermedades/104-insuficiencia-suprarrenal.md  → ref `enfermedades/insuficiencia-suprarrenal/`  → cat `cardio-renal-endo-hemato`  (Insuficiencia suprarrenal)
+- src/es/enfermedades/124-enfermedades-raras-en-pediatria.md  → ref `enfermedades/enfermedades-raras-en-pediatria/`  → cat `piel-huesos`  (Enfermedades raras en pediatría)
+- src/es/urgencias/13-sepsis-en-la-infancia.md  → ref `urgencias/sepsis-en-la-infancia/`  → cat `urgencias`  (Sepsis en la infancia)
+- src/es/pruebas/14-prueba-del-sudor.md  → ref `pruebas/prueba-del-sudor/`  → cat `pruebas-tratamientos-farmacos`  (Prueba del sudor)
+- src/es/tratamientos/12-atencion-temprana-y-rehabilitacion.md  → ref `tratamientos/atencion-temprana-y-rehabilitacion/`  → cat `pruebas-tratamientos-farmacos`  (Atención temprana y rehabilitación)
+- src/es/farmacos/08-montelukast.md  → ref `farmacos/montelukast/`  → cat `pruebas-tratamientos-farmacos`  (Montelukast)
+- src/es/guias/08-european-academy-of-paediatrics-y-espghan.md  → ref `guias/european-academy-of-paediatrics-y-espghan/`  → cat `guias-historia`  (European Academy of Paediatrics y ESPGHAN)
+- src/es/historia/06-la-difteria-y-la-antitoxina.md  → ref `historia/la-difteria-y-la-antitoxina/`  → cat `guias-historia`  (La difteria y la antitoxina)
+- src/es/personajes/11-andreu-martinez-vargas.md  → ref `personajes/andreu-martinez-vargas/`  → cat `guias-historia`  (Andreu Martínez Vargas)
+- src/es/preguntas-frecuentes/05-mi-hijo-come-poco.md  → ref `preguntas-frecuentes/mi-hijo-come-poco/`  → cat `guias-historia`  (¿Mi hijo come poco?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de enfermería y atención primaria (cat `enfermeria-ap`, nivel `enf`), sacadas de estas mismas fichas (cuidados, educación sanitaria a familias, vacunación, cribados, derivación, seguridad). Las otras 40 llevan nivel `est` y la cat indicada en cada ficha.

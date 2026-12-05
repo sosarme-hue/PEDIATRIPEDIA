@@ -1,0 +1,26 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 2 de Pediatripedia (parte 2 de 4). Lee primero /home/user/pediatripedia/tools/prompt-exam-ped.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/pediatripedia/tools/exam/out/lote2/q2.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/neonatologia/06-cordon-umbilical-y-cuidados-del-ombligo.md  → ref `neonatologia/cordon-umbilical-y-cuidados-del-ombligo/`  → cat `neonatologia`  (Cordón umbilical y cuidados del ombligo)
+- src/es/neonatologia/26-seguimiento-del-prematuro-tras-el-alta.md  → ref `neonatologia/seguimiento-del-prematuro-tras-el-alta/`  → cat `neonatologia`  (Seguimiento del prematuro tras el alta)
+- src/es/nino-sano/12-curvas-de-crecimiento-y-percentiles.md  → ref `nino-sano/curvas-de-crecimiento-y-percentiles/`  → cat `nino-sano-vacunas`  (Curvas de crecimiento y percentiles)
+- src/es/nino-sano/32-nirsevimab-y-prevencion-del-vrs.md  → ref `nino-sano/nirsevimab-y-prevencion-del-vrs/`  → cat `nino-sano-vacunas`  (Nirsevimab y prevención del VRS)
+- src/es/enfermedades/02-fiebre-sin-foco-en-el-lactante.md  → ref `enfermedades/fiebre-sin-foco-en-el-lactante/`  → cat `infecciones`  (Fiebre sin foco en el lactante)
+- src/es/enfermedades/22-impetigo-y-otras-infecciones-de-la-piel.md  → ref `enfermedades/impetigo-y-otras-infecciones-de-la-piel/`  → cat `infecciones`  (Impétigo y otras infecciones de la piel)
+- src/es/enfermedades/42-dolor-abdominal-funcional.md  → ref `enfermedades/dolor-abdominal-funcional/`  → cat `resp-digestivo`  (Dolor abdominal funcional)
+- src/es/enfermedades/62-hematuria-y-proteinuria-en-la-infancia.md  → ref `enfermedades/hematuria-y-proteinuria-en-la-infancia/`  → cat `cardio-renal-endo-hemato`  (Hematuria y proteinuria en la infancia)
+- src/es/enfermedades/82-plagiocefalia.md  → ref `enfermedades/plagiocefalia/`  → cat `neuro-desarrollo`  (Plagiocefalia)
+- src/es/enfermedades/102-neuroblastoma-y-tumor-de-wilms.md  → ref `enfermedades/neuroblastoma-y-tumor-de-wilms/`  → cat `cardio-renal-endo-hemato`  (Neuroblastoma y tumor de Wilms)
+- src/es/enfermedades/122-estrabismo-y-ambliopia.md  → ref `enfermedades/estrabismo-y-ambliopia/`  → cat `piel-huesos`  (Estrabismo y ambliopía)
+- src/es/urgencias/11-heridas-mordeduras-y-picaduras.md  → ref `urgencias/heridas-mordeduras-y-picaduras/`  → cat `urgencias`  (Heridas, mordeduras y picaduras)
+- src/es/pruebas/12-espirometria-infantil.md  → ref `pruebas/espirometria-infantil/`  → cat `pruebas-tratamientos-farmacos`  (Espirometría infantil)
+- src/es/tratamientos/10-inmunoterapia-con-alergenos.md  → ref `tratamientos/inmunoterapia-con-alergenos/`  → cat `pruebas-tratamientos-farmacos`  (Inmunoterapia con alérgenos)
+- src/es/farmacos/06-salbutamol.md  → ref `farmacos/salbutamol/`  → cat `pruebas-tratamientos-farmacos`  (Salbutamol)
+- src/es/guias/06-guias-nice-de-pediatria.md  → ref `guias/guias-nice-de-pediatria/`  → cat `guias-historia`  (Guías NICE de pediatría)
+- src/es/historia/04-el-nacimiento-de-la-pediatria-como-especialidad.md  → ref `historia/el-nacimiento-de-la-pediatria-como-especialidad/`  → cat `guias-historia`  (El nacimiento de la pediatría como especialidad)
+- src/es/personajes/09-emil-von-behring.md  → ref `personajes/emil-von-behring/`  → cat `guias-historia`  (Emil von Behring)
+- src/es/preguntas-frecuentes/03-cuanto-debe-dormir-un-nino.md  → ref `preguntas-frecuentes/cuanto-debe-dormir-un-nino/`  → cat `guias-historia`  (¿Cuánto debe dormir un niño?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de enfermería y atención primaria (cat `enfermeria-ap`, nivel `enf`), sacadas de estas mismas fichas (cuidados, educación sanitaria a familias, vacunación, cribados, derivación, seguridad). Las otras 40 llevan nivel `est` y la cat indicada en cada ficha.

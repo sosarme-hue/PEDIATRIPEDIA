@@ -5,7 +5,7 @@ import json, os, re, sys, time, io, html, urllib.parse, urllib.request
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-UA = "GastroenteropediaImages/1.0 (https://gastroenteropedia.com/; static encyclopedia)"
+UA = "PediatripediaImages/1.0 (https://pediatripedia.com/; static encyclopedia)"
 IMGDIR = os.path.join(ROOT, "assets", "img")
 JS = os.path.join(ROOT, "src", "imagenes.json")
 sys.path.insert(0, os.path.join(ROOT, "tools"))

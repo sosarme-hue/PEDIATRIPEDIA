@@ -1,0 +1,26 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 4 de Pediatripedia (parte 2 de 4). Lee primero /home/user/pediatripedia/tools/prompt-exam-ped.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/pediatripedia/tools/exam/out/lote4/q2.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/neonatologia/14-displasia-del-desarrollo-de-la-cadera.md  → ref `neonatologia/displasia-del-desarrollo-de-la-cadera/`  → cat `neonatologia`  (Displasia del desarrollo de la cadera)
+- src/es/neonatologia/34-sindrome-de-down.md  → ref `neonatologia/sindrome-de-down/`  → cat `neonatologia`  (Síndrome de Down)
+- src/es/nino-sano/20-actividad-fisica-y-juego.md  → ref `nino-sano/actividad-fisica-y-juego/`  → cat `nino-sano-vacunas`  (Actividad física y juego)
+- src/es/nino-sano/40-maltrato-infantil-deteccion-y-proteccion.md  → ref `nino-sano/maltrato-infantil-deteccion-y-proteccion/`  → cat `nino-sano-vacunas`  (Maltrato infantil: detección y protección)
+- src/es/enfermedades/10-tos-ferina.md  → ref `enfermedades/tos-ferina/`  → cat `infecciones`  (Tos ferina)
+- src/es/enfermedades/30-hipertrofia-de-amigdalas-y-adenoides-y-apnea-del-sueno.md  → ref `enfermedades/hipertrofia-de-amigdalas-y-adenoides-y-apnea-del-sueno/`  → cat `resp-digestivo`  (Hipertrofia de amígdalas y adenoides y apnea del sueño)
+- src/es/enfermedades/50-obesidad-infantil.md  → ref `enfermedades/obesidad-infantil/`  → cat `resp-digestivo`  (Obesidad infantil)
+- src/es/enfermedades/70-arritmias-en-la-infancia.md  → ref `enfermedades/arritmias-en-la-infancia/`  → cat `cardio-renal-endo-hemato`  (Arritmias en la infancia)
+- src/es/enfermedades/90-trastornos-del-movimiento-en-la-infancia.md  → ref `enfermedades/trastornos-del-movimiento-en-la-infancia/`  → cat `neuro-desarrollo`  (Trastornos del movimiento en la infancia)
+- src/es/enfermedades/110-seguimiento-de-los-supervivientes-de-cancer-infantil.md  → ref `enfermedades/seguimiento-de-los-supervivientes-de-cancer-infantil/`  → cat `cardio-renal-endo-hemato`  (Seguimiento de los supervivientes de cáncer infantil)
+- src/es/enfermedades/130-artritis-septica-y-osteomielitis.md  → ref `enfermedades/artritis-septica-y-osteomielitis/`  → cat `piel-huesos`  (Artritis séptica y osteomielitis)
+- src/es/urgencias/19-cuidados-intensivos-pediatricos.md  → ref `urgencias/cuidados-intensivos-pediatricos/`  → cat `urgencias`  (Cuidados intensivos pediátricos)
+- src/es/pruebas/20-resonancia-magnetica-en-pediatria.md  → ref `pruebas/resonancia-magnetica-en-pediatria/`  → cat `pruebas-tratamientos-farmacos`  (Resonancia magnética en pediatría)
+- src/es/tratamientos/18-hospitalizacion-pediatrica-y-hospital-de-dia.md  → ref `tratamientos/hospitalizacion-pediatrica-y-hospital-de-dia/`  → cat `pruebas-tratamientos-farmacos`  (Hospitalización pediátrica y hospital de día)
+- src/es/farmacos/14-hierro-oral.md  → ref `farmacos/hierro-oral/`  → cat `pruebas-tratamientos-farmacos`  (Hierro oral)
+- src/es/novedades/04-moduladores-de-cftr-en-ninos-con-fibrosis-quistica.md  → ref `novedades/moduladores-de-cftr-en-ninos-con-fibrosis-quistica/`  → cat `guias-historia`  (Moduladores de CFTR en niños con fibrosis quística)
+- src/es/historia/12-la-talidomida-y-la-seguridad-de-los-medicamentos.md  → ref `historia/la-talidomida-y-la-seguridad-de-los-medicamentos/`  → cat `guias-historia`  (La talidomida y la seguridad de los medicamentos)
+- src/es/personajes/17-benjamin-spock.md  → ref `personajes/benjamin-spock/`  → cat `guias-historia`  (Benjamin Spock)
+- src/es/preguntas-frecuentes/11-mi-hijo-tiene-sobrepeso.md  → ref `preguntas-frecuentes/mi-hijo-tiene-sobrepeso/`  → cat `guias-historia`  (¿Mi hijo tiene sobrepeso?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de enfermería y atención primaria (cat `enfermeria-ap`, nivel `enf`), sacadas de estas mismas fichas (cuidados, educación sanitaria a familias, vacunación, cribados, derivación, seguridad). Las otras 40 llevan nivel `est` y la cat indicada en cada ficha.

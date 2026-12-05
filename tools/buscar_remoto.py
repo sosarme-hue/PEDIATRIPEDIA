@@ -9,10 +9,8 @@ used = {v.get("file") for v in F.IMG.values()}
 cand = {}
 for k in miss:
     wiki, q = F.IMGS.get(k, ("", k))
-    fs = F.search(q) if q else []
-    if len(fs) < 2 and wiki:
-        l = F.lead(wiki)
-        if l: fs = [l] + fs
+    l = F.lead(wiki) if wiki else None
+    fs = ([l] if l else []) + ([] if os.environ.get("SOLO_LEAD") else (F.search(q) if q else []))
     cand[k] = fs
     print(k, fs[:3], flush=True)
     time.sleep(1)

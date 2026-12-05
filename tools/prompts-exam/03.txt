@@ -1,0 +1,26 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 1 de Pediatripedia (parte 3 de 4). Lee primero /home/user/pediatripedia/tools/prompt-exam-ped.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/pediatripedia/tools/exam/out/lote1/q3.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/neonatologia/03-contacto-piel-con-piel-y-metodo-canguro.md  → ref `neonatologia/contacto-piel-con-piel-y-metodo-canguro/`  → cat `neonatologia`  (Contacto piel con piel y método canguro)
+- src/es/neonatologia/23-retinopatia-del-prematuro.md  → ref `neonatologia/retinopatia-del-prematuro/`  → cat `neonatologia`  (Retinopatía del prematuro)
+- src/es/nino-sano/09-dietas-vegetarianas-y-veganas-en-la-infancia.md  → ref `nino-sano/dietas-vegetarianas-y-veganas-en-la-infancia/`  → cat `nino-sano-vacunas`  (Dietas vegetarianas y veganas en la infancia)
+- src/es/nino-sano/29-vacuna-del-rotavirus.md  → ref `nino-sano/vacuna-del-rotavirus/`  → cat `nino-sano-vacunas`  (Vacuna del rotavirus)
+- src/es/nino-sano/49-la-consulta-con-el-adolescente-confidencialidad.md  → ref `nino-sano/la-consulta-con-el-adolescente-confidencialidad/`  → cat `nino-sano-vacunas`  (La consulta con el adolescente: confidencialidad)
+- src/es/enfermedades/19-enfermedad-mano-boca-pie.md  → ref `enfermedades/enfermedad-mano-boca-pie/`  → cat `infecciones`  (Enfermedad mano-boca-pie)
+- src/es/enfermedades/39-reflujo-gastroesofagico-del-lactante.md  → ref `enfermedades/reflujo-gastroesofagico-del-lactante/`  → cat `resp-digestivo`  (Reflujo gastroesofágico del lactante)
+- src/es/enfermedades/59-enuresis.md  → ref `enfermedades/enuresis/`  → cat `cardio-renal-endo-hemato`  (Enuresis)
+- src/es/enfermedades/79-tdah.md  → ref `enfermedades/tdah/`  → cat `neuro-desarrollo`  (TDAH)
+- src/es/enfermedades/99-purpura-trombocitopenica-inmune.md  → ref `enfermedades/purpura-trombocitopenica-inmune/`  → cat `cardio-renal-endo-hemato`  (Púrpura trombocitopénica inmune)
+- src/es/enfermedades/119-pie-plano-y-alteraciones-de-la-marcha.md  → ref `enfermedades/pie-plano-y-alteraciones-de-la-marcha/`  → cat `piel-huesos`  (Pie plano y alteraciones de la marcha)
+- src/es/urgencias/08-intoxicaciones-en-la-infancia.md  → ref `urgencias/intoxicaciones-en-la-infancia/`  → cat `urgencias`  (Intoxicaciones en la infancia)
+- src/es/pruebas/09-ecocardiografia.md  → ref `pruebas/ecocardiografia/`  → cat `pruebas-tratamientos-farmacos`  (Ecocardiografía)
+- src/es/tratamientos/07-hipotermia-terapeutica-neonatal.md  → ref `tratamientos/hipotermia-terapeutica-neonatal/`  → cat `pruebas-tratamientos-farmacos`  (Hipotermia terapéutica neonatal)
+- src/es/farmacos/03-amoxicilina-y-amoxicilina-clavulanico.md  → ref `farmacos/amoxicilina-y-amoxicilina-clavulanico/`  → cat `pruebas-tratamientos-farmacos`  (Amoxicilina y amoxicilina-clavulánico)
+- src/es/guias/03-comite-asesor-de-vacunas-de-la-aep.md  → ref `guias/comite-asesor-de-vacunas-de-la-aep/`  → cat `guias-historia`  (Comité Asesor de Vacunas de la AEP)
+- src/es/historia/01-la-infancia-en-la-medicina-antigua-y-medieval.md  → ref `historia/la-infancia-en-la-medicina-antigua-y-medieval/`  → cat `guias-historia`  (La infancia en la medicina antigua y medieval)
+- src/es/personajes/06-edward-jenner.md  → ref `personajes/edward-jenner/`  → cat `guias-historia`  (Edward Jenner)
+- src/es/personajes/26-maurice-hilleman.md  → ref `personajes/maurice-hilleman/`  → cat `guias-historia`  (Maurice Hilleman)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de enfermería y atención primaria (cat `enfermeria-ap`, nivel `enf`), sacadas de estas mismas fichas (cuidados, educación sanitaria a familias, vacunación, cribados, derivación, seguridad). Las otras 40 llevan nivel `est` y la cat indicada en cada ficha.

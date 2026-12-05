@@ -1,0 +1,26 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 4 de Pediatripedia (parte 1 de 4). Lee primero /home/user/pediatripedia/tools/prompt-exam-ped.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/pediatripedia/tools/exam/out/lote4/q1.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/neonatologia/13-taquipnea-transitoria-del-recien-nacido.md  → ref `neonatologia/taquipnea-transitoria-del-recien-nacido/`  → cat `neonatologia`  (Taquipnea transitoria del recién nacido)
+- src/es/neonatologia/33-defectos-del-tubo-neural-y-espina-bifida.md  → ref `neonatologia/defectos-del-tubo-neural-y-espina-bifida/`  → cat `neonatologia`  (Defectos del tubo neural y espina bífida)
+- src/es/nino-sano/19-pantallas-y-medios-digitales-en-la-infancia.md  → ref `nino-sano/pantallas-y-medios-digitales-en-la-infancia/`  → cat `nino-sano-vacunas`  (Pantallas y medios digitales en la infancia)
+- src/es/nino-sano/39-cribado-de-la-vision-infantil.md  → ref `nino-sano/cribado-de-la-vision-infantil/`  → cat `nino-sano-vacunas`  (Cribado de la visión infantil)
+- src/es/enfermedades/09-neumonia-en-la-infancia.md  → ref `enfermedades/neumonia-en-la-infancia/`  → cat `infecciones`  (Neumonía en la infancia)
+- src/es/enfermedades/29-fibrosis-quistica.md  → ref `enfermedades/fibrosis-quistica/`  → cat `resp-digestivo`  (Fibrosis quística)
+- src/es/enfermedades/49-fallo-de-medro.md  → ref `enfermedades/fallo-de-medro/`  → cat `resp-digestivo`  (Fallo de medro)
+- src/es/enfermedades/69-coartacion-de-aorta.md  → ref `enfermedades/coartacion-de-aorta/`  → cat `cardio-renal-endo-hemato`  (Coartación de aorta)
+- src/es/enfermedades/89-atrofia-muscular-espinal.md  → ref `enfermedades/atrofia-muscular-espinal/`  → cat `neuro-desarrollo`  (Atrofia muscular espinal)
+- src/es/enfermedades/109-linfoma-infantil.md  → ref `enfermedades/linfoma-infantil/`  → cat `cardio-renal-endo-hemato`  (Linfoma infantil)
+- src/es/enfermedades/129-lupus-pediatrico.md  → ref `enfermedades/lupus-pediatrico/`  → cat `piel-huesos`  (Lupus pediátrico)
+- src/es/urgencias/18-shock-pediatrico.md  → ref `urgencias/shock-pediatrico/`  → cat `urgencias`  (Shock pediátrico)
+- src/es/pruebas/19-pruebas-microbiologicas.md  → ref `pruebas/pruebas-microbiologicas/`  → cat `pruebas-tratamientos-farmacos`  (Pruebas microbiológicas)
+- src/es/tratamientos/17-trasplante-en-la-infancia.md  → ref `tratamientos/trasplante-en-la-infancia/`  → cat `pruebas-tratamientos-farmacos`  (Trasplante en la infancia)
+- src/es/farmacos/13-laxantes-en-la-infancia-macrogol.md  → ref `farmacos/laxantes-en-la-infancia-macrogol/`  → cat `pruebas-tratamientos-farmacos`  (Laxantes en la infancia: macrogol)
+- src/es/novedades/03-terapia-genica-en-la-atrofia-muscular-espinal.md  → ref `novedades/terapia-genica-en-la-atrofia-muscular-espinal/`  → cat `guias-historia`  (Terapia génica en la atrofia muscular espinal)
+- src/es/historia/11-del-cancer-infantil-incurable-a-la-curacion.md  → ref `historia/del-cancer-infantil-incurable-a-la-curacion/`  → cat `guias-historia`  (Del cáncer infantil incurable a la curación)
+- src/es/personajes/16-jonas-salk-y-albert-sabin.md  → ref `personajes/jonas-salk-y-albert-sabin/`  → cat `guias-historia`  (Jonas Salk y Albert Sabin)
+- src/es/preguntas-frecuentes/10-cuantas-pantallas-son-demasiadas.md  → ref `preguntas-frecuentes/cuantas-pantallas-son-demasiadas/`  → cat `guias-historia`  (¿Cuántas pantallas son demasiadas?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de enfermería y atención primaria (cat `enfermeria-ap`, nivel `enf`), sacadas de estas mismas fichas (cuidados, educación sanitaria a familias, vacunación, cribados, derivación, seguridad). Las otras 40 llevan nivel `est` y la cat indicada en cada ficha.

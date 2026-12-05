@@ -1,0 +1,26 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 5 de Pediatripedia (parte 1 de 4). Lee primero /home/user/pediatripedia/tools/prompt-exam-ped.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/pediatripedia/tools/exam/out/lote5/q1.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/neonatologia/17-infecciones-congenitas.md  → ref `neonatologia/infecciones-congenitas/`  → cat `neonatologia`  (Infecciones congénitas (TORCH y citomegalovirus))
+- src/es/nino-sano/03-lactancia-artificial-y-formulas-infantiles.md  → ref `nino-sano/lactancia-artificial-y-formulas-infantiles/`  → cat `nino-sano-vacunas`  (Lactancia artificial y fórmulas infantiles)
+- src/es/nino-sano/23-regresion-del-desarrollo.md  → ref `nino-sano/regresion-del-desarrollo/`  → cat `nino-sano-vacunas`  (Regresión del desarrollo)
+- src/es/nino-sano/43-pubertad-normal.md  → ref `nino-sano/pubertad-normal/`  → cat `nino-sano-vacunas`  (Pubertad normal)
+- src/es/enfermedades/13-infeccion-urinaria-en-la-infancia.md  → ref `enfermedades/infeccion-urinaria-en-la-infancia/`  → cat `infecciones`  (Infección urinaria en la infancia)
+- src/es/enfermedades/33-alergia-a-las-proteinas-de-la-leche-de-vaca.md  → ref `enfermedades/alergia-a-las-proteinas-de-la-leche-de-vaca/`  → cat `resp-digestivo`  (Alergia a las proteínas de la leche de vaca)
+- src/es/enfermedades/53-hepatitis-en-la-infancia.md  → ref `enfermedades/hepatitis-en-la-infancia/`  → cat `resp-digestivo`  (Hepatitis en la infancia)
+- src/es/enfermedades/73-enfermedad-renal-cronica-en-la-infancia.md  → ref `enfermedades/enfermedad-renal-cronica-en-la-infancia/`  → cat `cardio-renal-endo-hemato`  (Enfermedad renal crónica en la infancia)
+- src/es/enfermedades/93-diabetes-tipo-1-en-la-infancia.md  → ref `enfermedades/diabetes-tipo-1-en-la-infancia/`  → cat `cardio-renal-endo-hemato`  (Diabetes tipo 1 en la infancia)
+- src/es/enfermedades/113-costra-lactea-y-dermatitis-seborreica.md  → ref `enfermedades/costra-lactea-y-dermatitis-seborreica/`  → cat `piel-huesos`  (Costra láctea y dermatitis seborreica)
+- src/es/urgencias/02-reanimacion-cardiopulmonar-pediatrica.md  → ref `urgencias/reanimacion-cardiopulmonar-pediatrica/`  → cat `urgencias`  (Reanimación cardiopulmonar pediátrica)
+- src/es/pruebas/03-analisis-de-orina-y-urocultivo.md  → ref `pruebas/analisis-de-orina-y-urocultivo/`  → cat `pruebas-tratamientos-farmacos`  (Análisis de orina y urocultivo)
+- src/es/tratamientos/01-antitermicos-y-manejo-de-la-fiebre.md  → ref `tratamientos/antitermicos-y-manejo-de-la-fiebre/`  → cat `pruebas-tratamientos-farmacos`  (Antitérmicos y manejo de la fiebre)
+- src/es/tratamientos/21-nutricion-enteral-y-parenteral.md  → ref `tratamientos/nutricion-enteral-y-parenteral/`  → cat `pruebas-tratamientos-farmacos`  (Nutrición enteral y parenteral)
+- src/es/farmacos/17-antiepilepticos-en-la-infancia.md  → ref `farmacos/antiepilepticos-en-la-infancia/`  → cat `pruebas-tratamientos-farmacos`  (Antiepilépticos en la infancia)
+- src/es/novedades/07-cribado-neonatal-genomico.md  → ref `novedades/cribado-neonatal-genomico/`  → cat `guias-historia`  (Cribado neonatal genómico)
+- src/es/historia/15-la-caida-de-la-mortalidad-infantil-en-el-mundo.md  → ref `historia/la-caida-de-la-mortalidad-infantil-en-el-mundo/`  → cat `guias-historia`  (La caída de la mortalidad infantil en el mundo)
+- src/es/personajes/20-robert-guthrie.md  → ref `personajes/robert-guthrie/`  → cat `guias-historia`  (Robert Guthrie)
+- src/es/preguntas-frecuentes/14-cuando-hay-que-ir-al-pediatra-y-cuando-a-urgencias.md  → ref `preguntas-frecuentes/cuando-hay-que-ir-al-pediatra-y-cuando-a-urgencias/`  → cat `guias-historia`  (¿Cuándo hay que ir al pediatra y cuándo a urgencias?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de enfermería y atención primaria (cat `enfermeria-ap`, nivel `enf`), sacadas de estas mismas fichas (cuidados, educación sanitaria a familias, vacunación, cribados, derivación, seguridad). Las otras 40 llevan nivel `est` y la cat indicada en cada ficha.

@@ -1,0 +1,26 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 1 de Pediatripedia (parte 1 de 4). Lee primero /home/user/pediatripedia/tools/prompt-exam-ped.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/pediatripedia/tools/exam/out/lote1/q1.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/neonatologia/01-el-recien-nacido-sano-primeros-dias.md  → ref `neonatologia/el-recien-nacido-sano-primeros-dias/`  → cat `neonatologia`  (El recién nacido sano: primeros días)
+- src/es/neonatologia/21-displasia-broncopulmonar.md  → ref `neonatologia/displasia-broncopulmonar/`  → cat `neonatologia`  (Displasia broncopulmonar)
+- src/es/nino-sano/07-alimentacion-saludable-en-la-infancia-y-la-adolescencia.md  → ref `nino-sano/alimentacion-saludable-en-la-infancia-y-la-adolescencia/`  → cat `nino-sano-vacunas`  (Alimentación saludable en la infancia y la adolescencia)
+- src/es/nino-sano/27-vacunas-frente-al-neumococo-y-el-meningococo.md  → ref `nino-sano/vacunas-frente-al-neumococo-y-el-meningococo/`  → cat `nino-sano-vacunas`  (Vacunas frente al neumococo y el meningococo)
+- src/es/nino-sano/47-acoso-escolar-y-ciberacoso.md  → ref `nino-sano/acoso-escolar-y-ciberacoso/`  → cat `nino-sano-vacunas`  (Acoso escolar y ciberacoso)
+- src/es/enfermedades/17-sarampion.md  → ref `enfermedades/sarampion/`  → cat `infecciones`  (Sarampión)
+- src/es/enfermedades/37-errores-innatos-de-la-inmunidad.md  → ref `enfermedades/errores-innatos-de-la-inmunidad/`  → cat `resp-digestivo`  (Errores innatos de la inmunidad)
+- src/es/enfermedades/57-hipertension-arterial-en-la-infancia.md  → ref `enfermedades/hipertension-arterial-en-la-infancia/`  → cat `cardio-renal-endo-hemato`  (Hipertensión arterial en la infancia)
+- src/es/enfermedades/77-paralisis-cerebral.md  → ref `enfermedades/paralisis-cerebral/`  → cat `neuro-desarrollo`  (Parálisis cerebral)
+- src/es/enfermedades/97-anemia-ferropenica.md  → ref `enfermedades/anemia-ferropenica/`  → cat `cardio-renal-endo-hemato`  (Anemia ferropénica)
+- src/es/enfermedades/117-dolores-de-crecimiento.md  → ref `enfermedades/dolores-de-crecimiento/`  → cat `piel-huesos`  (Dolores de crecimiento)
+- src/es/urgencias/06-convulsion-en-urgencias.md  → ref `urgencias/convulsion-en-urgencias/`  → cat `urgencias`  (Convulsión en urgencias)
+- src/es/pruebas/07-radiografia-en-pediatria.md  → ref `pruebas/radiografia-en-pediatria/`  → cat `pruebas-tratamientos-farmacos`  (Radiografía en pediatría)
+- src/es/tratamientos/05-oxigenoterapia-y-alto-flujo.md  → ref `tratamientos/oxigenoterapia-y-alto-flujo/`  → cat `pruebas-tratamientos-farmacos`  (Oxigenoterapia y alto flujo)
+- src/es/farmacos/01-paracetamol-en-la-infancia.md  → ref `farmacos/paracetamol-en-la-infancia/`  → cat `pruebas-tratamientos-farmacos`  (Paracetamol en la infancia)
+- src/es/guias/01-asociacion-espanola-de-pediatria.md  → ref `guias/asociacion-espanola-de-pediatria/`  → cat `guias-historia`  (Asociación Española de Pediatría (AEP))
+- src/es/novedades/11-resurgimiento-del-sarampion-y-la-tos-ferina.md  → ref `novedades/resurgimiento-del-sarampion-y-la-tos-ferina/`  → cat `guias-historia`  (Resurgimiento del sarampión y la tos ferina)
+- src/es/personajes/04-jeronimo-soriano.md  → ref `personajes/jeronimo-soriano/`  → cat `guias-historia`  (Jerónimo Soriano)
+- src/es/personajes/24-dilip-mahalanabis.md  → ref `personajes/dilip-mahalanabis/`  → cat `guias-historia`  (Dilip Mahalanabis)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de enfermería y atención primaria (cat `enfermeria-ap`, nivel `enf`), sacadas de estas mismas fichas (cuidados, educación sanitaria a familias, vacunación, cribados, derivación, seguridad). Las otras 40 llevan nivel `est` y la cat indicada en cada ficha.

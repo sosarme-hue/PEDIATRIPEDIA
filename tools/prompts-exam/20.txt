@@ -1,0 +1,25 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 5 de Pediatripedia (parte 4 de 4). Lee primero /home/user/pediatripedia/tools/prompt-exam-ped.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/pediatripedia/tools/exam/out/lote5/q4.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/neonatologia/20-sindrome-de-dificultad-respiratoria-del-prematuro.md  → ref `neonatologia/sindrome-de-dificultad-respiratoria-del-prematuro/`  → cat `neonatologia`  (Síndrome de dificultad respiratoria del prematuro)
+- src/es/nino-sano/06-alimentacion-del-nino-de-1-a-3-anos.md  → ref `nino-sano/alimentacion-del-nino-de-1-a-3-anos/`  → cat `nino-sano-vacunas`  (Alimentación del niño de 1 a 3 años)
+- src/es/nino-sano/26-vacuna-triple-virica.md  → ref `nino-sano/vacuna-triple-virica/`  → cat `nino-sano-vacunas`  (Vacuna triple vírica)
+- src/es/nino-sano/46-salud-sexual-y-anticoncepcion-en-la-adolescencia.md  → ref `nino-sano/salud-sexual-y-anticoncepcion-en-la-adolescencia/`  → cat `nino-sano-vacunas`  (Salud sexual y anticoncepción en la adolescencia)
+- src/es/enfermedades/16-varicela.md  → ref `enfermedades/varicela/`  → cat `infecciones`  (Varicela)
+- src/es/enfermedades/36-alergia-a-medicamentos-en-la-infancia.md  → ref `enfermedades/alergia-a-medicamentos-en-la-infancia/`  → cat `resp-digestivo`  (Alergia a medicamentos en la infancia)
+- src/es/enfermedades/56-sindrome-inflamatorio-multisistemico-pediatrico.md  → ref `enfermedades/sindrome-inflamatorio-multisistemico-pediatrico/`  → cat `cardio-renal-endo-hemato`  (Síndrome inflamatorio multisistémico pediátrico (SIM-P))
+- src/es/enfermedades/76-cefalea-en-la-infancia.md  → ref `enfermedades/cefalea-en-la-infancia/`  → cat `neuro-desarrollo`  (Cefalea en la infancia)
+- src/es/enfermedades/96-hipotiroidismo-congenito-y-tiroides-en-la-infancia.md  → ref `enfermedades/hipotiroidismo-congenito-y-tiroides-en-la-infancia/`  → cat `cardio-renal-endo-hemato`  (Hipotiroidismo congénito y tiroides en la infancia)
+- src/es/enfermedades/116-cojera-en-el-nino.md  → ref `enfermedades/cojera-en-el-nino/`  → cat `piel-huesos`  (Cojera en el niño)
+- src/es/urgencias/05-dificultad-respiratoria.md  → ref `urgencias/dificultad-respiratoria/`  → cat `urgencias`  (Dificultad respiratoria)
+- src/es/pruebas/06-pulsioximetria.md  → ref `pruebas/pulsioximetria/`  → cat `pruebas-tratamientos-farmacos`  (Pulsioximetría)
+- src/es/tratamientos/04-inhaladores-y-camaras-espaciadoras.md  → ref `tratamientos/inhaladores-y-camaras-espaciadoras/`  → cat `pruebas-tratamientos-farmacos`  (Inhaladores y cámaras espaciadoras)
+- src/es/tratamientos/24-tratamientos-del-cancer-infantil.md  → ref `tratamientos/tratamientos-del-cancer-infantil/`  → cat `pruebas-tratamientos-farmacos`  (Tratamientos del cáncer infantil)
+- src/es/farmacos/20-dosificacion-de-farmacos-en-pediatria.md  → ref `farmacos/dosificacion-de-farmacos-en-pediatria/`  → cat `pruebas-tratamientos-farmacos`  (Dosificación de fármacos en pediatría)
+- src/es/novedades/10-inteligencia-artificial-en-pediatria.md  → ref `novedades/inteligencia-artificial-en-pediatria/`  → cat `guias-historia`  (Inteligencia artificial en pediatría)
+- src/es/personajes/03-thomas-phaire.md  → ref `personajes/thomas-phaire/`  → cat `guias-historia`  (Thomas Phaire)
+- src/es/personajes/23-tomisaku-kawasaki.md  → ref `personajes/tomisaku-kawasaki/`  → cat `guias-historia`  (Tomisaku Kawasaki)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de enfermería y atención primaria (cat `enfermeria-ap`, nivel `enf`), sacadas de estas mismas fichas (cuidados, educación sanitaria a familias, vacunación, cribados, derivación, seguridad). Las otras 40 llevan nivel `est` y la cat indicada en cada ficha.

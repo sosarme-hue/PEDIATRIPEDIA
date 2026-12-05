@@ -1,0 +1,26 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 3 de Pediatripedia (parte 4 de 4). Lee primero /home/user/pediatripedia/tools/prompt-exam-ped.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/pediatripedia/tools/exam/out/lote3/q4.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/neonatologia/12-infeccion-por-estreptococo-del-grupo-b-en-el-recien-nacido.md  → ref `neonatologia/infeccion-por-estreptococo-del-grupo-b-en-el-recien-nacido/`  → cat `neonatologia`  (Infección por estreptococo del grupo B en el recién nacido)
+- src/es/neonatologia/32-hernia-diafragmatica-congenita.md  → ref `neonatologia/hernia-diafragmatica-congenita/`  → cat `neonatologia`  (Hernia diafragmática congénita)
+- src/es/nino-sano/18-denticion-y-salud-bucodental.md  → ref `nino-sano/denticion-y-salud-bucodental/`  → cat `nino-sano-vacunas`  (Dentición y salud bucodental)
+- src/es/nino-sano/38-proteccion-solar-en-la-infancia.md  → ref `nino-sano/proteccion-solar-en-la-infancia/`  → cat `nino-sano-vacunas`  (Protección solar en la infancia)
+- src/es/enfermedades/08-bronquiolitis.md  → ref `enfermedades/bronquiolitis/`  → cat `infecciones`  (Bronquiolitis)
+- src/es/enfermedades/28-tos-cronica-en-la-infancia.md  → ref `enfermedades/tos-cronica-en-la-infancia/`  → cat `resp-digestivo`  (Tos crónica en la infancia)
+- src/es/enfermedades/48-hernias-inguinal-y-umbilical.md  → ref `enfermedades/hernias-inguinal-y-umbilical/`  → cat `resp-digestivo`  (Hernias inguinal y umbilical)
+- src/es/enfermedades/68-tetralogia-de-fallot.md  → ref `enfermedades/tetralogia-de-fallot/`  → cat `cardio-renal-endo-hemato`  (Tetralogía de Fallot)
+- src/es/enfermedades/88-distrofias-musculares.md  → ref `enfermedades/distrofias-musculares/`  → cat `neuro-desarrollo`  (Distrofias musculares)
+- src/es/enfermedades/108-hemofilia.md  → ref `enfermedades/hemofilia/`  → cat `cardio-renal-endo-hemato`  (Hemofilia)
+- src/es/enfermedades/128-psoriasis-infantil.md  → ref `enfermedades/psoriasis-infantil/`  → cat `piel-huesos`  (Psoriasis infantil)
+- src/es/urgencias/17-abdomen-agudo.md  → ref `urgencias/abdomen-agudo/`  → cat `urgencias`  (Abdomen agudo)
+- src/es/pruebas/18-cribado-de-la-audicion-y-la-vision.md  → ref `pruebas/cribado-de-la-audicion-y-la-vision/`  → cat `pruebas-tratamientos-farmacos`  (Cribado de la audición y la visión)
+- src/es/tratamientos/16-terapias-genicas-en-pediatria.md  → ref `tratamientos/terapias-genicas-en-pediatria/`  → cat `pruebas-tratamientos-farmacos`  (Terapias génicas en pediatría)
+- src/es/farmacos/12-ondansetron.md  → ref `farmacos/ondansetron/`  → cat `pruebas-tratamientos-farmacos`  (Ondansetrón)
+- src/es/novedades/02-vacuna-materna-frente-al-vrs.md  → ref `novedades/vacuna-materna-frente-al-vrs/`  → cat `guias-historia`  (Vacuna materna frente al VRS)
+- src/es/historia/10-la-rehidratacion-oral-el-gran-avance-del-siglo.md  → ref `historia/la-rehidratacion-oral-el-gran-avance-del-siglo/`  → cat `guias-historia`  (La rehidratación oral, el gran avance del siglo)
+- src/es/personajes/15-virginia-apgar.md  → ref `personajes/virginia-apgar/`  → cat `guias-historia`  (Virginia Apgar)
+- src/es/preguntas-frecuentes/09-necesita-antibiotico.md  → ref `preguntas-frecuentes/necesita-antibiotico/`  → cat `guias-historia`  (¿Necesita antibiótico?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de enfermería y atención primaria (cat `enfermeria-ap`, nivel `enf`), sacadas de estas mismas fichas (cuidados, educación sanitaria a familias, vacunación, cribados, derivación, seguridad). Las otras 40 llevan nivel `est` y la cat indicada en cada ficha.

@@ -152,7 +152,7 @@ AGES = [("newborn", "Recién nacido", "Newborn", "0–28 días", "0–28 days", 
         ("school", "Escolar", "School age", "6–11 años", "6–11 years", "Aprendizaje, actividad y bienestar.", "Learning, activity and wellbeing."),
         ("teen", "Adolescencia", "Adolescence", "12–18 años", "12–18 years", "Autonomía, salud emocional y transición.", "Autonomy, emotional health and transition.")]
 FACES = ["person-virginia-apgar", "person-edward-jenner", "person-helen-taussig", "person-jonas-salk-y-albert-sabin", "person-janusz-korczak", "person-cicely-williams"]
-HP_BIG = ["histor-la-rehidratacion-oral-el-gran", "histor-las-incubadoras-y-el-nacimie", "histor-la-poliomielitis-y-sus-vacun"]
+HP_BIG = ["histor-la-rehidratacion-oral-el-gr", "histor-las-incubadoras-y-el-nacimi", "histor-la-poliomielitis-y-sus-vacu"]
 NETWORK_HOME = [("Medpedia", "https://medpedia.net/"), ("Gynecolopedia", "https://gynecolopedia.com/"), ("Enfermeria.si", "https://enfermeria.si/"), ("Cardiolopedia", "https://cardiolopedia.com/"),
                 ("Neurolopedia", "https://neurolopedia.com/"), ("Pulmonopedia", "https://pulmonopedia.com/"), ("Gastroenteropedia", "https://gastroenteropedia.com/"), ("Microbiolopedia", "https://microbiolopedia.com/"),
                 ("Epidemiopedia", "https://epidemiopedia.com/"), ("Hormonapedia", "https://hormonapedia.com/"), ("Geneticapedia", "https://geneticapedia.com/"), ("Psycholopedia", "https://psycholopedia.com/"),

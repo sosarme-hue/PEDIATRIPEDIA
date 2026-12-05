@@ -1,0 +1,26 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 1 de Pediatripedia (parte 4 de 4). Lee primero /home/user/pediatripedia/tools/prompt-exam-ped.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/pediatripedia/tools/exam/out/lote1/q4.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/neonatologia/04-cribado-neonatal-de-metabolopatias.md  → ref `neonatologia/cribado-neonatal-de-metabolopatias/`  → cat `neonatologia`  (Cribado neonatal de metabolopatías (prueba del talón))
+- src/es/neonatologia/24-hemorragia-intraventricular-y-leucomalacia.md  → ref `neonatologia/hemorragia-intraventricular-y-leucomalacia/`  → cat `neonatologia`  (Hemorragia intraventricular y leucomalacia)
+- src/es/nino-sano/10-el-nino-que-no-come.md  → ref `nino-sano/el-nino-que-no-come/`  → cat `nino-sano-vacunas`  (El niño que no come)
+- src/es/nino-sano/30-vacuna-del-virus-del-papiloma-humano.md  → ref `nino-sano/vacuna-del-virus-del-papiloma-humano/`  → cat `nino-sano-vacunas`  (Vacuna del virus del papiloma humano)
+- src/es/nino-sano/50-transicion-a-la-atencion-de-adultos.md  → ref `nino-sano/transicion-a-la-atencion-de-adultos/`  → cat `nino-sano-vacunas`  (Transición a la atención de adultos)
+- src/es/enfermedades/20-escarlatina-y-estreptococo-del-grupo-a.md  → ref `enfermedades/escarlatina-y-estreptococo-del-grupo-a/`  → cat `infecciones`  (Escarlatina y estreptococo del grupo A)
+- src/es/enfermedades/40-estrenimiento-infantil.md  → ref `enfermedades/estrenimiento-infantil/`  → cat `resp-digestivo`  (Estreñimiento infantil)
+- src/es/enfermedades/60-reflujo-vesicoureteral-e-hidronefrosis.md  → ref `enfermedades/reflujo-vesicoureteral-e-hidronefrosis/`  → cat `cardio-renal-endo-hemato`  (Reflujo vesicoureteral e hidronefrosis)
+- src/es/enfermedades/80-retraso-del-desarrollo-y-discapacidad-intelectual.md  → ref `enfermedades/retraso-del-desarrollo-y-discapacidad-intelectual/`  → cat `neuro-desarrollo`  (Retraso del desarrollo y discapacidad intelectual)
+- src/es/enfermedades/100-leucemia-en-la-infancia.md  → ref `enfermedades/leucemia-en-la-infancia/`  → cat `cardio-renal-endo-hemato`  (Leucemia en la infancia)
+- src/es/enfermedades/120-artritis-idiopatica-juvenil.md  → ref `enfermedades/artritis-idiopatica-juvenil/`  → cat `piel-huesos`  (Artritis idiopática juvenil)
+- src/es/urgencias/09-quemaduras.md  → ref `urgencias/quemaduras/`  → cat `urgencias`  (Quemaduras)
+- src/es/pruebas/10-electroencefalograma.md  → ref `pruebas/electroencefalograma/`  → cat `pruebas-tratamientos-farmacos`  (Electroencefalograma)
+- src/es/tratamientos/08-surfactante-y-ventilacion-en-el-prematuro.md  → ref `tratamientos/surfactante-y-ventilacion-en-el-prematuro/`  → cat `pruebas-tratamientos-farmacos`  (Surfactante y ventilación en el prematuro)
+- src/es/farmacos/04-cefalosporinas-en-pediatria.md  → ref `farmacos/cefalosporinas-en-pediatria/`  → cat `pruebas-tratamientos-farmacos`  (Cefalosporinas en pediatría)
+- src/es/guias/04-american-academy-of-pediatrics.md  → ref `guias/american-academy-of-pediatrics/`  → cat `guias-historia`  (American Academy of Pediatrics (AAP))
+- src/es/historia/02-las-inclusas-y-el-abandono-infantil.md  → ref `historia/las-inclusas-y-el-abandono-infantil/`  → cat `guias-historia`  (Las inclusas y el abandono infantil)
+- src/es/personajes/07-abraham-jacobi.md  → ref `personajes/abraham-jacobi/`  → cat `guias-historia`  (Abraham Jacobi)
+- src/es/preguntas-frecuentes/01-cuando-llevar-a-un-nino-con-fiebre-a-urgencias.md  → ref `preguntas-frecuentes/cuando-llevar-a-un-nino-con-fiebre-a-urgencias/`  → cat `guias-historia`  (¿Cuándo llevar a un niño con fiebre a urgencias?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de enfermería y atención primaria (cat `enfermeria-ap`, nivel `enf`), sacadas de estas mismas fichas (cuidados, educación sanitaria a familias, vacunación, cribados, derivación, seguridad). Las otras 40 llevan nivel `est` y la cat indicada en cada ficha.

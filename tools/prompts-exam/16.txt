@@ -1,0 +1,26 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 4 de Pediatripedia (parte 4 de 4). Lee primero /home/user/pediatripedia/tools/prompt-exam-ped.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/pediatripedia/tools/exam/out/lote4/q4.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/neonatologia/16-sindrome-de-abstinencia-neonatal.md  → ref `neonatologia/sindrome-de-abstinencia-neonatal/`  → cat `neonatologia`  (Síndrome de abstinencia neonatal)
+- src/es/nino-sano/02-problemas-frecuentes-de-la-lactancia.md  → ref `nino-sano/problemas-frecuentes-de-la-lactancia/`  → cat `nino-sano-vacunas`  (Problemas frecuentes de la lactancia)
+- src/es/nino-sano/22-microcefalia-y-macrocefalia.md  → ref `nino-sano/microcefalia-y-macrocefalia/`  → cat `nino-sano-vacunas`  (Microcefalia y macrocefalia)
+- src/es/nino-sano/42-salud-ambiental-infantil.md  → ref `nino-sano/salud-ambiental-infantil/`  → cat `nino-sano-vacunas`  (Salud ambiental infantil)
+- src/es/enfermedades/12-gastroenteritis-aguda.md  → ref `enfermedades/gastroenteritis-aguda/`  → cat `infecciones`  (Gastroenteritis aguda)
+- src/es/enfermedades/32-alergia-alimentaria.md  → ref `enfermedades/alergia-alimentaria/`  → cat `resp-digestivo`  (Alergia alimentaria)
+- src/es/enfermedades/52-atresia-biliar.md  → ref `enfermedades/atresia-biliar/`  → cat `resp-digestivo`  (Atresia biliar)
+- src/es/enfermedades/72-glomerulonefritis.md  → ref `enfermedades/glomerulonefritis/`  → cat `cardio-renal-endo-hemato`  (Glomerulonefritis)
+- src/es/enfermedades/92-tics-y-sindrome-de-tourette.md  → ref `enfermedades/tics-y-sindrome-de-tourette/`  → cat `neuro-desarrollo`  (Tics y síndrome de Tourette)
+- src/es/enfermedades/112-dermatitis-del-panal.md  → ref `enfermedades/dermatitis-del-panal/`  → cat `piel-huesos`  (Dermatitis del pañal)
+- src/es/urgencias/01-signos-de-alarma-en-el-nino-enfermo.md  → ref `urgencias/signos-de-alarma-en-el-nino-enfermo/`  → cat `urgencias`  (Signos de alarma en el niño enfermo)
+- src/es/pruebas/02-analisis-de-sangre-en-la-infancia.md  → ref `pruebas/analisis-de-sangre-en-la-infancia/`  → cat `pruebas-tratamientos-farmacos`  (Análisis de sangre en la infancia)
+- src/es/pruebas/22-endoscopia-digestiva-pediatrica.md  → ref `pruebas/endoscopia-digestiva-pediatrica/`  → cat `pruebas-tratamientos-farmacos`  (Endoscopia digestiva pediátrica)
+- src/es/tratamientos/20-tratamiento-del-asma.md  → ref `tratamientos/tratamiento-del-asma/`  → cat `pruebas-tratamientos-farmacos`  (Tratamiento del asma)
+- src/es/farmacos/16-metilfenidato-y-otros-farmacos-para-el-tdah.md  → ref `farmacos/metilfenidato-y-otros-farmacos-para-el-tdah/`  → cat `pruebas-tratamientos-farmacos`  (Metilfenidato y otros fármacos para el TDAH)
+- src/es/novedades/06-pancreas-artificial-en-ninos.md  → ref `novedades/pancreas-artificial-en-ninos/`  → cat `guias-historia`  (Páncreas artificial en niños)
+- src/es/historia/14-dormir-boca-arriba-la-caida-de-la-muerte-subita.md  → ref `historia/dormir-boca-arriba-la-caida-de-la-muerte-subita/`  → cat `guias-historia`  (Dormir boca arriba: la caída de la muerte súbita)
+- src/es/personajes/19-sidney-farber.md  → ref `personajes/sidney-farber/`  → cat `guias-historia`  (Sidney Farber)
+- src/es/preguntas-frecuentes/13-que-debe-tener-el-botiquin-de-casa.md  → ref `preguntas-frecuentes/que-debe-tener-el-botiquin-de-casa/`  → cat `guias-historia`  (¿Qué debe tener el botiquín de casa?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de enfermería y atención primaria (cat `enfermeria-ap`, nivel `enf`), sacadas de estas mismas fichas (cuidados, educación sanitaria a familias, vacunación, cribados, derivación, seguridad). Las otras 40 llevan nivel `est` y la cat indicada en cada ficha.

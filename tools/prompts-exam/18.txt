@@ -1,0 +1,25 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 5 de Pediatripedia (parte 2 de 4). Lee primero /home/user/pediatripedia/tools/prompt-exam-ped.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/pediatripedia/tools/exam/out/lote5/q2.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/neonatologia/18-encefalopatia-hipoxico-isquemica.md  → ref `neonatologia/encefalopatia-hipoxico-isquemica/`  → cat `neonatologia`  (Encefalopatía hipóxico-isquémica)
+- src/es/nino-sano/04-alimentacion-complementaria.md  → ref `nino-sano/alimentacion-complementaria/`  → cat `nino-sano-vacunas`  (Alimentación complementaria)
+- src/es/nino-sano/24-calendario-de-vacunacion-infantil.md  → ref `nino-sano/calendario-de-vacunacion-infantil/`  → cat `nino-sano-vacunas`  (Calendario de vacunación infantil)
+- src/es/nino-sano/44-salud-mental-en-la-adolescencia.md  → ref `nino-sano/salud-mental-en-la-adolescencia/`  → cat `nino-sano-vacunas`  (Salud mental en la adolescencia)
+- src/es/enfermedades/14-meningitis.md  → ref `enfermedades/meningitis/`  → cat `infecciones`  (Meningitis)
+- src/es/enfermedades/34-anafilaxia-en-la-infancia.md  → ref `enfermedades/anafilaxia-en-la-infancia/`  → cat `resp-digestivo`  (Anafilaxia en la infancia)
+- src/es/enfermedades/54-soplos-cardiacos-en-la-infancia.md  → ref `enfermedades/soplos-cardiacos-en-la-infancia/`  → cat `cardio-renal-endo-hemato`  (Soplos cardíacos en la infancia)
+- src/es/enfermedades/74-convulsiones-febriles.md  → ref `enfermedades/convulsiones-febriles/`  → cat `neuro-desarrollo`  (Convulsiones febriles)
+- src/es/enfermedades/94-talla-baja.md  → ref `enfermedades/talla-baja/`  → cat `cardio-renal-endo-hemato`  (Talla baja)
+- src/es/enfermedades/114-urticaria.md  → ref `enfermedades/urticaria/`  → cat `piel-huesos`  (Urticaria)
+- src/es/urgencias/03-atragantamiento-y-cuerpo-extrano.md  → ref `urgencias/atragantamiento-y-cuerpo-extrano/`  → cat `urgencias`  (Atragantamiento y cuerpo extraño)
+- src/es/pruebas/04-pruebas-rapidas-de-estreptococo-gripe-y-vrs.md  → ref `pruebas/pruebas-rapidas-de-estreptococo-gripe-y-vrs/`  → cat `pruebas-tratamientos-farmacos`  (Pruebas rápidas de estreptococo, gripe y VRS)
+- src/es/tratamientos/02-uso-prudente-de-antibioticos-en-la-infancia.md  → ref `tratamientos/uso-prudente-de-antibioticos-en-la-infancia/`  → cat `pruebas-tratamientos-farmacos`  (Uso prudente de antibióticos en la infancia)
+- src/es/tratamientos/22-logopedia-y-apoyos-al-desarrollo.md  → ref `tratamientos/logopedia-y-apoyos-al-desarrollo/`  → cat `pruebas-tratamientos-farmacos`  (Logopedia y apoyos al desarrollo)
+- src/es/farmacos/18-midazolam-bucal-e-intranasal.md  → ref `farmacos/midazolam-bucal-e-intranasal/`  → cat `pruebas-tratamientos-farmacos`  (Midazolam bucal e intranasal)
+- src/es/novedades/08-introduccion-precoz-de-alergenos.md  → ref `novedades/introduccion-precoz-de-alergenos/`  → cat `guias-historia`  (Introducción precoz de alérgenos)
+- src/es/personajes/01-soranos-de-efeso.md  → ref `personajes/soranos-de-efeso/`  → cat `guias-historia`  (Soranos de Éfeso)
+- src/es/personajes/21-mary-ellen-avery.md  → ref `personajes/mary-ellen-avery/`  → cat `guias-historia`  (Mary Ellen Avery)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de enfermería y atención primaria (cat `enfermeria-ap`, nivel `enf`), sacadas de estas mismas fichas (cuidados, educación sanitaria a familias, vacunación, cribados, derivación, seguridad). Las otras 40 llevan nivel `est` y la cat indicada en cada ficha.

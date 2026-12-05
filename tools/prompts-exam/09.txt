@@ -1,0 +1,26 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 3 de Pediatripedia (parte 1 de 4). Lee primero /home/user/pediatripedia/tools/prompt-exam-ped.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/pediatripedia/tools/exam/out/lote3/q1.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/neonatologia/09-ictericia-neonatal.md  → ref `neonatologia/ictericia-neonatal/`  → cat `neonatologia`  (Ictericia neonatal)
+- src/es/neonatologia/29-cardiopatias-congenitas.md  → ref `neonatologia/cardiopatias-congenitas/`  → cat `neonatologia`  (Cardiopatías congénitas)
+- src/es/nino-sano/15-sueno-infantil.md  → ref `nino-sano/sueno-infantil/`  → cat `nino-sano-vacunas`  (Sueño infantil)
+- src/es/nino-sano/35-muerte-subita-del-lactante-y-sueno-seguro.md  → ref `nino-sano/muerte-subita-del-lactante-y-sueno-seguro/`  → cat `nino-sano-vacunas`  (Muerte súbita del lactante y sueño seguro)
+- src/es/enfermedades/05-otitis-media-aguda.md  → ref `enfermedades/otitis-media-aguda/`  → cat `infecciones`  (Otitis media aguda)
+- src/es/enfermedades/25-mononucleosis-infecciosa.md  → ref `enfermedades/mononucleosis-infecciosa/`  → cat `infecciones`  (Mononucleosis infecciosa)
+- src/es/enfermedades/45-estenosis-hipertrofica-de-piloro.md  → ref `enfermedades/estenosis-hipertrofica-de-piloro/`  → cat `resp-digestivo`  (Estenosis hipertrófica de píloro)
+- src/es/enfermedades/65-escroto-agudo-y-torsion-testicular.md  → ref `enfermedades/escroto-agudo-y-torsion-testicular/`  → cat `cardio-renal-endo-hemato`  (Escroto agudo y torsión testicular)
+- src/es/enfermedades/85-autolesiones-y-riesgo-de-suicidio-en-adolescentes.md  → ref `enfermedades/autolesiones-y-riesgo-de-suicidio-en-adolescentes/`  → cat `neuro-desarrollo`  (Autolesiones y riesgo de suicidio en adolescentes)
+- src/es/enfermedades/105-hiperplasia-suprarrenal-congenita.md  → ref `enfermedades/hiperplasia-suprarrenal-congenita/`  → cat `cardio-renal-endo-hemato`  (Hiperplasia suprarrenal congénita)
+- src/es/enfermedades/125-el-nino-con-enfermedad-cronica-y-cuidados-paliativos-pediatricos.md  → ref `enfermedades/el-nino-con-enfermedad-cronica-y-cuidados-paliativos-pediatricos/`  → cat `piel-huesos`  (El niño con enfermedad crónica y cuidados paliativos pediátricos)
+- src/es/urgencias/14-cetoacidosis-diabetica.md  → ref `urgencias/cetoacidosis-diabetica/`  → cat `urgencias`  (Cetoacidosis diabética)
+- src/es/pruebas/15-edad-osea.md  → ref `pruebas/edad-osea/`  → cat `pruebas-tratamientos-farmacos`  (Edad ósea)
+- src/es/tratamientos/13-cirugia-pediatrica-frecuente.md  → ref `tratamientos/cirugia-pediatrica-frecuente/`  → cat `pruebas-tratamientos-farmacos`  (Cirugía pediátrica frecuente)
+- src/es/farmacos/09-corticoides-orales-dexametasona-y-prednisolona.md  → ref `farmacos/corticoides-orales-dexametasona-y-prednisolona/`  → cat `pruebas-tratamientos-farmacos`  (Corticoides orales: dexametasona y prednisolona)
+- src/es/guias/09-european-resuscitation-council-soporte-vital-pediatrico.md  → ref `guias/european-resuscitation-council-soporte-vital-pediatrico/`  → cat `guias-historia`  (European Resuscitation Council: soporte vital pediátrico)
+- src/es/historia/07-la-poliomielitis-y-sus-vacunas.md  → ref `historia/la-poliomielitis-y-sus-vacunas/`  → cat `guias-historia`  (La poliomielitis y sus vacunas)
+- src/es/personajes/12-janusz-korczak.md  → ref `personajes/janusz-korczak/`  → cat `guias-historia`  (Janusz Korczak)
+- src/es/preguntas-frecuentes/06-es-normal-que-mi-bebe-llore-tanto.md  → ref `preguntas-frecuentes/es-normal-que-mi-bebe-llore-tanto/`  → cat `guias-historia`  (¿Es normal que mi bebé llore tanto?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de enfermería y atención primaria (cat `enfermeria-ap`, nivel `enf`), sacadas de estas mismas fichas (cuidados, educación sanitaria a familias, vacunación, cribados, derivación, seguridad). Las otras 40 llevan nivel `est` y la cat indicada en cada ficha.

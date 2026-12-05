@@ -1,0 +1,26 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 2 de Pediatripedia (parte 3 de 4). Lee primero /home/user/pediatripedia/tools/prompt-exam-ped.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/pediatripedia/tools/exam/out/lote2/q3.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/neonatologia/07-lesiones-benignas-de-la-piel-del-recien-nacido.md  → ref `neonatologia/lesiones-benignas-de-la-piel-del-recien-nacido/`  → cat `neonatologia`  (Lesiones benignas de la piel del recién nacido)
+- src/es/neonatologia/27-bajo-peso-al-nacer-y-crecimiento-intrauterino-restringido.md  → ref `neonatologia/bajo-peso-al-nacer-y-crecimiento-intrauterino-restringido/`  → cat `neonatologia`  (Bajo peso al nacer y crecimiento intrauterino restringido)
+- src/es/nino-sano/13-desarrollo-psicomotor.md  → ref `nino-sano/desarrollo-psicomotor/`  → cat `nino-sano-vacunas`  (Desarrollo psicomotor)
+- src/es/nino-sano/33-seguridad-de-las-vacunas-y-dudas-de-las-familias.md  → ref `nino-sano/seguridad-de-las-vacunas-y-dudas-de-las-familias/`  → cat `nino-sano-vacunas`  (Seguridad de las vacunas y dudas de las familias)
+- src/es/enfermedades/03-resfriado-comun.md  → ref `enfermedades/resfriado-comun/`  → cat `infecciones`  (Resfriado común)
+- src/es/enfermedades/23-piojos-y-oxiuros.md  → ref `enfermedades/piojos-y-oxiuros/`  → cat `infecciones`  (Piojos y oxiuros)
+- src/es/enfermedades/43-enfermedad-celiaca.md  → ref `enfermedades/enfermedad-celiaca/`  → cat `resp-digestivo`  (Enfermedad celíaca)
+- src/es/enfermedades/63-criptorquidia.md  → ref `enfermedades/criptorquidia/`  → cat `cardio-renal-endo-hemato`  (Criptorquidia)
+- src/es/enfermedades/83-ansiedad-y-depresion-en-la-infancia.md  → ref `enfermedades/ansiedad-y-depresion-en-la-infancia/`  → cat `neuro-desarrollo`  (Ansiedad y depresión en la infancia)
+- src/es/enfermedades/103-hipertiroidismo-en-la-infancia.md  → ref `enfermedades/hipertiroidismo-en-la-infancia/`  → cat `cardio-renal-endo-hemato`  (Hipertiroidismo en la infancia)
+- src/es/enfermedades/123-hipoacusia-infantil.md  → ref `enfermedades/hipoacusia-infantil/`  → cat `piel-huesos`  (Hipoacusia infantil)
+- src/es/urgencias/12-fracturas-y-esguinces.md  → ref `urgencias/fracturas-y-esguinces/`  → cat `urgencias`  (Fracturas y esguinces)
+- src/es/pruebas/13-pruebas-de-alergia.md  → ref `pruebas/pruebas-de-alergia/`  → cat `pruebas-tratamientos-farmacos`  (Pruebas de alergia)
+- src/es/tratamientos/11-tratamiento-del-tdah.md  → ref `tratamientos/tratamiento-del-tdah/`  → cat `pruebas-tratamientos-farmacos`  (Tratamiento del TDAH)
+- src/es/farmacos/07-corticoides-inhalados.md  → ref `farmacos/corticoides-inhalados/`  → cat `pruebas-tratamientos-farmacos`  (Corticoides inhalados)
+- src/es/guias/07-oms-y-unicef-salud-infantil.md  → ref `guias/oms-y-unicef-salud-infantil/`  → cat `guias-historia`  (OMS y UNICEF: salud infantil)
+- src/es/historia/05-las-gotas-de-leche-y-la-lucha-contra-la-mortalidad-infantil.md  → ref `historia/las-gotas-de-leche-y-la-lucha-contra-la-mortalidad-infantil/`  → cat `guias-historia`  (Las gotas de leche y la lucha contra la mortalidad infantil)
+- src/es/personajes/10-theodor-escherich.md  → ref `personajes/theodor-escherich/`  → cat `guias-historia`  (Theodor Escherich)
+- src/es/preguntas-frecuentes/04-cuando-empezar-a-dar-papillas-y-otros-alimentos.md  → ref `preguntas-frecuentes/cuando-empezar-a-dar-papillas-y-otros-alimentos/`  → cat `guias-historia`  (¿Cuándo empezar a dar papillas y otros alimentos?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de enfermería y atención primaria (cat `enfermeria-ap`, nivel `enf`), sacadas de estas mismas fichas (cuidados, educación sanitaria a familias, vacunación, cribados, derivación, seguridad). Las otras 40 llevan nivel `est` y la cat indicada en cada ficha.

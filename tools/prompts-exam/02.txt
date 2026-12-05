@@ -1,0 +1,26 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 1 de Pediatripedia (parte 2 de 4). Lee primero /home/user/pediatripedia/tools/prompt-exam-ped.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/pediatripedia/tools/exam/out/lote1/q2.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/neonatologia/02-test-de-apgar-y-adaptacion-al-nacer.md  → ref `neonatologia/test-de-apgar-y-adaptacion-al-nacer/`  → cat `neonatologia`  (Test de Apgar y adaptación al nacer)
+- src/es/neonatologia/22-enterocolitis-necrotizante.md  → ref `neonatologia/enterocolitis-necrotizante/`  → cat `neonatologia`  (Enterocolitis necrotizante)
+- src/es/nino-sano/08-vitamina-d-hierro-y-otros-suplementos-en-la-infancia.md  → ref `nino-sano/vitamina-d-hierro-y-otros-suplementos-en-la-infancia/`  → cat `nino-sano-vacunas`  (Vitamina D, hierro y otros suplementos en la infancia)
+- src/es/nino-sano/28-vacuna-de-la-varicela.md  → ref `nino-sano/vacuna-de-la-varicela/`  → cat `nino-sano-vacunas`  (Vacuna de la varicela)
+- src/es/nino-sano/48-acne.md  → ref `nino-sano/acne/`  → cat `nino-sano-vacunas`  (Acné)
+- src/es/enfermedades/18-exantemas-de-la-infancia.md  → ref `enfermedades/exantemas-de-la-infancia/`  → cat `infecciones`  (Exantemas de la infancia)
+- src/es/enfermedades/38-infecciones-recurrentes-en-la-infancia.md  → ref `enfermedades/infecciones-recurrentes-en-la-infancia/`  → cat `resp-digestivo`  (Infecciones recurrentes en la infancia)
+- src/es/enfermedades/58-sincope-y-dolor-toracico-en-el-nino.md  → ref `enfermedades/sincope-y-dolor-toracico-en-el-nino/`  → cat `cardio-renal-endo-hemato`  (Síncope y dolor torácico en el niño)
+- src/es/enfermedades/78-trastorno-del-espectro-autista.md  → ref `enfermedades/trastorno-del-espectro-autista/`  → cat `neuro-desarrollo`  (Trastorno del espectro autista)
+- src/es/enfermedades/98-drepanocitosis.md  → ref `enfermedades/drepanocitosis/`  → cat `cardio-renal-endo-hemato`  (Drepanocitosis)
+- src/es/enfermedades/118-escoliosis.md  → ref `enfermedades/escoliosis/`  → cat `piel-huesos`  (Escoliosis)
+- src/es/urgencias/07-traumatismo-craneal.md  → ref `urgencias/traumatismo-craneal/`  → cat `urgencias`  (Traumatismo craneal)
+- src/es/pruebas/08-ecografia-pediatrica.md  → ref `pruebas/ecografia-pediatrica/`  → cat `pruebas-tratamientos-farmacos`  (Ecografía pediátrica)
+- src/es/tratamientos/06-fototerapia-neonatal.md  → ref `tratamientos/fototerapia-neonatal/`  → cat `pruebas-tratamientos-farmacos`  (Fototerapia neonatal)
+- src/es/farmacos/02-ibuprofeno-en-la-infancia.md  → ref `farmacos/ibuprofeno-en-la-infancia/`  → cat `pruebas-tratamientos-farmacos`  (Ibuprofeno en la infancia)
+- src/es/guias/02-aepap-y-la-pediatria-de-atencion-primaria.md  → ref `guias/aepap-y-la-pediatria-de-atencion-primaria/`  → cat `guias-historia`  (AEPap y la pediatría de atención primaria)
+- src/es/novedades/12-terapias-car-t-en-la-leucemia-infantil.md  → ref `novedades/terapias-car-t-en-la-leucemia-infantil/`  → cat `guias-historia`  (Terapias CAR-T en la leucemia infantil)
+- src/es/personajes/05-nils-rosen-von-rosenstein.md  → ref `personajes/nils-rosen-von-rosenstein/`  → cat `guias-historia`  (Nils Rosén von Rosenstein)
+- src/es/personajes/25-ignacio-ponseti.md  → ref `personajes/ignacio-ponseti/`  → cat `guias-historia`  (Ignacio Ponseti)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de enfermería y atención primaria (cat `enfermeria-ap`, nivel `enf`), sacadas de estas mismas fichas (cuidados, educación sanitaria a familias, vacunación, cribados, derivación, seguridad). Las otras 40 llevan nivel `est` y la cat indicada en cada ficha.
