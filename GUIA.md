@@ -117,7 +117,7 @@ Extensión de la ficha española (la inglesa, equivalente y completa, no un resu
 
 ## Rigor: fuentes actuales (2024-2026)
 
-**Cada ficha (salvo personajes e historia) debe citar al menos dos fuentes de 2024, 2025 o 2026.** Usa la búsqueda web con moderación (como máximo 3 búsquedas por ficha: el cupo de búsquedas es compartido) para comprobar cifras recientes y lo que dudes. Si no puedes comprobar algo, no lo inventes: cítalo de forma menos detallada o quítalo.
+**Cada ficha (salvo personajes e historia) debe citar al menos dos fuentes de 2024, 2025 o 2026.** Usa la búsqueda web con moderación (como máximo 2 búsquedas por ficha: el cupo de búsquedas es compartido) para comprobar cifras recientes y lo que dudes. Si no puedes comprobar algo, no lo inventes: cítalo de forma menos detallada o quítalo.
 
 Referencias de partida (comprueba la edición vigente):
 - **España:** AEP (Manual de urgencias de la SEUP, protocolos de la AEP en anpediatria/aeped.es, Anales de Pediatría), AEPap y PrevInfad (recomendaciones preventivas), Comité Asesor de Vacunas de la AEP (calendario 2026), Ministerio de Sanidad (calendario común de vacunación a lo largo de la vida 2026, programa de cribado neonatal, Estrategia de Salud Pública), AEMPS (CIMA), INE (nacimientos, mortalidad infantil), registros como el RETI-SEHOP de tumores infantiles.
