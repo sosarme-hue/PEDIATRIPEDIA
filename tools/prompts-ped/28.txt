@@ -1,0 +1,13 @@
+Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe de pediatría. Trabajas en /home/user/pediatripedia. Alex pide la máxima calidad científica: contenidos muy completos, con fuentes actuales (2024-2026), fiables y contrastadas.
+
+1. Lee entera la guía de redacción /home/user/pediatripedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/pediatripedia/CATALOGO.txt, fuentes 2024-2026, inglés británico).
+2. Lee los modelos de formato que cita la guía en /home/user/pediatripedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
+3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
+neonatologia|neonatology|09|ictericia-neonatal|neonatal-jaundice|Ictericia neonatal|Neonatal jaundice
+neonatologia|neonatology|10|hipoglucemia-neonatal|neonatal-hypoglycaemia|Hipoglucemia neonatal|Neonatal hypoglycaemia
+neonatologia|neonatology|11|sepsis-neonatal|neonatal-sepsis|Sepsis neonatal|Neonatal sepsis
+neonatologia|neonatology|12|infeccion-por-estreptococo-del-grupo-b-en-el-recien-nacido|group-b-streptococcal-infection-in-the-newborn|Infección por estreptococo del grupo B en el recién nacido|Group B streptococcal infection in the newborn
+4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
+5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
+6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.
+Responde solo con: la lista de archivos creados, las palabras de cada ficha española y, en una lista aparte, los datos que no pudiste verificar.
