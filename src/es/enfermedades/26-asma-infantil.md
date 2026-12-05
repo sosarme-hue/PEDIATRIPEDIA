@@ -22,7 +22,7 @@ El **asma** es una enfermedad crónica de las vías respiratorias caracterizada 
 
 En los niños, la forma más frecuente es el **asma alérgica**, ligada a la sensibilización a ácaros, pólenes, epitelios de animales u hongos, y a menudo acompañada de [rinitis alérgica](../rinitis-alergica/), [dermatitis atópica](../dermatitis-atopica/) o alergia alimentaria (la llamada «marcha atópica»).
 
-Hay que distinguirla de las [sibilancias recurrentes del preescolar](../sibilancias-recurrentes-del-preescolar/): muchos bebés y niños de 1 a 5 años tienen pitos con los catarros y no desarrollan asma. Por eso, antes de los 5 años las guías hablan de «sibilancias» o «asma probable» y reservan el diagnóstico firme para cuando se puede medir la función pulmonar.
+Hay que distinguirla de las sibilancias recurrentes del preescolar: muchos bebés y niños de 1 a 5 años tienen pitos con los catarros y no desarrollan asma. Por eso, antes de los 5 años las guías hablan de «sibilancias» o «asma probable» y reservan el diagnóstico firme para cuando se puede medir la función pulmonar.
 
 ## Cuánto afecta
 

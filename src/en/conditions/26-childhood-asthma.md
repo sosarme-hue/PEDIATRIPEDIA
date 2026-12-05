@@ -22,7 +22,7 @@ rel: urgencias/crisis-de-asma, tratamientos/inhaladores-y-camaras-espaciadoras, 
 
 In children the most common form is **allergic asthma**, linked to sensitisation to house dust mites, pollens, animal dander or moulds, and often accompanied by [allergic rhinitis](../rinitis-alergica/), [atopic eczema](../dermatitis-atopica/) or food allergy (the so-called "atopic march").
 
-It must be distinguished from [preschool wheeze](../sibilancias-recurrentes-del-preescolar/): many babies and children aged 1 to 5 wheeze with colds and do not go on to have asthma. That is why, before the age of 5, guidelines speak of "wheeze" or "suspected asthma" and keep a firm diagnosis for when lung function can be measured.
+It must be distinguished from preschool wheeze: many babies and children aged 1 to 5 wheeze with colds and do not go on to have asthma. That is why, before the age of 5, guidelines speak of "wheeze" or "suspected asthma" and keep a firm diagnosis for when lung function can be measured.
 
 ## How common it is
 
