@@ -14,6 +14,14 @@ Modelos del formato (de la gemela Pulmonopedia; léelos antes de empezar: tono, 
 - Enfermedad: `/home/user/pediatripedia/tools/EJEMPLO-pulmo-enfermedad.md` (y su versión inglesa `EJEMPLO-pulmo-enfermedad-EN.md`)
 - Prueba: `tools/EJEMPLO-pulmo-prueba.md` · Fármaco: `tools/EJEMPLO-pulmo-farmaco.md` · Guía: `tools/EJEMPLO-pulmo-guia.md` · Novedad: `tools/EJEMPLO-pulmo-novedad.md` · Personaje: `tools/EJEMPLO-pulmo-personaje.md`
 
+## Enfoque de atención primaria (lo pide Alex)
+
+Pediatripedia tiene un **enfoque especial en la pediatría de atención primaria**: la consulta del pediatra y la enfermera de pediatría del centro de salud, el programa del niño sano, las vacunas y las enfermedades más frecuentes. En cada ficha de problema de salud incluye, cuando aplique:
+- **Qué se hace en el centro de salud** (valoración, pruebas disponibles en primaria, tratamiento y seguimiento) y **cuándo derivar** al hospital o a la especialidad (tabla breve de criterios de derivación).
+- **El papel de enfermería pediátrica** (educación a la familia, técnicas, seguimiento, vacunación).
+- **Vacunas relacionadas** (si existen) con el calendario común 2026 y las recomendaciones del CAV-AEP.
+- Recomendaciones preventivas de **PrevInfad/PAPPS** cuando existan.
+
 ## Secciones
 
 | ES | EN | Qué contiene |
