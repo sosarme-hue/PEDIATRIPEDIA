@@ -1,0 +1,338 @@
+# sección ES | sección EN | nº | slug ES | slug EN | Título ES | Title EN | grupo ES | grupo EN | img
+## NEONATOLOGIA (neonatologia / neonatology)
+neonatologia|neonatology|01|el-recien-nacido-sano-primeros-dias|the-healthy-newborn-the-first-days|El recién nacido sano: primeros días|The healthy newborn: the first days|El recién nacido sano|The healthy newborn|neonat-el-recien-nacido-sano-prime
+neonatologia|neonatology|02|test-de-apgar-y-adaptacion-al-nacer|apgar-score-and-transition-at-birth|Test de Apgar y adaptación al nacer|Apgar score and transition at birth|El recién nacido sano|The healthy newborn|neonat-test-de-apgar-y-adaptacion-
+neonatologia|neonatology|03|contacto-piel-con-piel-y-metodo-canguro|skin-to-skin-contact-and-kangaroo-care|Contacto piel con piel y método canguro|Skin-to-skin contact and kangaroo care|El recién nacido sano|The healthy newborn|neonat-contacto-piel-con-piel-y-me
+neonatologia|neonatology|04|cribado-neonatal-de-metabolopatias|newborn-blood-spot-screening|Cribado neonatal de metabolopatías (prueba del talón)|Newborn blood spot screening (heel prick)|El recién nacido sano|The healthy newborn|neonat-cribado-neonatal-de-metabol
+neonatologia|neonatology|05|cribado-auditivo-neonatal|newborn-hearing-screening|Cribado auditivo neonatal|Newborn hearing screening|El recién nacido sano|The healthy newborn|neonat-cribado-auditivo-neonatal
+neonatologia|neonatology|06|cordon-umbilical-y-cuidados-del-ombligo|umbilical-cord-care|Cordón umbilical y cuidados del ombligo|Umbilical cord care|El recién nacido sano|The healthy newborn|neonat-cordon-umbilical-y-cuidados
+neonatologia|neonatology|07|lesiones-benignas-de-la-piel-del-recien-nacido|benign-skin-findings-in-the-newborn|Lesiones benignas de la piel del recién nacido|Benign skin findings in the newborn|El recién nacido sano|The healthy newborn|neonat-lesiones-benignas-de-la-pie
+neonatologia|neonatology|08|perdida-de-peso-y-deposiciones-del-recien-nacido|newborn-weight-loss-and-stools|Pérdida de peso y deposiciones del recién nacido|Newborn weight loss and stools|El recién nacido sano|The healthy newborn|neonat-perdida-de-peso-y-deposicio
+neonatologia|neonatology|09|ictericia-neonatal|neonatal-jaundice|Ictericia neonatal|Neonatal jaundice|Problemas frecuentes del recién nacido|Common newborn problems|neonat-ictericia-neonatal
+neonatologia|neonatology|10|hipoglucemia-neonatal|neonatal-hypoglycaemia|Hipoglucemia neonatal|Neonatal hypoglycaemia|Problemas frecuentes del recién nacido|Common newborn problems|neonat-hipoglucemia-neonatal
+neonatologia|neonatology|11|sepsis-neonatal|neonatal-sepsis|Sepsis neonatal|Neonatal sepsis|Problemas frecuentes del recién nacido|Common newborn problems|neonat-sepsis-neonatal
+neonatologia|neonatology|12|infeccion-por-estreptococo-del-grupo-b-en-el-recien-nacido|group-b-streptococcal-infection-in-the-newborn|Infección por estreptococo del grupo B en el recién nacido|Group B streptococcal infection in the newborn|Problemas frecuentes del recién nacido|Common newborn problems|neonat-infeccion-por-estreptococo-
+neonatologia|neonatology|13|taquipnea-transitoria-del-recien-nacido|transient-tachypnoea-of-the-newborn|Taquipnea transitoria del recién nacido|Transient tachypnoea of the newborn|Problemas frecuentes del recién nacido|Common newborn problems|neonat-taquipnea-transitoria-del-r
+neonatologia|neonatology|14|displasia-del-desarrollo-de-la-cadera|developmental-dysplasia-of-the-hip|Displasia del desarrollo de la cadera|Developmental dysplasia of the hip|Problemas frecuentes del recién nacido|Common newborn problems|neonat-displasia-del-desarrollo-de
+neonatologia|neonatology|15|cefalohematoma-y-traumatismos-del-parto|cephalhaematoma-and-birth-injuries|Cefalohematoma y traumatismos del parto|Cephalhaematoma and birth injuries|Problemas frecuentes del recién nacido|Common newborn problems|neonat-cefalohematoma-y-traumatism
+neonatologia|neonatology|16|sindrome-de-abstinencia-neonatal|neonatal-abstinence-syndrome|Síndrome de abstinencia neonatal|Neonatal abstinence syndrome|Problemas frecuentes del recién nacido|Common newborn problems|neonat-sindrome-de-abstinencia-neo
+neonatologia|neonatology|17|infecciones-congenitas|congenital-infections|Infecciones congénitas (TORCH y citomegalovirus)|Congenital infections (TORCH and cytomegalovirus)|Problemas frecuentes del recién nacido|Common newborn problems|neonat-infecciones-congenitas
+neonatologia|neonatology|18|encefalopatia-hipoxico-isquemica|hypoxic-ischaemic-encephalopathy|Encefalopatía hipóxico-isquémica|Hypoxic-ischaemic encephalopathy|Problemas frecuentes del recién nacido|Common newborn problems|neonat-encefalopatia-hipoxico-isqu
+neonatologia|neonatology|19|prematuridad|preterm-birth-and-the-preterm-baby|Prematuridad|Preterm birth and the preterm baby|El prematuro|The preterm baby|neonat-prematuridad
+neonatologia|neonatology|20|sindrome-de-dificultad-respiratoria-del-prematuro|respiratory-distress-syndrome-in-preterm-babies|Síndrome de dificultad respiratoria del prematuro|Respiratory distress syndrome in preterm babies|El prematuro|The preterm baby|neonat-sindrome-de-dificultad-resp
+neonatologia|neonatology|21|displasia-broncopulmonar|bronchopulmonary-dysplasia|Displasia broncopulmonar|Bronchopulmonary dysplasia|El prematuro|The preterm baby|neonat-displasia-broncopulmonar
+neonatologia|neonatology|22|enterocolitis-necrotizante|necrotising-enterocolitis|Enterocolitis necrotizante|Necrotising enterocolitis|El prematuro|The preterm baby|neonat-enterocolitis-necrotizante
+neonatologia|neonatology|23|retinopatia-del-prematuro|retinopathy-of-prematurity|Retinopatía del prematuro|Retinopathy of prematurity|El prematuro|The preterm baby|neonat-retinopatia-del-prematuro
+neonatologia|neonatology|24|hemorragia-intraventricular-y-leucomalacia|intraventricular-haemorrhage-and-leukomalacia|Hemorragia intraventricular y leucomalacia|Intraventricular haemorrhage and leukomalacia|El prematuro|The preterm baby|neonat-hemorragia-intraventricular
+neonatologia|neonatology|25|ductus-arterioso-persistente|patent-ductus-arteriosus|Ductus arterioso persistente|Patent ductus arteriosus|El prematuro|The preterm baby|neonat-ductus-arterioso-persistent
+neonatologia|neonatology|26|seguimiento-del-prematuro-tras-el-alta|follow-up-of-preterm-babies-after-discharge|Seguimiento del prematuro tras el alta|Follow-up of preterm babies after discharge|El prematuro|The preterm baby|neonat-seguimiento-del-prematuro-t
+neonatologia|neonatology|27|la-unidad-neonatal-y-los-cuidados-centrados-en-la-familia|the-neonatal-unit-and-family-centred-care|La unidad neonatal y los cuidados centrados en la familia|The neonatal unit and family-centred care|El prematuro|The preterm baby|neonat-la-unidad-neonatal-y-los-cu
+neonatologia|neonatology|28|cardiopatias-congenitas|congenital-heart-disease|Cardiopatías congénitas|Congenital heart disease|Malformaciones y anomalías congénitas|Congenital anomalies|neonat-cardiopatias-congenitas
+neonatologia|neonatology|29|labio-leporino-y-fisura-palatina|cleft-lip-and-palate|Labio leporino y fisura palatina|Cleft lip and palate|Malformaciones y anomalías congénitas|Congenital anomalies|neonat-labio-leporino-y-fisura-pal
+neonatologia|neonatology|30|atresia-de-esofago|oesophageal-atresia|Atresia de esófago|Oesophageal atresia|Malformaciones y anomalías congénitas|Congenital anomalies|neonat-atresia-de-esofago
+neonatologia|neonatology|31|hernia-diafragmatica-congenita|congenital-diaphragmatic-hernia|Hernia diafragmática congénita|Congenital diaphragmatic hernia|Malformaciones y anomalías congénitas|Congenital anomalies|neonat-hernia-diafragmatica-congen
+neonatologia|neonatology|32|defectos-del-tubo-neural-y-espina-bifida|neural-tube-defects-and-spina-bifida|Defectos del tubo neural y espina bífida|Neural tube defects and spina bifida|Malformaciones y anomalías congénitas|Congenital anomalies|neonat-defectos-del-tubo-neural-y-
+neonatologia|neonatology|33|sindrome-de-down|down-syndrome|Síndrome de Down|Down syndrome|Malformaciones y anomalías congénitas|Congenital anomalies|neonat-sindrome-de-down
+## NINO-SANO (nino-sano / child-health)
+nino-sano|child-health|01|lactancia-materna|breastfeeding|Lactancia materna|Breastfeeding|Alimentación|Feeding and nutrition|nino-s-lactancia-materna
+nino-sano|child-health|02|problemas-frecuentes-de-la-lactancia|common-breastfeeding-problems|Problemas frecuentes de la lactancia|Common breastfeeding problems|Alimentación|Feeding and nutrition|nino-s-problemas-frecuentes-de-la-
+nino-sano|child-health|03|lactancia-artificial-y-formulas-infantiles|formula-feeding-and-infant-formulas|Lactancia artificial y fórmulas infantiles|Formula feeding and infant formulas|Alimentación|Feeding and nutrition|nino-s-lactancia-artificial-y-form
+nino-sano|child-health|04|alimentacion-complementaria|complementary-feeding|Alimentación complementaria|Complementary feeding (starting solids)|Alimentación|Feeding and nutrition|nino-s-alimentacion-complementaria
+nino-sano|child-health|05|baby-led-weaning|baby-led-weaning|Baby-led weaning|Baby-led weaning|Alimentación|Feeding and nutrition|nino-s-baby-led-weaning
+nino-sano|child-health|06|alimentacion-del-nino-de-1-a-3-anos|feeding-toddlers-aged-1-to-3|Alimentación del niño de 1 a 3 años|Feeding toddlers aged 1 to 3|Alimentación|Feeding and nutrition|nino-s-alimentacion-del-nino-de-1-
+nino-sano|child-health|07|alimentacion-saludable-en-la-infancia-y-la-adolescencia|healthy-eating-in-childhood-and-adolescence|Alimentación saludable en la infancia y la adolescencia|Healthy eating in childhood and adolescence|Alimentación|Feeding and nutrition|nino-s-alimentacion-saludable-en-l
+nino-sano|child-health|08|vitamina-d-hierro-y-otros-suplementos-en-la-infancia|vitamin-d-iron-and-other-supplements-in-childhood|Vitamina D, hierro y otros suplementos en la infancia|Vitamin D, iron and other supplements in childhood|Alimentación|Feeding and nutrition|nino-s-vitamina-d-hierro-y-otros-s
+nino-sano|child-health|09|dietas-vegetarianas-y-veganas-en-la-infancia|vegetarian-and-vegan-diets-in-childhood|Dietas vegetarianas y veganas en la infancia|Vegetarian and vegan diets in childhood|Alimentación|Feeding and nutrition|nino-s-dietas-vegetarianas-y-vegan
+nino-sano|child-health|10|el-nino-que-no-come|the-child-who-wont-eat|El niño que no come|The child who won't eat|Alimentación|Feeding and nutrition|nino-s-el-nino-que-no-come
+nino-sano|child-health|11|curvas-de-crecimiento-y-percentiles|growth-charts-and-centiles|Curvas de crecimiento y percentiles|Growth charts and centiles|Crecimiento y desarrollo|Growth and development|nino-s-curvas-de-crecimiento-y-per
+nino-sano|child-health|12|desarrollo-psicomotor|motor-and-cognitive-development-milestones|Desarrollo psicomotor|Motor and cognitive development milestones|Crecimiento y desarrollo|Growth and development|nino-s-desarrollo-psicomotor
+nino-sano|child-health|13|desarrollo-del-lenguaje|language-development|Desarrollo del lenguaje|Language development|Crecimiento y desarrollo|Growth and development|nino-s-desarrollo-del-lenguaje
+nino-sano|child-health|14|sueno-infantil|childrens-sleep|Sueño infantil|Children's sleep|Crecimiento y desarrollo|Growth and development|nino-s-sueno-infantil
+nino-sano|child-health|15|llanto-del-lactante-y-colico|infant-crying-and-colic|Llanto del lactante y cólico|Infant crying and colic|Crecimiento y desarrollo|Growth and development|nino-s-llanto-del-lactante-y-colic
+nino-sano|child-health|16|control-de-esfinteres|toilet-training|Control de esfínteres|Toilet training|Crecimiento y desarrollo|Growth and development|nino-s-control-de-esfinteres
+nino-sano|child-health|17|denticion-y-salud-bucodental|teething-and-oral-health|Dentición y salud bucodental|Teething and oral health|Crecimiento y desarrollo|Growth and development|nino-s-denticion-y-salud-bucodenta
+nino-sano|child-health|18|pantallas-y-medios-digitales-en-la-infancia|screens-and-digital-media-in-childhood|Pantallas y medios digitales en la infancia|Screens and digital media in childhood|Crecimiento y desarrollo|Growth and development|nino-s-pantallas-y-medios-digitale
+nino-sano|child-health|19|actividad-fisica-y-juego|physical-activity-and-play|Actividad física y juego|Physical activity and play|Crecimiento y desarrollo|Growth and development|nino-s-actividad-fisica-y-juego
+nino-sano|child-health|20|crianza-positiva-y-rabietas|positive-parenting-and-tantrums|Crianza positiva y rabietas|Positive parenting and tantrums|Crecimiento y desarrollo|Growth and development|nino-s-crianza-positiva-y-rabietas
+nino-sano|child-health|21|calendario-de-vacunacion-infantil|childhood-immunisation-schedule|Calendario de vacunación infantil|Childhood immunisation schedule|Vacunas|Vaccines|nino-s-calendario-de-vacunacion-in
+nino-sano|child-health|22|vacuna-hexavalente|hexavalent-vaccine|Vacuna hexavalente|Hexavalent vaccine|Vacunas|Vaccines|nino-s-vacuna-hexavalente
+nino-sano|child-health|23|vacuna-triple-virica|mmr-vaccine|Vacuna triple vírica|MMR vaccine|Vacunas|Vaccines|nino-s-vacuna-triple-virica
+nino-sano|child-health|24|vacunas-frente-al-neumococo-y-el-meningococo|pneumococcal-and-meningococcal-vaccines|Vacunas frente al neumococo y el meningococo|Pneumococcal and meningococcal vaccines|Vacunas|Vaccines|nino-s-vacunas-frente-al-neumococo
+nino-sano|child-health|25|vacuna-de-la-varicela|varicella-vaccine|Vacuna de la varicela|Varicella vaccine|Vacunas|Vaccines|nino-s-vacuna-de-la-varicela
+nino-sano|child-health|26|vacuna-del-rotavirus|rotavirus-vaccine|Vacuna del rotavirus|Rotavirus vaccine|Vacunas|Vaccines|nino-s-vacuna-del-rotavirus
+nino-sano|child-health|27|vacuna-del-virus-del-papiloma-humano|hpv-vaccine|Vacuna del virus del papiloma humano|HPV vaccine|Vacunas|Vaccines|nino-s-vacuna-del-virus-del-papilo
+nino-sano|child-health|28|vacuna-de-la-gripe-en-la-infancia|flu-vaccine-in-childhood|Vacuna de la gripe en la infancia|Flu vaccine in childhood|Vacunas|Vaccines|nino-s-vacuna-de-la-gripe-en-la-in
+nino-sano|child-health|29|nirsevimab-y-prevencion-del-vrs|nirsevimab-and-rsv-prevention|Nirsevimab y prevención del VRS|Nirsevimab and RSV prevention|Vacunas|Vaccines|nino-s-nirsevimab-y-prevencion-del
+nino-sano|child-health|30|seguridad-de-las-vacunas-y-dudas-de-las-familias|vaccine-safety-and-parents-questions|Seguridad de las vacunas y dudas de las familias|Vaccine safety and parents' questions|Vacunas|Vaccines|nino-s-seguridad-de-las-vacunas-y-
+nino-sano|child-health|31|programa-del-nino-sano|well-child-check-ups|Programa del niño sano|Well-child check-ups|Prevención y revisiones|Prevention and check-ups|nino-s-programa-del-nino-sano
+nino-sano|child-health|32|muerte-subita-del-lactante-y-sueno-seguro|sudden-infant-death-and-safe-sleep|Muerte súbita del lactante y sueño seguro|Sudden infant death and safe sleep|Prevención y revisiones|Prevention and check-ups|nino-s-muerte-subita-del-lactante-
+nino-sano|child-health|33|prevencion-de-accidentes-en-casa|preventing-accidents-at-home|Prevención de accidentes en casa|Preventing accidents at home|Prevención y revisiones|Prevention and check-ups|nino-s-prevencion-de-accidentes-en
+nino-sano|child-health|34|seguridad-vial-infantil-y-sillas-de-coche|child-car-seats-and-road-safety|Seguridad vial infantil y sillas de coche|Child car seats and road safety|Prevención y revisiones|Prevention and check-ups|nino-s-seguridad-vial-infantil-y-s
+nino-sano|child-health|35|proteccion-solar-en-la-infancia|sun-protection-in-childhood|Protección solar en la infancia|Sun protection in childhood|Prevención y revisiones|Prevention and check-ups|nino-s-proteccion-solar-en-la-infa
+nino-sano|child-health|36|cribado-de-la-vision-infantil|childrens-vision-screening|Cribado de la visión infantil|Children's vision screening|Prevención y revisiones|Prevention and check-ups|nino-s-cribado-de-la-vision-infant
+nino-sano|child-health|37|maltrato-infantil-deteccion-y-proteccion|child-abuse-recognition-and-protection|Maltrato infantil: detección y protección|Child abuse: recognition and protection|Prevención y revisiones|Prevention and check-ups|nino-s-maltrato-infantil-deteccion
+nino-sano|child-health|38|viajar-con-ninos|travelling-with-children|Viajar con niños|Travelling with children|Prevención y revisiones|Prevention and check-ups|nino-s-viajar-con-ninos
+nino-sano|child-health|39|pubertad-normal|normal-puberty|Pubertad normal|Normal puberty|Adolescencia|Adolescence|nino-s-pubertad-normal
+nino-sano|child-health|40|salud-mental-en-la-adolescencia|adolescent-mental-health|Salud mental en la adolescencia|Adolescent mental health|Adolescencia|Adolescence|nino-s-salud-mental-en-la-adolesce
+nino-sano|child-health|41|consumo-de-alcohol-tabaco-vapeo-y-drogas-en-adolescentes|alcohol-tobacco-vaping-and-drugs-in-adolescents|Consumo de alcohol, tabaco, vapeo y drogas en adolescentes|Alcohol, tobacco, vaping and drugs in adolescents|Adolescencia|Adolescence|nino-s-consumo-de-alcohol-tabaco-v
+nino-sano|child-health|42|salud-sexual-y-anticoncepcion-en-la-adolescencia|sexual-health-and-contraception-in-adolescence|Salud sexual y anticoncepción en la adolescencia|Sexual health and contraception in adolescence|Adolescencia|Adolescence|nino-s-salud-sexual-y-anticoncepci
+nino-sano|child-health|43|acoso-escolar-y-ciberacoso|bullying-and-cyberbullying|Acoso escolar y ciberacoso|Bullying and cyberbullying|Adolescencia|Adolescence|nino-s-acoso-escolar-y-ciberacoso
+nino-sano|child-health|44|acne|acne|Acné|Acne|Adolescencia|Adolescence|nino-s-acne
+nino-sano|child-health|45|la-consulta-con-el-adolescente-confidencialidad|seeing-adolescents-confidentiality|La consulta con el adolescente: confidencialidad|Seeing adolescents: confidentiality|Adolescencia|Adolescence|nino-s-la-consulta-con-el-adolesce
+nino-sano|child-health|46|transicion-a-la-atencion-de-adultos|transition-to-adult-care|Transición a la atención de adultos|Transition to adult care|Adolescencia|Adolescence|nino-s-transicion-a-la-atencion-de
+## ENFERMEDADES (enfermedades / conditions)
+enfermedades|conditions|01|fiebre-en-el-nino|fever-in-children|Fiebre en el niño|Fever in children|Infecciones|Infections|enferm-fiebre-en-el-nino
+enfermedades|conditions|02|fiebre-sin-foco-en-el-lactante|fever-without-a-source-in-infants|Fiebre sin foco en el lactante|Fever without a source in infants|Infecciones|Infections|enferm-fiebre-sin-foco-en-el-lacta
+enfermedades|conditions|03|resfriado-comun|common-cold|Resfriado común|Common cold|Infecciones|Infections|enferm-resfriado-comun
+enfermedades|conditions|04|faringoamigdalitis|tonsillitis-and-sore-throat|Faringoamigdalitis|Tonsillitis and sore throat|Infecciones|Infections|enferm-faringoamigdalitis
+enfermedades|conditions|05|otitis-media-aguda|acute-otitis-media|Otitis media aguda|Acute otitis media|Infecciones|Infections|enferm-otitis-media-aguda
+enfermedades|conditions|06|sinusitis-en-la-infancia|sinusitis-in-children|Sinusitis en la infancia|Sinusitis in children|Infecciones|Infections|enferm-sinusitis-en-la-infancia
+enfermedades|conditions|07|laringitis-aguda|croup|Laringitis aguda (crup)|Croup|Infecciones|Infections|enferm-laringitis-aguda
+enfermedades|conditions|08|bronquiolitis|bronchiolitis|Bronquiolitis|Bronchiolitis|Infecciones|Infections|enferm-bronquiolitis
+enfermedades|conditions|09|neumonia-en-la-infancia|pneumonia-in-children|Neumonía en la infancia|Pneumonia in children|Infecciones|Infections|enferm-neumonia-en-la-infancia
+enfermedades|conditions|10|tos-ferina|whooping-cough|Tos ferina|Whooping cough (pertussis)|Infecciones|Infections|enferm-tos-ferina
+enfermedades|conditions|11|gripe-y-covid-19-en-la-infancia|flu-and-covid-19-in-children|Gripe y COVID-19 en la infancia|Flu and COVID-19 in children|Infecciones|Infections|enferm-gripe-y-covid-19-en-la-infa
+enfermedades|conditions|12|gastroenteritis-aguda|acute-gastroenteritis|Gastroenteritis aguda|Acute gastroenteritis|Infecciones|Infections|enferm-gastroenteritis-aguda
+enfermedades|conditions|13|infeccion-urinaria-en-la-infancia|urinary-tract-infection-in-children|Infección urinaria en la infancia|Urinary tract infection in children|Infecciones|Infections|enferm-infeccion-urinaria-en-la-in
+enfermedades|conditions|14|meningitis|meningitis|Meningitis|Meningitis|Infecciones|Infections|enferm-meningitis
+enfermedades|conditions|15|enfermedad-meningococica|meningococcal-disease|Enfermedad meningocócica|Meningococcal disease|Infecciones|Infections|enferm-enfermedad-meningococica
+enfermedades|conditions|16|varicela|chickenpox|Varicela|Chickenpox|Infecciones|Infections|enferm-varicela
+enfermedades|conditions|17|sarampion|measles|Sarampión|Measles|Infecciones|Infections|enferm-sarampion
+enfermedades|conditions|18|exantemas-de-la-infancia|childhood-rashes|Exantemas de la infancia|Childhood rashes|Infecciones|Infections|enferm-exantemas-de-la-infancia
+enfermedades|conditions|19|enfermedad-mano-boca-pie|hand-foot-and-mouth-disease|Enfermedad mano-boca-pie|Hand, foot and mouth disease|Infecciones|Infections|enferm-enfermedad-mano-boca-pie
+enfermedades|conditions|20|escarlatina-y-estreptococo-del-grupo-a|scarlet-fever-and-group-a-streptococcus|Escarlatina y estreptococo del grupo A|Scarlet fever and group A streptococcus|Infecciones|Infections|enferm-escarlatina-y-estreptococo-
+enfermedades|conditions|21|conjuntivitis|conjunctivitis|Conjuntivitis|Conjunctivitis|Infecciones|Infections|enferm-conjuntivitis
+enfermedades|conditions|22|impetigo-y-otras-infecciones-de-la-piel|impetigo-and-other-skin-infections|Impétigo y otras infecciones de la piel|Impetigo and other skin infections|Infecciones|Infections|enferm-impetigo-y-otras-infeccione
+enfermedades|conditions|23|piojos-y-oxiuros|head-lice-and-threadworms|Piojos y oxiuros|Head lice and threadworms|Infecciones|Infections|enferm-piojos-y-oxiuros
+enfermedades|conditions|24|tuberculosis-en-la-infancia|tuberculosis-in-children|Tuberculosis en la infancia|Tuberculosis in children|Infecciones|Infections|enferm-tuberculosis-en-la-infancia
+enfermedades|conditions|25|mononucleosis-infecciosa|infectious-mononucleosis|Mononucleosis infecciosa|Infectious mononucleosis|Infecciones|Infections|enferm-mononucleosis-infecciosa
+enfermedades|conditions|26|asma-infantil|childhood-asthma|Asma infantil|Childhood asthma|Respiratorio y alergia|Respiratory and allergy|enferm-asma-infantil
+enfermedades|conditions|27|sibilancias-recurrentes-del-preescolar|preschool-wheeze|Sibilancias recurrentes del preescolar|Preschool wheeze|Respiratorio y alergia|Respiratory and allergy|enferm-sibilancias-recurrentes-del
+enfermedades|conditions|28|tos-cronica-en-la-infancia|chronic-cough-in-children|Tos crónica en la infancia|Chronic cough in children|Respiratorio y alergia|Respiratory and allergy|enferm-tos-cronica-en-la-infancia
+enfermedades|conditions|29|fibrosis-quistica|cystic-fibrosis|Fibrosis quística|Cystic fibrosis|Respiratorio y alergia|Respiratory and allergy|enferm-fibrosis-quistica
+enfermedades|conditions|30|hipertrofia-de-amigdalas-y-adenoides-y-apnea-del-sueno|enlarged-tonsils-and-adenoids-and-sleep-apnoea|Hipertrofia de amígdalas y adenoides y apnea del sueño|Enlarged tonsils and adenoids and sleep apnoea|Respiratorio y alergia|Respiratory and allergy|enferm-hipertrofia-de-amigdalas-y-
+enfermedades|conditions|31|rinitis-alergica|allergic-rhinitis|Rinitis alérgica|Allergic rhinitis|Respiratorio y alergia|Respiratory and allergy|enferm-rinitis-alergica
+enfermedades|conditions|32|alergia-alimentaria|food-allergy|Alergia alimentaria|Food allergy|Respiratorio y alergia|Respiratory and allergy|enferm-alergia-alimentaria
+enfermedades|conditions|33|alergia-a-las-proteinas-de-la-leche-de-vaca|cows-milk-protein-allergy|Alergia a las proteínas de la leche de vaca|Cow's milk protein allergy|Respiratorio y alergia|Respiratory and allergy|enferm-alergia-a-las-proteinas-de-
+enfermedades|conditions|34|anafilaxia-en-la-infancia|anaphylaxis-in-children|Anafilaxia en la infancia|Anaphylaxis in children|Respiratorio y alergia|Respiratory and allergy|enferm-anafilaxia-en-la-infancia
+enfermedades|conditions|35|reflujo-gastroesofagico-del-lactante|gastro-oesophageal-reflux-in-infants|Reflujo gastroesofágico del lactante|Gastro-oesophageal reflux in infants|Digestivo y nutrición|Digestive system and nutrition|enferm-reflujo-gastroesofagico-del
+enfermedades|conditions|36|estrenimiento-infantil|constipation-in-children|Estreñimiento infantil|Constipation in children|Digestivo y nutrición|Digestive system and nutrition|enferm-estrenimiento-infantil
+enfermedades|conditions|37|dolor-abdominal-en-la-infancia|abdominal-pain-in-children|Dolor abdominal en la infancia|Abdominal pain in children|Digestivo y nutrición|Digestive system and nutrition|enferm-dolor-abdominal-en-la-infan
+enfermedades|conditions|38|dolor-abdominal-funcional|functional-abdominal-pain|Dolor abdominal funcional|Functional abdominal pain|Digestivo y nutrición|Digestive system and nutrition|enferm-dolor-abdominal-funcional
+enfermedades|conditions|39|enfermedad-celiaca|coeliac-disease|Enfermedad celíaca|Coeliac disease|Digestivo y nutrición|Digestive system and nutrition|enferm-enfermedad-celiaca
+enfermedades|conditions|40|enfermedad-inflamatoria-intestinal-pediatrica|paediatric-inflammatory-bowel-disease|Enfermedad inflamatoria intestinal pediátrica|Paediatric inflammatory bowel disease|Digestivo y nutrición|Digestive system and nutrition|enferm-enfermedad-inflamatoria-int
+enfermedades|conditions|41|estenosis-hipertrofica-de-piloro|pyloric-stenosis|Estenosis hipertrófica de píloro|Pyloric stenosis|Digestivo y nutrición|Digestive system and nutrition|enferm-estenosis-hipertrofica-de-p
+enfermedades|conditions|42|invaginacion-intestinal|intussusception|Invaginación intestinal|Intussusception|Digestivo y nutrición|Digestive system and nutrition|enferm-invaginacion-intestinal
+enfermedades|conditions|43|apendicitis-en-la-infancia|appendicitis-in-children|Apendicitis en la infancia|Appendicitis in children|Digestivo y nutrición|Digestive system and nutrition|enferm-apendicitis-en-la-infancia
+enfermedades|conditions|44|hernias-inguinal-y-umbilical|inguinal-and-umbilical-hernias|Hernias inguinal y umbilical|Inguinal and umbilical hernias|Digestivo y nutrición|Digestive system and nutrition|enferm-hernias-inguinal-y-umbilica
+enfermedades|conditions|45|fallo-de-medro|faltering-growth|Fallo de medro|Faltering growth|Digestivo y nutrición|Digestive system and nutrition|enferm-fallo-de-medro
+enfermedades|conditions|46|obesidad-infantil|childhood-obesity|Obesidad infantil|Childhood obesity|Digestivo y nutrición|Digestive system and nutrition|enferm-obesidad-infantil
+enfermedades|conditions|47|deshidratacion|dehydration|Deshidratación|Dehydration|Digestivo y nutrición|Digestive system and nutrition|enferm-deshidratacion
+enfermedades|conditions|48|soplos-cardiacos-en-la-infancia|heart-murmurs-in-children|Soplos cardíacos en la infancia|Heart murmurs in children|Corazón, riñón y genitales|Heart, kidney and genitals|enferm-soplos-cardiacos-en-la-infa
+enfermedades|conditions|49|enfermedad-de-kawasaki|kawasaki-disease|Enfermedad de Kawasaki|Kawasaki disease|Corazón, riñón y genitales|Heart, kidney and genitals|enferm-enfermedad-de-kawasaki
+enfermedades|conditions|50|sindrome-inflamatorio-multisistemico-pediatrico|paediatric-inflammatory-multisystem-syndrome|Síndrome inflamatorio multisistémico pediátrico (SIM-P)|Paediatric inflammatory multisystem syndrome (PIMS-TS)|Corazón, riñón y genitales|Heart, kidney and genitals|enferm-sindrome-inflamatorio-multi
+enfermedades|conditions|51|hipertension-arterial-en-la-infancia|high-blood-pressure-in-children|Hipertensión arterial en la infancia|High blood pressure in children|Corazón, riñón y genitales|Heart, kidney and genitals|enferm-hipertension-arterial-en-la
+enfermedades|conditions|52|sincope-y-dolor-toracico-en-el-nino|fainting-and-chest-pain-in-children|Síncope y dolor torácico en el niño|Fainting and chest pain in children|Corazón, riñón y genitales|Heart, kidney and genitals|enferm-sincope-y-dolor-toracico-en
+enfermedades|conditions|53|enuresis|bedwetting|Enuresis|Bedwetting (enuresis)|Corazón, riñón y genitales|Heart, kidney and genitals|enferm-enuresis
+enfermedades|conditions|54|reflujo-vesicoureteral-e-hidronefrosis|vesicoureteral-reflux-and-hydronephrosis|Reflujo vesicoureteral e hidronefrosis|Vesicoureteral reflux and hydronephrosis|Corazón, riñón y genitales|Heart, kidney and genitals|enferm-reflujo-vesicoureteral-e-hi
+enfermedades|conditions|55|sindrome-nefrotico|nephrotic-syndrome|Síndrome nefrótico|Nephrotic syndrome|Corazón, riñón y genitales|Heart, kidney and genitals|enferm-sindrome-nefrotico
+enfermedades|conditions|56|hematuria-y-proteinuria-en-la-infancia|blood-and-protein-in-childrens-urine|Hematuria y proteinuria en la infancia|Blood and protein in children's urine|Corazón, riñón y genitales|Heart, kidney and genitals|enferm-hematuria-y-proteinuria-en-
+enfermedades|conditions|57|criptorquidia|undescended-testis|Criptorquidia|Undescended testis|Corazón, riñón y genitales|Heart, kidney and genitals|enferm-criptorquidia
+enfermedades|conditions|58|fimosis-y-cuidados-del-pene|phimosis-and-foreskin-care|Fimosis y cuidados del pene|Phimosis and foreskin care|Corazón, riñón y genitales|Heart, kidney and genitals|enferm-fimosis-y-cuidados-del-pene
+enfermedades|conditions|59|escroto-agudo-y-torsion-testicular|acute-scrotum-and-testicular-torsion|Escroto agudo y torsión testicular|Acute scrotum and testicular torsion|Corazón, riñón y genitales|Heart, kidney and genitals|enferm-escroto-agudo-y-torsion-tes
+enfermedades|conditions|60|convulsiones-febriles|febrile-seizures|Convulsiones febriles|Febrile seizures|Neurología, desarrollo y salud mental|Neurology, development and mental health|enferm-convulsiones-febriles
+enfermedades|conditions|61|epilepsia-infantil|childhood-epilepsy|Epilepsia infantil|Childhood epilepsy|Neurología, desarrollo y salud mental|Neurology, development and mental health|enferm-epilepsia-infantil
+enfermedades|conditions|62|cefalea-en-la-infancia|headache-in-children|Cefalea en la infancia|Headache in children|Neurología, desarrollo y salud mental|Neurology, development and mental health|enferm-cefalea-en-la-infancia
+enfermedades|conditions|63|paralisis-cerebral|cerebral-palsy|Parálisis cerebral|Cerebral palsy|Neurología, desarrollo y salud mental|Neurology, development and mental health|enferm-paralisis-cerebral
+enfermedades|conditions|64|trastorno-del-espectro-autista|autism-spectrum-disorder|Trastorno del espectro autista|Autism spectrum disorder|Neurología, desarrollo y salud mental|Neurology, development and mental health|enferm-trastorno-del-espectro-auti
+enfermedades|conditions|65|tdah|adhd|TDAH|ADHD|Neurología, desarrollo y salud mental|Neurology, development and mental health|enferm-tdah
+enfermedades|conditions|66|retraso-del-desarrollo-y-discapacidad-intelectual|developmental-delay-and-intellectual-disability|Retraso del desarrollo y discapacidad intelectual|Developmental delay and intellectual disability|Neurología, desarrollo y salud mental|Neurology, development and mental health|enferm-retraso-del-desarrollo-y-di
+enfermedades|conditions|67|trastornos-del-lenguaje-y-dislexia|language-disorders-and-dyslexia|Trastornos del lenguaje y dislexia|Language disorders and dyslexia|Neurología, desarrollo y salud mental|Neurology, development and mental health|enferm-trastornos-del-lenguaje-y-d
+enfermedades|conditions|68|plagiocefalia|plagiocephaly|Plagiocefalia|Plagiocephaly (flat head)|Neurología, desarrollo y salud mental|Neurology, development and mental health|enferm-plagiocefalia
+enfermedades|conditions|69|ansiedad-y-depresion-en-la-infancia|anxiety-and-depression-in-children|Ansiedad y depresión en la infancia|Anxiety and depression in children|Neurología, desarrollo y salud mental|Neurology, development and mental health|enferm-ansiedad-y-depresion-en-la-
+enfermedades|conditions|70|trastornos-de-la-conducta-alimentaria|eating-disorders|Trastornos de la conducta alimentaria|Eating disorders|Neurología, desarrollo y salud mental|Neurology, development and mental health|enferm-trastornos-de-la-conducta-a
+enfermedades|conditions|71|autolesiones-y-riesgo-de-suicidio-en-adolescentes|self-harm-and-suicide-risk-in-adolescents|Autolesiones y riesgo de suicidio en adolescentes|Self-harm and suicide risk in adolescents|Neurología, desarrollo y salud mental|Neurology, development and mental health|enferm-autolesiones-y-riesgo-de-su
+enfermedades|conditions|72|trastornos-del-sueno-en-la-infancia|sleep-disorders-in-children|Trastornos del sueño en la infancia|Sleep disorders in children|Neurología, desarrollo y salud mental|Neurology, development and mental health|enferm-trastornos-del-sueno-en-la-
+enfermedades|conditions|73|diabetes-tipo-1-en-la-infancia|type-1-diabetes-in-children|Diabetes tipo 1 en la infancia|Type 1 diabetes in children|Endocrino, sangre y cáncer|Endocrine, blood and cancer|enferm-diabetes-tipo-1-en-la-infan
+enfermedades|conditions|74|talla-baja|short-stature|Talla baja|Short stature|Endocrino, sangre y cáncer|Endocrine, blood and cancer|enferm-talla-baja
+enfermedades|conditions|75|pubertad-precoz-y-retrasada|early-and-delayed-puberty|Pubertad precoz y retrasada|Early and delayed puberty|Endocrino, sangre y cáncer|Endocrine, blood and cancer|enferm-pubertad-precoz-y-retrasada
+enfermedades|conditions|76|hipotiroidismo-congenito-y-tiroides-en-la-infancia|congenital-hypothyroidism-and-thyroid-disease-in-children|Hipotiroidismo congénito y tiroides en la infancia|Congenital hypothyroidism and thyroid disease in children|Endocrino, sangre y cáncer|Endocrine, blood and cancer|enferm-hipotiroidismo-congenito-y-
+enfermedades|conditions|77|anemia-ferropenica|iron-deficiency-anaemia|Anemia ferropénica|Iron deficiency anaemia|Endocrino, sangre y cáncer|Endocrine, blood and cancer|enferm-anemia-ferropenica
+enfermedades|conditions|78|drepanocitosis|sickle-cell-disease|Drepanocitosis|Sickle cell disease|Endocrino, sangre y cáncer|Endocrine, blood and cancer|enferm-drepanocitosis
+enfermedades|conditions|79|purpura-trombocitopenica-inmune|immune-thrombocytopenia|Púrpura trombocitopénica inmune|Immune thrombocytopenia|Endocrino, sangre y cáncer|Endocrine, blood and cancer|enferm-purpura-trombocitopenica-in
+enfermedades|conditions|80|leucemia-en-la-infancia|childhood-leukaemia|Leucemia en la infancia|Childhood leukaemia|Endocrino, sangre y cáncer|Endocrine, blood and cancer|enferm-leucemia-en-la-infancia
+enfermedades|conditions|81|tumores-cerebrales-infantiles|childhood-brain-tumours|Tumores cerebrales infantiles|Childhood brain tumours|Endocrino, sangre y cáncer|Endocrine, blood and cancer|enferm-tumores-cerebrales-infantil
+enfermedades|conditions|82|neuroblastoma-y-tumor-de-wilms|neuroblastoma-and-wilms-tumour|Neuroblastoma y tumor de Wilms|Neuroblastoma and Wilms tumour|Endocrino, sangre y cáncer|Endocrine, blood and cancer|enferm-neuroblastoma-y-tumor-de-wi
+enfermedades|conditions|83|dermatitis-atopica|atopic-eczema|Dermatitis atópica|Atopic eczema|Piel, huesos y otros|Skin, bones and more|enferm-dermatitis-atopica
+enfermedades|conditions|84|dermatitis-del-panal|nappy-rash|Dermatitis del pañal|Nappy rash|Piel, huesos y otros|Skin, bones and more|enferm-dermatitis-del-panal
+enfermedades|conditions|85|costra-lactea-y-dermatitis-seborreica|cradle-cap-and-seborrhoeic-dermatitis|Costra láctea y dermatitis seborreica|Cradle cap and seborrhoeic dermatitis|Piel, huesos y otros|Skin, bones and more|enferm-costra-lactea-y-dermatitis-
+enfermedades|conditions|86|urticaria|urticaria|Urticaria|Urticaria (hives)|Piel, huesos y otros|Skin, bones and more|enferm-urticaria
+enfermedades|conditions|87|hemangiomas-infantiles|infantile-haemangiomas|Hemangiomas infantiles|Infantile haemangiomas|Piel, huesos y otros|Skin, bones and more|enferm-hemangiomas-infantiles
+enfermedades|conditions|88|cojera-en-el-nino|limping-child|Cojera en el niño|Limping child|Piel, huesos y otros|Skin, bones and more|enferm-cojera-en-el-nino
+enfermedades|conditions|89|dolores-de-crecimiento|growing-pains|Dolores de crecimiento|Growing pains|Piel, huesos y otros|Skin, bones and more|enferm-dolores-de-crecimiento
+enfermedades|conditions|90|escoliosis|scoliosis|Escoliosis|Scoliosis|Piel, huesos y otros|Skin, bones and more|enferm-escoliosis
+enfermedades|conditions|91|pie-plano-y-alteraciones-de-la-marcha|flat-feet-and-gait-variations|Pie plano y alteraciones de la marcha|Flat feet and gait variations|Piel, huesos y otros|Skin, bones and more|enferm-pie-plano-y-alteraciones-de
+enfermedades|conditions|92|artritis-idiopatica-juvenil|juvenile-idiopathic-arthritis|Artritis idiopática juvenil|Juvenile idiopathic arthritis|Piel, huesos y otros|Skin, bones and more|enferm-artritis-idiopatica-juvenil
+enfermedades|conditions|93|purpura-de-schonlein-henoch|henoch-schonlein-purpura|Púrpura de Schönlein-Henoch (vasculitis IgA)|Henoch-Schönlein purpura (IgA vasculitis)|Piel, huesos y otros|Skin, bones and more|enferm-purpura-de-schonlein-henoch
+enfermedades|conditions|94|estrabismo-y-ambliopia|squint-and-lazy-eye|Estrabismo y ambliopía|Squint and lazy eye|Piel, huesos y otros|Skin, bones and more|enferm-estrabismo-y-ambliopia
+enfermedades|conditions|95|hipoacusia-infantil|hearing-loss-in-children|Hipoacusia infantil|Hearing loss in children|Piel, huesos y otros|Skin, bones and more|enferm-hipoacusia-infantil
+enfermedades|conditions|96|enfermedades-raras-en-pediatria|rare-diseases-in-children|Enfermedades raras en pediatría|Rare diseases in children|Piel, huesos y otros|Skin, bones and more|enferm-enfermedades-raras-en-pedia
+enfermedades|conditions|97|el-nino-con-enfermedad-cronica-y-cuidados-paliativos-pediatricos|children-with-long-term-conditions-and-paediatric-palliative-care|El niño con enfermedad crónica y cuidados paliativos pediátricos|Children with long-term conditions and paediatric palliative care|Piel, huesos y otros|Skin, bones and more|enferm-el-nino-con-enfermedad-cron
+## URGENCIAS (urgencias / emergencies)
+urgencias|emergencies|01|signos-de-alarma-en-el-nino-enfermo|red-flags-in-the-unwell-child|Signos de alarma en el niño enfermo|Red flags in the unwell child|Urgencias y accidentes|Emergencies and accidents|urgenc-signos-de-alarma-en-el-nino
+urgencias|emergencies|02|reanimacion-cardiopulmonar-pediatrica|paediatric-cpr|Reanimación cardiopulmonar pediátrica|Paediatric CPR|Urgencias y accidentes|Emergencies and accidents|urgenc-reanimacion-cardiopulmonar-
+urgencias|emergencies|03|atragantamiento-y-cuerpo-extrano|choking-and-foreign-bodies|Atragantamiento y cuerpo extraño|Choking and foreign bodies|Urgencias y accidentes|Emergencies and accidents|urgenc-atragantamiento-y-cuerpo-ex
+urgencias|emergencies|04|crisis-de-asma|asthma-attack|Crisis de asma|Asthma attack|Urgencias y accidentes|Emergencies and accidents|urgenc-crisis-de-asma
+urgencias|emergencies|05|dificultad-respiratoria|breathing-difficulty|Dificultad respiratoria|Breathing difficulty|Urgencias y accidentes|Emergencies and accidents|urgenc-dificultad-respiratoria
+urgencias|emergencies|06|convulsion-en-urgencias|seizure-emergencies|Convulsión en urgencias|Seizure emergencies|Urgencias y accidentes|Emergencies and accidents|urgenc-convulsion-en-urgencias
+urgencias|emergencies|07|traumatismo-craneal|head-injury|Traumatismo craneal|Head injury|Urgencias y accidentes|Emergencies and accidents|urgenc-traumatismo-craneal
+urgencias|emergencies|08|intoxicaciones-en-la-infancia|poisoning-in-children|Intoxicaciones en la infancia|Poisoning in children|Urgencias y accidentes|Emergencies and accidents|urgenc-intoxicaciones-en-la-infanc
+urgencias|emergencies|09|quemaduras|burns-and-scalds|Quemaduras|Burns and scalds|Urgencias y accidentes|Emergencies and accidents|urgenc-quemaduras
+urgencias|emergencies|10|ahogamiento|drowning|Ahogamiento|Drowning|Urgencias y accidentes|Emergencies and accidents|urgenc-ahogamiento
+urgencias|emergencies|11|heridas-mordeduras-y-picaduras|cuts-bites-and-stings|Heridas, mordeduras y picaduras|Cuts, bites and stings|Urgencias y accidentes|Emergencies and accidents|urgenc-heridas-mordeduras-y-picadu
+urgencias|emergencies|12|fracturas-y-esguinces|fractures-and-sprains|Fracturas y esguinces|Fractures and sprains|Urgencias y accidentes|Emergencies and accidents|urgenc-fracturas-y-esguinces
+urgencias|emergencies|13|sepsis-en-la-infancia|sepsis-in-children|Sepsis en la infancia|Sepsis in children|Urgencias y accidentes|Emergencies and accidents|urgenc-sepsis-en-la-infancia
+urgencias|emergencies|14|cetoacidosis-diabetica|diabetic-ketoacidosis|Cetoacidosis diabética|Diabetic ketoacidosis|Urgencias y accidentes|Emergencies and accidents|urgenc-cetoacidosis-diabetica
+urgencias|emergencies|15|episodio-breve-resuelto-inexplicado|brief-resolved-unexplained-event|Episodio breve resuelto inexplicado (BRUE)|Brief resolved unexplained event (BRUE)|Urgencias y accidentes|Emergencies and accidents|urgenc-episodio-breve-resuelto-ine
+urgencias|emergencies|16|dolor-en-el-nino-valoracion-y-alivio|pain-in-children-assessment-and-relief|Dolor en el niño: valoración y alivio|Pain in children: assessment and relief|Urgencias y accidentes|Emergencies and accidents|urgenc-dolor-en-el-nino-valoracion
+## PRUEBAS (pruebas / tests)
+pruebas|tests|01|exploracion-fisica-del-nino|examining-a-child|Exploración física del niño|Examining a child|Pruebas|Tests|prueba-exploracion-fisica-del-nino
+pruebas|tests|02|analisis-de-sangre-en-la-infancia|blood-tests-in-children|Análisis de sangre en la infancia|Blood tests in children|Pruebas|Tests|prueba-analisis-de-sangre-en-la-in
+pruebas|tests|03|analisis-de-orina-y-urocultivo|urine-tests-and-culture|Análisis de orina y urocultivo|Urine tests and culture|Pruebas|Tests|prueba-analisis-de-orina-y-urocult
+pruebas|tests|04|pruebas-rapidas-de-estreptococo-gripe-y-vrs|rapid-strep-flu-and-rsv-tests|Pruebas rápidas de estreptococo, gripe y VRS|Rapid strep, flu and RSV tests|Pruebas|Tests|prueba-pruebas-rapidas-de-estrepto
+pruebas|tests|05|proteina-c-reactiva-y-procalcitonina|c-reactive-protein-and-procalcitonin|Proteína C reactiva y procalcitonina|C-reactive protein and procalcitonin|Pruebas|Tests|prueba-proteina-c-reactiva-y-proca
+pruebas|tests|06|pulsioximetria|pulse-oximetry|Pulsioximetría|Pulse oximetry|Pruebas|Tests|prueba-pulsioximetria
+pruebas|tests|07|radiografia-en-pediatria|x-rays-in-children|Radiografía en pediatría|X-rays in children|Pruebas|Tests|prueba-radiografia-en-pediatria
+pruebas|tests|08|ecografia-pediatrica|ultrasound-in-children|Ecografía pediátrica|Ultrasound in children|Pruebas|Tests|prueba-ecografia-pediatrica
+pruebas|tests|09|ecocardiografia|echocardiography|Ecocardiografía|Echocardiography|Pruebas|Tests|prueba-ecocardiografia
+pruebas|tests|10|electroencefalograma|electroencephalogram|Electroencefalograma|Electroencephalogram (EEG)|Pruebas|Tests|prueba-electroencefalograma
+pruebas|tests|11|puncion-lumbar|lumbar-puncture|Punción lumbar|Lumbar puncture|Pruebas|Tests|prueba-puncion-lumbar
+pruebas|tests|12|espirometria-infantil|spirometry-in-children|Espirometría infantil|Spirometry in children|Pruebas|Tests|prueba-espirometria-infantil
+pruebas|tests|13|pruebas-de-alergia|allergy-tests|Pruebas de alergia|Allergy tests|Pruebas|Tests|prueba-pruebas-de-alergia
+pruebas|tests|14|prueba-del-sudor|sweat-test|Prueba del sudor|Sweat test|Pruebas|Tests|prueba-prueba-del-sudor
+pruebas|tests|15|edad-osea|bone-age|Edad ósea|Bone age|Pruebas|Tests|prueba-edad-osea
+pruebas|tests|16|pruebas-geneticas-en-pediatria|genetic-testing-in-children|Pruebas genéticas en pediatría|Genetic testing in children|Pruebas|Tests|prueba-pruebas-geneticas-en-pediat
+pruebas|tests|17|escalas-de-desarrollo-y-cribado-del-autismo|developmental-and-autism-screening-tools|Escalas de desarrollo y cribado del autismo|Developmental and autism screening tools|Pruebas|Tests|prueba-escalas-de-desarrollo-y-cri
+pruebas|tests|18|cribado-de-la-audicion-y-la-vision|hearing-and-vision-tests|Cribado de la audición y la visión|Hearing and vision tests|Pruebas|Tests|prueba-cribado-de-la-audicion-y-la
+## TRATAMIENTOS (tratamientos / treatments)
+tratamientos|treatments|01|antitermicos-y-manejo-de-la-fiebre|treating-fever|Antitérmicos y manejo de la fiebre|Treating fever|Tratamientos|Treatments|tratam-antitermicos-y-manejo-de-la
+tratamientos|treatments|02|uso-prudente-de-antibioticos-en-la-infancia|antibiotic-stewardship-in-children|Uso prudente de antibióticos en la infancia|Antibiotic stewardship in children|Tratamientos|Treatments|tratam-uso-prudente-de-antibiotico
+tratamientos|treatments|03|rehidratacion-oral|oral-rehydration|Rehidratación oral|Oral rehydration|Tratamientos|Treatments|tratam-rehidratacion-oral
+tratamientos|treatments|04|inhaladores-y-camaras-espaciadoras|inhalers-and-spacers|Inhaladores y cámaras espaciadoras|Inhalers and spacers|Tratamientos|Treatments|tratam-inhaladores-y-camaras-espac
+tratamientos|treatments|05|oxigenoterapia-y-alto-flujo|oxygen-and-high-flow-therapy|Oxigenoterapia y alto flujo|Oxygen and high-flow therapy|Tratamientos|Treatments|tratam-oxigenoterapia-y-alto-flujo
+tratamientos|treatments|06|fototerapia-neonatal|neonatal-phototherapy|Fototerapia neonatal|Neonatal phototherapy|Tratamientos|Treatments|tratam-fototerapia-neonatal
+tratamientos|treatments|07|hipotermia-terapeutica-neonatal|therapeutic-hypothermia-in-newborns|Hipotermia terapéutica neonatal|Therapeutic hypothermia in newborns|Tratamientos|Treatments|tratam-hipotermia-terapeutica-neon
+tratamientos|treatments|08|surfactante-y-ventilacion-en-el-prematuro|surfactant-and-ventilation-in-preterm-babies|Surfactante y ventilación en el prematuro|Surfactant and ventilation in preterm babies|Tratamientos|Treatments|tratam-surfactante-y-ventilacion-e
+tratamientos|treatments|09|insulina-y-tecnologia-en-la-diabetes-infantil|insulin-and-diabetes-technology-in-children|Insulina y tecnología en la diabetes infantil|Insulin and diabetes technology in children|Tratamientos|Treatments|tratam-insulina-y-tecnologia-en-la
+tratamientos|treatments|10|inmunoterapia-con-alergenos|allergen-immunotherapy|Inmunoterapia con alérgenos|Allergen immunotherapy|Tratamientos|Treatments|tratam-inmunoterapia-con-alergenos
+tratamientos|treatments|11|tratamiento-del-tdah|adhd-treatment|Tratamiento del TDAH|ADHD treatment|Tratamientos|Treatments|tratam-tratamiento-del-tdah
+tratamientos|treatments|12|atencion-temprana-y-rehabilitacion|early-intervention-and-rehabilitation|Atención temprana y rehabilitación|Early intervention and rehabilitation|Tratamientos|Treatments|tratam-atencion-temprana-y-rehabil
+tratamientos|treatments|13|cirugia-pediatrica-frecuente|common-paediatric-surgery|Cirugía pediátrica frecuente|Common paediatric surgery|Tratamientos|Treatments|tratam-cirugia-pediatrica-frecuent
+tratamientos|treatments|14|amigdalectomia-y-drenajes-timpanicos|tonsillectomy-and-grommets|Amigdalectomía y drenajes timpánicos|Tonsillectomy and grommets|Tratamientos|Treatments|tratam-amigdalectomia-y-drenajes-t
+tratamientos|treatments|15|sedacion-y-analgesia-para-procedimientos|procedural-sedation-and-analgesia|Sedación y analgesia para procedimientos|Procedural sedation and analgesia|Tratamientos|Treatments|tratam-sedacion-y-analgesia-para-p
+tratamientos|treatments|16|terapias-genicas-en-pediatria|gene-therapies-in-children|Terapias génicas en pediatría|Gene therapies in children|Tratamientos|Treatments|tratam-terapias-genicas-en-pediatr
+tratamientos|treatments|17|trasplante-en-la-infancia|transplantation-in-children|Trasplante en la infancia|Transplantation in children|Tratamientos|Treatments|tratam-trasplante-en-la-infancia
+tratamientos|treatments|18|hospitalizacion-pediatrica-y-hospital-de-dia|childrens-hospital-stays-and-day-care|Hospitalización pediátrica y hospital de día|Children's hospital stays and day care|Tratamientos|Treatments|tratam-hospitalizacion-pediatrica-
+## FARMACOS (farmacos / drugs)
+farmacos|drugs|01|paracetamol-en-la-infancia|paracetamol-in-children|Paracetamol en la infancia|Paracetamol in children|Fármacos|Drugs|farmac-paracetamol-en-la-infancia
+farmacos|drugs|02|ibuprofeno-en-la-infancia|ibuprofen-in-children|Ibuprofeno en la infancia|Ibuprofen in children|Fármacos|Drugs|farmac-ibuprofeno-en-la-infancia
+farmacos|drugs|03|amoxicilina-y-amoxicilina-clavulanico|amoxicillin-and-co-amoxiclav|Amoxicilina y amoxicilina-clavulánico|Amoxicillin and co-amoxiclav|Fármacos|Drugs|farmac-amoxicilina-y-amoxicilina-c
+farmacos|drugs|04|cefalosporinas-en-pediatria|cephalosporins-in-children|Cefalosporinas en pediatría|Cephalosporins in children|Fármacos|Drugs|farmac-cefalosporinas-en-pediatria
+farmacos|drugs|05|macrolidos-en-pediatria|macrolides-in-children|Macrólidos en pediatría|Macrolides in children|Fármacos|Drugs|farmac-macrolidos-en-pediatria
+farmacos|drugs|06|salbutamol|salbutamol|Salbutamol|Salbutamol|Fármacos|Drugs|farmac-salbutamol
+farmacos|drugs|07|corticoides-inhalados|inhaled-corticosteroids|Corticoides inhalados|Inhaled corticosteroids|Fármacos|Drugs|farmac-corticoides-inhalados
+farmacos|drugs|08|montelukast|montelukast|Montelukast|Montelukast|Fármacos|Drugs|farmac-montelukast
+farmacos|drugs|09|corticoides-orales-dexametasona-y-prednisolona|oral-corticosteroids-dexamethasone-and-prednisolone|Corticoides orales: dexametasona y prednisolona|Oral corticosteroids: dexamethasone and prednisolone|Fármacos|Drugs|farmac-corticoides-orales-dexameta
+farmacos|drugs|10|adrenalina-autoinyectable|adrenaline-auto-injectors|Adrenalina autoinyectable|Adrenaline auto-injectors|Fármacos|Drugs|farmac-adrenalina-autoinyectable
+farmacos|drugs|11|antihistaminicos-en-la-infancia|antihistamines-in-children|Antihistamínicos en la infancia|Antihistamines in children|Fármacos|Drugs|farmac-antihistaminicos-en-la-infa
+farmacos|drugs|12|ondansetron|ondansetron|Ondansetrón|Ondansetron|Fármacos|Drugs|farmac-ondansetron
+farmacos|drugs|13|laxantes-en-la-infancia-macrogol|laxatives-in-children-macrogol|Laxantes en la infancia: macrogol|Laxatives in children: macrogol|Fármacos|Drugs|farmac-laxantes-en-la-infancia-mac
+farmacos|drugs|14|hierro-oral|oral-iron|Hierro oral|Oral iron|Fármacos|Drugs|farmac-hierro-oral
+farmacos|drugs|15|vitamina-d-y-vitamina-k|vitamin-d-and-vitamin-k|Vitamina D y vitamina K|Vitamin D and vitamin K|Fármacos|Drugs|farmac-vitamina-d-y-vitamina-k
+farmacos|drugs|16|metilfenidato-y-otros-farmacos-para-el-tdah|methylphenidate-and-other-adhd-medicines|Metilfenidato y otros fármacos para el TDAH|Methylphenidate and other ADHD medicines|Fármacos|Drugs|farmac-metilfenidato-y-otros-farma
+farmacos|drugs|17|antiepilepticos-en-la-infancia|antiseizure-medicines-in-children|Antiepilépticos en la infancia|Antiseizure medicines in children|Fármacos|Drugs|farmac-antiepilepticos-en-la-infan
+farmacos|drugs|18|midazolam-bucal-e-intranasal|buccal-and-intranasal-midazolam|Midazolam bucal e intranasal|Buccal and intranasal midazolam|Fármacos|Drugs|farmac-midazolam-bucal-e-intranasa
+farmacos|drugs|19|emolientes-y-corticoides-topicos|emollients-and-topical-corticosteroids|Emolientes y corticoides tópicos|Emollients and topical corticosteroids|Fármacos|Drugs|farmac-emolientes-y-corticoides-to
+farmacos|drugs|20|dosificacion-de-farmacos-en-pediatria|dosing-medicines-in-children|Dosificación de fármacos en pediatría|Dosing medicines in children|Fármacos|Drugs|farmac-dosificacion-de-farmacos-en
+## GUIAS (guias / guidelines)
+guias|guidelines|01|asociacion-espanola-de-pediatria|spanish-paediatric-association|Asociación Española de Pediatría (AEP)|Spanish Paediatric Association (AEP)|Sociedades y guías|Societies and guidelines|guias-asociacion-espanola-de-pedia
+guias|guidelines|02|aepap-y-la-pediatria-de-atencion-primaria|aepap-and-primary-care-paediatrics|AEPap y la pediatría de atención primaria|AEPap and primary care paediatrics|Sociedades y guías|Societies and guidelines|guias-aepap-y-la-pediatria-de-aten
+guias|guidelines|03|comite-asesor-de-vacunas-de-la-aep|aep-vaccine-advisory-committee|Comité Asesor de Vacunas de la AEP|AEP Vaccine Advisory Committee|Sociedades y guías|Societies and guidelines|guias-comite-asesor-de-vacunas-de-
+guias|guidelines|04|american-academy-of-pediatrics|american-academy-of-pediatrics|American Academy of Pediatrics (AAP)|American Academy of Pediatrics (AAP)|Sociedades y guías|Societies and guidelines|guias-american-academy-of-pediatri
+guias|guidelines|05|royal-college-of-paediatrics-and-child-health|royal-college-of-paediatrics-and-child-health|Royal College of Paediatrics and Child Health (RCPCH)|Royal College of Paediatrics and Child Health (RCPCH)|Sociedades y guías|Societies and guidelines|guias-royal-college-of-paediatrics
+guias|guidelines|06|guias-nice-de-pediatria|nice-guidance-for-children|Guías NICE de pediatría|NICE guidance for children|Sociedades y guías|Societies and guidelines|guias-guias-nice-de-pediatria
+guias|guidelines|07|oms-y-unicef-salud-infantil|who-and-unicef-child-health|OMS y UNICEF: salud infantil|WHO and UNICEF: child health|Sociedades y guías|Societies and guidelines|guias-oms-y-unicef-salud-infantil
+guias|guidelines|08|european-academy-of-paediatrics-y-espghan|european-academy-of-paediatrics-and-espghan|European Academy of Paediatrics y ESPGHAN|European Academy of Paediatrics and ESPGHAN|Sociedades y guías|Societies and guidelines|guias-european-academy-of-paediatr
+guias|guidelines|09|european-resuscitation-council-soporte-vital-pediatrico|european-resuscitation-council-paediatric-life-support|European Resuscitation Council: soporte vital pediátrico|European Resuscitation Council: paediatric life support|Sociedades y guías|Societies and guidelines|guias-european-resuscitation-counc
+guias|guidelines|10|programas-de-salud-infantil-en-espana|child-health-programmes-in-spain|Programas de salud infantil en España|Child health programmes in Spain|Sociedades y guías|Societies and guidelines|guias-programas-de-salud-infantil-
+## NOVEDADES (novedades / advances)
+novedades|advances|01|nirsevimab-primeros-anos-de-inmunizacion-frente-al-vrs|nirsevimab-the-first-seasons-of-rsv-immunisation|Nirsevimab: primeros años de inmunización frente al VRS|Nirsevimab: the first seasons of RSV immunisation|Novedades|Advances|noveda-nirsevimab-primeros-anos-de
+novedades|advances|02|vacuna-materna-frente-al-vrs|maternal-rsv-vaccination|Vacuna materna frente al VRS|Maternal RSV vaccination|Novedades|Advances|noveda-vacuna-materna-frente-al-vr
+novedades|advances|03|terapia-genica-en-la-atrofia-muscular-espinal|gene-therapy-for-spinal-muscular-atrophy|Terapia génica en la atrofia muscular espinal|Gene therapy for spinal muscular atrophy|Novedades|Advances|noveda-terapia-genica-en-la-atrofi
+novedades|advances|04|moduladores-de-cftr-en-ninos-con-fibrosis-quistica|cftr-modulators-in-children-with-cystic-fibrosis|Moduladores de CFTR en niños con fibrosis quística|CFTR modulators in children with cystic fibrosis|Novedades|Advances|noveda-moduladores-de-cftr-en-nino
+novedades|advances|05|teplizumab-y-prevencion-de-la-diabetes-tipo-1|teplizumab-and-delaying-type-1-diabetes|Teplizumab y prevención de la diabetes tipo 1|Teplizumab and delaying type 1 diabetes|Novedades|Advances|noveda-teplizumab-y-prevencion-de-
+novedades|advances|06|pancreas-artificial-en-ninos|closed-loop-insulin-delivery-in-children|Páncreas artificial en niños|Closed-loop insulin delivery in children|Novedades|Advances|noveda-pancreas-artificial-en-nino
+novedades|advances|07|cribado-neonatal-genomico|genomic-newborn-screening|Cribado neonatal genómico|Genomic newborn screening|Novedades|Advances|noveda-cribado-neonatal-genomico
+novedades|advances|08|introduccion-precoz-de-alergenos|early-allergen-introduction|Introducción precoz de alérgenos|Early allergen introduction|Novedades|Advances|noveda-introduccion-precoz-de-aler
+novedades|advances|09|farmacos-glp-1-en-la-obesidad-adolescente|glp-1-medicines-for-adolescent-obesity|Fármacos GLP-1 en la obesidad adolescente|GLP-1 medicines for adolescent obesity|Novedades|Advances|noveda-farmacos-glp-1-en-la-obesid
+novedades|advances|10|inteligencia-artificial-en-pediatria|artificial-intelligence-in-paediatrics|Inteligencia artificial en pediatría|Artificial intelligence in paediatrics|Novedades|Advances|noveda-inteligencia-artificial-en-
+novedades|advances|11|resurgimiento-del-sarampion-y-la-tos-ferina|the-resurgence-of-measles-and-whooping-cough|Resurgimiento del sarampión y la tos ferina|The resurgence of measles and whooping cough|Novedades|Advances|noveda-resurgimiento-del-sarampion
+novedades|advances|12|terapias-car-t-en-la-leucemia-infantil|car-t-therapy-in-childhood-leukaemia|Terapias CAR-T en la leucemia infantil|CAR-T therapy in childhood leukaemia|Novedades|Advances|noveda-terapias-car-t-en-la-leucem
+## HISTORIA (historia / history)
+historia|history|01|la-infancia-en-la-medicina-antigua-y-medieval|childhood-in-ancient-and-medieval-medicine|La infancia en la medicina antigua y medieval|Childhood in ancient and medieval medicine|De la Antigüedad al siglo XIX|From antiquity to the 19th century|histor-la-infancia-en-la-medicina-
+historia|history|02|las-inclusas-y-el-abandono-infantil|foundling-hospitals-and-child-abandonment|Las inclusas y el abandono infantil|Foundling hospitals and child abandonment|De la Antigüedad al siglo XIX|From antiquity to the 19th century|histor-las-inclusas-y-el-abandono-
+historia|history|03|la-viruela-y-la-primera-vacuna|smallpox-and-the-first-vaccine|La viruela y la primera vacuna|Smallpox and the first vaccine|De la Antigüedad al siglo XIX|From antiquity to the 19th century|histor-la-viruela-y-la-primera-vac
+historia|history|04|el-nacimiento-de-la-pediatria-como-especialidad|the-birth-of-paediatrics-as-a-specialty|El nacimiento de la pediatría como especialidad|The birth of paediatrics as a specialty|De la Antigüedad al siglo XIX|From antiquity to the 19th century|histor-el-nacimiento-de-la-pediatr
+historia|history|05|las-gotas-de-leche-y-la-lucha-contra-la-mortalidad-infantil|milk-depots-and-the-fight-against-infant-mortality|Las gotas de leche y la lucha contra la mortalidad infantil|Milk depots and the fight against infant mortality|De la Antigüedad al siglo XIX|From antiquity to the 19th century|histor-las-gotas-de-leche-y-la-luc
+historia|history|06|la-difteria-y-la-antitoxina|diphtheria-and-antitoxin|La difteria y la antitoxina|Diphtheria and antitoxin|Siglo XX|The 20th century|histor-la-difteria-y-la-antitoxina
+historia|history|07|la-poliomielitis-y-sus-vacunas|polio-and-its-vaccines|La poliomielitis y sus vacunas|Polio and its vaccines|Siglo XX|The 20th century|histor-la-poliomielitis-y-sus-vacu
+historia|history|08|las-incubadoras-y-el-nacimiento-de-la-neonatologia|incubators-and-the-birth-of-neonatology|Las incubadoras y el nacimiento de la neonatología|Incubators and the birth of neonatology|Siglo XX|The 20th century|histor-las-incubadoras-y-el-nacimi
+historia|history|09|la-insulina-y-los-ninos-con-diabetes|insulin-and-children-with-diabetes|La insulina y los niños con diabetes|Insulin and children with diabetes|Siglo XX|The 20th century|histor-la-insulina-y-los-ninos-con
+historia|history|10|la-rehidratacion-oral-el-gran-avance-del-siglo|oral-rehydration-the-breakthrough-of-the-century|La rehidratación oral, el gran avance del siglo|Oral rehydration, the breakthrough of the century|Siglo XX|The 20th century|histor-la-rehidratacion-oral-el-gr
+historia|history|11|del-cancer-infantil-incurable-a-la-curacion|childhood-cancer-from-incurable-to-curable|Del cáncer infantil incurable a la curación|Childhood cancer: from incurable to curable|Siglo XX|The 20th century|histor-del-cancer-infantil-incurab
+historia|history|12|la-talidomida-y-la-seguridad-de-los-medicamentos|thalidomide-and-medicine-safety|La talidomida y la seguridad de los medicamentos|Thalidomide and medicine safety|Siglo XX|The 20th century|histor-la-talidomida-y-la-segurida
+historia|history|13|la-convencion-sobre-los-derechos-del-nino|the-convention-on-the-rights-of-the-child|La Convención sobre los Derechos del Niño|The Convention on the Rights of the Child|Siglo XX|The 20th century|histor-la-convencion-sobre-los-der
+historia|history|14|dormir-boca-arriba-la-caida-de-la-muerte-subita|back-to-sleep-the-fall-in-sudden-infant-death|Dormir boca arriba: la caída de la muerte súbita|Back to sleep: the fall in sudden infant death|Siglo XX|The 20th century|histor-dormir-boca-arriba-la-caida
+historia|history|15|la-caida-de-la-mortalidad-infantil-en-el-mundo|the-global-fall-in-child-mortality|La caída de la mortalidad infantil en el mundo|The global fall in child mortality|Siglo XXI|The 21st century|histor-la-caida-de-la-mortalidad-i
+## PERSONAJES (personajes / people)
+personajes|people|01|soranos-de-efeso|soranus-of-ephesus|Soranos de Éfeso|Soranus of Ephesus|Personajes|People|person-soranos-de-efeso
+personajes|people|02|rhazes|rhazes|Rhazes (al-Razi)|Rhazes (al-Razi)|Personajes|People|person-rhazes
+personajes|people|03|thomas-phaire|thomas-phaire|Thomas Phaire|Thomas Phaire|Personajes|People|person-thomas-phaire
+personajes|people|04|jeronimo-soriano|jeronimo-soriano|Jerónimo Soriano|Jerónimo Soriano|Personajes|People|person-jeronimo-soriano
+personajes|people|05|nils-rosen-von-rosenstein|nils-rosen-von-rosenstein|Nils Rosén von Rosenstein|Nils Rosén von Rosenstein|Personajes|People|person-nils-rosen-von-rosenstein
+personajes|people|06|edward-jenner|edward-jenner|Edward Jenner|Edward Jenner|Personajes|People|person-edward-jenner
+personajes|people|07|abraham-jacobi|abraham-jacobi|Abraham Jacobi|Abraham Jacobi|Personajes|People|person-abraham-jacobi
+personajes|people|08|pierre-budin|pierre-budin|Pierre Budin|Pierre Budin|Personajes|People|person-pierre-budin
+personajes|people|09|emil-von-behring|emil-von-behring|Emil von Behring|Emil von Behring|Personajes|People|person-emil-von-behring
+personajes|people|10|theodor-escherich|theodor-escherich|Theodor Escherich|Theodor Escherich|Personajes|People|person-theodor-escherich
+personajes|people|11|andreu-martinez-vargas|andreu-martinez-vargas|Andreu Martínez Vargas|Andreu Martínez Vargas|Personajes|People|person-andreu-martinez-vargas
+personajes|people|12|janusz-korczak|janusz-korczak|Janusz Korczak|Janusz Korczak|Personajes|People|person-janusz-korczak
+personajes|people|13|martin-couney|martin-couney|Martin Couney|Martin Couney|Personajes|People|person-martin-couney
+personajes|people|14|helen-taussig|helen-taussig|Helen Taussig|Helen Taussig|Personajes|People|person-helen-taussig
+personajes|people|15|virginia-apgar|virginia-apgar|Virginia Apgar|Virginia Apgar|Personajes|People|person-virginia-apgar
+personajes|people|16|jonas-salk-y-albert-sabin|jonas-salk-and-albert-sabin|Jonas Salk y Albert Sabin|Jonas Salk and Albert Sabin|Personajes|People|person-jonas-salk-y-albert-sabin
+personajes|people|17|benjamin-spock|benjamin-spock|Benjamin Spock|Benjamin Spock|Personajes|People|person-benjamin-spock
+personajes|people|18|cicely-williams|cicely-williams|Cicely Williams|Cicely Williams|Personajes|People|person-cicely-williams
+personajes|people|19|sidney-farber|sidney-farber|Sidney Farber|Sidney Farber|Personajes|People|person-sidney-farber
+personajes|people|20|robert-guthrie|robert-guthrie|Robert Guthrie|Robert Guthrie|Personajes|People|person-robert-guthrie
+personajes|people|21|mary-ellen-avery|mary-ellen-avery|Mary Ellen Avery|Mary Ellen Avery|Personajes|People|person-mary-ellen-avery
+personajes|people|22|henry-kempe|henry-kempe|Henry Kempe|Henry Kempe|Personajes|People|person-henry-kempe
+personajes|people|23|tomisaku-kawasaki|tomisaku-kawasaki|Tomisaku Kawasaki|Tomisaku Kawasaki|Personajes|People|person-tomisaku-kawasaki
+personajes|people|24|dilip-mahalanabis|dilip-mahalanabis|Dilip Mahalanabis|Dilip Mahalanabis|Personajes|People|person-dilip-mahalanabis
+personajes|people|25|ignacio-ponseti|ignacio-ponseti|Ignacio Ponseti|Ignacio Ponseti|Personajes|People|person-ignacio-ponseti
+personajes|people|26|maurice-hilleman|maurice-hilleman|Maurice Hilleman|Maurice Hilleman|Personajes|People|person-maurice-hilleman
+## PREGUNTAS-FRECUENTES (preguntas-frecuentes / faq)
+preguntas-frecuentes|faq|01|cuando-llevar-a-un-nino-con-fiebre-a-urgencias|when-should-a-child-with-a-fever-go-to-a-e|¿Cuándo llevar a un niño con fiebre a urgencias?|When should a child with a fever go to A&E?|Dudas|Questions|pregun-cuando-llevar-a-un-nino-con
+preguntas-frecuentes|faq|02|es-seguro-vacunar-a-mi-hijo|is-it-safe-to-vaccinate-my-child|¿Es seguro vacunar a mi hijo?|Is it safe to vaccinate my child?|Dudas|Questions|pregun-es-seguro-vacunar-a-mi-hijo
+preguntas-frecuentes|faq|03|cuanto-debe-dormir-un-nino|how-much-sleep-does-a-child-need|¿Cuánto debe dormir un niño?|How much sleep does a child need?|Dudas|Questions|pregun-cuanto-debe-dormir-un-nino
+preguntas-frecuentes|faq|04|cuando-empezar-a-dar-papillas-y-otros-alimentos|when-should-babies-start-solid-food|¿Cuándo empezar a dar papillas y otros alimentos?|When should babies start solid food?|Dudas|Questions|pregun-cuando-empezar-a-dar-papill
+preguntas-frecuentes|faq|05|mi-hijo-come-poco|is-my-child-eating-too-little|¿Mi hijo come poco?|Is my child eating too little?|Dudas|Questions|pregun-mi-hijo-come-poco
+preguntas-frecuentes|faq|06|es-normal-que-mi-bebe-llore-tanto|is-it-normal-for-my-baby-to-cry-so-much|¿Es normal que mi bebé llore tanto?|Is it normal for my baby to cry so much?|Dudas|Questions|pregun-es-normal-que-mi-bebe-llore
+preguntas-frecuentes|faq|07|cuando-debe-empezar-a-hablar-y-a-andar|when-should-my-child-talk-and-walk|¿Cuándo debe empezar a hablar y a andar?|When should my child talk and walk?|Dudas|Questions|pregun-cuando-debe-empezar-a-habla
+preguntas-frecuentes|faq|08|puede-ir-a-la-guarderia-o-al-colegio-si-esta-malo|should-my-child-stay-off-nursery-or-school|¿Puede ir a la guardería o al colegio si está malo?|Should my child stay off nursery or school?|Dudas|Questions|pregun-puede-ir-a-la-guarderia-o-a
+preguntas-frecuentes|faq|09|necesita-antibiotico|does-my-child-need-antibiotics|¿Necesita antibiótico?|Does my child need antibiotics?|Dudas|Questions|pregun-necesita-antibiotico
+preguntas-frecuentes|faq|10|cuantas-pantallas-son-demasiadas|how-much-screen-time-is-too-much|¿Cuántas pantallas son demasiadas?|How much screen time is too much?|Dudas|Questions|pregun-cuantas-pantallas-son-demas
+preguntas-frecuentes|faq|11|mi-hijo-tiene-sobrepeso|is-my-child-overweight|¿Mi hijo tiene sobrepeso?|Is my child overweight?|Dudas|Questions|pregun-mi-hijo-tiene-sobrepeso
+preguntas-frecuentes|faq|12|que-hacer-si-se-da-un-golpe-en-la-cabeza|what-to-do-after-a-bump-on-the-head|¿Qué hacer si se da un golpe en la cabeza?|What to do after a bump on the head?|Dudas|Questions|pregun-que-hacer-si-se-da-un-golpe
+preguntas-frecuentes|faq|13|que-debe-tener-el-botiquin-de-casa|what-should-be-in-the-home-medicine-cabinet|¿Qué debe tener el botiquín de casa?|What should be in the home medicine cabinet?|Dudas|Questions|pregun-que-debe-tener-el-botiquin-
+preguntas-frecuentes|faq|14|cuando-hay-que-ir-al-pediatra-y-cuando-a-urgencias|when-to-see-the-paediatrician-and-when-to-go-to-a-e|¿Cuándo hay que ir al pediatra y cuándo a urgencias?|When to see the paediatrician and when to go to A&E?|Dudas|Questions|pregun-cuando-hay-que-ir-al-pediat
