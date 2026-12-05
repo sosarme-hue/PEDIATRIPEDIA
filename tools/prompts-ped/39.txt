@@ -7,7 +7,7 @@ neonatologia|neonatology|21|displasia-broncopulmonar|bronchopulmonary-dysplasia|
 neonatologia|neonatology|22|enterocolitis-necrotizante|necrotising-enterocolitis|Enterocolitis necrotizante|Necrotising enterocolitis
 neonatologia|neonatology|23|retinopatia-del-prematuro|retinopathy-of-prematurity|Retinopatía del prematuro|Retinopathy of prematurity
 neonatologia|neonatology|24|hemorragia-intraventricular-y-leucomalacia|intraventricular-haemorrhage-and-leukomalacia|Hemorragia intraventricular y leucomalacia|Intraventricular haemorrhage and leukomalacia
-4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
+4. Usa la búsqueda web con moderación (si el cupo de búsquedas se ha agotado, no insistas: escribe con prudencia desde tu conocimiento, sin cifras dudosas, y anótalo en el archivo de dudas) para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo (salvo el de dudas del punto 7), no ejecutes build.py y no uses /mnt/project-files.
 7. Escribe en /home/user/pediatripedia/tools/dudas/39.txt la lista de datos que no pudiste verificar (ficha por ficha).

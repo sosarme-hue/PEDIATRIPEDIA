@@ -7,7 +7,7 @@ personajes|people|13|martin-couney|martin-couney|Martin Couney|Martin Couney
 personajes|people|14|helen-taussig|helen-taussig|Helen Taussig|Helen Taussig
 personajes|people|15|virginia-apgar|virginia-apgar|Virginia Apgar|Virginia Apgar
 personajes|people|16|jonas-salk-y-albert-sabin|jonas-salk-and-albert-sabin|Jonas Salk y Albert Sabin|Jonas Salk and Albert Sabin
-4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
+4. Usa la búsqueda web con moderación (si el cupo de búsquedas se ha agotado, no insistas: escribe con prudencia desde tu conocimiento, sin cifras dudosas, y anótalo en el archivo de dudas) para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo (salvo el de dudas del punto 7), no ejecutes build.py y no uses /mnt/project-files.
 7. Escribe en /home/user/pediatripedia/tools/dudas/91.txt la lista de datos que no pudiste verificar (ficha por ficha).

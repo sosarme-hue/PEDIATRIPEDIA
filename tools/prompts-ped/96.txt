@@ -7,7 +7,7 @@ preguntas-frecuentes|faq|05|mi-hijo-come-poco|is-my-child-eating-too-little|¿Mi
 preguntas-frecuentes|faq|06|es-normal-que-mi-bebe-llore-tanto|is-it-normal-for-my-baby-to-cry-so-much|¿Es normal que mi bebé llore tanto?|Is it normal for my baby to cry so much?
 preguntas-frecuentes|faq|07|cuando-debe-empezar-a-hablar-y-a-andar|when-should-my-child-talk-and-walk|¿Cuándo debe empezar a hablar y a andar?|When should my child talk and walk?
 preguntas-frecuentes|faq|08|puede-ir-a-la-guarderia-o-al-colegio-si-esta-malo|should-my-child-stay-off-nursery-or-school|¿Puede ir a la guardería o al colegio si está malo?|Should my child stay off nursery or school?
-4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
+4. Usa la búsqueda web con moderación (si el cupo de búsquedas se ha agotado, no insistas: escribe con prudencia desde tu conocimiento, sin cifras dudosas, y anótalo en el archivo de dudas) para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo (salvo el de dudas del punto 7), no ejecutes build.py y no uses /mnt/project-files.
 7. Escribe en /home/user/pediatripedia/tools/dudas/96.txt la lista de datos que no pudiste verificar (ficha por ficha).

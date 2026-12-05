@@ -7,7 +7,7 @@ historia|history|05|las-gotas-de-leche-y-la-lucha-contra-la-mortalidad-infantil|
 historia|history|06|la-difteria-y-la-antitoxina|diphtheria-and-antitoxin|La difteria y la antitoxina|Diphtheria and antitoxin
 historia|history|07|la-poliomielitis-y-sus-vacunas|polio-and-its-vaccines|La poliomielitis y sus vacunas|Polio and its vaccines
 historia|history|08|las-incubadoras-y-el-nacimiento-de-la-neonatologia|incubators-and-the-birth-of-neonatology|Las incubadoras y el nacimiento de la neonatología|Incubators and the birth of neonatology
-4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
+4. Usa la búsqueda web con moderación (si el cupo de búsquedas se ha agotado, no insistas: escribe con prudencia desde tu conocimiento, sin cifras dudosas, y anótalo en el archivo de dudas) para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo (salvo el de dudas del punto 7), no ejecutes build.py y no uses /mnt/project-files.
 7. Escribe en /home/user/pediatripedia/tools/dudas/85.txt la lista de datos que no pudiste verificar (ficha por ficha).

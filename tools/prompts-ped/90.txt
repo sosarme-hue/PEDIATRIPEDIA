@@ -7,7 +7,7 @@ personajes|people|09|emil-von-behring|emil-von-behring|Emil von Behring|Emil von
 personajes|people|10|theodor-escherich|theodor-escherich|Theodor Escherich|Theodor Escherich
 personajes|people|11|andreu-martinez-vargas|andreu-martinez-vargas|Andreu Martínez Vargas|Andreu Martínez Vargas
 personajes|people|12|janusz-korczak|janusz-korczak|Janusz Korczak|Janusz Korczak
-4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
+4. Usa la búsqueda web con moderación (si el cupo de búsquedas se ha agotado, no insistas: escribe con prudencia desde tu conocimiento, sin cifras dudosas, y anótalo en el archivo de dudas) para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo (salvo el de dudas del punto 7), no ejecutes build.py y no uses /mnt/project-files.
 7. Escribe en /home/user/pediatripedia/tools/dudas/90.txt la lista de datos que no pudiste verificar (ficha por ficha).

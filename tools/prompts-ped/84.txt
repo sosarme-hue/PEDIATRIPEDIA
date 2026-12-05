@@ -7,7 +7,7 @@ historia|history|01|la-infancia-en-la-medicina-antigua-y-medieval|childhood-in-a
 historia|history|02|las-inclusas-y-el-abandono-infantil|foundling-hospitals-and-child-abandonment|Las inclusas y el abandono infantil|Foundling hospitals and child abandonment
 historia|history|03|la-viruela-y-la-primera-vacuna|smallpox-and-the-first-vaccine|La viruela y la primera vacuna|Smallpox and the first vaccine
 historia|history|04|el-nacimiento-de-la-pediatria-como-especialidad|the-birth-of-paediatrics-as-a-specialty|El nacimiento de la pediatría como especialidad|The birth of paediatrics as a specialty
-4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
+4. Usa la búsqueda web con moderación (si el cupo de búsquedas se ha agotado, no insistas: escribe con prudencia desde tu conocimiento, sin cifras dudosas, y anótalo en el archivo de dudas) para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo (salvo el de dudas del punto 7), no ejecutes build.py y no uses /mnt/project-files.
 7. Escribe en /home/user/pediatripedia/tools/dudas/84.txt la lista de datos que no pudiste verificar (ficha por ficha).

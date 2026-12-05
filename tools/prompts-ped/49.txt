@@ -7,7 +7,7 @@ nino-sano|child-health|05|baby-led-weaning|baby-led-weaning|Baby-led weaning|Bab
 nino-sano|child-health|06|alimentacion-del-nino-de-1-a-3-anos|feeding-toddlers-aged-1-to-3|Alimentación del niño de 1 a 3 años|Feeding toddlers aged 1 to 3
 nino-sano|child-health|07|alimentacion-saludable-en-la-infancia-y-la-adolescencia|healthy-eating-in-childhood-and-adolescence|Alimentación saludable en la infancia y la adolescencia|Healthy eating in childhood and adolescence
 nino-sano|child-health|08|vitamina-d-hierro-y-otros-suplementos-en-la-infancia|vitamin-d-iron-and-other-supplements-in-childhood|Vitamina D, hierro y otros suplementos en la infancia|Vitamin D, iron and other supplements in childhood
-4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
+4. Usa la búsqueda web con moderación (si el cupo de búsquedas se ha agotado, no insistas: escribe con prudencia desde tu conocimiento, sin cifras dudosas, y anótalo en el archivo de dudas) para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo (salvo el de dudas del punto 7), no ejecutes build.py y no uses /mnt/project-files.
 7. Escribe en /home/user/pediatripedia/tools/dudas/49.txt la lista de datos que no pudiste verificar (ficha por ficha).

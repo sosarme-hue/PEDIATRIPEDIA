@@ -6,7 +6,7 @@ Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe d
 historia|history|13|la-convencion-sobre-los-derechos-del-nino|the-convention-on-the-rights-of-the-child|La Convención sobre los Derechos del Niño|The Convention on the Rights of the Child
 historia|history|14|dormir-boca-arriba-la-caida-de-la-muerte-subita|back-to-sleep-the-fall-in-sudden-infant-death|Dormir boca arriba: la caída de la muerte súbita|Back to sleep: the fall in sudden infant death
 historia|history|15|la-caida-de-la-mortalidad-infantil-en-el-mundo|the-global-fall-in-child-mortality|La caída de la mortalidad infantil en el mundo|The global fall in child mortality
-4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
+4. Usa la búsqueda web con moderación (si el cupo de búsquedas se ha agotado, no insistas: escribe con prudencia desde tu conocimiento, sin cifras dudosas, y anótalo en el archivo de dudas) para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo (salvo el de dudas del punto 7), no ejecutes build.py y no uses /mnt/project-files.
 7. Escribe en /home/user/pediatripedia/tools/dudas/87.txt la lista de datos que no pudiste verificar (ficha por ficha).

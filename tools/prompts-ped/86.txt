@@ -7,7 +7,7 @@ historia|history|09|la-insulina-y-los-ninos-con-diabetes|insulin-and-children-wi
 historia|history|10|la-rehidratacion-oral-el-gran-avance-del-siglo|oral-rehydration-the-breakthrough-of-the-century|La rehidratación oral, el gran avance del siglo|Oral rehydration, the breakthrough of the century
 historia|history|11|del-cancer-infantil-incurable-a-la-curacion|childhood-cancer-from-incurable-to-curable|Del cáncer infantil incurable a la curación|Childhood cancer: from incurable to curable
 historia|history|12|la-talidomida-y-la-seguridad-de-los-medicamentos|thalidomide-and-medicine-safety|La talidomida y la seguridad de los medicamentos|Thalidomide and medicine safety
-4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
+4. Usa la búsqueda web con moderación (si el cupo de búsquedas se ha agotado, no insistas: escribe con prudencia desde tu conocimiento, sin cifras dudosas, y anótalo en el archivo de dudas) para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo (salvo el de dudas del punto 7), no ejecutes build.py y no uses /mnt/project-files.
 7. Escribe en /home/user/pediatripedia/tools/dudas/86.txt la lista de datos que no pudiste verificar (ficha por ficha).

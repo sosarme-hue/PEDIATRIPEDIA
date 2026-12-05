@@ -7,7 +7,7 @@ nino-sano|child-health|09|dietas-vegetarianas-y-veganas-en-la-infancia|vegetaria
 nino-sano|child-health|10|el-nino-que-no-come|the-child-who-wont-eat|El niño que no come|The child who won't eat
 nino-sano|child-health|11|desnutricion-infantil|child-undernutrition|Desnutrición infantil|Child undernutrition
 nino-sano|child-health|12|curvas-de-crecimiento-y-percentiles|growth-charts-and-centiles|Curvas de crecimiento y percentiles|Growth charts and centiles
-4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
+4. Usa la búsqueda web con moderación (si el cupo de búsquedas se ha agotado, no insistas: escribe con prudencia desde tu conocimiento, sin cifras dudosas, y anótalo en el archivo de dudas) para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo (salvo el de dudas del punto 7), no ejecutes build.py y no uses /mnt/project-files.
 7. Escribe en /home/user/pediatripedia/tools/dudas/50.txt la lista de datos que no pudiste verificar (ficha por ficha).

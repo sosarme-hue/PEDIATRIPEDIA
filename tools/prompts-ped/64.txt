@@ -7,7 +7,7 @@ farmacos|drugs|13|laxantes-en-la-infancia-macrogol|laxatives-in-children-macrogo
 farmacos|drugs|14|hierro-oral|oral-iron|Hierro oral|Oral iron
 farmacos|drugs|15|vitamina-d-y-vitamina-k|vitamin-d-and-vitamin-k|Vitamina D y vitamina K|Vitamin D and vitamin K
 farmacos|drugs|16|metilfenidato-y-otros-farmacos-para-el-tdah|methylphenidate-and-other-adhd-medicines|Metilfenidato y otros fármacos para el TDAH|Methylphenidate and other ADHD medicines
-4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
+4. Usa la búsqueda web con moderación (si el cupo de búsquedas se ha agotado, no insistas: escribe con prudencia desde tu conocimiento, sin cifras dudosas, y anótalo en el archivo de dudas) para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo (salvo el de dudas del punto 7), no ejecutes build.py y no uses /mnt/project-files.
 7. Escribe en /home/user/pediatripedia/tools/dudas/64.txt la lista de datos que no pudiste verificar (ficha por ficha).

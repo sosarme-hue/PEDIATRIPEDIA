@@ -7,7 +7,7 @@ nino-sano|child-health|37|seguridad-vial-infantil-y-sillas-de-coche|child-car-se
 nino-sano|child-health|38|proteccion-solar-en-la-infancia|sun-protection-in-childhood|Protección solar en la infancia|Sun protection in childhood
 nino-sano|child-health|39|cribado-de-la-vision-infantil|childrens-vision-screening|Cribado de la visión infantil|Children's vision screening
 nino-sano|child-health|40|maltrato-infantil-deteccion-y-proteccion|child-abuse-recognition-and-protection|Maltrato infantil: detección y protección|Child abuse: recognition and protection
-4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
+4. Usa la búsqueda web con moderación (si el cupo de búsquedas se ha agotado, no insistas: escribe con prudencia desde tu conocimiento, sin cifras dudosas, y anótalo en el archivo de dudas) para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo (salvo el de dudas del punto 7), no ejecutes build.py y no uses /mnt/project-files.
 7. Escribe en /home/user/pediatripedia/tools/dudas/57.txt la lista de datos que no pudiste verificar (ficha por ficha).

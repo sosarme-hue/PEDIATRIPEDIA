@@ -5,7 +5,7 @@ Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe d
 3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
 preguntas-frecuentes|faq|13|que-debe-tener-el-botiquin-de-casa|what-should-be-in-the-home-medicine-cabinet|¿Qué debe tener el botiquín de casa?|What should be in the home medicine cabinet?
 preguntas-frecuentes|faq|14|cuando-hay-que-ir-al-pediatra-y-cuando-a-urgencias|when-to-see-the-paediatrician-and-when-to-go-to-a-e|¿Cuándo hay que ir al pediatra y cuándo a urgencias?|When to see the paediatrician and when to go to A&E?
-4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
+4. Usa la búsqueda web con moderación (si el cupo de búsquedas se ha agotado, no insistas: escribe con prudencia desde tu conocimiento, sin cifras dudosas, y anótalo en el archivo de dudas) para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo (salvo el de dudas del punto 7), no ejecutes build.py y no uses /mnt/project-files.
 7. Escribe en /home/user/pediatripedia/tools/dudas/98.txt la lista de datos que no pudiste verificar (ficha por ficha).
