@@ -1,0 +1,1334 @@
+[
+{
+"es": "Neonatología",
+"en": "Neonatology",
+"ages": [
+"newborn"
+],
+"desc": "Primeros días, adaptación y seguimiento del recién nacido.",
+"descen": "Early life, newborn adaptation and follow-up.",
+"kind": "condition",
+"topics": [
+[
+"Prematuridad",
+"Prematurity",
+"neonatologia/prematuridad"
+],
+[
+"Ictericia neonatal",
+"Neonatal jaundice",
+"neonatologia/ictericia-neonatal"
+],
+[
+"Sepsis neonatal",
+"Neonatal sepsis",
+"neonatologia/sepsis-neonatal"
+],
+[
+"Hipoglucemia neonatal",
+"Neonatal hypoglycaemia",
+"neonatologia/hipoglucemia-neonatal"
+],
+[
+"Dificultad respiratoria neonatal",
+"Neonatal respiratory distress",
+"neonatologia/sindrome-de-dificultad-respiratoria-del-prematuro"
+],
+[
+"Cribado neonatal",
+"Newborn screening",
+"neonatologia/cribado-neonatal-de-metabolopatias"
+],
+[
+"Bajo peso al nacer",
+"Low birth weight",
+"neonatologia/bajo-peso-al-nacer-y-crecimiento-intrauterino-restringido"
+],
+[
+"Seguimiento del recién nacido de riesgo",
+"High-risk newborn follow-up",
+"neonatologia/seguimiento-del-prematuro-tras-el-alta"
+]
+]
+},
+{
+"es": "Crecimiento y desarrollo",
+"en": "Growth and development",
+"ages": [
+"infant",
+"preschool",
+"school",
+"teen"
+],
+"desc": "Trayectorias de crecimiento, habilidades y pubertad.",
+"descen": "Growth trajectories, developmental skills and puberty.",
+"kind": "condition",
+"topics": [
+[
+"Crecimiento y percentiles",
+"Growth and centiles",
+"nino-sano/curvas-de-crecimiento-y-percentiles"
+],
+[
+"Desarrollo psicomotor",
+"Psychomotor development",
+"nino-sano/desarrollo-psicomotor"
+],
+[
+"Retraso global del desarrollo",
+"Global developmental delay",
+"enfermedades/retraso-del-desarrollo-y-discapacidad-intelectual"
+],
+[
+"Talla baja",
+"Short stature",
+"enfermedades/talla-baja"
+],
+[
+"Pubertad precoz",
+"Precocious puberty",
+"enfermedades/pubertad-precoz-y-retrasada"
+],
+[
+"Pubertad retrasada",
+"Delayed puberty",
+"enfermedades/pubertad-precoz-y-retrasada"
+],
+[
+"Microcefalia y macrocefalia",
+"Microcephaly and macrocephaly",
+"nino-sano/microcefalia-y-macrocefalia"
+],
+[
+"Regresión del desarrollo",
+"Developmental regression",
+"nino-sano/regresion-del-desarrollo"
+]
+]
+},
+{
+"es": "Alimentación y nutrición",
+"en": "Feeding and nutrition",
+"ages": [
+"newborn",
+"infant",
+"preschool",
+"school",
+"teen"
+],
+"desc": "Alimentación por etapas y dificultades nutricionales.",
+"descen": "Age-appropriate feeding and nutritional difficulties.",
+"kind": "condition",
+"topics": [
+[
+"Lactancia materna",
+"Breastfeeding",
+"nino-sano/lactancia-materna"
+],
+[
+"Alimentación con fórmula",
+"Formula feeding",
+"nino-sano/lactancia-artificial-y-formulas-infantiles"
+],
+[
+"Alimentación complementaria",
+"Complementary feeding",
+"nino-sano/alimentacion-complementaria"
+],
+[
+"Dificultades de alimentación",
+"Feeding difficulties",
+"nino-sano/el-nino-que-no-come"
+],
+[
+"Obesidad infantil",
+"Childhood obesity",
+"enfermedades/obesidad-infantil"
+],
+[
+"Desnutrición",
+"Undernutrition",
+"nino-sano/desnutricion-infantil"
+],
+[
+"Déficit de hierro",
+"Iron deficiency",
+"enfermedades/anemia-ferropenica"
+],
+[
+"Nutrición en dietas vegetarianas",
+"Nutrition in vegetarian diets",
+"nino-sano/dietas-vegetarianas-y-veganas-en-la-infancia"
+]
+]
+},
+{
+"es": "Prevención y niño sano",
+"en": "Prevention and well-child care",
+"ages": [
+"newborn",
+"infant",
+"preschool",
+"school",
+"teen"
+],
+"desc": "Promoción de la salud, revisiones y seguridad.",
+"descen": "Health promotion, routine checks and safety.",
+"kind": "condition",
+"topics": [
+[
+"Revisiones de salud infantil",
+"Well-child visits",
+"nino-sano/programa-del-nino-sano"
+],
+[
+"Vacunación infantil",
+"Childhood vaccination",
+"nino-sano/calendario-de-vacunacion-infantil"
+],
+[
+"Prevención de lesiones",
+"Injury prevention",
+"nino-sano/prevencion-de-accidentes-en-casa"
+],
+[
+"Sueño seguro del lactante",
+"Safer infant sleep",
+"nino-sano/muerte-subita-del-lactante-y-sueno-seguro"
+],
+[
+"Salud bucodental",
+"Oral health",
+"nino-sano/denticion-y-salud-bucodental"
+],
+[
+"Actividad física",
+"Physical activity",
+"nino-sano/actividad-fisica-y-juego"
+],
+[
+"Salud ambiental",
+"Environmental health",
+"nino-sano/salud-ambiental-infantil"
+],
+[
+"Uso de pantallas",
+"Screen use",
+"nino-sano/pantallas-y-medios-digitales-en-la-infancia"
+]
+]
+},
+{
+"es": "Infecciones y fiebre",
+"en": "Infections and fever",
+"ages": [
+"newborn",
+"infant",
+"preschool",
+"school",
+"teen"
+],
+"desc": "Problemas infecciosos frecuentes y enfermedades relevantes.",
+"descen": "Common infectious problems and important infections.",
+"kind": "condition",
+"topics": [
+[
+"Fiebre sin foco",
+"Fever without a source",
+"enfermedades/fiebre-sin-foco-en-el-lactante"
+],
+[
+"Infección urinaria",
+"Urinary tract infection",
+"enfermedades/infeccion-urinaria-en-la-infancia"
+],
+[
+"Meningitis",
+"Meningitis",
+"enfermedades/meningitis"
+],
+[
+"Sepsis",
+"Sepsis",
+"neonatologia/sepsis-neonatal"
+],
+[
+"Varicela",
+"Chickenpox",
+"enfermedades/varicela"
+],
+[
+"Enfermedad mano-pie-boca",
+"Hand foot and mouth disease",
+"enfermedades/enfermedad-mano-boca-pie"
+],
+[
+"Mononucleosis infecciosa",
+"Infectious mononucleosis",
+"enfermedades/mononucleosis-infecciosa"
+],
+[
+"Tosferina",
+"Whooping cough",
+"enfermedades/tos-ferina"
+]
+]
+},
+{
+"es": "Respiratorio",
+"en": "Respiratory medicine",
+"ages": [
+"infant",
+"preschool",
+"school",
+"teen"
+],
+"desc": "Vía aérea, pulmón y trastornos respiratorios crónicos.",
+"descen": "Airway, lung and chronic respiratory disorders.",
+"kind": "condition",
+"topics": [
+[
+"Bronquiolitis",
+"Bronchiolitis",
+"enfermedades/bronquiolitis"
+],
+[
+"Asma infantil",
+"Childhood asthma",
+"enfermedades/asma-infantil"
+],
+[
+"Sibilancias recurrentes",
+"Recurrent wheeze",
+"enfermedades/sibilancias-recurrentes-del-preescolar"
+],
+[
+"Neumonía",
+"Pneumonia",
+"enfermedades/neumonia-en-la-infancia"
+],
+[
+"Crup",
+"Croup",
+"enfermedades/laringitis-aguda"
+],
+[
+"Fibrosis quística",
+"Cystic fibrosis",
+"enfermedades/fibrosis-quistica"
+],
+[
+"Discinesia ciliar primaria",
+"Primary ciliary dyskinesia",
+"enfermedades/discinesia-ciliar-primaria"
+],
+[
+"Apnea obstructiva del sueño",
+"Obstructive sleep apnoea",
+"enfermedades/hipertrofia-de-amigdalas-y-adenoides-y-apnea-del-sueno"
+]
+]
+},
+{
+"es": "Digestivo y hepatología",
+"en": "Gastroenterology and hepatology",
+"ages": [
+"newborn",
+"infant",
+"preschool",
+"school",
+"teen"
+],
+"desc": "Digestión, intestino, hígado y síntomas abdominales.",
+"descen": "Digestion, bowel, liver and abdominal symptoms.",
+"kind": "condition",
+"topics": [
+[
+"Gastroenteritis aguda",
+"Acute gastroenteritis",
+"enfermedades/gastroenteritis-aguda"
+],
+[
+"Estreñimiento funcional",
+"Functional constipation",
+"enfermedades/estrenimiento-infantil"
+],
+[
+"Enfermedad celíaca",
+"Coeliac disease",
+"enfermedades/enfermedad-celiaca"
+],
+[
+"Reflujo gastroesofágico",
+"Gastro-oesophageal reflux",
+"enfermedades/reflujo-gastroesofagico-del-lactante"
+],
+[
+"Dolor abdominal recurrente",
+"Recurrent abdominal pain",
+"enfermedades/dolor-abdominal-funcional"
+],
+[
+"Enfermedad inflamatoria intestinal",
+"Inflammatory bowel disease",
+"enfermedades/enfermedad-inflamatoria-intestinal-pediatrica"
+],
+[
+"Atresia biliar",
+"Biliary atresia",
+"enfermedades/atresia-biliar"
+],
+[
+"Hepatitis",
+"Hepatitis",
+"enfermedades/hepatitis-en-la-infancia"
+]
+]
+},
+{
+"es": "Neurología",
+"en": "Neurology",
+"ages": [
+"newborn",
+"infant",
+"preschool",
+"school",
+"teen"
+],
+"desc": "Sistema nervioso, crisis y enfermedades neuromusculares.",
+"descen": "Nervous system, seizures and neuromuscular disease.",
+"kind": "condition",
+"topics": [
+[
+"Convulsiones febriles",
+"Febrile seizures",
+"enfermedades/convulsiones-febriles"
+],
+[
+"Epilepsia",
+"Epilepsy",
+"enfermedades/epilepsia-infantil"
+],
+[
+"Cefalea y migraña",
+"Headache and migraine",
+"enfermedades/cefalea-en-la-infancia"
+],
+[
+"Parálisis cerebral",
+"Cerebral palsy",
+"enfermedades/paralisis-cerebral"
+],
+[
+"Hipotonía",
+"Hypotonia",
+"enfermedades/hipotonia"
+],
+[
+"Distrofias musculares",
+"Muscular dystrophies",
+"enfermedades/distrofias-musculares"
+],
+[
+"Atrofia muscular espinal",
+"Spinal muscular atrophy",
+"enfermedades/atrofia-muscular-espinal"
+],
+[
+"Trastornos del movimiento",
+"Movement disorders",
+"enfermedades/trastornos-del-movimiento-en-la-infancia"
+]
+]
+},
+{
+"es": "Neurodesarrollo y aprendizaje",
+"en": "Neurodevelopment and learning",
+"ages": [
+"infant",
+"preschool",
+"school",
+"teen"
+],
+"desc": "Habilidades, aprendizaje y apoyos individualizados.",
+"descen": "Skills, learning and individualised support.",
+"kind": "condition",
+"topics": [
+[
+"Trastorno del espectro autista",
+"Autism spectrum disorder",
+"enfermedades/trastorno-del-espectro-autista"
+],
+[
+"TDAH",
+"ADHD",
+"enfermedades/tdah"
+],
+[
+"Trastornos del lenguaje",
+"Language disorders",
+"enfermedades/trastornos-del-lenguaje-y-dislexia"
+],
+[
+"Trastornos del aprendizaje",
+"Learning disorders",
+"enfermedades/trastornos-del-lenguaje-y-dislexia"
+],
+[
+"Discapacidad intelectual",
+"Intellectual disability",
+"enfermedades/retraso-del-desarrollo-y-discapacidad-intelectual"
+],
+[
+"Trastorno del desarrollo de la coordinación",
+"Developmental coordination disorder",
+"enfermedades/trastorno-del-desarrollo-de-la-coordinacion"
+],
+[
+"Tics y síndrome de Tourette",
+"Tics and Tourette syndrome",
+"enfermedades/tics-y-sindrome-de-tourette"
+],
+[
+"Atención temprana",
+"Early intervention",
+"tratamientos/atencion-temprana-y-rehabilitacion"
+]
+]
+},
+{
+"es": "Salud mental y adolescencia",
+"en": "Mental health and adolescence",
+"ages": [
+"school",
+"teen"
+],
+"desc": "Bienestar emocional, relaciones y transición a la vida adulta.",
+"descen": "Emotional wellbeing, relationships and transition to adulthood.",
+"kind": "condition",
+"topics": [
+[
+"Ansiedad infantil y adolescente",
+"Childhood and adolescent anxiety",
+"enfermedades/ansiedad-y-depresion-en-la-infancia"
+],
+[
+"Depresión en adolescentes",
+"Adolescent depression",
+"enfermedades/ansiedad-y-depresion-en-la-infancia"
+],
+[
+"Trastornos de la conducta alimentaria",
+"Eating disorders",
+"enfermedades/trastornos-de-la-conducta-alimentaria"
+],
+[
+"Acoso escolar",
+"Bullying",
+"nino-sano/acoso-escolar-y-ciberacoso"
+],
+[
+"Trastornos del sueño",
+"Sleep disorders",
+"enfermedades/trastornos-del-sueno-en-la-infancia"
+],
+[
+"Consumo de sustancias",
+"Substance use",
+"nino-sano/consumo-de-alcohol-tabaco-vapeo-y-drogas-en-adolescentes"
+],
+[
+"Salud sexual y reproductiva adolescente",
+"Adolescent sexual and reproductive health",
+"nino-sano/salud-sexual-y-anticoncepcion-en-la-adolescencia"
+],
+[
+"Transición a servicios de adultos",
+"Transition to adult services",
+"nino-sano/transicion-a-la-atencion-de-adultos"
+]
+]
+},
+{
+"es": "Cardiología",
+"en": "Cardiology",
+"ages": [
+"newborn",
+"infant",
+"preschool",
+"school",
+"teen"
+],
+"desc": "Cardiopatías congénitas, ritmo y valoración cardiovascular.",
+"descen": "Congenital heart disease, rhythm and cardiovascular assessment.",
+"kind": "condition",
+"topics": [
+[
+"Soplo cardíaco",
+"Heart murmur",
+"enfermedades/soplos-cardiacos-en-la-infancia"
+],
+[
+"Comunicación interventricular",
+"Ventricular septal defect",
+"enfermedades/comunicacion-interventricular"
+],
+[
+"Comunicación interauricular",
+"Atrial septal defect",
+"enfermedades/comunicacion-interauricular"
+],
+[
+"Tetralogía de Fallot",
+"Tetralogy of Fallot",
+"enfermedades/tetralogia-de-fallot"
+],
+[
+"Coartación de aorta",
+"Coarctation of the aorta",
+"enfermedades/coartacion-de-aorta"
+],
+[
+"Arritmias",
+"Arrhythmias",
+"enfermedades/arritmias-en-la-infancia"
+],
+[
+"Miocarditis",
+"Myocarditis",
+"enfermedades/miocarditis-en-la-infancia"
+],
+[
+"Síncope",
+"Syncope",
+"enfermedades/sincope-y-dolor-toracico-en-el-nino"
+]
+]
+},
+{
+"es": "Nefrología y urología",
+"en": "Nephrology and urology",
+"ages": [
+"newborn",
+"infant",
+"preschool",
+"school",
+"teen"
+],
+"desc": "Riñón, vías urinarias y función vesical.",
+"descen": "Kidneys, urinary tract and bladder function.",
+"kind": "condition",
+"topics": [
+[
+"Hidronefrosis",
+"Hydronephrosis",
+"enfermedades/reflujo-vesicoureteral-e-hidronefrosis"
+],
+[
+"Reflujo vesicoureteral",
+"Vesicoureteral reflux",
+"enfermedades/reflujo-vesicoureteral-e-hidronefrosis"
+],
+[
+"Síndrome nefrótico",
+"Nephrotic syndrome",
+"enfermedades/sindrome-nefrotico"
+],
+[
+"Glomerulonefritis",
+"Glomerulonephritis",
+"enfermedades/glomerulonefritis"
+],
+[
+"Enuresis",
+"Enuresis",
+"enfermedades/enuresis"
+],
+[
+"Hematuria y proteinuria",
+"Haematuria and proteinuria",
+"enfermedades/hematuria-y-proteinuria-en-la-infancia"
+],
+[
+"Enfermedad renal crónica",
+"Chronic kidney disease",
+"enfermedades/enfermedad-renal-cronica-en-la-infancia"
+],
+[
+"Criptorquidia",
+"Undescended testis",
+"enfermedades/criptorquidia"
+]
+]
+},
+{
+"es": "Endocrinología y metabolismo",
+"en": "Endocrinology and metabolism",
+"ages": [
+"newborn",
+"infant",
+"preschool",
+"school",
+"teen"
+],
+"desc": "Hormonas, glucosa y enfermedades metabólicas.",
+"descen": "Hormones, glucose and metabolic disease.",
+"kind": "condition",
+"topics": [
+[
+"Diabetes tipo 1",
+"Type 1 diabetes",
+"enfermedades/diabetes-tipo-1-en-la-infancia"
+],
+[
+"Cetoacidosis diabética",
+"Diabetic ketoacidosis",
+"urgencias/cetoacidosis-diabetica"
+],
+[
+"Hipotiroidismo congénito",
+"Congenital hypothyroidism",
+"enfermedades/hipotiroidismo-congenito-y-tiroides-en-la-infancia"
+],
+[
+"Hipertiroidismo",
+"Hyperthyroidism",
+"enfermedades/hipertiroidismo-en-la-infancia"
+],
+[
+"Insuficiencia suprarrenal",
+"Adrenal insufficiency",
+"enfermedades/insuficiencia-suprarrenal"
+],
+[
+"Hiperplasia suprarrenal congénita",
+"Congenital adrenal hyperplasia",
+"enfermedades/hiperplasia-suprarrenal-congenita"
+],
+[
+"Errores innatos del metabolismo",
+"Inborn errors of metabolism",
+"enfermedades/errores-innatos-del-metabolismo"
+],
+[
+"Raquitismo",
+"Rickets",
+"enfermedades/raquitismo"
+]
+]
+},
+{
+"es": "Alergia e inmunología",
+"en": "Allergy and immunology",
+"ages": [
+"infant",
+"preschool",
+"school",
+"teen"
+],
+"desc": "Enfermedades alérgicas e inmunidad.",
+"descen": "Allergic disease and immune function.",
+"kind": "condition",
+"topics": [
+[
+"Alergia alimentaria",
+"Food allergy",
+"enfermedades/alergia-alimentaria"
+],
+[
+"Alergia a proteínas de leche de vaca",
+"Cow’s milk protein allergy",
+"enfermedades/alergia-a-las-proteinas-de-la-leche-de-vaca"
+],
+[
+"Anafilaxia",
+"Anaphylaxis",
+"enfermedades/anafilaxia-en-la-infancia"
+],
+[
+"Rinitis alérgica",
+"Allergic rhinitis",
+"enfermedades/rinitis-alergica"
+],
+[
+"Urticaria y angioedema",
+"Urticaria and angioedema",
+"enfermedades/urticaria"
+],
+[
+"Alergia a medicamentos",
+"Drug allergy",
+"enfermedades/alergia-a-medicamentos-en-la-infancia"
+],
+[
+"Errores innatos de la inmunidad",
+"Inborn errors of immunity",
+"enfermedades/errores-innatos-de-la-inmunidad"
+],
+[
+"Infecciones recurrentes",
+"Recurrent infections",
+"enfermedades/infecciones-recurrentes-en-la-infancia"
+]
+]
+},
+{
+"es": "Dermatología",
+"en": "Dermatology",
+"ages": [
+"newborn",
+"infant",
+"preschool",
+"school",
+"teen"
+],
+"desc": "Piel, exantemas y lesiones infantiles.",
+"descen": "Skin, rashes and childhood lesions.",
+"kind": "condition",
+"topics": [
+[
+"Dermatitis atópica",
+"Atopic dermatitis",
+"enfermedades/dermatitis-atopica"
+],
+[
+"Dermatitis del pañal",
+"Nappy rash",
+"enfermedades/dermatitis-del-panal"
+],
+[
+"Impétigo",
+"Impetigo",
+"enfermedades/impetigo-y-otras-infecciones-de-la-piel"
+],
+[
+"Molusco contagioso",
+"Molluscum contagiosum",
+"enfermedades/molusco-contagioso"
+],
+[
+"Escabiosis",
+"Scabies",
+"enfermedades/escabiosis"
+],
+[
+"Acné",
+"Acne",
+"nino-sano/acne"
+],
+[
+"Hemangioma infantil",
+"Infantile haemangioma",
+"enfermedades/hemangiomas-infantiles"
+],
+[
+"Psoriasis infantil",
+"Childhood psoriasis",
+"enfermedades/psoriasis-infantil"
+]
+]
+},
+{
+"es": "Hematología y oncología",
+"en": "Haematology and oncology",
+"ages": [
+"newborn",
+"infant",
+"preschool",
+"school",
+"teen"
+],
+"desc": "Sangre, coagulación y cáncer infantil.",
+"descen": "Blood, coagulation and childhood cancer.",
+"kind": "condition",
+"topics": [
+[
+"Anemia infantil",
+"Childhood anaemia",
+"enfermedades/anemia-ferropenica"
+],
+[
+"Trombocitopenia inmune",
+"Immune thrombocytopenia",
+"enfermedades/purpura-trombocitopenica-inmune"
+],
+[
+"Hemofilia",
+"Haemophilia",
+"enfermedades/hemofilia"
+],
+[
+"Drepanocitosis",
+"Sickle cell disease",
+"enfermedades/drepanocitosis"
+],
+[
+"Leucemia infantil",
+"Childhood leukaemia",
+"novedades/terapias-car-t-en-la-leucemia-infantil"
+],
+[
+"Linfoma infantil",
+"Childhood lymphoma",
+"enfermedades/linfoma-infantil"
+],
+[
+"Tumores del sistema nervioso central",
+"Central nervous system tumours",
+"enfermedades/tumores-cerebrales-infantiles"
+],
+[
+"Seguimiento de supervivientes de cáncer infantil",
+"Childhood cancer survivorship",
+"enfermedades/seguimiento-de-los-supervivientes-de-cancer-infantil"
+]
+]
+},
+{
+"es": "Reumatología y aparato locomotor",
+"en": "Rheumatology and musculoskeletal care",
+"ages": [
+"infant",
+"preschool",
+"school",
+"teen"
+],
+"desc": "Inflamación, articulaciones, marcha y ortopedia.",
+"descen": "Inflammation, joints, gait and orthopaedics.",
+"kind": "condition",
+"topics": [
+[
+"Artritis idiopática juvenil",
+"Juvenile idiopathic arthritis",
+"enfermedades/artritis-idiopatica-juvenil"
+],
+[
+"Vasculitis por IgA",
+"IgA vasculitis",
+"enfermedades/purpura-de-schonlein-henoch"
+],
+[
+"Enfermedad de Kawasaki",
+"Kawasaki disease",
+"enfermedades/enfermedad-de-kawasaki"
+],
+[
+"Lupus pediátrico",
+"Paediatric lupus",
+"enfermedades/lupus-pediatrico"
+],
+[
+"Cojera infantil",
+"Limping child",
+"enfermedades/cojera-en-el-nino"
+],
+[
+"Displasia del desarrollo de la cadera",
+"Developmental dysplasia of the hip",
+"neonatologia/displasia-del-desarrollo-de-la-cadera"
+],
+[
+"Escoliosis",
+"Scoliosis",
+"enfermedades/escoliosis"
+],
+[
+"Artritis séptica y osteomielitis",
+"Septic arthritis and osteomyelitis",
+"enfermedades/artritis-septica-y-osteomielitis"
+]
+]
+},
+{
+"es": "Oído, visión y salud oral",
+"en": "Hearing, vision and oral health",
+"ages": [
+"newborn",
+"infant",
+"preschool",
+"school",
+"teen"
+],
+"desc": "Audición, ojos y coordinación con otras especialidades.",
+"descen": "Hearing, eyes and coordination with other specialties.",
+"kind": "condition",
+"topics": [
+[
+"Otitis media",
+"Otitis media",
+"enfermedades/otitis-media-aguda"
+],
+[
+"Hipoacusia infantil",
+"Childhood hearing loss",
+"enfermedades/hipoacusia-infantil"
+],
+[
+"Hipertrofia adenoamigdalar",
+"Adenotonsillar hypertrophy",
+"enfermedades/hipertrofia-de-amigdalas-y-adenoides-y-apnea-del-sueno"
+],
+[
+"Estrabismo",
+"Strabismus",
+"enfermedades/estrabismo-y-ambliopia"
+],
+[
+"Ambliopía",
+"Amblyopia",
+"enfermedades/estrabismo-y-ambliopia"
+],
+[
+"Errores de refracción",
+"Refractive errors",
+"enfermedades/errores-de-refraccion"
+],
+[
+"Conjuntivitis",
+"Conjunctivitis",
+"enfermedades/conjuntivitis"
+],
+[
+"Caries infantil",
+"Childhood dental caries",
+"nino-sano/denticion-y-salud-bucodental"
+]
+]
+},
+{
+"es": "Urgencias y cuidados críticos",
+"en": "Emergency and critical care",
+"ages": [
+"newborn",
+"infant",
+"preschool",
+"school",
+"teen"
+],
+"desc": "Índice profesional de problemas agudos y atención hospitalaria.",
+"descen": "Professional directory of acute problems and hospital care.",
+"kind": "condition",
+"topics": [
+[
+"Dificultad respiratoria",
+"Respiratory distress",
+"urgencias/dificultad-respiratoria"
+],
+[
+"Deshidratación",
+"Dehydration",
+"enfermedades/deshidratacion"
+],
+[
+"Intoxicaciones",
+"Poisoning",
+"urgencias/intoxicaciones-en-la-infancia"
+],
+[
+"Traumatismo craneoencefálico",
+"Head injury",
+"urgencias/traumatismo-craneal"
+],
+[
+"Quemaduras",
+"Burns",
+"urgencias/quemaduras"
+],
+[
+"Abdomen agudo",
+"Acute abdomen",
+"urgencias/abdomen-agudo"
+],
+[
+"Shock pediátrico",
+"Paediatric shock",
+"urgencias/shock-pediatrico"
+],
+[
+"Reanimación y cuidados intensivos",
+"Resuscitation and intensive care",
+"urgencias/cuidados-intensivos-pediatricos"
+]
+]
+},
+{
+"es": "Genética, cirugía y complejidad",
+"en": "Genetics, surgery and complex care",
+"ages": [
+"newborn",
+"infant",
+"preschool",
+"school",
+"teen"
+],
+"desc": "Enfermedades poco frecuentes y continuidad de cuidados.",
+"descen": "Rare conditions and continuity of care.",
+"kind": "condition",
+"topics": [
+[
+"Enfermedades raras",
+"Rare diseases",
+"enfermedades/enfermedades-raras-en-pediatria"
+],
+[
+"Consejo genético",
+"Genetic counselling",
+"pruebas/pruebas-geneticas-en-pediatria"
+],
+[
+"Síndrome de Down",
+"Down syndrome",
+"neonatologia/sindrome-de-down"
+],
+[
+"Malformaciones congénitas",
+"Congenital anomalies",
+"neonatologia/cardiopatias-congenitas"
+],
+[
+"Cirugía pediátrica",
+"Paediatric surgery",
+"tratamientos/cirugia-pediatrica-frecuente"
+],
+[
+"Cuidados del niño con complejidad médica",
+"Care of children with medical complexity",
+"enfermedades/el-nino-con-enfermedad-cronica-y-cuidados-paliativos-pediatricos"
+],
+[
+"Cuidados paliativos pediátricos",
+"Paediatric palliative care",
+"enfermedades/el-nino-con-enfermedad-cronica-y-cuidados-paliativos-pediatricos"
+],
+[
+"Protección de la infancia",
+"Child safeguarding",
+"nino-sano/maltrato-infantil-deteccion-y-proteccion"
+]
+]
+},
+{
+"es": "Pruebas diagnósticas",
+"en": "Diagnostic tests",
+"ages": [
+"all"
+],
+"kind": "test",
+"desc": "Índice de procedimientos para desarrollar y revisar.",
+"descen": "A directory of procedures for development and review.",
+"topics": [
+[
+"Exploración pediátrica",
+"Paediatric examination",
+"pruebas/exploracion-fisica-del-nino"
+],
+[
+"Medidas antropométricas",
+"Anthropometric measurements",
+"nino-sano/curvas-de-crecimiento-y-percentiles"
+],
+[
+"Cribado del desarrollo",
+"Developmental screening",
+"pruebas/escalas-de-desarrollo-y-cribado-del-autismo"
+],
+[
+"Cribado auditivo neonatal",
+"Newborn hearing screening",
+"neonatologia/cribado-auditivo-neonatal"
+],
+[
+"Pulsioximetría",
+"Pulse oximetry",
+"pruebas/pulsioximetria"
+],
+[
+"Hemograma y bioquímica",
+"Blood count and biochemistry",
+"pruebas/analisis-de-sangre-en-la-infancia"
+],
+[
+"Análisis y cultivo de orina",
+"Urinalysis and urine culture",
+"pruebas/analisis-de-orina-y-urocultivo"
+],
+[
+"Pruebas microbiológicas",
+"Microbiological testing",
+"pruebas/pruebas-microbiologicas"
+],
+[
+"Prueba del sudor",
+"Sweat test",
+"pruebas/prueba-del-sudor"
+],
+[
+"Espirometría",
+"Spirometry",
+"pruebas/espirometria-infantil"
+],
+[
+"Pruebas de alergia",
+"Allergy testing",
+"pruebas/pruebas-de-alergia"
+],
+[
+"Ecografía pediátrica",
+"Paediatric ultrasound",
+"pruebas/ecografia-pediatrica"
+],
+[
+"Radiología pediátrica",
+"Paediatric radiology",
+"pruebas/radiografia-en-pediatria"
+],
+[
+"Resonancia magnética",
+"MRI",
+"pruebas/resonancia-magnetica-en-pediatria"
+],
+[
+"Electrocardiograma",
+"Electrocardiogram",
+"pruebas/electrocardiograma"
+],
+[
+"Ecocardiografía",
+"Echocardiography",
+"pruebas/ecocardiografia"
+],
+[
+"Electroencefalograma",
+"Electroencephalogram",
+"pruebas/electroencefalograma"
+],
+[
+"Punción lumbar",
+"Lumbar puncture",
+"pruebas/puncion-lumbar"
+],
+[
+"Endoscopia digestiva",
+"Gastrointestinal endoscopy",
+"pruebas/endoscopia-digestiva-pediatrica"
+],
+[
+"Pruebas genéticas",
+"Genetic testing",
+"pruebas/pruebas-geneticas-en-pediatria"
+]
+]
+},
+{
+"es": "Tratamientos y cuidados",
+"en": "Treatments and care",
+"ages": [
+"all"
+],
+"kind": "treatment",
+"desc": "Índice de procedimientos para desarrollar y revisar.",
+"descen": "A directory of procedures for development and review.",
+"topics": [
+[
+"Uso seguro de medicamentos",
+"Safe use of medicines",
+"farmacos/dosificacion-de-farmacos-en-pediatria"
+],
+[
+"Antitérmicos y analgesia",
+"Antipyretics and pain relief",
+"tratamientos/antitermicos-y-manejo-de-la-fiebre"
+],
+[
+"Antibióticos en pediatría",
+"Antibiotics in paediatrics",
+"tratamientos/uso-prudente-de-antibioticos-en-la-infancia"
+],
+[
+"Rehidratación oral",
+"Oral rehydration",
+"tratamientos/rehidratacion-oral"
+],
+[
+"Fluidoterapia intravenosa",
+"Intravenous fluids",
+"tratamientos/fluidoterapia-intravenosa"
+],
+[
+"Inhaladores y cámaras espaciadoras",
+"Inhalers and spacers",
+"tratamientos/inhaladores-y-camaras-espaciadoras"
+],
+[
+"Oxigenoterapia y soporte respiratorio",
+"Oxygen and respiratory support",
+"tratamientos/oxigenoterapia-y-alto-flujo"
+],
+[
+"Tratamiento del asma",
+"Asthma treatment",
+"tratamientos/tratamiento-del-asma"
+],
+[
+"Tratamiento de la anafilaxia",
+"Anaphylaxis treatment",
+"farmacos/adrenalina-autoinyectable"
+],
+[
+"Insulina y educación diabetológica",
+"Insulin and diabetes education",
+"tratamientos/insulina-y-tecnologia-en-la-diabetes-infantil"
+],
+[
+"Hierro y suplementos indicados",
+"Iron and indicated supplements",
+"farmacos/hierro-oral"
+],
+[
+"Nutrición enteral y parenteral",
+"Enteral and parenteral nutrition",
+"tratamientos/nutricion-enteral-y-parenteral"
+],
+[
+"Vacunas e inmunización",
+"Vaccines and immunisation",
+"nino-sano/calendario-de-vacunacion-infantil"
+],
+[
+"Fisioterapia y rehabilitación",
+"Physiotherapy and rehabilitation",
+"tratamientos/atencion-temprana-y-rehabilitacion"
+],
+[
+"Logopedia y apoyos al desarrollo",
+"Speech therapy and developmental support",
+"tratamientos/logopedia-y-apoyos-al-desarrollo"
+],
+[
+"Intervenciones psicológicas",
+"Psychological interventions",
+"tratamientos/intervenciones-psicologicas"
+],
+[
+"Tratamiento antiepiléptico",
+"Antiseizure treatment",
+"farmacos/antiepilepticos-en-la-infancia"
+],
+[
+"Cirugía y anestesia pediátrica",
+"Paediatric surgery and anaesthesia",
+"tratamientos/cirugia-pediatrica-frecuente"
+],
+[
+"Tratamientos oncológicos",
+"Cancer treatments",
+"tratamientos/tratamientos-del-cancer-infantil"
+],
+[
+"Cuidados de soporte y paliativos",
+"Supportive and palliative care",
+"enfermedades/el-nino-con-enfermedad-cronica-y-cuidados-paliativos-pediatricos"
+]
+]
+}
+]

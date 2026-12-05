@@ -1,4 +1,4 @@
-"""Gynecolopedia · páginas especiales: portada, páginas del proyecto, congresos y 404."""
+"""Pediatripedia · páginas especiales: portada, páginas del proyecto, congresos y 404."""
 import html, json, os, re, unicodedata
 
 esc = html.escape
@@ -27,10 +27,10 @@ def build(lang, g, allsec, search):
     blog(lang, g, search)
     es_ = lang == "es"
     sp = "buscar/index.html" if es_ else "en/search/index.html"
-    body = ('<header class="phead wrap"><span class="eyebrow">' + ("Buscador" if es_ else "Search") + '</span><h1>' + ("Buscar en Gynecolopedia" if es_ else "Search Gynecolopedia") + '</h1>'
-            '<p class="lead">' + ("Escribe una enfermedad, una prueba, un tratamiento o una sigla (SOP, VPH, FIV, DIU, THM…). Busca en títulos, apartados y texto de todas las fichas, y tolera faltas de ortografía." if es_ else "Type a condition, a test, a treatment or an acronym (PCOS, HPV, IVF, IUD, HRT…). It searches titles, headings and text of every article and tolerates typos.") + '</p></header>'
+    body = ('<header class="phead wrap"><span class="eyebrow">' + ("Buscador" if es_ else "Search") + '</span><h1>' + ("Buscar en Pediatripedia" if es_ else "Search Pediatripedia") + '</h1>'
+            '<p class="lead">' + ("Escribe una enfermedad, una prueba, un tratamiento o una sigla (VRS, TDAH, OMA, RCP, ITU…). Busca en títulos, apartados y texto de todas las fichas, y tolera faltas de ortografía." if es_ else "Type a condition, a test, a treatment or an acronym (RSV, ADHD, UTI, CPR…). It searches titles, headings and text of every article and tolerates typos.") + '</p></header>'
             '<section class="wrap section srch-page"><div id="srch-page"><noscript>' + ("El buscador necesita JavaScript." if es_ else "The search needs JavaScript.") + '</noscript></div></section>')
-    g["write"](sp, g["page"](lang, sp, "Buscar" if es_ else "Search", "Buscador de Gynecolopedia" if es_ else "Search Gynecolopedia", body, alt=("en/search/index.html" if es_ else "buscar/index.html")))
+    g["write"](sp, g["page"](lang, sp, "Buscar" if es_ else "Search", "Buscador de Pediatripedia" if es_ else "Search Pediatripedia", body, alt=("en/search/index.html" if es_ else "buscar/index.html")))
     home(lang, g, allsec)
     if lang == "es":
         t = g["T"]["es"]
@@ -58,98 +58,105 @@ def _urls(lang, g, ses, sles_by_num):
 
 HOME = {
     "es": dict(
-        title="Gynecolopedia · Ginecología y obstetricia",
-        desc="Ginecología y obstetricia con el mismo protagonismo: salud ginecológica, fertilidad, anticoncepción, embarazo, parto y puerperio, menopausia, pruebas, tratamientos y guías, con fuentes científicas actuales. Español e inglés.",
-        top="Una mirada completa a la especialidad", topr="Medpedia · Ginecología y obstetricia",
-        eyebrow="Ginecología y obstetricia · Salud reproductiva",
-        h1="Conocimiento para<br>cada etapa de la vida.",
-        lead="Ginecología y obstetricia, con el mismo protagonismo. Un portal que conecta salud ginecológica, fertilidad, embarazo, parto y puerperio con pruebas, tratamientos y fuentes científicas.",
-        ph="Buscar una enfermedad, una prueba o un tratamiento…", go="Buscar",
-        edition="Profesionales, estudiantes y pacientes<br>Español · English",
-        meta="@N@ fichas · @A@ áreas · fuentes de 2024-2026",
-        core="Área principal", g_p="Ciclo menstrual, patología pélvica, oncología, menopausia y salud sexual.", g_a="Explorar ginecología",
-        o_p="Preconcepción, embarazo normal y de alto riesgo, medicina fetal, parto y puerperio.", o_a="Explorar obstetricia",
-        fb_e="Un área que conecta ambas especialidades", fb_h="Fertilidad, anticoncepción y salud reproductiva", fb_a="Explorar reproducción",
-        al_h="Información que acompaña; atención centrada en la persona.",
-        al_p="Gynecolopedia organiza conocimiento y recursos. No realiza diagnósticos ni interpreta síntomas, pruebas o ecografías. Las decisiones requieren valoración clínica y contexto individual.",
-        areas={"ginecologia": ("Salud ginecológica a lo largo de la vida", "Bloques para organizar menstruación, patología benigna, infecciones, oncología, suelo pélvico, etapas vitales, menopausia y mama."),
-               "obstetricia": ("Embarazo · Medicina fetal · Parto · Puerperio", "Una sección completa y del mismo tamaño que ginecología: desde la preconcepción hasta el seguimiento posparto, incluyendo gestaciones de alto riesgo y complicaciones."),
-               "salud-reproductiva": ("Anticoncepción · Fertilidad · Genética", "Un puente entre ginecología y obstetricia, con decisiones reproductivas informadas, estudio de la fertilidad y reproducción asistida."),
-               "atencion-integral": ("Más allá de las tres áreas", "Prevención, cirugía y cuidados integrales conectan ginecología, obstetricia y reproducción. La práctica incluye coordinación con matronas, enfermería, atención primaria y otras especialidades.")},
-        conn_h="Una especialidad<br>conectada.",
-        dx_e="Diagnóstico", dx_h="Explorar, estudiar<br>y comprender.", dx_p="Exploración, ecografía, cribado, diagnóstico prenatal y laboratorio. Cada ficha distingue las pruebas de cribado de las diagnósticas y explica su finalidad y sus limitaciones.",
-        tx_e="Tratamiento y rehabilitación", tx_h="De la indicación<br>a la recuperación.", tx_p="Fármacos, dispositivos, cirugía y terapias de rehabilitación: indicaciones, alternativas, riesgos y seguimiento, con bibliografía. Sin pautas ni dosis individualizadas.",
-        dr_a="Fichas de fármacos →",
-        gd_e="Biblioteca científica", gd_h="Guías y fuentes<br>para consultar.", gd_p="Sociedades y organismos de referencia. Comprueba en cada documento su fecha, su población y sus posibles actualizaciones.", gd_a="Todas las guías →",
-        ext=[("SEGO · Protocolos", "Sociedad Española de Ginecología y Obstetricia.", "https://sego.es/"),
-             ("RCOG · Guidance", "Guías de obstetricia y ginecología del Reino Unido.", "https://www.rcog.org.uk/guidance/"),
-             ("OMS / WHO · Salud materna", "Recomendaciones sobre embarazo, parto y posparto.", "https://www.who.int/health-topics/maternal-health"),
-             ("NICE · Antenatal care", "Guía sobre atención prenatal.", "https://www.nice.org.uk/guidance/ng201")],
-        ed_e="Del índice al artículo", ed_h="Un modelo editorial<br>para cada tema.",
-        steps=[("Comprender", "Definición, anatomía, epidemiología y mecanismos."), ("Evaluar", "Síntomas, exploración, diagnóstico diferencial y pruebas."),
-               ("Tratar y acompañar", "Opciones terapéuticas, rehabilitación, seguimiento y educación."), ("Documentar y revisar", "Autoría, referencias recientes y fecha de actualización visibles.")],
-        pc_e="Preparar la consulta", pc_h="Mejor información.<br>Mejor conversación.", pc_p="Una lista práctica para ordenar lo que quieres comentar. No se guarda ni se envía ningún dato.",
-        checks=["Cuándo empezó el problema y cómo ha cambiado", "Síntomas y situaciones que lo empeoran o alivian", "Medicamentos, alergias y antecedentes relevantes", "Informes y pruebas anteriores disponibles", "Preguntas y prioridades para la consulta"],
-        pc_n="de 5 puntos preparados",
-        nov_e="Novedades", nov_h="Lo último", nov_a="Todas las novedades →",
-        ppl_e="Personajes", ppl_h="Las personas detrás de la especialidad", ppl_a="Ver todos los personajes →",
+        title="Pediatripedia · Pediatría y salud infantil",
+        desc="Pediatría del recién nacido a la adolescencia, con enfoque de atención primaria: lactancia y alimentación, crecimiento y desarrollo, vacunas, enfermedades frecuentes, urgencias, pruebas, tratamientos y guías, con fuentes científicas actuales. Español e inglés.",
+        top="Del primer día a la adolescencia", topr="Medpedia · Pediatría y salud infantil",
+        eyebrow="Conocimiento médico para crecer",
+        h1="Toda la infancia.<br>Una mirada completa.",
+        lead="Pediatría desde el recién nacido hasta la adolescencia: desarrollo, prevención, vacunas, enfermedades y cuidados, con la mirada de la atención primaria. Dos puertas de entrada a un mismo compromiso con el conocimiento riguroso.",
+        pro_b="Para profesionales", fam_b="Para familias y cuidadores",
+        ph="Buscar bronquiolitis, lactancia, vacunas, adolescencia…", go="Buscar",
+        j_e="Acompañar cada etapa", j_h="Crecer cambia<br>las preguntas.",
+        j_n="Los rangos sirven para navegar; no son límites universales del desarrollo ni de la atención pediátrica.",
+        st=[("@N@", "fichas en español e inglés"), ("@A@", "temas del catálogo por edades"), ("20 + 20", "pruebas y tratamientos"), ("5 × 200", "preguntas de examen")],
+        al_h="Si crees que un niño está gravemente enfermo, busca atención inmediata: urgencias o 112.",
+        al_p='Esta web no realiza triaje ni sustituye la valoración de tu pediatra o tu enfermera de pediatría. Consulta los <a href="@U@">signos de alarma en el niño enfermo</a> y, en caso de intoxicación, llama al Servicio de Información Toxicológica: 91 562 04 20.',
+        et_e="Navegar por edades", et_h="Cada etapa tiene<br>su propio contexto.", et_p="Elige una etapa para ver las áreas relacionadas en el catálogo. Algunos temas abarcan varias edades y cada ficha explica las diferencias.",
+        ca_e="Enciclopedia pediátrica", ca_h="Una especialidad.<br>Muchas conexiones.", ca_p="Índice de enfermedades, cuidados, pruebas y tratamientos. Cada tema enlaza con su ficha completa, escrita con fuentes actuales y fecha de revisión.",
+        f_all="Todo", f_cond="Áreas pediátricas", f_test="Pruebas", f_tx="Tratamientos", f_age="Etapa: ", f_allages="Todas las edades", f_clear="Limpiar filtros", f_more="Ver más áreas", f_ph="Filtrar temas…",
+        f_n="@N@ temas en @G@ áreas", f_none="No hay coincidencias. Cambia la búsqueda o limpia los filtros.",
+        k_cond="Área pediátrica", k_test="Pruebas", k_tx="Tratamientos",
+        ca_note="Las coincidencias por edad corresponden a áreas temáticas, no a indicaciones diagnósticas. El filtro funciona en ambos idiomas y sin tildes. Todas las secciones: ",
+        fa_e="Para familias y cuidadores", fa_h="Comprender.<br>Preguntar. Acompañar.", fa_p="Una entrada comprensible al portal, con orientación para usar la información y preparar una conversación útil con el equipo de pediatría de tu centro de salud.",
+        fa_g="Dudas frecuentes", fa_pc="Preparar la consulta", fa_pcp="Marca los puntos que tienes preparados. No se guardan ni se envían datos personales.",
+        checks=["Desde cuándo pasa y cómo ha cambiado", "Fiebre: cifras, horas y cómo responde al antitérmico", "Cuánto come, bebe, moja pañales u orina y cómo duerme", "Medicamentos que toma (con la dosis), alergias y vacunas", "Informes, cartilla de salud y pruebas anteriores", "Tus preguntas y lo que más te preocupa"],
+        pc_n="de 6 puntos preparados",
+        fa_res=[("AEP · En Familia", "Información pediátrica para familias de la Asociación Española de Pediatría.", "https://enfamilia.aeped.es/"), ("AAP · HealthyChildren", "Recursos para familias de la American Academy of Pediatrics.", "https://www.healthychildren.org/")],
+        pr_e="Para profesionales y estudiantes", pr_h="De la pregunta clínica<br>al conocimiento.", pr_p="Contenido con evidencia, contexto por edad y revisión editorial, pensado para la pediatría de atención primaria, la enfermería pediátrica y los residentes. Sin pautas ni dosificaciones automáticas.",
+        pr_c=[("Guías y práctica clínica", "AEP, AEPap, PrevInfad, CAV-AEP, AAP, RCPCH, NICE, OMS y ESPGHAN: qué publica cada una y cómo aplicarlo en la consulta.", "guias", "Abrir guías"),
+              ("Pruebas y procedimientos", "Exploración, laboratorio, imagen, genética y procedimientos, con sus limitaciones.", "pruebas", "Explorar pruebas"),
+              ("Tratamientos y fármacos", "Medicamentos, soporte, rehabilitación y cirugía, y cómo se dosifican en la infancia (sin dosis concretas).", "farmacos", "Ver fármacos")],
+        pr_note="Modelo de ficha: definición, epidemiología, presentación por edad, diagnóstico diferencial, qué se hace en el centro de salud y cuándo derivar, papel de enfermería, tratamiento, vacunas, información a la familia, fuentes, autoría y fecha de revisión.",
+        vac_e="Vacunas", vac_h="Calendario 2026 y prevención", vac_p="El calendario común del Ministerio de Sanidad, las recomendaciones del Comité Asesor de Vacunas de la AEP, la inmunización frente al VRS y las respuestas a las dudas de las familias.",
+        nov_e="Novedades", nov_h="Lo último en pediatría", nov_a="Todas las novedades →",
         blog_e="Blog", blog_h="Cada semana, una entrada nueva", blog_a="Todas las entradas →",
-        lc_e="Aprender y conectar", lc_h="Matronas, enfermería y atención primaria",
-        lc_p="La continuidad asistencial conecta ginecología y obstetricia con matronas, enfermería, atención primaria, fisioterapia de suelo pélvico, psicología, neonatología y otras especialidades. La atención debe respetar preferencias, consentimiento e intimidad.",
-        lc=[("Enfermeria.si", "Enciclopedia de enfermería de la misma red.", "https://enfermeria.si"), ("Medpedia", "Exámenes y todas las especialidades médicas.", "https://medpedia.net"),
-            ("Oncolopedia", "Cáncer de mama, ovario, endometrio y cuello de útero en profundidad.", "https://oncolopedia.com"), ("Hormonapedia", "Endocrinología: tiroides, hipófisis y ovario.", "https://hormonapedia.com")],
+        ne_e="La red de conocimiento", ne_h="Pediatría conectada<br>con Medpedia.", ne_p="Enlaces a otras especialidades de la red. La información pediátrica necesita contenido propio: no basta con trasladar recomendaciones de adultos.",
+        ne_note="Áreas transversales: enfermería pediátrica, fisioterapia, logopedia, nutrición, psicología, trabajo social y coordinación entre atención primaria y hospital.",
+        so_e="Biblioteca científica y recursos", so_h="Consultar la fuente.<br>Comprobar el contexto.", so_p="Recursos externos seleccionados. Los calendarios de vacunación y las recomendaciones cambian según el país y la fecha; consulta siempre la autoridad sanitaria correspondiente.",
+        so=[("AEP", "Asociación Española de Pediatría.", "https://www.aeped.es/"), ("AEPap · PrevInfad", "Pediatría de atención primaria y actividades preventivas.", "https://previnfad.aepap.org/"),
+            ("CAV-AEP", "Comité Asesor de Vacunas de la AEP: calendario y fichas.", "https://vacunasaep.org/"), ("Ministerio de Sanidad · Vacunación", "Calendario común de vacunación a lo largo de toda la vida.", "https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/calendario/home.htm"),
+            ("AAP", "American Academy of Pediatrics.", "https://www.aap.org/"), ("NICE · Fever in under 5s", "Guía sobre la fiebre en menores de cinco años.", "https://www.nice.org.uk/guidance/ng143"),
+            ("OMS / WHO · Growth standards", "Patrones de crecimiento infantil de la OMS.", "https://www.who.int/tools/child-growth-standards"), ("UNICEF", "Datos y salud de la infancia en el mundo.", "https://data.unicef.org/"),
+            ("ESPGHAN", "Sociedad Europea de Gastroenterología, Hepatología y Nutrición Pediátrica.", "https://www.espghan.org/")],
         author_e="Quién escribe", author_h="Escrita por un médico de familia",
-        author_p="Alejandro Rosàs es médico de familia, con más de 38 años en atención primaria. Cada ficha cita sus fuentes (SEGO, ACOG, RCOG, FIGO, NICE, OMS, revistas científicas) y lleva su fecha de actualización.",
-        author_a="Quién está detrás →", ed_a="Enfoque editorial →", n="fichas"),
+        author_p="Alejandro Rosàs es médico de familia, con más de 38 años en atención primaria. Cada ficha cita sus fuentes (AEP, AEPap, CAV-AEP, AAP, NICE, OMS, revistas científicas) y lleva su fecha de actualización.",
+        author_a="Quién está detrás →", ed_a="Enfoque editorial →"),
     "en": dict(
-        title="Gynecolopedia · Obstetrics and gynaecology",
-        desc="Obstetrics and gynaecology with equal prominence: gynaecological health, fertility, contraception, pregnancy, birth and the postnatal period, menopause, tests, treatments and guidelines, with up-to-date scientific sources. Spanish and English.",
-        top="A comprehensive view of the specialty", topr="Medpedia · Obstetrics & Gynaecology",
-        eyebrow="Gynaecology & Obstetrics · Reproductive health",
-        h1="Knowledge for<br>every stage of life.",
-        lead="Gynaecology and obstetrics, with equal prominence. A portal connecting gynaecological health, fertility, pregnancy, birth and postpartum care with investigations, treatments and scientific sources.",
-        ph="Search for a condition, test or treatment…", go="Search",
-        edition="Professionals, students and patients<br>English · Español",
-        meta="@N@ articles · @A@ areas · sources from 2024-2026",
-        core="Core specialty", g_p="Menstrual health, pelvic disorders, oncology, menopause and sexual health.", g_a="Explore gynaecology",
-        o_p="Preconception, routine and high-risk pregnancy, fetal medicine, birth and postpartum care.", o_a="Explore obstetrics",
-        fb_e="Connecting both specialties", fb_h="Fertility, contraception and reproductive health", fb_a="Explore reproductive care",
-        al_h="Information that supports person-centred care.",
-        al_p="Gynecolopedia organises knowledge and resources. It does not diagnose or interpret symptoms, tests or scans. Decisions require clinical assessment and individual context.",
-        areas={"ginecologia": ("Gynaecological health throughout life", "Blocks covering menstruation, benign conditions, infections, oncology, pelvic floor, life stages, menopause and the breast."),
-               "obstetricia": ("Pregnancy · Fetal medicine · Birth · Postpartum", "A full section matching gynaecology in size: from preconception to postpartum follow-up, including high-risk pregnancies and complications."),
-               "salud-reproductiva": ("Contraception · Fertility · Genetics", "A bridge between gynaecology and obstetrics, with informed reproductive decisions, fertility investigations and assisted reproduction."),
-               "atencion-integral": ("Beyond the three areas", "Prevention, surgery and comprehensive care link gynaecology, obstetrics and reproduction. Practice includes working with midwives, nurses, primary care and other specialties.")},
-        conn_h="A connected<br>specialty.",
-        dx_e="Diagnosis", dx_h="Examine, investigate<br>and understand.", dx_p="Examination, ultrasound, screening, prenatal diagnosis and laboratory tests. Each article separates screening from diagnostic tests and explains their purpose and limits.",
-        tx_e="Treatment and rehabilitation", tx_h="From indication<br>to recovery.", tx_p="Medicines, devices, surgery and rehabilitation: indications, alternatives, risks and follow-up, with references. No individual regimens or doses.",
-        dr_a="Drug articles →",
-        gd_e="Scientific library", gd_h="Guidelines and sources<br>to consult.", gd_p="Reference societies and agencies. Check each document's date, population and any updates.", gd_a="All guidelines →",
-        ext=[("SEGO · Protocols", "Spanish Society of Gynaecology and Obstetrics.", "https://sego.es/"),
-             ("RCOG · Guidance", "UK obstetrics and gynaecology guidelines.", "https://www.rcog.org.uk/guidance/"),
-             ("WHO · Maternal health", "Recommendations on pregnancy, birth and the postnatal period.", "https://www.who.int/health-topics/maternal-health"),
-             ("NICE · Antenatal care", "Guideline on antenatal care.", "https://www.nice.org.uk/guidance/ng201")],
-        ed_e="From index to article", ed_h="An editorial model<br>for every topic.",
-        steps=[("Understand", "Definition, anatomy, epidemiology and mechanisms."), ("Assess", "Symptoms, examination, differential diagnosis and tests."),
-               ("Treat and support", "Treatment options, rehabilitation, follow-up and education."), ("Document and review", "Authorship, recent references and a visible update date.")],
-        pc_e="Prepare for your appointment", pc_h="Better information.<br>Better conversations.", pc_p="A practical list to organise what you want to discuss. Nothing is stored or sent.",
-        checks=["When the problem started and how it has changed", "Symptoms and what makes them better or worse", "Medicines, allergies and relevant history", "Previous reports and test results", "Questions and priorities for the appointment"],
-        pc_n="of 5 points ready",
-        nov_e="Advances", nov_h="What's new", nov_a="All advances →",
-        ppl_e="People", ppl_h="The people behind the specialty", ppl_a="See all the people →",
+        title="Pediatripedia · Paediatrics and child health",
+        desc="Paediatrics from the newborn to adolescence, with a primary care focus: breastfeeding and nutrition, growth and development, vaccines, common conditions, emergencies, tests, treatments and guidelines, with up-to-date scientific sources. Spanish and English.",
+        top="From the first day to adolescence", topr="Medpedia · Paediatrics & Child Health",
+        eyebrow="Medical knowledge for growing lives",
+        h1="Every childhood.<br>A complete perspective.",
+        lead="Paediatrics from newborn life to adolescence: development, prevention, vaccines, conditions and care, seen through primary care. Two ways into a shared commitment to reliable medical knowledge.",
+        pro_b="For professionals", fam_b="For families and caregivers",
+        ph="Search bronchiolitis, breastfeeding, vaccines, adolescence…", go="Search",
+        j_e="Supporting every stage", j_h="Growing changes<br>the questions.",
+        j_n="Age ranges support navigation; they are not universal limits for development or paediatric care.",
+        st=[("@N@", "articles in Spanish and English"), ("@A@", "directory topics by age"), ("20 + 20", "tests and treatments"), ("5 × 200", "exam questions")],
+        al_h="If you think a child is seriously unwell, seek immediate help: A&E or call 112 in Europe, or your local emergency number.",
+        al_p='This site does not provide triage or replace assessment by your paediatrician, GP or nurse. Read the <a href="@U@">red flags in the unwell child</a>.',
+        et_e="Browse by age", et_h="Every stage has<br>its own context.", et_p="Choose a stage to see related areas in the directory. Some topics span several ages, and each article explains the differences.",
+        ca_e="Paediatric encyclopaedia", ca_h="One specialty.<br>Many connections.", ca_p="A directory of conditions, care, tests and treatments. Each topic links to its full article, written with up-to-date sources and a review date.",
+        f_all="All", f_cond="Paediatric areas", f_test="Tests", f_tx="Treatments", f_age="Age group: ", f_allages="All ages", f_clear="Clear filters", f_more="Show more areas", f_ph="Filter topics…",
+        f_n="@N@ topics in @G@ areas", f_none="No matches. Change your search or clear the filters.",
+        k_cond="Paediatric area", k_test="Tests", k_tx="Treatments",
+        ca_note="Age matches refer to topic areas, not diagnostic indications. The filter works in both languages and without accents. All sections: ",
+        fa_e="For families and caregivers", fa_h="Understand.<br>Ask. Support.", fa_p="An accessible entry to the portal, with guidance on using information and preparing a useful conversation with your child's health team.",
+        fa_g="Common questions", fa_pc="Prepare for an appointment", fa_pcp="Tick the items you have prepared. No personal information is stored or sent.",
+        checks=["When it started and how it has changed", "Fever: readings, timing and response to fever medicine", "How much they eat, drink, wet nappies or pass urine, and how they sleep", "Medicines they take (with doses), allergies and vaccines", "Reports, the child health record and previous tests", "Your questions and what worries you most"],
+        pc_n="of 6 items prepared",
+        fa_res=[("NHS · Children's health", "NHS information for parents and carers.", "https://www.nhs.uk/conditions/baby/"), ("AAP · HealthyChildren", "Resources for families from the American Academy of Pediatrics.", "https://www.healthychildren.org/")],
+        pr_e="For professionals and students", pr_h="From a clinical question<br>to knowledge.", pr_p="Content grounded in evidence, age-specific context and editorial review, designed for primary care paediatrics, paediatric nursing and trainees. No automated prescriptions or dosing.",
+        pr_c=[("Guidance and clinical practice", "AEP, AEPap, PrevInfad, the AEP Vaccine Committee, AAP, RCPCH, NICE, WHO and ESPGHAN: what each publishes and how to use it in practice.", "guidelines", "Open guidelines"),
+              ("Tests and procedures", "Examination, laboratory medicine, imaging, genetics and procedures, with their limitations.", "tests", "Explore tests"),
+              ("Treatments and medicines", "Medicines, supportive care, rehabilitation and surgery, and how doses are worked out for children (without specific doses).", "drugs", "See medicines")],
+        pr_note="Article model: definition, epidemiology, age-specific presentation, differential diagnosis, what is done in primary care and when to refer, the nursing role, treatment, vaccines, family information, sources, authorship and review date.",
+        vac_e="Vaccines", vac_h="The 2026 schedule and prevention", vac_p="Spain's common schedule, the AEP Vaccine Advisory Committee recommendations, RSV immunisation and answers to parents' questions.",
+        nov_e="Advances", nov_h="The latest in paediatrics", nov_a="All advances →",
         blog_e="Blog", blog_h="A new post every week", blog_a="All posts →",
-        lc_e="Learn and connect", lc_h="Midwives, nurses and primary care",
-        lc_p="Continuity of care links obstetrics and gynaecology with midwives, nurses, primary care, pelvic floor physiotherapy, psychology, neonatology and other specialties. Care should respect preferences, consent and privacy.",
-        lc=[("Enfermeria.si", "Nursing encyclopedia in the same network.", "https://enfermeria.si"), ("Medpedia", "Exams and every medical specialty.", "https://medpedia.net"),
-            ("Oncolopedia", "Breast, ovarian, endometrial and cervical cancer in depth.", "https://oncolopedia.com"), ("Hormonapedia", "Endocrinology: thyroid, pituitary and ovary.", "https://hormonapedia.com")],
+        ne_e="A knowledge network", ne_h="Paediatrics connected<br>with Medpedia.", ne_p="Links to other specialties in the network. Paediatric care needs dedicated content: adult recommendations cannot simply be transferred to children.",
+        ne_note="Cross-cutting areas: paediatric nursing, physiotherapy, speech therapy, nutrition, psychology, social work and coordination between primary and hospital care.",
+        so_e="Scientific library and resources", so_h="Check the source.<br>Check the context.", so_p="Selected external resources. Vaccination schedules and recommendations vary by country and date; always check the relevant health authority.",
+        so=[("AEP", "Spanish Paediatric Association.", "https://www.aeped.es/"), ("RCPCH", "Royal College of Paediatrics and Child Health.", "https://www.rcpch.ac.uk/"),
+            ("UKHSA · Immunisation", "The UK routine immunisation schedule.", "https://www.gov.uk/government/publications/the-complete-routine-immunisation-schedule"), ("CAV-AEP", "The AEP Vaccine Advisory Committee (Spanish).", "https://vacunasaep.org/"),
+            ("AAP", "American Academy of Pediatrics.", "https://www.aap.org/"), ("NICE · Fever in under 5s", "Guideline on fever in children under five.", "https://www.nice.org.uk/guidance/ng143"),
+            ("WHO · Growth standards", "WHO child growth standards.", "https://www.who.int/tools/child-growth-standards"), ("UNICEF", "Data on children's health worldwide.", "https://data.unicef.org/"),
+            ("ESPGHAN", "European Society for Paediatric Gastroenterology, Hepatology and Nutrition.", "https://www.espghan.org/")],
         author_e="Who writes it", author_h="Written by a family physician",
-        author_p="Alejandro Rosàs is a family physician with over 38 years in primary care. Every article cites its sources (SEGO, ACOG, RCOG, FIGO, NICE, WHO, scientific journals) and shows when it was last updated.",
-        author_a="About →", ed_a="Editorial approach →", n="articles"),
+        author_p="Alejandro Rosàs is a family physician with over 38 years in primary care. Every article cites its sources (AEP, AEPap, AAP, NICE, WHO, scientific journals) and shows its review date.",
+        author_a="About →", ed_a="Editorial approach →"),
 }
-PPL = [5, 8, 9, 10, 13, 15]
-FACES = ["person-trotula-de-salerno", "person-ambroise-pare", "person-ignaz-semmelweis", "person-margaret-sanger", "person-harald-zur-hausen", "person-catherine-hamlin"]
-HP_BIG = ["histor-las-parteras-y-la-historia-", "histor-el-forceps-un-secreto-de-fa"]   # Semmelweis, Papanicolaou, Apgar, Donald, Steptoe y Edwards, Hamlin
-AREA_CLS = {"ginecologia": "g", "obstetricia": "o", "salud-reproductiva": "f", "atencion-integral": "a"}
+AGES = [("newborn", "Recién nacido", "Newborn", "0–28 días", "0–28 days", "Adaptación, cribados y cuidados iniciales.", "Adaptation, screening and early care."),
+        ("infant", "Lactante", "Infant", "1–23 meses", "1–23 months", "Alimentación, desarrollo y prevención.", "Feeding, development and prevention."),
+        ("preschool", "Preescolar", "Preschool", "2–5 años", "2–5 years", "Lenguaje, juego y crecimiento.", "Language, play and growth."),
+        ("school", "Escolar", "School age", "6–11 años", "6–11 years", "Aprendizaje, actividad y bienestar.", "Learning, activity and wellbeing."),
+        ("teen", "Adolescencia", "Adolescence", "12–18 años", "12–18 years", "Autonomía, salud emocional y transición.", "Autonomy, emotional health and transition.")]
+FACES = ["person-virginia-apgar", "person-edward-jenner", "person-helen-taussig", "person-jonas-salk-y-albert-sabin", "person-janusz-korczak", "person-cicely-williams"]
+HP_BIG = ["histor-la-rehidratacion-oral-el-gran", "histor-las-incubadoras-y-el-nacimie", "histor-la-poliomielitis-y-sus-vacun"]
+NETWORK_HOME = [("Medpedia", "https://medpedia.net/"), ("Gynecolopedia", "https://gynecolopedia.com/"), ("Enfermeria.si", "https://enfermeria.si/"), ("Cardiolopedia", "https://cardiolopedia.com/"),
+                ("Neurolopedia", "https://neurolopedia.com/"), ("Pulmonopedia", "https://pulmonopedia.com/"), ("Gastroenteropedia", "https://gastroenteropedia.com/"), ("Microbiolopedia", "https://microbiolopedia.com/"),
+                ("Epidemiopedia", "https://epidemiopedia.com/"), ("Hormonapedia", "https://hormonapedia.com/"), ("Geneticapedia", "https://geneticapedia.com/"), ("Psycholopedia", "https://psycholopedia.com/"),
+                ("Farmacos.ai", "https://farmacos.ai/")]
 
 
 def home(lang, g, allsec):
@@ -159,108 +166,117 @@ def home(lang, g, allsec):
     r = g["prefix"](path) if path else "./"
     S_EN = dict((a[0], b[0]) for a, b in zip(g["SECTIONS"]["es"], g["SECTIONS"]["en"]))
     S_TITLE = {s[0]: s[2] for s in g["SECTIONS"][lang]}
-    cat = catalogo()
+    S_MENU = {s[0]: s[1] for s in g["SECTIONS"][lang]}
 
     def sec_of(ses):
         return ses if es else S_EN[ses]
 
-    def url_of(ses, num):
-        sec = sec_of(ses)
-        for it in allsec.get(sec, []):
-            if it["num"] == num:
-                return f'{sec}/{it["slug"]}/', it
-        return None, None
+    def url_of(ref):
+        ses, sl = ref.split("/")
+        if es:
+            return f"{ses}/{sl}/" if any(i["slug"] == sl for i in allsec.get(ses, [])) else None
+        return g["PAIR"].get(f"{ses}/{sl}/")
 
-    def topic(row):
-        u, it = url_of(row[0], row[2])
-        t = row[5] if es else row[6]
-        return f'<a class="gh-topic" href="{u}">{esc_(t)}</a>' if u else f'<span class="gh-topic off">{esc_(t)}</span>'
-
-    def groups(ses):
-        order, by = [], {}
-        for row in cat:
-            if row[0] != ses:
-                continue
-            k = row[7] if es else row[8]
-            if k not in by:
-                order.append(k); by[k] = []
-            by[k].append(row)
-        return [(k, by[k]) for k in order]
-
+    D = json.load(open(os.path.join(ROOT, "tools", "alex-ped", "data.json"), encoding="utf-8"))
     nall = sum(len(v) for v in allsec.values())
-    meta = h["meta"].replace("@N@", str(nall)).replace("@A@", "3")
+    ntop = sum(len(x["topics"]) for x in D)
+    alarm = url_of("urgencias/signos-de-alarma-en-el-nino-enfermo") or sec_of("urgencias") + "/"
+    # datos del catálogo para el filtro (solo los temas con ficha publicada llevan enlace)
+    data = []
+    for grp in D:
+        data.append({"t": grp["es"] if es else grp["en"], "d": grp["desc"] if es else grp["descen"], "k": grp["kind"], "a": grp["ages"],
+                     "x": [[t[0] if es else t[1], url_of(t[2]) or "", t[1] if es else t[0]] for t in grp["topics"]]})
+    stats = "".join(f'<div><b>{esc_(a.replace("@N@", f"{nall:,}".replace(",", ".") if es else f"{nall:,}").replace("@A@", str(ntop)))}</b><span>{esc_(b)}</span></div>' for a, b in h["st"])
+    agepath = "".join(f'<a href="#catalogo" data-age="{a[0]}"><b>{esc_(a[1] if es else a[2])}</b><span>{esc_(a[3] if es else a[4])}</span></a>' for a in AGES)
     hero = (f'<div class="gh-top"><div class="wrap"><span>{esc_(h["top"])}</span><span>{esc_(h["topr"])}</span></div></div>'
-            f'<section class="wrap gh-hero"><span class="eyebrow">{esc_(h["eyebrow"])}</span><h1>{h["h1"]}</h1><p class="lead">{esc_(h["lead"])}</p>'
-            f'<div class="gh-hb"><form class="search" id="hero-search" role="search"><input id="hero-q" type="search" placeholder="{esc_(h["ph"])}" aria-label="{esc_(h["go"])}" autocomplete="off"><button type="submit">{esc_(h["go"])}</button></form>'
-            f'<p class="gh-ed">{h["edition"]}</p></div><p class="gh-meta">{esc_(meta)}</p>'
-            f'<div class="gh-portals"><a class="gh-portal g" href="#ginecologia" data-letter="G"><div><span class="eyebrow">{esc_(h["core"])}</span><h2>{esc_(S_TITLE[sec_of("ginecologia")])}</h2><p>{esc_(h["g_p"])}</p></div><strong>{esc_(h["g_a"])}</strong></a>'
-            f'<a class="gh-portal o" href="#obstetricia" data-letter="O"><div><span class="eyebrow">{esc_(h["core"])}</span><h2>{esc_(S_TITLE[sec_of("obstetricia")])}</h2><p>{esc_(h["o_p"])}</p></div><strong>{esc_(h["o_a"])}</strong></a></div>'
-            f'<div class="gh-fb"><div><span class="eyebrow">{esc_(h["fb_e"])}</span><h3>{esc_(h["fb_h"])}</h3></div><a class="btn primary" href="#reproduccion">{esc_(h["fb_a"])}</a></div>'
-            f'<div class="gh-alert"><strong>{esc_(h["al_h"])}</strong><p>{esc_(h["al_p"])}</p></div></section>')
-
-    def area(ses, anchor, dark=False):
-        lab, intro = h["areas"][ses]
-        cards = []
-        for gname, rows in groups(ses):
-            cards.append(f'<div class="gh-card"><h3>{esc_(gname)}</h3><div class="gh-topics">{"".join(topic(x) for x in rows)}</div></div>')
-        title = h["conn_h"] if dark else esc_(S_TITLE[sec_of(ses)])
-        more = f'<p class="gh-more"><a href="{sec_of(ses)}/">{esc_(S_TITLE[sec_of(ses)])} →</a></p>'
-        return (f'<section class="gh-area {AREA_CLS[ses]}{" dark" if dark else ""}" id="{anchor}"><div class="wrap"><div class="gh-at"><div><span class="gh-al">{esc_(lab)}</span><h2>{title}</h2></div><p>{esc_(intro)}</p></div>'
-                f'<div class="gh-grid">{"".join(cards)}</div>{more}</div></section>')
-
-    def flat(ses, e, hh, pp, extra=""):
-        rows = [x for x in cat if x[0] == ses]
-        return (f'<section class="gh-area plain" id="{ses}"><div class="wrap"><div class="gh-at"><div><span class="gh-al">{esc_(e)}</span><h2>{hh}</h2></div><p>{esc_(pp)}</p></div>'
-                f'<div class="gh-card"><div class="gh-topics c3">{"".join(topic(x) for x in rows)}</div></div>{extra}</div></section>')
-
-    areas = area("ginecologia", "ginecologia") + area("obstetricia", "obstetricia") + area("salud-reproductiva", "reproduccion") + area("atencion-integral", "integral", dark=True)
-    dx = flat("pruebas", h["dx_e"], h["dx_h"], h["dx_p"])
-    tx = flat("tratamientos", h["tx_e"], h["tx_h"], h["tx_p"], f'<p class="gh-more"><a href="{sec_of("farmacos")}/">{esc_(h["dr_a"])}</a></p>')
+            f'<div class="wrap"><section class="hero-layout"><div><span class="eyebrow">{esc_(h["eyebrow"])}</span><h1>{h["h1"]}</h1><p class="hero-lead">{esc_(h["lead"])}</p>'
+            f'<div class="audiences"><a class="pbtn" href="#profesionales">{esc_(h["pro_b"])}</a><a class="pbtn sec" href="#familias">{esc_(h["fam_b"])}</a></div>'
+            f'<form class="search" id="hero-search" role="search"><input id="hero-q" type="search" placeholder="{esc_(h["ph"])}" aria-label="{esc_(h["go"])}" autocomplete="off"><button type="submit">{esc_(h["go"])}</button></form></div>'
+            f'<aside class="journey"><div class="orb" aria-hidden="true"></div><span class="smallcaps">{esc_(h["j_e"])}</span><h3>{h["j_h"]}</h3><div class="agepath">{agepath}</div>'
+            f'<p class="mini" style="margin:18px 0 0">{esc_(h["j_n"])}</p></aside></section>'
+            f'<div class="stats">{stats}</div>'
+            f'<div class="palert"><strong>{esc_(h["al_h"])}</strong><p>{h["al_p"].replace("@U@", alarm)}</p></div></div>')
+    stages = "".join(f'<a class="stagecard" href="#catalogo" data-age="{a[0]}"><span class="smallcaps">{esc_(a[3] if es else a[4])}</span><h3>{esc_(a[1] if es else a[2])}</h3><p>{esc_(a[5] if es else a[6])}</p></a>' for a in AGES)
+    etapas = (f'<section class="psec" id="etapas"><div class="wrap"><div class="atitle"><div><span class="alabel">{esc_(h["et_e"])}</span><h2>{h["et_h"]}</h2></div><p>{esc_(h["et_p"])}</p></div>'
+              f'<div class="stagecards">{stages}</div></div></section>')
+    # catálogo: HTML completo (sin JS se ve todo) + filtro en JS
+    def gcard(grp):
+        kind = {"condition": h["k_cond"], "test": h["k_test"], "treatment": h["k_tx"]}[grp["k"]]
+        tl = "".join((f'<a class="ptopic" href="{u}">{esc_(t)}</a>' if u else f'<span class="ptopic">{esc_(t)}</span>') for t, u, _ in grp["x"])
+        return (f'<article class="pcard" data-k="{grp["k"]}" data-a="{" ".join(grp["a"])}"><span class="smallcaps">{esc_(kind)}</span><h3>{esc_(grp["t"])}</h3><p>{esc_(grp["d"])}</p>'
+                f'<div class="ptopics">{tl}</div></article>')
+    opts = f'<option value="all">{esc_(h["f_allages"])}</option>' + "".join(f'<option value="{a[0]}">{esc_(a[1] if es else a[2])} ({esc_(a[3] if es else a[4])})</option>' for a in AGES)
+    secl = " · ".join(f'<a href="{s[0]}/">{esc_(s[1])}</a>' for s in g["SECTIONS"][lang])
+    cat = (f'<section class="psec" id="catalogo"><div class="wrap"><div class="atitle"><div><span class="alabel">{esc_(h["ca_e"])}</span><h2>{h["ca_h"]}</h2></div><p>{esc_(h["ca_p"])}</p></div>'
+           f'<div class="filters" role="group"><button class="filter" data-scope="all" aria-pressed="true">{esc_(h["f_all"])}</button><button class="filter" data-scope="condition" aria-pressed="false">{esc_(h["f_cond"])}</button>'
+           f'<button class="filter" data-scope="test" aria-pressed="false">{esc_(h["f_test"])}</button><button class="filter" data-scope="treatment" aria-pressed="false">{esc_(h["f_tx"])}</button></div>'
+           f'<div class="filter-row"><label>{esc_(h["f_age"])}<select id="pd-age">{opts}</select></label><input class="cinput" id="pd-q" type="search" placeholder="{esc_(h["f_ph"])}" aria-label="{esc_(h["f_ph"])}">'
+           f'<span id="pd-n" class="mini" role="status" aria-live="polite"></span><button class="filter" id="pd-clear">{esc_(h["f_clear"])}</button></div>'
+           f'<div class="pgrid" id="pd-cards">{"".join(gcard(x) for x in data)}</div><p class="mini" id="pd-none" hidden>{esc_(h["f_none"])}</p>'
+           f'<button class="pbtn more" id="pd-more" hidden>{esc_(h["f_more"])}</button><div class="notice">{esc_(h["ca_note"])}{secl}</div></div></section>')
+    cat_js = ("<script>(function(){var C=document.getElementById('pd-cards');if(!C)return;var cards=[].slice.call(C.children),scope='all',exp=false,"
+              "age=document.getElementById('pd-age'),q=document.getElementById('pd-q'),n=document.getElementById('pd-n'),more=document.getElementById('pd-more'),none=document.getElementById('pd-none'),"
+              "fb=[].slice.call(document.querySelectorAll('.pdh .filter[data-scope]')),T=" + json.dumps({"n": h["f_n"]}, ensure_ascii=False) + ";"
+              "function nm(s){return s.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase();}"
+              "cards.forEach(function(c){c._t=[].slice.call(c.querySelectorAll('.ptopic'));c._h=nm(c.querySelector('h3').textContent);});"
+              "function run(){var a=age.value,s=nm(q.value.trim()),shown=0,nt=0,ng=0;cards.forEach(function(c){var ok=(scope==='all'||c.dataset.k===scope)&&(a==='all'||c.dataset.a==='all'||c.dataset.a.split(' ').indexOf(a)>=0);"
+              "var vis=0;c._t.forEach(function(t){var m=!s||c._h.indexOf(s)>=0||nm(t.textContent).indexOf(s)>=0;t.hidden=!m;if(m)vis++;});ok=ok&&vis>0;"
+              "if(ok){ng++;nt+=vis;}c.hidden=!ok||(!exp&&!s&&a==='all'&&scope==='all'&&shown>=6);if(ok&&!c.hidden)shown++;});"
+              "more.hidden=exp||!!s||a!=='all'||scope!=='all'||ng<=6;none.hidden=ng>0;n.textContent=T.n.replace('@N@',nt).replace('@G@',ng);}"
+              "fb.forEach(function(b){b.addEventListener('click',function(){scope=b.dataset.scope;fb.forEach(function(x){x.setAttribute('aria-pressed',x===b);});run();});});"
+              "age.addEventListener('change',run);q.addEventListener('input',run);more.addEventListener('click',function(){exp=true;run();});"
+              "document.getElementById('pd-clear').addEventListener('click',function(){scope='all';age.value='all';q.value='';exp=false;fb.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.scope==='all');});run();});"
+              "[].slice.call(document.querySelectorAll('.pdh [data-age]')).forEach(function(l){l.addEventListener('click',function(){age.value=l.dataset.age;exp=true;run();});});"
+              "run();})();</script>")
 
     ex_href = "examenes/" if es else "exams/"
-    MP = {"es": ("Aprende haciendo exámenes · Medpedia", "Estudia ginecología y obstetricia con 1.000 preguntas tipo test",
-                 "Prueba gratis 5 preguntas aquí. En Medpedia tienes los 5 exámenes completos de ginecología y obstetricia, de 200 preguntas cada uno, con la explicación de cada respuesta, las fichas para repasar y el resultado en PDF. La suscripción anual de 45 € incluye todas las especialidades de la red de enciclopedias médicas.",
+    MP = {"es": ("Aprende haciendo exámenes · Medpedia", "Estudia pediatría con 1.000 preguntas tipo test",
+                 "Prueba gratis 5 preguntas aquí. En Medpedia tienes los 5 exámenes completos de pediatría, de 200 preguntas cada uno, con preguntas de medicina y de enfermería pediátrica, la explicación de cada respuesta, las fichas para repasar y el resultado en PDF. La suscripción anual de 45 € incluye todas las especialidades de la red de enciclopedias médicas.",
                  "Suscribirse en Medpedia ↗", "Examen gratuito", "Sin promesas de acreditación oficial. Las preguntas no sustituyen el temario de MIR, EIR ni de otros exámenes."),
-          "en": ("Learn by doing exams · Medpedia", "Study obstetrics and gynaecology with 1,000 multiple-choice questions",
-                 "Try 5 free questions here. Medpedia has the 5 full obstetrics and gynaecology exams, 200 questions each, with an explanation for every answer, the articles to revise and a PDF result. The €45 annual subscription covers every specialty in the medical encyclopedia network.",
+          "en": ("Learn by doing exams · Medpedia", "Study paediatrics with 1,000 multiple-choice questions",
+                 "Try 5 free questions here. Medpedia has the 5 full paediatrics exams, 200 questions each, covering medicine and paediatric nursing, with an explanation for every answer, the articles to revise and a PDF result. The €45 annual subscription covers every specialty in the medical encyclopedia network.",
                  "Subscribe on Medpedia ↗", "Free sample exam", "No claim of official accreditation. Questions do not replace the syllabus of MIR, EIR or other examinations.")}[lang]
     free = f' <a class="btn mpfree" href="{ex_href}">{esc_(MP[4])}</a>' if os.path.isdir(os.path.join(g["OUT"], lp + ex_href)) else ""
     mp = (f'<section class="wrap section"><div class="mpband"><div><span class="eyebrow">{esc_(MP[0])}</span><h2>{esc_(MP[1])}</h2><p>{esc_(MP[2])}</p>'
-          f'<p class="mpbtns"><a class="btn mpgo" href="https://medpedia.net/cuenta/?banco=ginecologia" target="_blank" rel="noopener">{esc_(MP[3])}</a>{free}</p>'
+          f'<p class="mpbtns"><a class="btn mpgo" href="https://medpedia.net/cuenta/?banco=pediatria" target="_blank" rel="noopener">{esc_(MP[3])}</a>{free}</p>'
           f'<p class="mini">{esc_(MP[5])}</p></div></div></section>')
 
-    gsec = sec_of("guias")
-    gl = "".join(f'<a class="gh-res" href="{gsec}/{it["slug"]}/"><strong>{esc_(it["title"])}</strong><span>{esc_(it["desc"])}</span></a>' for it in allsec.get(gsec, [])[:6])
-    gl += "".join(f'<a class="gh-res" href="{u}" target="_blank" rel="noopener"><strong>{esc_(a)} ↗</strong><span>{esc_(b)}</span></a>' for a, b, u in h["ext"])
-    guides = (f'<section class="gh-area plain" id="guias"><div class="wrap"><div class="gh-at"><div><span class="gh-al">{esc_(h["gd_e"])}</span><h2>{h["gd_h"]}</h2></div><p>{esc_(h["gd_p"])}</p></div>'
-              f'<div class="gh-res2">{gl}</div><p class="gh-more"><a href="{gsec}/">{esc_(h["gd_a"])}</a></p></div></section>')
-    steps = "".join(f'<div class="gh-step"><strong>{esc_(a)}</strong><p>{esc_(b)}</p></div>' for a, b in h["steps"])
-    checks = "".join(f'<label class="gh-check"><input type="checkbox"> {esc_(c)}</label>' for c in h["checks"])
+    faq = sec_of("preguntas-frecuentes")
+    fg = "".join(f'<a class="resource" href="{faq}/{it["slug"]}/"><strong>{esc_(it["title"])}</strong><span>{esc_(it["desc"][:150].rsplit(" ", 1)[0])}…</span></a>' for it in allsec.get(faq, [])[:7])
+    fres = "".join(f'<a class="resource" href="{u}" target="_blank" rel="noopener"><strong>{esc_(a)} ↗</strong><span>{esc_(b)}</span></a>' for a, b, u in h["fa_res"])
+    checks = "".join(f'<label class="check"><input type="checkbox"> {esc_(c)}</label>' for c in h["checks"])
     pc_js = ("<script>(function(){var b=document.getElementById('gh-pc');if(!b)return;var o=document.getElementById('gh-pcn');"
              "b.addEventListener('change',function(){o.textContent=b.querySelectorAll('input:checked').length;});})();</script>")
-    edit = (f'<section class="gh-area plain"><div class="wrap gh-two"><div><span class="gh-al">{esc_(h["ed_e"])}</span><h2>{h["ed_h"]}</h2>{steps}</div>'
-            f'<div><span class="gh-al">{esc_(h["pc_e"])}</span><h2>{h["pc_h"]}</h2><p>{esc_(h["pc_p"])}</p><div id="gh-pc">{checks}</div><p class="gh-meta" role="status" aria-live="polite"><span id="gh-pcn">0</span> {esc_(h["pc_n"])}</p></div></div>{pc_js}</section>')
+    fam = (f'<section class="psec" id="familias"><div class="wrap"><div class="atitle"><div><span class="alabel">{esc_(h["fa_e"])}</span><h2>{h["fa_h"]}</h2></div><p>{esc_(h["fa_p"])}</p></div>'
+           f'<div class="pgrid"><div class="pcard"><h3>{esc_(h["fa_g"])}</h3>{fg}<p style="margin:14px 0 0"><a href="{faq}/">{esc_(S_TITLE[faq])} →</a></p></div>'
+           f'<div class="pcard"><h3>{esc_(h["fa_pc"])}</h3><p>{esc_(h["fa_pcp"])}</p><div id="gh-pc">{checks}</div><p class="mini" role="status" aria-live="polite"><span id="gh-pcn">0</span> {esc_(h["pc_n"])}</p>{fres}</div></div></div>{pc_js}</section>')
+    prc = "".join(f'<div class="pcard"><h3>{esc_(a)}</h3><p>{esc_(b)}</p><a class="pbtn" href="{c}/">{esc_(d)}</a></div>' for a, b, c, d in h["pr_c"])
+    pro = (f'<section class="psec pro" id="profesionales"><div class="wrap"><div class="atitle"><div><span class="alabel">{esc_(h["pr_e"])}</span><h2>{h["pr_h"]}</h2></div><p>{esc_(h["pr_p"])}</p></div>'
+           f'<div class="rgrid">{prc}</div><div class="notice">{esc_(h["pr_note"])}</div></div></section>')
 
-    def mini(ses, nums):
+    def mini(ses, nums=None, slugs=None):
         out = []
         sec = sec_of(ses)
         for it in allsec.get(sec, []):
-            if int(it["num"]) in nums:
+            if (nums and int(it["num"]) in nums) or (slugs and it["num"] in slugs):
                 sub = it.get("vida") or it.get("grupo", "")
                 ci = g["card_img"](it.get("img"), r) if ses == "personajes" else ""
                 out.append(f'<a class="card{" person" if ses == "personajes" else ""}" href="{sec}/{it["slug"]}/">{ci}<span class="tag">{esc_(sub)}</span><h3>{esc_(it["title"])}</h3><p>{esc_(it["desc"])}</p></a>')
         return "".join(out)
-    nov = mini("novedades", [1, 2, 3, 4, 5, 6])
+    vac_nums = [int(x[2]) for x in catalogo() if x[0] == "nino-sano" and x[7] == "Vacunas"]
+    vac = mini("nino-sano", nums=vac_nums[:6])
+    vac = f'<section class="wrap section" id="vacunas"><div class="shead"><span class="eyebrow">{esc_(h["vac_e"])}</span><h2>{esc_(h["vac_h"])}</h2><p>{esc_(h["vac_p"])}</p></div><div class="grid">{vac}</div></section>' if vac else ""
+    nov = mini("novedades", nums=[1, 2, 3, 4, 5, 6])
     nov = f'<section class="wrap section"><div class="shead"><span class="eyebrow">{esc_(h["nov_e"])}</span><h2>{esc_(h["nov_h"])}</h2></div><div class="grid">{nov}</div><p><a href="{sec_of("novedades")}/">{esc_(h["nov_a"])}</a></p></section>' if nov else ""
-    HP = {"es": ("Historia y personajes", "La historia de la ginecología y la obstetricia",
-                 "De Sorano de Éfeso y las parteras a la cesárea segura, la citología, la píldora y la FIV, en 15 temas.",
-                 "Ver la historia →", "Las personas detrás de la especialidad",
-                 "Quienes cambiaron la salud de las mujeres: Trotula, Paré, Semmelweis, Papanicolaou, Apgar, Sanger, Hamlin…",
+    HP = {"es": ("Historia y personajes", "La historia de la pediatría",
+                 "De las inclusas y la viruela a la rehidratación oral, las incubadoras, las vacunas y la caída de la mortalidad infantil, en 15 temas.",
+                 "Ver la historia →", "Las personas detrás de la pediatría",
+                 "Quienes cambiaron la salud de los niños: Jenner, Budin, Behring, Apgar, Taussig, Salk y Sabin, Farber, Mahalanabis…",
                  "Conocer a los personajes →"),
-          "en": ("History and people", "The history of obstetrics and gynaecology",
-                 "From Soranus of Ephesus and the midwives to safe caesarean birth, the smear test, the pill and IVF, in 15 topics.",
-                 "Read the history →", "The people behind the specialty",
-                 "Those who changed women's health: Trotula, Paré, Semmelweis, Papanicolaou, Apgar, Sanger, Hamlin…",
+          "en": ("History and people", "The history of paediatrics",
+                 "From foundling hospitals and smallpox to oral rehydration, incubators, vaccines and the fall in child mortality, in 15 topics.",
+                 "Read the history →", "The people behind paediatrics",
+                 "Those who changed children's health: Jenner, Budin, Behring, Apgar, Taussig, Salk and Sabin, Farber, Mahalanabis…",
                  "Meet the people →")}[lang]
     faces = "".join(f'<img src="{g["isrc"](k, r)}" alt="" loading="lazy">' for k in FACES if g["has_img"](k))
     big = next((k for k in HP_BIG if g["has_img"](k)), None)
@@ -272,11 +288,15 @@ def home(lang, g, allsec):
     posts = blog_posts(lang, g)[:3]
     bl = "".join(f'<a class="card post" href="blog/{p["slug"]}/"><span class="tag">{g["fdate"](p["date"], lang)}</span><h3>{esc_(p["title"])}</h3><p>{esc_(p["desc"])}</p></a>' for p in posts)
     bl = f'<section class="wrap section"><div class="shead"><span class="eyebrow">{esc_(h["blog_e"])}</span><h2>{esc_(h["blog_h"])}</h2></div><div class="grid">{bl}</div><p><a href="blog/">{esc_(h["blog_a"])}</a></p></section>' if bl else ""
-    lc = "".join(f'<a class="gh-res" href="{u}" target="_blank" rel="noopener"><strong>{esc_(a)} ↗</strong><span>{esc_(b)}</span></a>' for a, b, u in h["lc"])
-    who = (f'<div><span class="gh-al">{esc_(h["author_e"])}</span><h2>{esc_(h["author_h"])}</h2><p>{esc_(h["author_p"])}</p>'
+    netl = "".join(f'<a href="{u}" target="_blank" rel="noopener">{esc_(a)}</a>' for a, u in NETWORK_HOME)
+    who = (f'<div><span class="alabel">{esc_(h["author_e"])}</span><h2>{esc_(h["author_h"])}</h2><p>{esc_(h["author_p"])}</p>'
            f'<p><a href="{g["PROJECT"][lang][0][0]}/">{esc_(h["author_a"])}</a> · <a href="{g["PROJECT"][lang][1][0]}/">{esc_(h["ed_a"])}</a></p></div>')
-    learn = (f'<section class="gh-area plain"><div class="wrap gh-two"><div><span class="gh-al">{esc_(h["lc_e"])}</span><h2>{esc_(h["lc_h"])}</h2><p>{esc_(h["lc_p"])}</p><div class="gh-res2 one">{lc}</div></div>{who}</div></section>')
-    body = hero + areas + dx + tx + mp + guides + nov + bl + edit + ppl + learn
+    net = (f'<section class="psec"><div class="wrap pgrid"><div><span class="alabel">{esc_(h["ne_e"])}</span><h2>{h["ne_h"]}</h2><p>{esc_(h["ne_p"])}</p><div class="network">{netl}</div>'
+           f'<div class="notice">{esc_(h["ne_note"])}</div></div>{who}</div></section>')
+    srcs = "".join(f'<a class="resource" href="{u}" target="_blank" rel="noopener"><strong>{esc_(a)} ↗</strong><span>{esc_(b)}</span></a>' for a, b, u in h["so"])
+    fuentes = (f'<section class="psec" id="fuentes"><div class="wrap"><div class="atitle"><div><span class="alabel">{esc_(h["so_e"])}</span><h2>{h["so_h"]}</h2></div><p>{esc_(h["so_p"])}</p></div>'
+               f'<div class="slist">{srcs}</div></div></section>')
+    body = '<div class="pdh">' + hero + etapas + cat + cat_js + mp + fam + pro + vac + nov + bl + ppl + net + fuentes + '</div>'
     html_ = g["page"](lang, path, h["title"], h["desc"], body, full_title=True)
     g["write"](path, html_)
 
@@ -318,9 +338,9 @@ def congresos(lang, g, search):
     lp = "en/" if lang == "en" else ""
     path = lp + ("congresos/" if lang == "es" else "congresses/")
     es = lang == "es"
-    title = "Congresos de ginecología y obstetricia" if es else "Obstetrics and gynaecology congresses"
-    desc = ("Calendario de congresos y reuniones de ginecología, obstetricia, medicina materno-fetal, reproducción, menopausia y oncología ginecológica: SEGO, FIGO, ESHRE, ISUOG, ESGO, RCOG, ACOG y otros. Se actualiza cada semana."
-            if es else "Calendar of obstetrics, gynaecology, maternal-fetal medicine, reproduction, menopause and gynaecological oncology congresses: SEGO, FIGO, ESHRE, ISUOG, ESGO, RCOG, ACOG and others. Updated every week.")
+    title = "Congresos de pediatría" if es else "Paediatrics congresses"
+    desc = ("Calendario de congresos y reuniones de pediatría, neonatología, pediatría de atención primaria, enfermería pediátrica, urgencias, infectología, alergia y gastroenterología pediátricas: AEP, AEPap, SEPEAP, SENeo, SEUP, ESPID, ESPGHAN, EAP, AAP y otros. Se actualiza cada semana."
+            if es else "Calendar of paediatrics, neonatology, primary care paediatrics, paediatric nursing, emergency medicine, infectious diseases, allergy and gastroenterology congresses: AEP, AEPap, SEPEAP, SENeo, SEUP, ESPID, ESPGHAN, EAP, AAP and others. Updated every week.")
     tipos = []
     cards, ld, cur = [], [], None
     for i, e in enumerate(ev):
@@ -370,7 +390,7 @@ def congresos(lang, g, search):
     extra = {"mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": x} for i, x in enumerate(ld)]}}
     html_ = g["page"](lang, path, title, desc, body, ldtype="CollectionPage", extra_ld=extra)
     g["write"](path, html_)
-    search.append({"t": title, "d": desc, "u": path[len(lp):], "k": "congresos eventos ginecología obstetricia" if es else "congresses events obstetrics gynaecology", "n": " ".join(e["nombre"] for e in ev)[:400]})
+    search.append({"t": title, "d": desc, "u": path[len(lp):], "k": "congresos eventos pediatría neonatología" if es else "congresses events paediatrics neonatology", "n": " ".join(e["nombre"] for e in ev)[:400]})
 
 
 # ---------- Blog: src/<lang>/blog/AAAA-MM-DD-slug.md (nunca se borran entradas; la más reciente primero) ----------
@@ -420,9 +440,9 @@ def blog(lang, g, search):
         img = f'<span class="cimg"><img src="../{"../" if not es else ""}assets/img/{p["img"]}.jpg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>' if p.get("img") and g["has_img"](p["img"]) else ""
         cards.append(f'<a class="card post" href="./{p["slug"]}/">{img}<span class="tag"><time datetime="{p["date"]}">{fd}</time></span><h3>{esc(p["title"])}</h3><p>{esc(p["desc"])}</p><span class="more">{"Leer →" if es else "Read →"}</span></a>')
     path = f"{lp}blog/"
-    title = "Blog de Gynecolopedia" if es else "Gynecolopedia blog"
-    desc = ("Una entrada nueva cada semana: estudios recientes explicados, novedades en anticoncepción, embarazo, fertilidad y menopausia, mitos frecuentes e historia de la ginecología y la obstetricia. Las entradas antiguas se quedan siempre."
-            if es else "A new post every week: recent studies explained, news in contraception, pregnancy, fertility and menopause, common myths and the history of obstetrics and gynaecology. Older posts always stay.")
+    title = "Blog de Pediatripedia" if es else "Pediatripedia blog"
+    desc = ("Una entrada nueva cada semana: estudios recientes explicados, vacunas, crianza y salud infantil, mitos frecuentes e historia de la pediatría. Las entradas anteriores se conservan siempre."
+            if es else "A new post every week: recent studies explained, vaccines, parenting and child health, common myths and the history of paediatrics. Older posts always stay.")
     body = (f'<header class="phead wrap"><span class="eyebrow">Blog</span><h1>{title}</h1><p class="lead">{desc}</p><p><a href="./feed.xml">RSS</a></p></header>'
             f'<section class="wrap section" style="padding-top:0"><div class="grid">{"".join(cards)}</div></section>')
     g["write"](path + "index.html", g["page"](lang, path, title, desc, body, alt=("en/blog/" if es else "blog/")))
