@@ -4,7 +4,9 @@
 header('Content-Type: text/html; charset=utf-8');
 @set_time_limit(90);
 $L = json_decode(file_get_contents(__DIR__ . '/lista.json'), true) ?: [];
-$dir = realpath(__DIR__ . '/../assets/img');
+$dir = __DIR__ . '/../assets/img';
+if (!is_dir($dir)) @mkdir($dir, 0755, true);
+$dir = realpath($dir);
 $hechas = 0; $fallos = []; $t0 = time();
 foreach ($L as $k => $url) {
     if (!preg_match('/^[a-z0-9-]+$/', $k) || (strpos($url, 'https://upload.wikimedia.org/') !== 0 && strpos($url, 'https://images.unsplash.com/') !== 0)) continue;
@@ -24,7 +26,7 @@ foreach ($L as $k => $url) {
     imagefill($out, 0, 0, imagecolorallocate($out, 255, 255, 255));
     imagecopyresampled($out, $im, 0, 0, 0, 0, $nw, $nh, $w, $h);
     imageinterlace($out, true);
-    if (imagejpeg($out, $dest, 84)) $hechas++;
+    if (imagejpeg($out, $dest, 84)) $hechas++; else $fallos[] = "$k (escritura)";
     usleep(800000);
 }
 $faltan = 0; foreach ($L as $k => $u) if (!is_file("$dir/$k.jpg")) $faltan++;
