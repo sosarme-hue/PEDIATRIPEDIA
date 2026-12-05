@@ -64,7 +64,7 @@ No single symptom confirms pneumonia; what points to it is the combination of **
 
 Count for a full minute with the child calm: fever and crying speed up breathing.
 
-**Warning signs**: go to A&E or call **112** (or your local emergency number) if your child **is breathing very fast or with great effort**, the **ribs or the base of the neck suck in**, they are **grunting**, their **lips or face look blue or grey**, they have pauses in breathing, **drowsiness or irritability** that does not settle when the fever comes down, they **cannot drink** or have not passed urine for many hours. In **babies under 3 months**, any fever needs urgent assessment (see [fever without a source in infants](../fiebre-sin-foco-en-el-lactante/)).
+**Warning signs**: go to A&E or call **112** (or your local emergency number) if your child **is breathing very fast or with great effort**, the **ribs or the base of the neck suck in**, they are **grunting**, their **lips or face look blue or grey**, they have pauses in breathing, **drowsiness or irritability** (even if the fever comes down), they **cannot drink** or have not passed urine for many hours. In **babies under 3 months**, any fever needs urgent assessment (see [fever without a source in infants](../fiebre-sin-foco-en-el-lactante/)).
 
 ## Diagnosis
 

@@ -12,7 +12,7 @@ rel: enfermedades/enfermedad-meningococica, enfermedades/meningitis, enfermedade
 
 - **Qué es:** Un grupo de vacunas **inactivadas** que protegen frente a dos bacterias que causan **meningitis, sepsis y neumonía**: el **neumococo** (*Streptococcus pneumoniae*) y el **meningococo** (*Neisseria meningitidis*), en sus serogrupos B, C, W e Y (y A, en los viajes).
 - **Por qué importa:** La enfermedad meningocócica es poco frecuente pero puede matar en horas o dejar amputaciones y sordera: en España se notificaron **336 casos en 2024**, la mayoría por serogrupo B. El neumococo es la primera causa bacteriana de neumonía y de otitis en la infancia.
-- **Qué recomiendan las guías:** El calendario común 2026 del Ministerio de Sanidad y el Comité Asesor de Vacunas de la AEP incluyen la **vacuna antineumocócica conjugada a los 2, 4 y 11 meses**, la **MenB** en el primer y el segundo año de vida y a los **12 años**, y la **MenACWY** a los 4 meses (desde el 1 de enero de 2026 sustituye a la MenC), a los 12 meses y a los **12 años**, con rescate en adolescentes.
+- **Qué recomiendan las guías:** El **calendario común del SNS 2026** (CISNS) incluye la **vacuna antineumocócica conjugada a los 2, 4 y 11 meses**, la **MenB** a los 2, 4 y 12 meses, la **MenC** a los 4 meses y la **MenACWY** a los 12 meses y a los **12 años**, con rescate en adolescentes. Las **recomendaciones CAV-AEP 2026** prefieren MenACWY también a los 4 meses, y **algunas comunidades** han ido más allá en 2026 (p. ej., el País Vasco, con MenACWY a los 4 y 12 meses, y Galicia, con MenB a los 12 años).
 - **Cuándo consultar:** Si tras la vacuna la fiebre es muy alta o dura más de 48 horas, o el bebé está muy decaído. Ante **fiebre con manchas que no desaparecen al presionar**, ve a urgencias o llama al **112** aunque el niño esté vacunado.
 
 ## Qué son y cómo funcionan
@@ -42,14 +42,14 @@ La VNC13 (Prevenar 13), usada durante años, se ha ido sustituyendo por vacunas 
 | Edad | Neumococo | Meningococo |
 |---|---|---|
 | **2 meses** | VNC | **MenB** |
-| **4 meses** | VNC | **MenB** · **MenACWY** (sustituye a la MenC desde 2026) |
+| **4 meses** | VNC | **MenB** · **MenC** (el CAV-AEP prefiere MenACWY; algunas comunidades, como el País Vasco, ya la usan) |
 | **11 meses** | VNC (refuerzo) | — |
 | **12 meses** | — | **MenACWY** |
-| **12-15 meses** | — | **MenB** (refuerzo; edad exacta según comunidad) |
-| **12 años** | — | **MenACWY** y **MenB** (novedad del calendario 2026) |
+| **12 meses** | — | **MenB** (refuerzo) |
+| **12 años** | — | **MenACWY**. La **MenB** a esta edad no forma parte del calendario común: solo la incluyen algunas comunidades (p. ej., Galicia, desde 2026) |
 | 13-18 años | — | Rescate de MenACWY si no se recibió |
 
-Fuente: calendario común de vacunación e inmunización a lo largo de toda la vida 2026 (Ministerio de Sanidad, aprobado el 12 de diciembre de 2025) y calendario del CAV-AEP 2026. Las comunidades eligen la VNC15 o la VNC20 y pueden tener pequeñas diferencias de pauta: consulta el [calendario de vacunación infantil](../calendario-de-vacunacion-infantil/) de tu comunidad. El CAV-AEP considera preferente la VNC20 por su mayor cobertura de serotipos.
+Fuente: «Calendario común de vacunación e inmunización a lo largo de toda la vida 2026» (CISNS, aprobado el 12 de diciembre de 2025); las diferencias señaladas entre paréntesis proceden de las recomendaciones CAV-AEP 2026 o de calendarios autonómicos 2026, no del calendario común. Las comunidades eligen la VNC15 o la VNC20 y pueden tener pequeñas diferencias de pauta: consulta el [calendario de vacunación infantil](../calendario-de-vacunacion-infantil/) de tu comunidad. El CAV-AEP considera preferente la VNC20 por su mayor cobertura de serotipos.
 
 El neumococo forma parte del calendario común de toda España desde **2016**; el meningococo C, desde el año **2000**; la MenACWY de adolescentes, desde **2019-2020**; y la MenB se incorporó a la financiación pública de forma escalonada por comunidades hasta llegar al calendario común.
 
@@ -124,8 +124,8 @@ Más dudas en [¿es seguro vacunar a mi hijo?](../../preguntas-frecuentes/es-seg
 
 ## Fuentes
 
-1. Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida. Calendario recomendado 2026 (aprobado por el CISNS el 12 de diciembre de 2025).
-2. Comité Asesor de Vacunas e Inmunizaciones de la AEP. Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026. *An Pediatr (Barc)*. 2026.
+1. Consejo Interterritorial del Sistema Nacional de Salud (CISNS), Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida 2026 (aprobado por el CISNS el 12 de diciembre de 2025).
+2. Comité Asesor de Vacunas e Inmunizaciones de la AEP. Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026 (CAV-AEP 2026). *An Pediatr (Barc)*. 2026;104(1). Recomendación científica, distinta del calendario común.
 3. Comité Asesor de Vacunas de la AEP. [Manual de inmunizaciones en línea de la AEP](https://vacunasaep.org/documentos/manual/manual-de-vacunas): capítulos de neumococo y meningococo (consultado en noviembre de 2026).
 4. Centro Nacional de Epidemiología (ISCIII). Informes de vigilancia de la enfermedad meningocócica y la enfermedad neumocócica invasiva en España, 2024-2025.
 5. Ladhani SN, et al. Vaccination of infants with meningococcal group B vaccine (4CMenB) in England. *N Engl J Med*. 2020;382:309-17.

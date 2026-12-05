@@ -35,7 +35,7 @@ Las principales guías, como **NICE NG143** (*Fever in under 5s*) y el informe c
 | Antecedente de [convulsiones febriles](../../enfermedades/convulsiones-febriles/) | El antitérmico **no previene** nuevas crisis; se usa por confort, igual que en otros niños |
 | **Menores de 3 meses** con fiebre | **Consultar siempre** antes de dar nada; puede ser una [fiebre sin foco del lactante](../../enfermedades/fiebre-sin-foco-en-el-lactante/) que necesita valoración urgente |
 
-**Importante:** que la fiebre baje o no baje con el antitérmico **no indica** si la infección es leve o grave. Un niño que mejora mucho tras el antitérmico tranquiliza; uno que sigue decaído sin fiebre, no.
+**Importante:** que la fiebre baje o no baje con el antitérmico **no indica** si la infección es leve o grave. El antitérmico sirve para el confort, no para diagnosticar: ante signos de alarma, solicita atención sin esperar al efecto del antitérmico. La mejoría de la fiebre no descarta una enfermedad importante.
 
 ## Cómo actúan los antitérmicos
 
@@ -85,7 +85,7 @@ En pediatría la dosis **depende del peso**, no de la edad, y debe ajustarla el 
 | **Menor de 3 meses** con 38 °C o más | Valoración médica **urgente**, aunque esté bien |
 | Manchas que **no desaparecen al presionar** | Urgencias o **112**: puede ser una infección grave ([sepsis](../../urgencias/sepsis-en-la-infancia/)) |
 | Dificultad para respirar, quejido, labios azulados | Urgencias o **112** |
-| Decaimiento, somnolencia o irritabilidad que **no ceden** cuando baja la fiebre | Urgencias |
+| Decaimiento, somnolencia o irritabilidad marcados, **aunque baje la fiebre** (no esperes al efecto del antitérmico) | Urgencias |
 | [Convulsión](../../urgencias/convulsion-en-urgencias/), rigidez de nuca, vómitos repetidos | Urgencias o **112** |
 | Signos de deshidratación: boca seca, poco pis, llanto sin lágrimas | Urgencias |
 | Fiebre de más de 3 días sin causa clara, o de más de 5 días | Consultar en el centro de salud |

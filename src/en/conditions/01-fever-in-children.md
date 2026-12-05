@@ -70,7 +70,7 @@ In **hyperthermia** (heatstroke, a child left in a car, an overwrapped baby) the
 
 As well as feeling hot, fever causes **discomfort, irritability, sleepiness, loss of appetite, headache or aching muscles, and a faster heart and breathing rate**.
 
-What matters is not so much how high the fever goes as **how the child looks**. A temperature of 39.5 °C in a child who, once the fever comes down, plays, smiles and drinks is more reassuring than 38.5 °C in a pale, whimpering child who does not respond well.
+What matters is not so much how high the fever goes as **how the child looks**. A temperature of 39.5 °C in a child who plays, smiles and drinks is more reassuring than 38.5 °C in a pale, whimpering child who does not respond well. If there are warning signs, seek care without waiting for the antipyretic to work. A fall in temperature does not rule out a serious illness.
 
 **Important**: the temperature reading alone cannot distinguish a viral from a bacterial infection. However, in young babies a high fever does slightly increase the risk, which is why guidelines use different thresholds by age.
 

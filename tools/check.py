@@ -101,10 +101,22 @@ def check(fp):
         res = "**En resumen**" if lang == "es" else "**In brief**"
         if res not in body.split("\n## ", 1)[0]:
             errs.append(f"falta el recuadro {res} antes del primer ##")
+    # Criterio editorial: fuentes vigentes y pertinentes (sin exigir años concretos); solo se avisa si no hay ninguna.
     fu = body.rsplit(src_h, 1)[-1] if src_h in body else ""
-    recent = len(re.findall(r"\b202[4-6]\b", fu))
-    if ses not in ("personajes",) and recent < 2:
-        warn.append(f"solo {recent} fuentes de 2024-2026 en {src_h}")
+    nsrc = len(re.findall(r"^\s*(?:\d+\.|[-*])\s+\S", fu, re.M))
+    if nsrc == 0:
+        warn.append(f"no hay ninguna fuente en {src_h}")
+    # Revisión clínica independiente (opcional): si consta, que esté completa y con fecha AAAA-MM-DD
+    rk = ("revisor", "especialidad", "revision") if lang == "es" else ("reviewer", "specialty", "reviewed")
+    if any(meta.get(k) for k in rk):
+        for k in rk:
+            if not meta.get(k):
+                warn.append(f"revisión clínica incompleta: falta {k}")
+        if meta.get(rk[2]) and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", meta[rk[2]]):
+            errs.append(f"{rk[2]} debe tener el formato AAAA-MM-DD")
+    for k in ("updated", "actualizado"):
+        if meta.get(k) and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", meta[k]):
+            errs.append(f"{k} debe tener el formato AAAA-MM-DD")
     words = len(re.findall(r"\w+", body))
     nlinks = len(re.findall(r"\]\(\.\.", body))
     if nlinks < 6:

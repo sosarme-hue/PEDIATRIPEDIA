@@ -64,7 +64,7 @@ La **neumonía por *Mycoplasma*** empieza de forma más gradual en escolares y a
 
 Cuéntalas durante un minuto, con el niño tranquilo: la fiebre y el llanto aceleran la respiración.
 
-**Señales de alarma**: acude a urgencias o llama al **112** si el niño **respira muy rápido o con mucho esfuerzo**, se le **hunden las costillas** o el hueco del cuello, **quejido**, **labios o cara azulados o grises**, pausas en la respiración, **somnolencia o irritabilidad** que no cede al bajar la fiebre, **no puede beber** o lleva muchas horas sin orinar. En **menores de 3 meses**, cualquier fiebre requiere valoración urgente (ver [fiebre sin foco en el lactante](../fiebre-sin-foco-en-el-lactante/)).
+**Señales de alarma**: acude a urgencias o llama al **112** si el niño **respira muy rápido o con mucho esfuerzo**, se le **hunden las costillas** o el hueco del cuello, **quejido**, **labios o cara azulados o grises**, pausas en la respiración, **somnolencia o irritabilidad** (aunque baje la fiebre), **no puede beber** o lleva muchas horas sin orinar. En **menores de 3 meses**, cualquier fiebre requiere valoración urgente (ver [fiebre sin foco en el lactante](../fiebre-sin-foco-en-el-lactante/)).
 
 ## Diagnóstico
 

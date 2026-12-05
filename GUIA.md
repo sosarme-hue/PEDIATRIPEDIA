@@ -4,7 +4,7 @@ Pediatripedia (pediatripedia.com) es una enciclopedia de **pediatría** en caste
 
 Lema: «Conocimiento para crecer con salud.» Principios que la web repite: **información que acompaña a las familias**; la web **no diagnostica** ni sustituye la valoración del pediatra; distingue **cribado** de **diagnóstico**; explica **indicaciones, alternativas, riesgos y seguimiento**, pero **sin pautas ni dosis individualizadas** (en pediatría la dosis depende del peso: dilo así y remite a la ficha técnica y al pediatra; nunca des mg/kg concretos); respeta la autonomía progresiva del adolescente y la confidencialidad; cada cifra lleva su **año y su fuente**.
 
-Alex pide **máxima calidad científica**: contenidos muy completos, con **fuentes actuales (2024-2026), fiables y contrastadas**.
+Alex pide **máxima calidad científica**: contenidos muy completos, con **fuentes vigentes, pertinentes, fiables y contrastadas**.
 
 **Textos propios.** Redacta de cero; no copies ni parafrasees textos de ninguna web.
 
@@ -69,6 +69,9 @@ rel: enfermedades/neumonia-en-la-infancia, nino-sano/nirsevimab-y-prevencion-del
 - `health: si` en todas las fichas salvo personajes e historia.
 - `grupo`: el del catálogo, en el idioma de la ficha.
 - `rel`: 3 a 6 fichas relacionadas, siempre con la **ruta española** `sección-es/slug-es`, también en las fichas inglesas.
+- Campos opcionales de **actualización y revisión** (fechas en formato `AAAA-MM-DD`):
+  - `actualizado` (EN `updated`): fecha de actualización editorial. Normalmente **no hace falta**: la web toma la fecha del último commit de la ficha en git (o la fecha de modificación del archivo si tiene cambios sin commitear); si pones el campo y es posterior, se usa el campo. Es la fecha que sale como «Actualización editorial» y como `lastmod` en el sitemap.
+  - `revisor`, `especialidad`, `revision` (EN `reviewer`, `specialty`, `reviewed`): **revisión clínica independiente** por un profesional distinto del autor, p. ej. `revisor: Dra. Ana Pérez` · `especialidad: Pediatría` · `revision: 2027-01-15`. Solo se rellenan cuando la revisión se ha hecho de verdad. En la ficha salen como «Revisión clínica: Dra. Ana Pérez, Pediatría, 15 de enero de 2027» (y como `lastReviewed`/`reviewedBy` en los datos estructurados); si faltan, la ficha muestra «Revisión clínica independiente: pendiente». Una actualización editorial **no** es una revisión clínica: no cambies `revision` al retocar el texto.
 - Personajes: en vez de `img_alt`/`img_pie`/`health`, usan `vida` (p. ej. `1818–1865`), `pais`, `campo`, `aporte` (una frase corta), `premio` (o `—`) e `img`. Mira el ejemplo de personaje.
 
 ## Recuadro «En resumen» (obligatorio en neonatología, niño sano, enfermedades, urgencias y novedades; recomendable en el resto)
@@ -115,9 +118,9 @@ Extensión de la ficha española (la inglesa, equivalente y completa, no un resu
 - **Personajes: 700-1.100 palabras.** Quién fue · Su gran aportación · Otras aportaciones · Anécdotas verificadas y mitos desmontados · Controversias éticas si las hubo · Su legado hoy · Fuentes.
 - **Preguntas frecuentes: 600-1.000 palabras**, empezando por la respuesta corta.
 
-## Rigor: fuentes actuales (2024-2026)
+## Rigor: fuentes vigentes y pertinentes
 
-**Cada ficha (salvo personajes e historia) debe citar al menos dos fuentes de 2024, 2025 o 2026.** Usa la búsqueda web con moderación (como máximo 2 búsquedas por ficha: el cupo de búsquedas es compartido) para comprobar cifras recientes y lo que dudes. Si no puedes comprobar algo, no lo inventes: cítalo de forma menos detallada o quítalo.
+**Cada ficha cita fuentes vigentes y pertinentes**: la edición en vigor de las guías y documentos de consenso, y los estudios que sostienen lo que se afirma, sea cual sea su año. No se exige un número mínimo de fuentes de un año concreto; una guía de 2019 vigente vale más que un artículo reciente poco pertinente. Si existe una actualización, cita la actualización. Usa la búsqueda web con moderación (como máximo 2 búsquedas por ficha: el cupo de búsquedas es compartido) para comprobar cifras recientes y lo que dudes. Si no puedes comprobar algo, no lo inventes: cítalo de forma menos detallada o quítalo.
 
 Referencias de partida (comprueba la edición vigente):
 - **España:** AEP (Manual de urgencias de la SEUP, protocolos de la AEP en anpediatria/aeped.es, Anales de Pediatría), AEPap y PrevInfad (recomendaciones preventivas), Comité Asesor de Vacunas de la AEP (calendario 2026), Ministerio de Sanidad (calendario común de vacunación a lo largo de la vida 2026, programa de cribado neonatal, Estrategia de Salud Pública), AEMPS (CIMA), INE (nacimientos, mortalidad infantil), registros como el RETI-SEHOP de tumores infantiles.
@@ -125,6 +128,7 @@ Referencias de partida (comprueba la edición vigente):
 - **Libros:** Nelson Textbook of Pediatrics (edición vigente; comprueba el número antes de citarla), Cruz Tratado de Pediatría, Red Book de la AAP.
 - Cifras con su fuente y año en el propio texto. No inventes cifras, estudios, DOI ni URL. Si no estás seguro del DOI, cita sin DOI.
 - Distingue lo establecido, lo que está en investigación y la desinformación (mitos sobre vacunas y autismo, «la dentición da fiebre alta», el ayuno en la gastroenteritis, los jarabes para la tos en menores de 6 años, el collar de ámbar, la leche de crecimiento…).
+- **Fiebre y antitérmicos** (NICE NG143: la respuesta al antitérmico no distingue la enfermedad grave de la leve): el antitérmico sirve para el **confort**, no para diagnosticar. No escribas «baja la fiebre y reevalúa a la hora» ni «obsérvalo después de bajar la fiebre». Usa: «Ante signos de alarma, solicita atención sin esperar al efecto del antitérmico. La mejoría de la fiebre no descarta una enfermedad importante.» (EN: «If there are warning signs, seek care without waiting for the antipyretic to work. A fall in temperature does not rule out a serious illness.»)
 - Nunca des consejo médico individual ni dosis personalizadas. Emergencias: **112** en España (en inglés: «112 in Europe, or your local emergency number»). Toxicología: **Servicio de Información Toxicológica, 91 562 04 20**.
 - Lenguaje respetuoso y sin culpabilizar a las familias (lactancia materna o artificial, obesidad, prematuridad, discapacidad); habla de «niños, niñas y adolescentes» cuando proceda, sin forzarlo en cada frase; «persona con autismo» o «persona autista» según preferencia de la comunidad.
 - Inglés británico (paediatric, haemoglobin, oesophagus, anaemia, tumour, centre, diarrhoea, behaviour, nappy, A&E, GP, health visitor), mismo contenido y profundidad que la española, adaptando lo que sea solo de España (menciona la cifra española y añade, si la sabes, la del Reino Unido, con NHS/NICE/ONS/UKHSA).

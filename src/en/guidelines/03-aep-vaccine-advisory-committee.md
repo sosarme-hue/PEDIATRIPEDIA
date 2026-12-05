@@ -47,21 +47,21 @@ The AEP schedule distinguishes between:
 
 The two agree on the essentials. Vaccines and ages are detailed in [childhood vaccination schedule](../../nino-sano/calendario-de-vacunacion-infantil/).
 
-| Vaccine or immunisation | 2026 common schedule (Ministry) | Usual CAV-AEP nuances |
+| Vaccine or immunisation | 2026 national common schedule (CISNS) | CAV-AEP 2026 recommendation |
 |---|---|---|
 | [Hexavalent](../../nino-sano/vacuna-hexavalente/) | 2, 4 and 11 months | Same |
 | [Pneumococcal](../../nino-sano/vacunas-frente-al-neumococo-y-el-meningococo/) | 2, 4 and 11 months | Preference for **higher-valency** conjugate vaccines |
-| Meningococcal B | First and second year, depending on region | Same |
-| Meningococcal C / ACWY | C or ACWY in the first year depending on region; ACWY at 12 months and 12 years | Preference for **ACWY** in the first year too |
+| Meningococcal B | 2, 4 and 12 months | Same in infants (some regions, such as Galicia, add a dose at 12 years in 2026, which is not part of the common schedule) |
+| Meningococcal C / ACWY | MenC at 4 months; ACWY at 12 months and 12 years | Preference for **ACWY** at 4 months too (some regions, such as the Basque Country, already use it in 2026) |
 | [Rotavirus](../../nino-sano/vacuna-del-rotavirus/) | From 2 months | Same |
-| [MMR](../../nino-sano/vacuna-triple-virica/) and [chickenpox](../../nino-sano/vacuna-de-la-varicela/) | 12 and 15 months; second dose at 3-4 years | Same; MMRV is an option |
+| [MMR](../../nino-sano/vacuna-triple-virica/) and [chickenpox](../../nino-sano/vacuna-de-la-varicela/) | 12 and 15 months; second dose of both at **3-4 years** (MMRV possible) | Second dose of both at **2 years** (MMRV possible); some regions, such as Galicia, brought MMR forward to that age in 2026 |
 | [HPV](../../nino-sano/vacuna-del-virus-del-papiloma-humano/) | 12 years, girls and boys | Same; the CAV-AEP recommended it for boys before the common schedule did |
 | Tetanus, diphtheria and pertussis in adolescence | Td at 14 years | Preference for **Tdap** (includes pertussis) |
 | [Influenza](../../nino-sano/vacuna-de-la-gripe-en-la-infancia/) | Yearly from 6 to 59 months and at-risk groups | **Universal** vaccination from 6 months to 17 years; stresses vaccinating household contacts of at-risk children |
 | Hepatitis A | Not routine in the common schedule (at-risk groups) | **New in 2026**: routine vaccination with a single dose at 12-15 months |
 | RSV | [Nirsevimab](../../nino-sano/nirsevimab-y-prevencion-del-vrs/) in the first season and in the second for at-risk groups | Same; also considers the [maternal vaccine](../../novedades/vacuna-materna-frente-al-vrs/) as an alternative |
 
-Source: 2026 common lifelong vaccination and immunisation schedule (Spanish Ministry of Health) and 2026 AEP schedule (CAV-AEP). Exact ages and products may vary between regions.
+Sources: middle column, "Common vaccination and immunisation schedule throughout life 2026" (CISNS); right-hand column, CAV-AEP 2026 recommendations (*An Pediatr* 2026;104(1)). The regional changes mentioned belong to neither: the exact ages and products used are in each region's schedule (on its health department website), and each child's schedule is assessed by their paediatrician and nurse.
 
 ### A committee that moves first
 
@@ -115,10 +115,10 @@ For safety questions, see [vaccine safety and parents' concerns](../../nino-sano
 
 ## Sources
 
-1. Comité Asesor de Vacunas de la AEP. Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026. *An Pediatr*. 2026. [vacunasaep.org](https://vacunasaep.org/).
+1. Comité Asesor de Vacunas de la AEP. Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026 (CAV-AEP 2026). *An Pediatr*. 2026;104(1). [vacunasaep.org](https://vacunasaep.org/).
 2. Comité Asesor de Vacunas de la AEP. Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2025. *An Pediatr*. 2025.
 3. Comité Asesor de Vacunas de la AEP. [Manual de inmunizaciones en línea de la AEP](https://vacunasaep.org/documentos/manual/manual-de-vacunas) (accessed December 2026).
-4. Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida. Recommended schedule 2026 (approved by the Interterritorial Council in December 2025). [sanidad.gob.es](https://www.sanidad.gob.es/).
+4. Consejo Interterritorial del Sistema Nacional de Salud (CISNS), Spanish Ministry of Health. Calendario común de vacunación e inmunización a lo largo de toda la vida 2026 (approved by the CISNS on 12 December 2025). [sanidad.gob.es](https://www.sanidad.gob.es/).
 5. World Health Organization. WHO recommendations for routine immunization: summary tables (current update accessed 2026). [who.int](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/who-recommendations-for-routine-immunization---summary-tables).
 6. UK Health Security Agency. [The routine immunisation schedule](https://www.gov.uk/government/publications/the-complete-routine-immunisation-schedule) (current version accessed 2026).
 

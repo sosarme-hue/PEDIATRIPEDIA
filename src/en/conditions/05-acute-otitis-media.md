@@ -147,7 +147,7 @@ The great majority of ear infections heal without after-effects: pain and fever 
 **Act immediately** — go to A&E (or call **112 in Europe, or your local emergency number** if the child is very unwell) if there is:
 
 - Swelling, redness or pain **behind the ear**, or the ear pushed forward.
-- A **stiff neck**, repeated vomiting or drowsiness that does not improve when the fever comes down.
+- A **stiff neck**, repeated vomiting or drowsiness (even if the fever comes down).
 - **Facial weakness** or severe dizziness.
 - Fever in a **baby under 3 months** (see fever without a source in infants).
 

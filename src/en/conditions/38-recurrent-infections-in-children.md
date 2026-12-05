@@ -142,7 +142,7 @@ It is worth reviewing again if the pattern changes, severe infections appear or 
 
 **Warning signs** that call for an early appointment with the GP or paediatrician: repeated pneumonia, constantly discharging ears, infections that do not improve with treatment, chronic diarrhoea, persistent mouth thrush after the age of one, or weight that stalls.
 
-**Act immediately** – go to A&E or call **112** (in Europe, or your local emergency number) – if the child has **difficulty breathing** (ribs sucking in, very fast breathing, grunting), **drowsiness** or irritability that does not settle when the fever comes down, **a rash that does not fade when pressed**, **a seizure**, **refuses feeds** or shows signs of **dehydration**, or is a **baby under 3 months with a fever**. See [warning signs in the unwell child](../../urgencias/signos-de-alarma-en-el-nino-enfermo/).
+**Act immediately** – go to A&E or call **112** (in Europe, or your local emergency number) – if the child has **difficulty breathing** (ribs sucking in, very fast breathing, grunting), **drowsiness** or irritability (even if the fever comes down), **a rash that does not fade when pressed**, **a seizure**, **refuses feeds** or shows signs of **dehydration**, or is a **baby under 3 months with a fever**. See [warning signs in the unwell child](../../urgencias/signos-de-alarma-en-el-nino-enfermo/).
 
 ## Myths and facts
 

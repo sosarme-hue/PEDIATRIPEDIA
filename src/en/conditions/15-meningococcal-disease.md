@@ -89,13 +89,13 @@ After discharge, recovery can be long: tiredness, sleep problems, fear or anxiet
 
 Vaccines are the best protection. See [pneumococcal and meningococcal vaccines](../../nino-sano/vacunas-frente-al-neumococo-y-el-meningococo/) and the [childhood immunisation schedule](../../nino-sano/calendario-de-vacunacion-infantil/).
 
-| Vaccine | Protects against | In Spain (2026 schedule) |
-|---|---|---|
-| **MenB** (4CMenB; MenB-fHbp from 10 years) | Group B | Infants, two doses in the first year and a booster in the second (ages vary by region); **new dose at 12 years** from 2026 |
-| **MenC** or **MenACWY** | Group C (or A, C, W, Y) | One dose at 4 months; the AEP Vaccine Advisory Committee recommends ACWY |
-| **MenACWY** | Groups A, C, W, Y | 12 months and 12 years, with catch-up in adolescents |
+| Vaccine | Protects against | Spain's national common schedule 2026 (CISNS) | CAV-AEP 2026 recommendation / regional changes |
+|---|---|---|---|
+| **MenB** (4CMenB; MenB-fHbp from 10 years) | Group B | Infants: 2, 4 and 12 months | A dose at 12 years only in some regions (e.g. Galicia, from 2026); not part of the common schedule |
+| **MenC** | Group C | One dose at 4 months | The CAV-AEP recommends **MenACWY** at this age; some regions already use it (e.g. the Basque Country, at 4 and 12 months) |
+| **MenACWY** | Groups A, C, W, Y | 12 months and 12 years, with catch-up in adolescents | Same |
 
-Sources: Spanish Ministry of Health common schedule 2026 and AEP Vaccine Advisory Committee recommendations 2026. In the UK, infants receive MenB in the first year with a booster at one year, and teenagers are offered MenACWY at school. People with asplenia, complement deficiency or complement-inhibitor treatment receive special schedules. In the United States the FDA has licensed pentavalent (MenABCWY) vaccines for adolescents. Meningococcal vaccines are **safe**: fever and local pain are the commonest effects, especially with 4CMenB in infants. See [vaccine safety](../../nino-sano/seguridad-de-las-vacunas-y-dudas-de-las-familias/).
+Sources: "Common vaccination and immunisation schedule throughout life 2026" (CISNS) for the common-schedule column; CAV-AEP 2026 recommendations (*An Pediatr* 2026;104(1)) and 2026 regional schedules for the last column. Check your region's health department website for the schedule it uses. In the UK, infants receive MenB in the first year with a booster at one year, and teenagers are offered MenACWY at school. People with asplenia, complement deficiency or complement-inhibitor treatment receive special schedules. In the United States the FDA has licensed pentavalent (MenABCWY) vaccines for adolescents. Meningococcal vaccines are **safe**: fever and local pain are the commonest effects, especially with 4CMenB in infants. See [vaccine safety](../../nino-sano/seguridad-de-las-vacunas-y-dudas-de-las-familias/).
 
 ## Follow-up and outlook
 
@@ -132,8 +132,8 @@ With early treatment most children recover, but up to **1 in 5 survivors** is le
 1. Centro Nacional de Epidemiología, ISCIII. [Invasive meningococcal disease in Spain, 2024](https://revista.isciii.es/index.php/bes/article/view/1461). *Boletín Epidemiológico Semanal*. 2025.
 2. National Institute for Health and Care Excellence. [Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management (NG240)](https://www.nice.org.uk/guidance/ng240). 2024.
 3. World Health Organization. [WHO guidelines on meningitis diagnosis, treatment and care](https://www.ncbi.nlm.nih.gov/books/NBK614846/). 2025.
-4. Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida. Recommended schedule 2026 (approved by the CISNS on 12 December 2025).
-5. Comité Asesor de Vacunas e Inmunizaciones de la AEP. Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026. *An Pediatr (Barc)*. 2026.
+4. Consejo Interterritorial del Sistema Nacional de Salud (CISNS), Spanish Ministry of Health. Calendario común de vacunación e inmunización a lo largo de toda la vida 2026 (approved by the CISNS on 12 December 2025).
+5. Comité Asesor de Vacunas e Inmunizaciones de la AEP. Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026 (CAV-AEP 2026). *An Pediatr (Barc)*. 2026;104(1).
 6. Ladhani SN, et al. Vaccination of infants with meningococcal group B vaccine (4CMenB) in England. *N Engl J Med*. 2020;382:309-17.
 7. Thompson MJ, et al. Clinical recognition of meningococcal disease in children and adolescents. *Lancet*. 2006;367:397-403.
 8. Christensen H, et al. Meningococcal carriage by age: a systematic review and meta-analysis. *Lancet Infect Dis*. 2010;10:853-61.

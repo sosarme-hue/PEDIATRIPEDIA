@@ -98,7 +98,7 @@ After discharge: gradual return to activity and school, pain relief for headache
 
 ## Prevention
 
-- **Vaccines** in the [schedule](../../nino-sano/calendario-de-vacunacion-infantil/): against **Hib** (part of the [6-in-1 vaccine](../../nino-sano/vacuna-hexavalente/)), **pneumococcus** and **meningococcus** B, C and ACWY. See [pneumococcal and meningococcal vaccines](../../nino-sano/vacunas-frente-al-neumococo-y-el-meningococo/). Spain's 2026 common schedule adds MenB vaccine at 12 years; the UK has offered MenB to infants since 2015 and MenACWY to teenagers.
+- **Vaccines** in the [schedule](../../nino-sano/calendario-de-vacunacion-infantil/): against **Hib** (part of the [6-in-1 vaccine](../../nino-sano/vacuna-hexavalente/)), **pneumococcus** and **meningococcus** B, C and ACWY. See [pneumococcal and meningococcal vaccines](../../nino-sano/vacunas-frente-al-neumococo-y-el-meningococo/). Spain's 2026 national common schedule includes MenB in infancy and MenACWY at 12 months and 12 years; MenB at 12 years is offered only in some regions (e.g. Galicia, from 2026); the UK has offered MenB to infants since 2015 and MenACWY to teenagers.
 - **Group B streptococcus** management in pregnancy, with antibiotics in labour when indicated, to prevent newborn meningitis.
 - **Hand hygiene** against enteroviruses, and full vaccination for travellers to high-risk areas.
 
@@ -145,8 +145,8 @@ In a **baby under 3 months**, any fever of 38 °C or above needs urgent assessme
 2. World Health Organization. [WHO guidelines on meningitis diagnosis, treatment and care](https://www.ncbi.nlm.nih.gov/books/NBK614846/). Geneva: WHO; 2025.
 3. World Health Organization. [Meningitis: fact sheet](https://www.who.int/news-room/fact-sheets/detail/meningitis).
 4. Centro Nacional de Epidemiología, ISCIII. [Invasive meningococcal disease in Spain, 2024](https://revista.isciii.es/index.php/bes/article/view/1461). *Boletín Epidemiológico Semanal*. 2025.
-5. Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida. Recommended schedule 2026 (approved by the CISNS on 12 December 2025).
-6. Comité Asesor de Vacunas e Inmunizaciones de la AEP. Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026. *An Pediatr (Barc)*. 2026.
+5. Consejo Interterritorial del Sistema Nacional de Salud (CISNS), Spanish Ministry of Health. Calendario común de vacunación e inmunización a lo largo de toda la vida 2026 (approved by the CISNS on 12 December 2025).
+6. Comité Asesor de Vacunas e Inmunizaciones de la AEP. Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026 (CAV-AEP 2026). *An Pediatr (Barc)*. 2026;104(1).
 7. Brouwer MC, et al. Corticosteroids for acute bacterial meningitis. *Cochrane Database Syst Rev*. 2015;(9):CD004405.
 8. American Academy of Pediatrics. *Red Book: 2024-2027 Report of the Committee on Infectious Diseases*. 33rd ed. 2024.
 

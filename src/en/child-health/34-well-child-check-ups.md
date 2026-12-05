@@ -20,7 +20,7 @@ rel: nino-sano/curvas-de-crecimiento-y-percentiles, nino-sano/desarrollo-psicomo
 The **Child Health Programme** (also called the well-child programme or child health surveillance) is one of the most characteristic activities of Spanish [primary care paediatrics](../../guias/aepap-y-la-pediatria-de-atencion-primaria/). In Spain it is shared between the **paediatrician** and the **children's nurse** at the local health centre; in the UK, most contacts are led by **health visitors**, with the GP doing the 6 to 8-week physical check. It has four aims:
 
 1. **Monitoring growth** with [centile charts](../curvas-de-crecimiento-y-percentiles/) and [motor and cognitive](../desarrollo-psicomotor/) and language **development**.
-2. **Preventing** illness with the vaccines in the [schedule](../calendario-de-vacunacion-infantil/) and with advice on feeding, sleep, accidents and screens.
+2. **Preventing** illness with the vaccines in each region's [schedule](../calendario-de-vacunacion-infantil/), based on Spain's 2026 national common schedule (the CAV-AEP 2026 recommendations differ at some ages, such as the second MMR dose, proposed at 2 years rather than the common schedule's 3-4 years), and with advice on feeding, sleep, accidents and screens.
 3. **Early detection** of problems through screening that has proved useful.
 4. **Supporting the family**: answering questions, building confidence and spotting social risk or [abuse](../maltrato-infantil-deteccion-y-proteccion/).
 
@@ -124,8 +124,8 @@ More on how this is organised across Spanish regions in [child health programmes
 1. PrevInfad (AEPap) / PAPPS. Recomendaciones de actividades preventivas y de promoción de la salud en la infancia y la adolescencia. Madrid: AEPap; updates 2024-2026. Available at [previnfad.aepap.org](https://previnfad.aepap.org/).
 2. American Academy of Pediatrics, Bright Futures. Recommendations for Preventive Pediatric Health Care (Periodicity Schedule). Itasca (IL): AAP; 2025 update.
 3. Hagan JF, Shaw JS, Duncan PM, eds. *Bright Futures: Guidelines for Health Supervision of Infants, Children, and Adolescents*. 4th ed. Elk Grove Village (IL): AAP; 2017.
-4. Comité Asesor de Vacunas de la AEP. Immunisation schedule of the Spanish Association of Paediatrics: 2026 recommendations. Madrid: AEP; 2026.
-5. Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida 2026. Madrid; 2026.
+4. Comité Asesor de Vacunas de la AEP. Immunisation schedule of the Spanish Association of Paediatrics: 2026 recommendations (CAV-AEP 2026). *An Pediatr*. 2026;104(1).
+5. Consejo Interterritorial del Sistema Nacional de Salud (CISNS), Spanish Ministry of Health. Calendario común de vacunación e inmunización a lo largo de toda la vida 2026 (approved by the CISNS on 12 December 2025).
 6. Office for Health Improvement and Disparities. Healthy Child Programme 0 to 19: health visitor and school nurse commissioning. London: OHID; 2021, with later updates.
 7. Hyman SL, Levy SE, Myers SM; Council on Children with Disabilities. Identification, evaluation, and management of children with autism spectrum disorder. *Pediatrics*. 2020;145:e20193447.
 8. Flynn JT, et al. Clinical practice guideline for screening and management of high blood pressure in children and adolescents. *Pediatrics*. 2017;140:e20171904.

@@ -47,21 +47,21 @@ El calendario de la AEP distingue entre:
 
 Ambos coinciden en lo esencial. Las vacunas y las edades detalladas están en el [calendario de vacunación infantil](../../nino-sano/calendario-de-vacunacion-infantil/).
 
-| Vacuna o inmunización | Calendario común 2026 (Ministerio) | Matices habituales del CAV-AEP |
+| Vacuna o inmunización | Calendario común del SNS 2026 (CISNS) | Recomendación CAV-AEP 2026 |
 |---|---|---|
 | [Hexavalente](../../nino-sano/vacuna-hexavalente/) | 2, 4 y 11 meses | Igual |
 | [Neumococo](../../nino-sano/vacunas-frente-al-neumococo-y-el-meningococo/) | 2, 4 y 11 meses | Preferencia por las vacunas conjugadas de **mayor valencia** |
-| Meningococo B | En el primer y segundo año, según comunidad | Igual |
-| Meningococo C / ACWY | C o ACWY en el primer año según comunidad; ACWY a los 12 meses y 12 años | Preferencia por **ACWY** también en el primer año |
+| Meningococo B | 2, 4 y 12 meses | Igual en lactantes (algunas comunidades, como Galicia, añaden en 2026 una dosis a los 12 años, que no forma parte del calendario común) |
+| Meningococo C / ACWY | MenC a los 4 meses; ACWY a los 12 meses y a los 12 años | Preferencia por **ACWY** también a los 4 meses (algunas comunidades, como el País Vasco, ya la usan en 2026) |
 | [Rotavirus](../../nino-sano/vacuna-del-rotavirus/) | Desde los 2 meses | Igual |
-| [Triple vírica](../../nino-sano/vacuna-triple-virica/) y [varicela](../../nino-sano/vacuna-de-la-varicela/) | 12 y 15 meses; segunda dosis a los 3-4 años | Igual; posibilidad de tetravírica |
+| [Triple vírica](../../nino-sano/vacuna-triple-virica/) y [varicela](../../nino-sano/vacuna-de-la-varicela/) | 12 y 15 meses; segunda dosis de ambas a los **3-4 años** (posible tetravírica) | Segunda dosis de ambas a los **2 años** (posible tetravírica); algunas comunidades, como Galicia, ya han adelantado la triple vírica a esa edad en 2026 |
 | [VPH](../../nino-sano/vacuna-del-virus-del-papiloma-humano/) | 12 años, chicas y chicos | Igual; el CAV-AEP lo recomendó en varones antes que el calendario común |
 | Tétanos, difteria y tos ferina en la adolescencia | Td a los 14 años | Preferencia por **dTpa** (incluye tos ferina) |
 | [Gripe](../../nino-sano/vacuna-de-la-gripe-en-la-infancia/) | Anual de 6 a 59 meses y grupos de riesgo | Vacunación **universal** desde los 6 meses hasta los 17 años; insiste en vacunar a convivientes de grupos de riesgo |
 | Hepatitis A | No sistemática en el calendario común (grupos de riesgo) | **Novedad 2026**: vacunación sistemática con dosis única a los 12-15 meses |
 | VRS | [Nirsevimab](../../nino-sano/nirsevimab-y-prevencion-del-vrs/) en la primera temporada y en la segunda en grupos de riesgo | Igual; valora también la [vacuna materna](../../novedades/vacuna-materna-frente-al-vrs/) como alternativa |
 
-Fuente: calendario común de vacunación e inmunización a lo largo de toda la vida 2026 (Ministerio de Sanidad) y calendario de la AEP 2026 (CAV-AEP). Las edades exactas y los preparados pueden variar entre comunidades.
+Fuentes: columna central, «Calendario común de vacunación e inmunización a lo largo de toda la vida 2026» (CISNS); columna derecha, recomendaciones CAV-AEP 2026 (*An Pediatr* 2026;104(1)). Los cambios autonómicos citados no forman parte de ninguna de las dos: las edades exactas y los preparados que se aplican están en el calendario de cada comunidad (web de su consejería de sanidad), y la pauta de cada niño la valoran su pediatra y su enfermera.
 
 ### Un comité que se adelanta
 
@@ -114,10 +114,10 @@ Para dudas sobre seguridad, ver [seguridad de las vacunas y dudas de las familia
 
 ## Fuentes
 
-1. Comité Asesor de Vacunas de la AEP. Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026. *An Pediatr*. 2026. [vacunasaep.org](https://vacunasaep.org/).
+1. Comité Asesor de Vacunas de la AEP. Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026 (CAV-AEP 2026). *An Pediatr*. 2026;104(1). [vacunasaep.org](https://vacunasaep.org/).
 2. Comité Asesor de Vacunas de la AEP. Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2025. *An Pediatr*. 2025.
 3. Comité Asesor de Vacunas de la AEP. [Manual de inmunizaciones en línea de la AEP](https://vacunasaep.org/documentos/manual/manual-de-vacunas) (consultado en diciembre de 2026).
-4. Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida. Calendario recomendado 2026 (aprobado por el Consejo Interterritorial en diciembre de 2025). [sanidad.gob.es](https://www.sanidad.gob.es/).
+4. Consejo Interterritorial del Sistema Nacional de Salud (CISNS), Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida 2026 (aprobado por el CISNS el 12 de diciembre de 2025). [sanidad.gob.es](https://www.sanidad.gob.es/).
 5. Organización Mundial de la Salud. WHO recommendations for routine immunization: summary tables (actualización vigente consultada en 2026). [who.int](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/who-recommendations-for-routine-immunization---summary-tables).
 6. UK Health Security Agency. [The routine immunisation schedule](https://www.gov.uk/government/publications/the-complete-routine-immunisation-schedule) (versión vigente consultada en 2026).
 

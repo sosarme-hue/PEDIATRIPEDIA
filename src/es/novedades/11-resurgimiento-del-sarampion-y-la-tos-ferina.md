@@ -63,7 +63,7 @@ Además, el sarampión produce una **«amnesia inmunitaria»**: borra parte de l
 
 ## Cómo se protege a los niños
 
-1. **Dos dosis de triple vírica**: en España, a los **12 meses** y a los **3-4 años** según el calendario común (ver [calendario de vacunación infantil](../../nino-sano/calendario-de-vacunacion-infantil/)). Ante un viaje a zonas con brotes, se puede **adelantar** una dosis desde los 6 meses, que no cuenta para el calendario (ver [viajar con niños](../../nino-sano/viajar-con-ninos/)).
+1. **Dos dosis de triple vírica**: en España, a los **12 meses** y a los **3-4 años** según el calendario común del SNS 2026 (ver [calendario de vacunación infantil](../../nino-sano/calendario-de-vacunacion-infantil/)); las recomendaciones CAV-AEP 2026 adelantan la segunda dosis a los 2 años y algunas comunidades, como Galicia, ya lo han hecho. Ante un viaje a zonas con brotes, se puede **adelantar** una dosis desde los 6 meses, que no cuenta para el calendario (ver [viajar con niños](../../nino-sano/viajar-con-ninos/)).
 2. **Vacuna de la tos ferina en el embarazo (dTpa)**: se recomienda en **cada embarazo**, a partir de la semana 27; los anticuerpos pasan al bebé y reducen en torno a un **90 %** las hospitalizaciones y muertes por tos ferina en los primeros meses. Es la medida más eficaz para proteger a los lactantes, igual que la [vacuna materna frente al VRS](../vacuna-materna-frente-al-vrs/).
 3. **Vacuna [hexavalente](../../nino-sano/vacuna-hexavalente/)** a los 2, 4 y 11 meses, puntual, y refuerzo con dTpa a los 6 años.
 4. **Revisar el calendario** de adolescentes y adultos que conviven con lactantes.

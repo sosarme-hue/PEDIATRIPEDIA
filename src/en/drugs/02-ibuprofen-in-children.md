@@ -92,7 +92,7 @@ In Spain ibuprofen comes as **oral suspension of 20 mg/ml and 40 mg/ml**, **sach
 
 In primary care, the doctor assesses the cause of the fever or pain, and the paediatric nurse or health visitor checks with the family **which strength they have at home**, how to use the measuring device and when to come back. It is a good moment to remind families that a feverish child who is playing and drinking well does not need the temperature brought down at all costs, and that medicines should be kept out of children's reach ([preventing accidents at home](../../nino-sano/prevencion-de-accidentes-en-casa/)).
 
-**Warning signs**: fever in babies under 3 months, floppiness or irritability that does not settle when the fever comes down, difficulty breathing, a rash that does not fade under pressure, signs of dehydration, or a seizure. See [warning signs in the sick child](../../urgencias/signos-de-alarma-en-el-nino-enfermo/).
+**Warning signs**: fever in babies under 3 months, floppiness or irritability (even if the fever comes down), difficulty breathing, a rash that does not fade under pressure, signs of dehydration, or a seizure. See [warning signs in the sick child](../../urgencias/signos-de-alarma-en-el-nino-enfermo/).
 
 ## Availability in Spain and the UK
 

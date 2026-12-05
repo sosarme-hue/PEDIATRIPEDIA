@@ -47,7 +47,7 @@ Fever **does not damage the brain** and does not keep rising without limit: the 
 | Fever lasting **more than 5 days** | GP or paediatrician (to rule out, among others, [Kawasaki disease](../../enfermedades/enfermedad-de-kawasaki/)) |
 | Fever with earache, sore throat, pain on passing urine or persistent cough | GP surgery or health centre |
 | Fever that returns after 24-48 hours without it | GP surgery or health centre |
-| Over 6 months, active, plays when the fever comes down and drinks well | Home, keeping an eye on them |
+| Over 6 months, active, playing and drinking well, with no warning signs | Home, keeping an eye on them |
 
 These criteria follow the "traffic light" logic of NICE guideline NG143 and the SEUP protocols. If in doubt, ring your GP surgery or health centre; in the UK, **NHS 111** gives advice around the clock.
 

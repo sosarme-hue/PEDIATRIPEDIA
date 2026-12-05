@@ -35,7 +35,7 @@ The main guidelines, such as **NICE NG143** (*Fever in under 5s*) and the **Amer
 | History of [febrile seizures](../../enfermedades/convulsiones-febriles/) | Fever medicines **do not prevent** further seizures; use them for comfort, as in other children |
 | **Babies under 3 months** with fever | **Always seek medical advice** before giving anything; it may be [fever without a source in a young infant](../../enfermedades/fiebre-sin-foco-en-el-lactante/), which needs urgent assessment |
 
-**Important:** whether or not the temperature comes down with the medicine does **not** tell you whether the infection is mild or serious. A child who perks up after a dose is reassuring; one who stays floppy once the fever has gone is not.
+**Important:** whether or not the temperature comes down with the medicine does **not** tell you whether the infection is mild or serious. Fever medicine is for comfort, not for diagnosis: if there are warning signs, seek care without waiting for the antipyretic to work. A fall in temperature does not rule out a serious illness.
 
 ## How fever medicines work
 
@@ -85,7 +85,7 @@ In children the dose **depends on body weight**, not age, and should be set by t
 | **Under 3 months** with 38 °C or more | **Urgent** medical assessment, even if the baby seems well |
 | A rash that **does not fade when pressed** | A&E or **112 in Europe, or your local emergency number**: it may be a serious infection ([sepsis](../../urgencias/sepsis-en-la-infancia/)) |
 | Difficulty breathing, grunting, blue lips | A&E or emergency number |
-| Floppiness, drowsiness or irritability that **does not settle** when the fever comes down | A&E |
+| Marked floppiness, drowsiness or irritability, **even if the fever comes down** (do not wait for the medicine to work) | A&E |
 | A [seizure](../../urgencias/convulsion-en-urgencias/), stiff neck, repeated vomiting | A&E or emergency number |
 | Signs of dehydration: dry mouth, few wet nappies, crying without tears | A&E |
 | Fever lasting more than 3 days without a clear cause, or more than 5 days | See your GP or paediatrician |

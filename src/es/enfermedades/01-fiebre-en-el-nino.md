@@ -70,7 +70,7 @@ En la **hipertermia** (golpe de calor, niño olvidado en un coche, exceso de abr
 
 Además del calor, la fiebre produce **malestar, irritabilidad, sueño, falta de apetito, dolor de cabeza o muscular y aumento de la frecuencia cardiaca y respiratoria**.
 
-Lo importante no es tanto cuánto sube la fiebre como **qué aspecto tiene el niño**. Una temperatura de 39,5 °C en un niño que, al bajar la fiebre, juega, sonríe y bebe tranquiliza más que 38,5 °C en un niño pálido, quejoso y que no responde bien.
+Lo importante no es tanto cuánto sube la fiebre como **qué aspecto tiene el niño**. Una temperatura de 39,5 °C en un niño que juega, sonríe y bebe tranquiliza más que 38,5 °C en un niño pálido, quejoso y que no responde bien. Ante signos de alarma, solicita atención sin esperar al efecto del antitérmico. La mejoría de la fiebre no descarta una enfermedad importante.
 
 **Importante**: la cifra de temperatura por sí sola no permite distinguir una infección vírica de una bacteriana. Sin embargo, en los lactantes pequeños una fiebre alta sí aumenta algo el riesgo, y por eso las guías usan umbrales distintos según la edad.
 

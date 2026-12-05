@@ -111,7 +111,7 @@ In most cases the diagnosis is **clinical**: it rests on the history and the phy
 
 ## Prevention
 
-- **Routine vaccines**: MMR (measles, mumps, rubella) at 12 months and 3-4 years in Spain; chickenpox at 15 months and 3-4 years; meningococcal B, C and ACWY according to the 2026 [childhood vaccination schedule](../../nino-sano/calendario-de-vacunacion-infantil/). In the UK, since January 2026 the NHS gives MMRV (including chickenpox) at 12 and 18 months.
+- **Routine vaccines in Spain's 2026 national common schedule**: MMR (measles, mumps, rubella) at 12 months and 3-4 years; chickenpox at 15 months and 3-4 years; meningococcal B, C and ACWY according to the [childhood vaccination schedule](../../nino-sano/calendario-de-vacunacion-infantil/). The CAV-AEP 2026 recommends bringing the second MMR and chickenpox doses forward to 2 years, and some regions already do so for MMR: check your region's schedule. In the UK, since January 2026 the NHS gives MMRV (including chickenpox) at 12 and 18 months.
 - **Hand washing**, especially after nappy changes (enteroviruses) and before eating.
 - **Pregnant women**: check immunity to rubella and chickenpox before or early in pregnancy; after contact with a child with slapped cheek, chickenpox or measles, speak to the midwife or obstetrician. Parvovirus in the first 20 weeks can cause fetal anaemia and hydrops in a minority of cases, and rubella can cause serious malformations (see [congenital infections](../../neonatologia/infecciones-congenitas/)).
 - Children with **sickle cell disease** or other haemolytic anaemias: parvovirus can cause a serious aplastic crisis; seek advice after contact or with fever.

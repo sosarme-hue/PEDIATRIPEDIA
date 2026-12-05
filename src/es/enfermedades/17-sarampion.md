@@ -106,7 +106,7 @@ No existe un antiviral eficaz y aprobado para el sarampión. El tratamiento es d
 
 La **[vacuna triple vírica](../../nino-sano/vacuna-triple-virica/)** (sarampión, rubéola y parotiditis), con virus vivos atenuados, es la herramienta clave. Su desarrollo moderno se debe en gran parte a [Maurice Hilleman](../../personajes/maurice-hilleman/).
 
-- En España, el [calendario común de vacunación](../../nino-sano/calendario-de-vacunacion-infantil/) del Ministerio de Sanidad y el del [Comité Asesor de Vacunas de la AEP](../../guias/comite-asesor-de-vacunas-de-la-aep/) incluyen **dos dosis: a los 12 meses y a los 3-4 años** (según la comunidad, la segunda puede administrarse como vacuna tetravírica, con varicela).
+- En España, el [calendario común del SNS 2026](../../nino-sano/calendario-de-vacunacion-infantil/) (CISNS) incluye **dos dosis: a los 12 meses y a los 3-4 años** (la segunda puede administrarse como vacuna tetravírica, con varicela). Las recomendaciones del [Comité Asesor de Vacunas de la AEP](../../guias/comite-asesor-de-vacunas-de-la-aep/) (CAV-AEP 2026) proponen adelantar la segunda dosis a los **2 años**, y algunas comunidades ya lo han hecho en 2026 (p. ej., Galicia; Andalucía, en transición). Consulta el calendario de tu comunidad y, si tienes dudas sobre las dosis de tu hijo, pregunta a su pediatra o enfermera.
 - **Eficacia**: una dosis protege a alrededor del 93 % de los vacunados y dos dosis a alrededor del **97 %**, con una protección muy duradera.
 - **Adolescentes y adultos** nacidos en España desde 1970 sin dos dosis documentadas deben completar la vacunación.
 - **Viajes y brotes**: se puede adelantar una dosis entre los **6 y los 11 meses**; esa dosis no cuenta y después se ponen las dos del calendario.

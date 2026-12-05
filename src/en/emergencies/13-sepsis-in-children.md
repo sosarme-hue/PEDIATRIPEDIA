@@ -19,7 +19,7 @@ rel: urgencias/signos-de-alarma-en-el-nino-enfermo, urgencias/shock-pediatrico, 
 
 **Act immediately**: sepsis is a race against the clock. If you think your child is seriously ill:
 
-1. **Look at the child, not just the fever.** A child who plays, makes eye contact and takes an interest in their surroundings once the fever is down is usually well. One who stays listless, inconsolably irritable or "not themselves" after the fever drops is a worry.
+1. **Look at the child, not just the fever.** A child who plays, makes eye contact and takes an interest in their surroundings is usually well; one who is listless, inconsolably irritable or "not themselves" is a worry, whatever the temperature. If there are warning signs, seek care without waiting for the antipyretic to work. A fall in temperature does not rule out a serious illness.
 2. **Do the glass test** if you see red or purple spots: if they **do not fade** when you press a clear glass firmly against them, call **112**. It may be [meningococcal disease](../../enfermedades/enfermedad-meningococica/).
 3. **Check breathing and colour**: very fast breathing, grunting, the skin sucking in between the ribs, blue lips or tongue, mottled or greyish skin.
 4. **Check whether they are passing urine**: a baby with dry nappies for many hours, or a child who has not passed urine for half a day, needs urgent assessment.
@@ -74,7 +74,7 @@ Sepsis often starts as an ordinary infection. What changes is the child's **over
 | Age | Signs that should worry you |
 |---|---|
 | **Under 3 months** | Any fever (≥ 38 °C) or low temperature, refusing feeds, grunting, drowsiness, weak cry, pale or mottled skin, pauses in breathing |
-| **Infants and pre-school children** | Listlessness that does not improve when the fever comes down, inconsolable irritability, fast breathing, cold hands and feet, mottled skin, fewer wet nappies, spots that do not fade |
+| **Infants and pre-school children** | Listlessness (even if the fever comes down), inconsolable irritability, fast breathing, cold hands and feet, mottled skin, fewer wet nappies, spots that do not fade |
 | **School-age children and teenagers** | Severe pain in the legs or muscles, feeling very cold with a fever, confusion, dizziness on standing, not passing urine, "I've never felt this ill" |
 
 In meningococcal disease, **cold hands and feet**, **leg pain** and **abnormal skin colour** may come before the rash.

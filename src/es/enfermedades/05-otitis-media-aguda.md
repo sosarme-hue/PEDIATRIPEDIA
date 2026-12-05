@@ -147,7 +147,7 @@ La gran mayoría de las otitis se curan sin secuelas: el dolor y la fiebre mejor
 **Acude a urgencias** (o llama al **112** si el niño está muy afectado) si aparece:
 
 - Hinchazón, enrojecimiento o dolor **detrás de la oreja**, o la oreja despegada hacia delante.
-- **Rigidez de nuca**, vómitos repetidos o decaimiento que no mejora al bajar la fiebre.
+- **Rigidez de nuca**, vómitos repetidos o decaimiento (aunque baje la fiebre).
 - **Parálisis** de la cara o vértigo intenso.
 - Fiebre en un **lactante menor de 3 meses** (ver fiebre sin foco en el lactante).
 

@@ -111,7 +111,7 @@ El diagnóstico es **clínico** en la gran mayoría de los casos: se basa en la 
 
 ## Prevención
 
-- **Vacunas del calendario**: triple vírica (sarampión, rubéola, parotiditis) a los 12 meses y a los 3-4 años; varicela a los 15 meses y a los 3-4 años; meningococo B, C y ACWY según el [calendario de vacunación infantil](../../nino-sano/calendario-de-vacunacion-infantil/) de 2026.
+- **Vacunas del calendario común del SNS 2026**: triple vírica (sarampión, rubéola, parotiditis) a los 12 meses y a los 3-4 años; varicela a los 15 meses y a los 3-4 años; meningococo B, C y ACWY según el [calendario de vacunación infantil](../../nino-sano/calendario-de-vacunacion-infantil/). El CAV-AEP 2026 recomienda adelantar la segunda dosis de triple vírica y varicela a los 2 años, y algunas comunidades ya lo hacen con la triple vírica: consulta el calendario de tu comunidad.
 - **Lavado de manos**, sobre todo tras cambiar pañales (enterovirus) y antes de comer.
 - **Embarazadas**: comprobar la inmunidad frente a rubéola y varicela antes o al inicio del embarazo; ante contacto con un niño con eritema infeccioso, varicela o sarampión, consultar con la matrona o el obstetra. El parvovirus en las primeras 20 semanas puede causar anemia fetal e hidropesía en una minoría de casos, y la rubéola, malformaciones graves (ver [infecciones congénitas](../../neonatologia/infecciones-congenitas/)).
 - Niños con **drepanocitosis** u otras anemias hemolíticas: el parvovirus puede causar una crisis aplásica grave; consultar si hay contacto o fiebre.

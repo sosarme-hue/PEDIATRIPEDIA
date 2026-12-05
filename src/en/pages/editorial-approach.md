@@ -22,7 +22,7 @@ Most children's health problems are handled in primary care by paediatricians, G
 
 ## Up-to-date, reliable, cross-checked sources
 
-The foundation is **scientific societies** (AEP and its specialty societies, AEPap, the AEP Vaccine Advisory Committee, AAP, RCPCH, ESPGHAN, ERC, GINA), **health agencies** (WHO, UNICEF, NICE, Spain's Ministry of Health, AEMPS, EMA, CDC, ECDC, UKHSA), **statistics** (INE, ONS, UN IGME), **Cochrane reviews** and **peer-reviewed articles**. Every clinical article cites at least two sources from 2024, 2025 or 2026. When societies disagree, we say so and explain why.
+The foundation is **scientific societies** (AEP and its specialty societies, AEPap, the AEP Vaccine Advisory Committee, AAP, RCPCH, ESPGHAN, ERC, GINA), **health agencies** (WHO, UNICEF, NICE, Spain's Ministry of Health, AEMPS, EMA, CDC, ECDC, UKHSA), **statistics** (INE, ONS, UN IGME), **Cochrane reviews** and **peer-reviewed articles**. Every clinical article cites current, relevant sources: the edition of each guideline that is in force and the studies that support what is said. Each article shows the date of its last editorial update separately from its independent clinical review, and states when that review is still pending. When societies disagree, we say so and explain why.
 
 ## What this site does not do
 

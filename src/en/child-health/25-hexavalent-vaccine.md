@@ -129,8 +129,8 @@ More questions answered in [is it safe to vaccinate my child?](../../preguntas-f
 
 ## Sources
 
-1. Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida. Calendario recomendado 2026 (approved by the CISNS on 12 December 2025).
-2. Comité Asesor de Vacunas e Inmunizaciones de la AEP. Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026. *An Pediatr (Barc)*. 2026.
+1. Consejo Interterritorial del Sistema Nacional de Salud (CISNS), Spanish Ministry of Health. Calendario común de vacunación e inmunización a lo largo de toda la vida 2026 (approved by the CISNS on 12 December 2025).
+2. Comité Asesor de Vacunas e Inmunizaciones de la AEP. Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026 (CAV-AEP 2026). *An Pediatr (Barc)*. 2026;104(1).
 3. Comité Asesor de Vacunas de la AEP. [AEP online immunisation manual](https://vacunasaep.org/documentos/manual/manual-de-vacunas): chapters on diphtheria, tetanus, pertussis, polio, *Haemophilus influenzae* type b and hepatitis B (accessed November 2026).
 4. Centro Nacional de Epidemiología (ISCIII) and Ministerio de Sanidad. Pertussis surveillance and vaccination coverage reports, 2024-2025.
 5. WHO/UNICEF. Estimates of National Immunization Coverage (WUENIC), 2024 data. Geneva: WHO; July 2025.

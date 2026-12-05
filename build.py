@@ -63,6 +63,7 @@ MEGA = {
 }
 TOPNAV = {"es": ["neonatologia", "nino-sano", "enfermedades", "urgencias", "pruebas", "tratamientos"],
           "en": ["neonatology", "child-health", "conditions", "emergencies", "tests", "treatments"]}
+NOINDEX_FOLLOW = {"buscar/", "en/search/"}  # páginas útiles para navegar pero fuera del índice y del sitemap
 PAIR = {"": "", "quien-esta-detras/": "about/", "enfoque-editorial/": "editorial-approach/", "aviso-legal/": "legal-notice/",
         "privacidad/": "privacy/", "cookies/": "cookies/", "fuentes/": "sources/", "examenes/": "exams/", "congresos/": "congresses/", "temas/": "topics/", "buscar/": "search/"}
 for (a, *_), (b, *_) in zip(SECTIONS["es"], SECTIONS["en"]):
@@ -73,7 +74,8 @@ T = {
                desc="Enciclopedia de pediatría en castellano: el recién nacido, lactancia y alimentación, crecimiento y desarrollo, vacunas, enfermedades de la infancia y la adolescencia, urgencias, pruebas, tratamientos y guías. Con fuentes científicas actuales.",
                foot="Pediatría y salud infantil, del recién nacido a la adolescencia. Información educativa que acompaña a las familias y a los profesionales; no realiza diagnósticos ni sustituye la valoración del pediatra. Las decisiones requieren valoración clínica y contexto individual.",
                help="¿Tu hijo respira con mucha dificultad, está muy decaído o cuesta despertarlo, tiene manchas en la piel que no desaparecen al presionar, una convulsión o es un bebé de menos de 3 meses con fiebre? Acude a urgencias o llama al <b>112</b>. Para el resto de dudas, habla con tu <b>pediatra</b> o tu <b>enfermera de pediatría</b>.",
-               sec="Secciones", proj="Proyecto", net="Red de webs", read="Leer →", upd="Actualizado", refs="Fuentes",
+               sec="Secciones", proj="Proyecto", net="Red de webs", read="Leer →", upd="Actualización editorial", refs="Fuentes",
+               rev="Revisión clínica", rev_pending="Revisión clínica independiente: pendiente",
                err="¿Has visto un error? Escríbenos a", by="Texto: Alejandro Rosàs, médico de familia",
                author="Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria (col. 28574, Barcelona).",
                lic='© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una',
@@ -84,7 +86,8 @@ T = {
                desc="An encyclopedia of paediatrics: the newborn, breastfeeding and nutrition, growth and development, vaccines, childhood and adolescent conditions, emergencies, tests, treatments and guidelines. With up-to-date scientific sources.",
                foot="Paediatrics and child health, from the newborn to adolescence. Educational information for families and professionals; it does not diagnose or replace assessment by a paediatrician. Decisions need clinical assessment and individual context.",
                help="Is your child struggling to breathe, very drowsy or hard to wake, has a rash that doesn't fade when pressed, a seizure, or is a baby under 3 months with a fever? Go to A&amp;E or call <b>112 in Europe, or your local emergency number</b>. For anything else, talk to your <b>paediatrician</b>, <b>GP</b> or <b>health visitor</b>.",
-               sec="Sections", proj="Project", net="Sister sites", read="Read →", upd="Updated", refs="Sources",
+               sec="Sections", proj="Project", net="Sister sites", read="Read →", upd="Editorial update", refs="Sources",
+               rev="Clinical review", rev_pending="Independent clinical review: pending",
                err="Spotted a mistake? Write to", by="Text: Alejandro Rosàs, family physician",
                author="Created by Alejandro Rosàs, a family physician with over 38 years in primary care (licence 28574, Barcelona).",
                lic='© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each',
@@ -104,6 +107,51 @@ def fdate(d, lang):
 
 
 esc = html.escape
+
+# ----- fechas reales de cambio (sitemap «lastmod» y «Actualización editorial») -----
+_GIT = None
+LASTMOD = {}  # ruta publicada -> fecha ISO (AAAA-MM-DDTHH:MM:SSZ o AAAA-MM-DD)
+
+
+def _git_info():
+    """Una sola consulta a git para todo src/: fecha del último commit de cada archivo y archivos con cambios sin commitear."""
+    global _GIT
+    if _GIT is None:
+        import subprocess
+        dates, dirty = {}, set()
+        env = dict(os.environ, TZ="UTC")
+        try:
+            out = subprocess.run(["git", "-c", "core.quotepath=off", "log", "--name-only", "--date=format-local:%Y-%m-%dT%H:%M:%SZ", "--format=%x00%cd", "--", "src"],
+                                 cwd=ROOT, env=env, capture_output=True, text=True, check=True).stdout
+            cur = None
+            for line in out.splitlines():
+                if line.startswith("\x00"):
+                    cur = line[1:].strip()
+                elif line.strip() and cur:
+                    dates.setdefault(line.strip(), cur)  # git log va del más reciente al más antiguo
+            st = subprocess.run(["git", "-c", "core.quotepath=off", "status", "--porcelain", "--untracked-files=all", "--", "src"],
+                                cwd=ROOT, capture_output=True, text=True, check=True).stdout
+            for line in st.splitlines():
+                dirty.add(line[3:].split(" -> ")[-1].strip().strip('"'))
+        except (OSError, subprocess.CalledProcessError):
+            pass  # sin git: se usa la fecha de modificación de cada archivo
+        _GIT = (dates, dirty)
+    return _GIT
+
+
+def src_lastmod(fp, meta=None):
+    """Fecha del último cambio real de una fuente: último commit git; si hay cambios sin commitear o no está en git,
+    la fecha de modificación del archivo. Un campo «actualizado»/«updated» posterior en la cabecera tiene prioridad."""
+    from datetime import datetime, timezone
+    dates, dirty = _git_info()
+    rel = os.path.relpath(fp, ROOT).replace(os.sep, "/")
+    d = dates.get(rel)
+    if d is None or rel in dirty:
+        d = datetime.fromtimestamp(os.path.getmtime(fp), timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    fm = (meta or {}).get("actualizado") or (meta or {}).get("updated")
+    if fm and re.fullmatch(r"\d{4}-\d{2}-\d{2}", fm) and fm > d[:10]:
+        d = fm
+    return d
 
 
 def prefix(path):
@@ -173,6 +221,10 @@ def page(lang, path, title, desc, body, *, ldtype="WebPage", extra_ld=None, full
     t = T[lang]
     r = prefix(path)
     base = r + ("en/" if lang == "en" else "")
+    # La URL pública de un directorio acaba en «/», nunca en «index.html» (canonical, og:url, hreflang)
+    path = (path[:-10] if path.endswith("/index.html") or path == "index.html" else path)
+    if alt and alt.endswith("index.html"):
+        alt = alt[:-10]
     url = SITE + path
     if alt is None:
         rel = path[3:] if lang == "en" else path
@@ -206,7 +258,9 @@ def page(lang, path, title, desc, body, *, ldtype="WebPage", extra_ld=None, full
     net_links = "".join(f'<a href="{u}" rel="noopener">{n}</a>' for n, u in NETWORK)
     rss = f'<link rel="alternate" type="application/rss+xml" title="{NAME}" href="{base}blog/feed.xml">' if "blog" in avail(lang) else ""
     noindex = '<meta name="robots" content="noindex">' if path.endswith("404.html") else ""
-    canon = "" if noindex else f'<link rel="canonical" href="{url}">'
+    if path in NOINDEX_FOLLOW:  # buscador: también con ?q=, es la misma página
+        noindex = '<meta name="robots" content="noindex,follow">'
+    canon = "" if (noindex and path not in NOINDEX_FOLLOW) else f'<link rel="canonical" href="{url}">'
     ogi = SITE + "assets/img/" + og_img + ".jpg" if og_img else SITE + "assets/og-pediatripedia.jpg"
     return f"""<!doctype html>
 <html lang="{lang}">
@@ -412,6 +466,8 @@ def load_section(lang, slug):
             meta["num"] = m.group(1) if m else fn[:-3]
             meta["body"] = body
             meta["sec"] = slug
+            meta["_src"] = os.path.join(d, fn)
+            meta["_lastmod"] = src_lastmod(meta["_src"], meta)
             items.append(meta)
     return items
 
@@ -582,6 +638,19 @@ def en_rel(rel):
     return ", ".join(out)
 
 
+def review_of(item, lang):
+    """Revisión clínica independiente de la cabecera: revisor/especialidad/revision (ES) o reviewer/specialty/reviewed (EN).
+    Acepta también el antiguo «revisado» como fecha. Devuelve None si no consta ninguna revisión."""
+    keys = ("revisor", "especialidad", "revision") if lang == "es" else ("reviewer", "specialty", "reviewed")
+    name, spec, date = (item.get(k, "").strip() for k in keys)
+    date = date or item.get("revisado", "").strip()
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", date):
+        date = ""
+    if not (name or date):
+        return None
+    return {"name": name, "specialty": spec, "date": date}
+
+
 def article_page(lang, sec, item, siblings, search, allitems):
     t = T[lang]
     if lang == "en" and not item.get("_mapped"):
@@ -620,19 +689,31 @@ def article_page(lang, sec, item, siblings, search, allitems):
     if len(others) > len(pick):
         sib += f'<li class="all"><a href="{base}{sec[0]}/"><b>{"Ver las" if lang == "es" else "See all"} {len(siblings)} →</b></a></li>'
     crumbs = f'<nav class="crumbs" aria-label="breadcrumb"><a href="{base}">{t["home"]}</a> › <a href="{base}{sec[0]}/">{esc(sec[1])}</a></nav>'
-    upd = item.get("updated", TODAY)
-    byline = f'<p class="byline"><a href="{base}{PROJECT[lang][0][0]}/">{t["by"]}</a> · {t["upd"]}: <time datetime="{upd}">{fdate(upd, lang)}</time></p>'
+    lastmod = item.get("_lastmod") or TODAY
+    upd = lastmod[:10]
+    LASTMOD[path] = lastmod
+    # Actualización editorial (último cambio del texto) separada de la revisión clínica independiente
+    rv = review_of(item, lang)
+    if rv:
+        who = ", ".join(esc(x) for x in (rv["name"], rv["specialty"]) if x)
+        rev_html = f'{t["rev"]}: {who}' + (f', <time datetime="{rv["date"]}">{fdate(rv["date"], lang)}</time>' if rv["date"] else "")
+    else:
+        rev_html = t["rev_pending"]
+    byline = (f'<p class="byline"><a href="{base}{PROJECT[lang][0][0]}/">{t["by"]}</a> · {t["upd"]}: <time datetime="{upd}">{fdate(upd, lang)}</time></p>'
+              f'<p class="byline revision">{rev_html}</p>')
     body = f"""<header class="phead wrap">{crumbs}<span class="eyebrow">{esc(sec[1])}</span><h1>{esc(item['title'])}</h1><p class="lead">{esc(item['desc'])}</p>{byline}</header>
 <div class="wrap article{' has-ficha' if ficha else ''}"><article class="prose">{disc}{hero}{toc(body_html, lang)}{body_html}<p class="meta">{t['err']} <a href="mailto:{MAIL}">{MAIL}</a></p></article>
 <aside class="aside">{ficha}{related(item, allitems, lang, base)}{red_box}<div class="box"><h4>{t['more']}: {esc(sec[1])}</h4><ul>{sib}</ul></div></aside></div>"""
     body = body.replace("@@R@@", r)
     ldtype = "MedicalWebPage" if item.get("health") == "si" else "Article"
     extra = {"headline": item["title"], "author": {"@type": "Person", "@id": SITE + "quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": SITE + "quien-esta-detras/",
-             "jobTitle": "Médico de familia" if lang == "es" else "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": upd}
+             "jobTitle": "Médico de familia" if lang == "es" else "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": item.get("updated", TODAY), "dateModified": upd}
     if has_img(item.get("img")):
         extra["image"] = SITE + "assets/img/" + item["img"] + ".jpg"
-    if ldtype == "MedicalWebPage" and item.get("revisado"):
-        extra["lastReviewed"] = item["revisado"]  # solo si consta una revisión real en el campo «revisado»
+    if ldtype == "MedicalWebPage" and rv and rv["date"]:
+        extra["lastReviewed"] = rv["date"]  # solo si consta una revisión clínica real en la cabecera
+        if rv["name"]:
+            extra["reviewedBy"] = {"@type": "Person", "name": rv["name"], **({"jobTitle": rv["specialty"]} if rv["specialty"] else {})}
     write(path, page(lang, path, item["title"], item["desc"], body, ldtype=ldtype, extra_ld=extra, og_type="article", alt=item.get("alt"),
                      og_img=item.get("img") if has_img(item.get("img")) else None))
     search.append({"t": item["title"], "d": item["desc"], "u": path[len(lp):], "k": sec[1] + (" · " + item["grupo"] if item.get("grupo") else ""), "h": " · ".join(strip_tags(x) for x in re.findall(r"<h[23][^>]*>(.*?)</h[23]>", body_html))[:400], "n": strip_tags(body_html.replace("@@R@@", ""))[:2000]})
@@ -683,6 +764,7 @@ def section_index(lang, sec, items, search):
     items = items_all
     body = f"""<header class="phead wrap"><span class="eyebrow">{esc(sec[1])}</span><h1>{esc(sec[2])}</h1><p class="lead">{esc(sec[3])}</p></header>
 <section class="wrap section" style="padding-top:0">{content}</section>"""
+    LASTMOD[path] = max(it.get("_lastmod") or TODAY for it in items)
     write(path, page(lang, path, sec[2], sec[3], body, ldtype="CollectionPage", og_img=sec[4] if has_img(sec[4]) else None))
     search.append({"t": sec[2], "d": sec[3], "u": path[len(lp):], "k": sec[1], "n": " ".join(i["title"] for i in items)})
 
@@ -714,6 +796,43 @@ def simple_page(lang, slug, search):
     write(path, page(lang, path, meta["title"], meta["desc"], out))
     search.append({"t": meta["title"], "d": meta["desc"], "u": path[len(lp):], "k": meta.get("eyebrow", ""), "n": strip_tags(h)[:400]})
     return meta
+
+
+def sitemap_lastmod(urls):
+    """lastmod de cada URL: la fecha real de su fuente (fichas, entradas del blog, páginas del proyecto) y, en las páginas
+    generadas (portada, índices, blog, temas), la fecha más reciente de sus contenidos."""
+    src_of = {}
+    for lang in ("es", "en"):
+        lp = "en/" if lang == "en" else ""
+        bd = os.path.join(SRC, lang, "blog")
+        if os.path.isdir(bd):
+            for fn in os.listdir(bd):
+                if fn.endswith(".md"):
+                    src_of[f"{lp}blog/{fn[11:-3]}/"] = os.path.join(bd, fn)
+        pd = os.path.join(SRC, lang, "pages")
+        if os.path.isdir(pd):
+            for fn in os.listdir(pd):
+                if fn.endswith(".md"):
+                    src_of[f"{lp}{fn[:-3]}/"] = os.path.join(pd, fn)
+    ev = os.path.join(SRC, "eventos.json")
+    if os.path.exists(ev):
+        src_of["congresos/"] = src_of["en/congresses/"] = ev
+    lm = dict(LASTMOD)
+    for u, fp in src_of.items():
+        if u not in lm:
+            lm[u] = src_lastmod(fp, read_md(fp)[0] if fp.endswith(".md") else None)
+    def newest(pred):
+        v = [d for u, d in lm.items() if pred(u)]
+        return max(v) if v else TODAY
+    for lp in ("", "en/"):
+        lm.setdefault(f"{lp}blog/", newest(lambda u: u.startswith(f"{lp}blog/") and u != f"{lp}blog/"))
+        lang_pred = (lambda u: u.startswith("en/")) if lp else (lambda u: not u.startswith("en/"))
+        lm.setdefault("en/topics/" if lp else "temas/", newest(lambda u: u in LASTMOD and lang_pred(u)))  # todas las fichas
+        top = newest(lang_pred)
+        for u in urls:
+            if lang_pred(u) and u not in lm:
+                lm[u] = top  # portada y otras páginas generadas: el contenido más reciente del idioma
+    return lm
 
 
 def main():
@@ -782,9 +901,15 @@ def main():
         for f in fn:
             if f == "index.html":
                 urls.append(os.path.relpath(os.path.join(dp, f), OUT).replace("\\", "/")[:-10])
+    # Fuera del sitemap: el buscador y cualquier página marcada noindex
+    def _noindex(u):
+        with open(os.path.join(OUT, u, "index.html"), encoding="utf-8") as f:
+            return re.search(r'<meta name="robots" content="noindex', f.read(8192)) is not None
+    urls = [u for u in urls if u not in NOINDEX_FOLLOW and not _noindex(u)]
     urls.sort(key=lambda u: (u.startswith("en/"), u.count("/"), u))
+    lm = sitemap_lastmod(urls)
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
-        f"<url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n"
+        f"<url><loc>{SITE}{u}</loc><lastmod>{lm[u]}</lastmod></url>\n" for u in urls) + "</urlset>\n"
     open(os.path.join(OUT, "sitemap.xml"), "w").write(sm)
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
     open(os.path.join(OUT, "5c2e9a71d4b84f0e8a3c6b19f27d40e1.txt"), "w").write("5c2e9a71d4b84f0e8a3c6b19f27d40e1")  # clave IndexNow

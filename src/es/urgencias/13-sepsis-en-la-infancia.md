@@ -19,7 +19,7 @@ rel: urgencias/signos-de-alarma-en-el-nino-enfermo, urgencias/shock-pediatrico, 
 
 **Acude a urgencias**: la sepsis es una carrera contra el reloj. Si sospechas que tu hijo está gravemente enfermo, actúa así:
 
-1. **Fíjate en el niño, no solo en la fiebre.** Un niño que con la fiebre bajada juega, mira y se interesa por lo que le rodea suele estar bien. Uno que sigue apagado, irritable sin consuelo o «raro» tras bajar la fiebre preocupa.
+1. **Fíjate en el niño, no solo en la fiebre.** Un niño que juega, mira y se interesa por lo que le rodea suele estar bien; uno apagado, irritable sin consuelo o «raro» preocupa, tenga la fiebre que tenga. Ante signos de alarma, solicita atención sin esperar al efecto del antitérmico. La mejoría de la fiebre no descarta una enfermedad importante.
 2. **Haz la prueba del vaso** si ves manchas rojas o moradas: si al apretar un vaso transparente contra ellas **no desaparecen**, llama al **112**. Puede ser una [enfermedad meningocócica](../../enfermedades/enfermedad-meningococica/).
 3. **Mira la respiración y el color**: respiración muy rápida, quejido, hundimiento de las costillas, labios o lengua azulados, piel moteada o grisácea.
 4. **Comprueba si orina**: un lactante con pañales secos durante muchas horas o un niño que no orina en medio día necesita valoración urgente.
@@ -74,7 +74,7 @@ La sepsis empieza muchas veces como una infección corriente. Lo que cambia es e
 | Edad | Signos que deben preocupar |
 |---|---|
 | **Menores de 3 meses** | Cualquier fiebre (≥ 38 °C) o temperatura baja, rechazo de tomas, quejido, somnolencia, llanto débil, piel pálida o moteada, pausas respiratorias |
-| **Lactantes y preescolares** | Decaimiento que no mejora al bajar la fiebre, irritabilidad inconsolable, respiración rápida, manos y pies fríos, piel moteada, menos pañales mojados, manchas que no desaparecen |
+| **Lactantes y preescolares** | Decaimiento (aunque baje la fiebre), irritabilidad inconsolable, respiración rápida, manos y pies fríos, piel moteada, menos pañales mojados, manchas que no desaparecen |
 | **Escolares y adolescentes** | Dolor intenso en piernas o músculos, frío intenso con fiebre, confusión, mareo al ponerse de pie, no orinar, «nunca me había sentido tan mal» |
 
 En la enfermedad meningocócica, **manos y pies fríos**, **dolor de piernas** y **color anómalo de la piel** pueden preceder a las manchas.

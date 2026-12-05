@@ -22,7 +22,7 @@ La mayoría de los problemas de salud de la infancia se atienden en el centro de
 
 ## Fuentes actuales, fiables y contrastadas
 
-La base son las **sociedades científicas** (AEP y sus sociedades de especialidad, AEPap, Comité Asesor de Vacunas de la AEP, AAP, RCPCH, ESPGHAN, ERC, GINA), los **organismos sanitarios** (OMS, UNICEF, NICE, Ministerio de Sanidad, AEMPS, EMA, CDC, ECDC), las **estadísticas** (INE, UN IGME), las **revisiones Cochrane** y los **artículos revisados por pares**. Cada ficha de contenido clínico cita al menos dos fuentes de 2024, 2025 o 2026. Cuando las sociedades no coinciden, lo decimos y explicamos por qué.
+La base son las **sociedades científicas** (AEP y sus sociedades de especialidad, AEPap, Comité Asesor de Vacunas de la AEP, AAP, RCPCH, ESPGHAN, ERC, GINA), los **organismos sanitarios** (OMS, UNICEF, NICE, Ministerio de Sanidad, AEMPS, EMA, CDC, ECDC), las **estadísticas** (INE, UN IGME), las **revisiones Cochrane** y los **artículos revisados por pares**. Cada ficha de contenido clínico cita fuentes vigentes y pertinentes: la edición en vigor de cada guía y los estudios que sostienen lo que se afirma. Cada ficha distingue la fecha de su última actualización editorial de la de su revisión clínica independiente, e indica cuándo esta está pendiente. Cuando las sociedades no coinciden, lo decimos y explicamos por qué.
 
 ## Lo que esta web no hace
 

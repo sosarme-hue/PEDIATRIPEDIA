@@ -98,7 +98,7 @@ Tras el alta: descanso progresivo, vuelta gradual al colegio, analgesia si hay d
 
 ## Prevención
 
-- **Vacunas** del [calendario](../../nino-sano/calendario-de-vacunacion-infantil/): frente a **Hib** (incluida en la [vacuna hexavalente](../../nino-sano/vacuna-hexavalente/)), **neumococo** y **meningococo** B, C y ACWY. Ver [vacunas frente al neumococo y el meningococo](../../nino-sano/vacunas-frente-al-neumococo-y-el-meningococo/). El calendario común de 2026 añade la vacuna frente al meningococo B a los 12 años.
+- **Vacunas** del [calendario](../../nino-sano/calendario-de-vacunacion-infantil/): frente a **Hib** (incluida en la [vacuna hexavalente](../../nino-sano/vacuna-hexavalente/)), **neumococo** y **meningococo** B, C y ACWY. Ver [vacunas frente al neumococo y el meningococo](../../nino-sano/vacunas-frente-al-neumococo-y-el-meningococo/). El calendario común del SNS 2026 incluye la MenB en lactantes y la MenACWY a los 12 meses y 12 años; la MenB a los 12 años solo la incluyen algunas comunidades (p. ej., Galicia, desde 2026).
 - **Cribado del estreptococo del grupo B** en el embarazo y antibiótico durante el parto si es positivo, para prevenir la meningitis neonatal.
 - **Higiene de manos** frente a los enterovirus y vacunación completa de los viajeros a zonas de riesgo.
 
@@ -145,8 +145,8 @@ En un **bebé menor de 3 meses**, cualquier fiebre de 38 °C o más es motivo de
 2. World Health Organization. [WHO guidelines on meningitis diagnosis, treatment and care](https://www.ncbi.nlm.nih.gov/books/NBK614846/). Ginebra: OMS; 2025.
 3. Organización Mundial de la Salud. [Meningitis: nota descriptiva](https://www.who.int/es/news-room/fact-sheets/detail/meningitis).
 4. Centro Nacional de Epidemiología, ISCIII. [Enfermedad meningocócica invasiva en España en 2024](https://revista.isciii.es/index.php/bes/article/view/1461). *Boletín Epidemiológico Semanal*. 2025.
-5. Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida. Calendario recomendado 2026 (aprobado por el CISNS el 12 de diciembre de 2025).
-6. Comité Asesor de Vacunas e Inmunizaciones de la AEP. Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026. *An Pediatr (Barc)*. 2026.
+5. Consejo Interterritorial del Sistema Nacional de Salud (CISNS), Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida 2026 (aprobado por el CISNS el 12 de diciembre de 2025).
+6. Comité Asesor de Vacunas e Inmunizaciones de la AEP. Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026 (CAV-AEP 2026). *An Pediatr (Barc)*. 2026;104(1).
 7. Brouwer MC, et al. Corticosteroids for acute bacterial meningitis. *Cochrane Database Syst Rev*. 2015;(9):CD004405.
 8. American Academy of Pediatrics. *Red Book: 2024-2027 Report of the Committee on Infectious Diseases*. 33.ª ed. 2024.
 

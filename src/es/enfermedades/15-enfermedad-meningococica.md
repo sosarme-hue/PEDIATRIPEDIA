@@ -89,13 +89,13 @@ Tras el alta, la recuperación puede ser larga: cansancio, alteraciones del sue�
 
 Las vacunas son la mejor protección. Ver [vacunas frente al neumococo y el meningococo](../../nino-sano/vacunas-frente-al-neumococo-y-el-meningococo/) y el [calendario de vacunación infantil](../../nino-sano/calendario-de-vacunacion-infantil/).
 
-| Vacuna | Protege frente a | En España (calendario 2026) |
-|---|---|---|
-| **MenB** (4CMenB; MenB-fHbp desde los 10 años) | Serogrupo B | Lactantes, con dos dosis en el primer año y refuerzo en el segundo (edades según comunidad); **nueva dosis a los 12 años** desde 2026 |
-| **MenC** o **MenACWY** | Serogrupo C (o A, C, W, Y) | Una dosis a los 4 meses; el Comité Asesor de Vacunas de la AEP recomienda que sea ACWY |
-| **MenACWY** | Serogrupos A, C, W, Y | 12 meses y 12 años, con rescate en adolescentes |
+| Vacuna | Protege frente a | Calendario común del SNS 2026 (CISNS) | Recomendación CAV-AEP 2026 / cambios autonómicos |
+|---|---|---|---|
+| **MenB** (4CMenB; MenB-fHbp desde los 10 años) | Serogrupo B | Lactantes: 2, 4 y 12 meses | Una dosis a los 12 años solo en algunas comunidades (p. ej., Galicia, desde 2026); no forma parte del calendario común |
+| **MenC** | Serogrupo C | Una dosis a los 4 meses | El CAV-AEP recomienda que a esta edad sea **MenACWY**; algunas comunidades ya la usan (p. ej., el País Vasco, a los 4 y 12 meses) |
+| **MenACWY** | Serogrupos A, C, W, Y | 12 meses y 12 años, con rescate en adolescentes | Igual |
 
-Fuentes: calendario común del Ministerio de Sanidad 2026 y recomendaciones del Comité Asesor de Vacunas de la AEP 2026. Las personas con asplenia, déficit del complemento o tratamiento con inhibidores del complemento reciben pautas especiales. En Estados Unidos la FDA ha autorizado vacunas pentavalentes (MenABCWY) para adolescentes. Las vacunas meningocócicas son **seguras**: fiebre y dolor local son los efectos más frecuentes, sobre todo con 4CMenB en lactantes. Ver [seguridad de las vacunas](../../nino-sano/seguridad-de-las-vacunas-y-dudas-de-las-familias/).
+Fuentes: «Calendario común de vacunación e inmunización a lo largo de toda la vida 2026» (CISNS) para la columna del calendario común; recomendaciones CAV-AEP 2026 (*An Pediatr* 2026;104(1)) y calendarios autonómicos 2026 para la última columna. Comprueba en la web de la consejería de sanidad qué pauta aplica tu comunidad. Las personas con asplenia, déficit del complemento o tratamiento con inhibidores del complemento reciben pautas especiales. En Estados Unidos la FDA ha autorizado vacunas pentavalentes (MenABCWY) para adolescentes. Las vacunas meningocócicas son **seguras**: fiebre y dolor local son los efectos más frecuentes, sobre todo con 4CMenB en lactantes. Ver [seguridad de las vacunas](../../nino-sano/seguridad-de-las-vacunas-y-dudas-de-las-familias/).
 
 ## Seguimiento y pronóstico
 
@@ -132,8 +132,8 @@ Con tratamiento precoz la mayoría de los niños se recuperan, pero hasta **1 de
 1. Centro Nacional de Epidemiología, ISCIII. [Enfermedad meningocócica invasiva en España en 2024](https://revista.isciii.es/index.php/bes/article/view/1461). *Boletín Epidemiológico Semanal*. 2025.
 2. National Institute for Health and Care Excellence. [Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management (NG240)](https://www.nice.org.uk/guidance/ng240). 2024.
 3. World Health Organization. [WHO guidelines on meningitis diagnosis, treatment and care](https://www.ncbi.nlm.nih.gov/books/NBK614846/). 2025.
-4. Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida. Calendario recomendado 2026 (aprobado por el CISNS el 12 de diciembre de 2025).
-5. Comité Asesor de Vacunas e Inmunizaciones de la AEP. Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026. *An Pediatr (Barc)*. 2026.
+4. Consejo Interterritorial del Sistema Nacional de Salud (CISNS), Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida 2026 (aprobado por el CISNS el 12 de diciembre de 2025).
+5. Comité Asesor de Vacunas e Inmunizaciones de la AEP. Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026 (CAV-AEP 2026). *An Pediatr (Barc)*. 2026;104(1).
 6. Ladhani SN, et al. Vaccination of infants with meningococcal group B vaccine (4CMenB) in England. *N Engl J Med*. 2020;382:309-17.
 7. Thompson MJ, et al. Clinical recognition of meningococcal disease in children and adolescents. *Lancet*. 2006;367:397-403.
 8. Christensen H, et al. Meningococcal carriage by age: a systematic review and meta-analysis. *Lancet Infect Dis*. 2010;10:853-61.

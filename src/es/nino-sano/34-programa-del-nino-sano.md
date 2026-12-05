@@ -20,7 +20,7 @@ rel: nino-sano/curvas-de-crecimiento-y-percentiles, nino-sano/desarrollo-psicomo
 El **Programa de Salud Infantil** (llamado también programa del niño sano o de supervisión de la salud infantil) es una de las actividades más características de la [pediatría de atención primaria](../../guias/aepap-y-la-pediatria-de-atencion-primaria/) española. Lo realizan de forma coordinada el **pediatra** y la **enfermera de pediatría** del centro de salud y tiene cuatro objetivos:
 
 1. **Vigilar el crecimiento** con las [curvas de percentiles](../curvas-de-crecimiento-y-percentiles/) y el **desarrollo** [psicomotor](../desarrollo-psicomotor/) y del lenguaje.
-2. **Prevenir** enfermedades con las vacunas del [calendario](../calendario-de-vacunacion-infantil/) y con consejos sobre alimentación, sueño, accidentes o pantallas.
+2. **Prevenir** enfermedades con las vacunas del [calendario](../calendario-de-vacunacion-infantil/) de cada comunidad, basado en el calendario común del SNS 2026 (las recomendaciones CAV-AEP 2026 difieren en algunas edades, como la segunda dosis de triple vírica, que proponen a los 2 años frente a los 3-4 del calendario común), y con consejos sobre alimentación, sueño, accidentes o pantallas.
 3. **Detectar precozmente** problemas mediante cribados que han demostrado ser útiles.
 4. **Acompañar a la familia**: resolver dudas, reforzar su confianza y detectar situaciones de riesgo social o de [maltrato](../maltrato-infantil-deteccion-y-proteccion/).
 
@@ -124,8 +124,8 @@ Más información sobre la organización en las distintas comunidades en [progra
 1. PrevInfad (AEPap) / PAPPS. Recomendaciones de actividades preventivas y de promoción de la salud en la infancia y la adolescencia. Madrid: AEPap; actualizaciones 2024-2026. Disponible en [previnfad.aepap.org](https://previnfad.aepap.org/).
 2. American Academy of Pediatrics, Bright Futures. Recommendations for Preventive Pediatric Health Care (Periodicity Schedule). Itasca (IL): AAP; actualización de 2025.
 3. Hagan JF, Shaw JS, Duncan PM, eds. *Bright Futures: Guidelines for Health Supervision of Infants, Children, and Adolescents*. 4.ª ed. Elk Grove Village (IL): AAP; 2017.
-4. Comité Asesor de Vacunas de la AEP. Calendario de vacunaciones e inmunizaciones de la AEP: recomendaciones 2026. Madrid: AEP; 2026.
-5. Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida 2026. Madrid; 2026.
+4. Comité Asesor de Vacunas de la AEP. Calendario de vacunaciones e inmunizaciones de la AEP: recomendaciones 2026 (CAV-AEP 2026). *An Pediatr*. 2026;104(1).
+5. Consejo Interterritorial del Sistema Nacional de Salud (CISNS), Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida 2026 (aprobado por el CISNS el 12 de diciembre de 2025).
 6. Office for Health Improvement and Disparities. Healthy Child Programme 0 to 19: health visitor and school nurse commissioning. Londres: OHID; 2021, con actualizaciones posteriores.
 7. Hyman SL, Levy SE, Myers SM; Council on Children with Disabilities. Identification, evaluation, and management of children with autism spectrum disorder. *Pediatrics*. 2020;145:e20193447.
 8. Flynn JT, et al. Clinical practice guideline for screening and management of high blood pressure in children and adolescents. *Pediatrics*. 2017;140:e20171904.

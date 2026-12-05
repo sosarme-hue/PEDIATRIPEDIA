@@ -1,6 +1,6 @@
 ---
 title: Vacuna de la varicela
-desc: La vacuna de la varicela, de virus vivos atenuados, se pone en dos dosis, a los 15 meses y a los 2-3 años según la comunidad. Qué ha cambiado en España desde 2016, eficacia, varicela de brecha, efectos adversos, embarazo, inmunodeprimidos, vacunación tras un contacto y herpes zóster.
+desc: La vacuna de la varicela, de virus vivos atenuados, se pone en dos dosis: a los 15 meses y a los 3-4 años en el calendario común del SNS 2026 (2 años según el CAV-AEP). Qué ha cambiado en España desde 2016, eficacia, varicela de brecha, efectos adversos, embarazo, inmunodeprimidos, vacunación tras un contacto y herpes zóster.
 img: nino-s-vacuna-de-la-varicela
 img_alt: Niña pequeña con una tirita en el brazo después de vacunarse
 img_pie: Dos dosis de vacuna evitan la gran mayoría de las varicelas y casi todas las graves.
@@ -12,7 +12,7 @@ rel: enfermedades/varicela, nino-sano/calendario-de-vacunacion-infantil, nino-sa
 
 - **Qué es:** Una vacuna de **virus vivos atenuados** (cepa Oka) que protege frente a la **varicela** y reduce el riesgo de **herpes zóster** en el futuro.
 - **Por qué importa:** La varicela suele ser leve, pero puede complicarse con infecciones graves de la piel, neumonía, encefalitis o ataxia, y es peligrosa en recién nacidos, embarazadas e inmunodeprimidos. En España se notificaron **10.687 casos en 2024** (22 por 100.000 habitantes), muy lejos de los 300-600 por 100.000 anuales de antes de la vacunación sistemática (RENAVE-ISCIII).
-- **Qué recomiendan las guías:** El calendario común del Ministerio de Sanidad 2026 y el Comité Asesor de Vacunas de la AEP indican **dos dosis: la primera a los 15 meses y la segunda en la edad preescolar** (el CAV-AEP recomienda adelantarla a los **2 años**, junto con la segunda dosis de triple vírica, que el calendario 2026 ha pasado a esa edad; muchas comunidades la ponen como vacuna tetravírica), y la vacunación de adolescentes y adultos que no han pasado la enfermedad ni están vacunados.
+- **Qué recomiendan las guías:** **Dos dosis**. El **calendario común del SNS 2026** (CISNS) las sitúa a los **15 meses y a los 3-4 años** (la segunda puede ponerse como vacuna tetravírica, junto con la triple vírica). Las **recomendaciones CAV-AEP 2026** proponen adelantar la segunda dosis a los **2 años**, junto con la segunda de triple vírica, y **algunas comunidades** han adelantado la triple vírica a esa edad en 2026; consulta el calendario de tu comunidad. Se recomienda además la vacunación de adolescentes y adultos que no han pasado la enfermedad ni están vacunados.
 - **Cuándo consultar:** Si tras la vacuna aparecen muchas vesículas, fiebre alta que no cede o el niño está muy decaído. Llama al **112** si hay dificultad para respirar, hinchazón de cara o labios o una convulsión.
 
 ## Qué es
@@ -39,11 +39,12 @@ La varicela no es solo una enfermedad «de paso»:
 | Edad | Vacuna | Comentario |
 |---|---|---|
 | **15 meses** | **Varicela** (monovalente) | Primera dosis, separada de la triple vírica para no aumentar el riesgo de convulsión febril |
-| **2-3 años** | **Varicela** o **tetravírica** | Segunda dosis; el CAV-AEP la recomienda a los 2 años; edad exacta según la comunidad |
+| **3-4 años** | **Varicela** o **tetravírica** | Segunda dosis según el calendario común del SNS 2026 |
+| *2 años* | *Varicela* o *tetravírica* | Segunda dosis **según el CAV-AEP 2026** y en las comunidades que la han adelantado; no es la pauta del calendario común |
 | Adolescentes y adultos | Dos dosis separadas al menos 4 semanas | Si no han pasado la varicela ni están vacunados (en caso de duda, puede hacerse un análisis en adultos) |
 | Mujeres en edad fértil | Dos dosis | Antes de un embarazo, si no son inmunes |
 
-Fuente: calendario común de vacunación e inmunización a lo largo de toda la vida 2026 (Ministerio de Sanidad, aprobado el 12 de diciembre de 2025) y calendario del CAV-AEP 2026. Consulta el [calendario de vacunación infantil](../calendario-de-vacunacion-infantil/) de tu comunidad.
+Fuentes: «Calendario común de vacunación e inmunización a lo largo de toda la vida 2026» (CISNS, aprobado el 12 de diciembre de 2025) para las filas de 15 meses, 3-4 años y adolescentes; recomendaciones CAV-AEP 2026 y calendarios autonómicos para la fila de 2 años. Ante antecedentes especiales (inmunodepresión, contacto reciente, dudas sobre la varicela pasada), la pauta la decide el pediatra o la enfermera. Consulta el [calendario de vacunación infantil](../calendario-de-vacunacion-infantil/) de tu comunidad.
 
 ### Una historia con altibajos
 
@@ -88,7 +89,7 @@ Si aparecen vesículas tras la vacuna, conviene **cubrirlas** y evitar el contac
 
 ## Qué se hace en el centro de salud
 
-- La **enfermera de pediatría** pone la vacuna en las visitas de los 15 meses y de la segunda dosis (2-3 años según la comunidad) del [programa del niño sano](../programa-del-nino-sano/), comprueba si falta alguna dosis y **pregunta por la varicela pasada** en adolescentes y en los padres.
+- La **enfermera de pediatría** pone la vacuna en las visitas de los 15 meses y de la segunda dosis (3-4 años según el calendario común, o 2 años donde la comunidad la ha adelantado) del [programa del niño sano](../programa-del-nino-sano/), comprueba si falta alguna dosis y **pregunta por la varicela pasada** en adolescentes y en los padres.
 - Explica que pueden salir algunas vesículas y que no deben usarse salicilatos.
 - Observa al niño 15 minutos y registra lote y fecha.
 - El pediatra valora la vacunación de **convivientes de niños inmunodeprimidos**, que es especialmente recomendable, y deriva a la unidad de vacunas a los niños con enfermedades que la dificultan.
@@ -116,8 +117,8 @@ Más dudas en [seguridad de las vacunas](../seguridad-de-las-vacunas-y-dudas-de-
 
 ## Fuentes
 
-1. Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida. Calendario recomendado 2026 (aprobado por el CISNS el 12 de diciembre de 2025).
-2. Comité Asesor de Vacunas e Inmunizaciones de la AEP. Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026. *An Pediatr (Barc)*. 2026.
+1. Consejo Interterritorial del Sistema Nacional de Salud (CISNS), Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida 2026 (aprobado por el CISNS el 12 de diciembre de 2025).
+2. Comité Asesor de Vacunas e Inmunizaciones de la AEP. Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026 (CAV-AEP 2026). *An Pediatr (Barc)*. 2026;104(1).
 3. Comité Asesor de Vacunas de la AEP. [Manual de inmunizaciones en línea de la AEP](https://vacunasaep.org/documentos/manual/manual-de-vacunas): capítulo de varicela (consultado en noviembre de 2026).
 4. Centro Nacional de Epidemiología (ISCIII). [Varicela en España, 1997-2023: impacto de la vacunación sistemática infantil. Análisis preliminar](https://revista.isciii.es/index.php/bes/article/view/1423). *Boletín Epidemiológico Semanal*.
 5. Red Nacional de Vigilancia Epidemiológica (RENAVE). Informe de enfermedades de declaración obligatoria, 2024.

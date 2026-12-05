@@ -126,8 +126,8 @@ Más dudas en [¿es seguro vacunar a mi hijo?](../../preguntas-frecuentes/es-seg
 
 ## Fuentes
 
-1. Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida. Calendario recomendado 2026 (aprobado por el CISNS el 12 de diciembre de 2025).
-2. Comité Asesor de Vacunas e Inmunizaciones de la AEP. Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026. *An Pediatr (Barc)*. 2026.
+1. Consejo Interterritorial del Sistema Nacional de Salud (CISNS), Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida 2026 (aprobado por el CISNS el 12 de diciembre de 2025).
+2. Comité Asesor de Vacunas e Inmunizaciones de la AEP. Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026 (CAV-AEP 2026). *An Pediatr (Barc)*. 2026;104(1).
 3. Comité Asesor de Vacunas de la AEP. [Manual de inmunizaciones en línea de la AEP](https://vacunasaep.org/documentos/manual/manual-de-vacunas): capítulos de difteria, tétanos, tos ferina, poliomielitis, *Haemophilus influenzae* tipo b y hepatitis B (consultado en noviembre de 2026).
 4. Centro Nacional de Epidemiología (ISCIII) y Ministerio de Sanidad. Informes de vigilancia de tos ferina y coberturas de vacunación, 2024-2025.
 5. WHO/UNICEF. Estimates of National Immunization Coverage (WUENIC), datos de 2024. Ginebra: OMS; julio de 2025.

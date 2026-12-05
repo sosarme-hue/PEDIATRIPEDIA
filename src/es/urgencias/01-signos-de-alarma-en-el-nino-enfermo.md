@@ -11,7 +11,7 @@ rel: enfermedades/fiebre-en-el-nino, urgencias/sepsis-en-la-infancia, urgencias/
 **En resumen**
 
 - **Qué es:** Un conjunto de señales que indican que un niño enfermo puede estar grave y necesita valoración médica sin demora. Lo más importante no es la cifra de fiebre, sino **cómo está el niño**: si reacciona, cómo respira y de qué color tiene la piel.
-- **Qué hacer ya:** Observa al niño despierto y, si puedes, después de bajar la fiebre. Si cumple algún signo de la tabla roja, acude a urgencias o llama al **112**. Si tienes dudas, llama a tu centro de salud o al teléfono de urgencias de tu comunidad.
+- **Qué hacer ya:** Observa al niño despierto. Si cumple algún signo de la tabla roja, acude a urgencias o llama al **112**. Ante signos de alarma, solicita atención sin esperar al efecto del antitérmico. La mejoría de la fiebre no descarta una enfermedad importante. Si tienes dudas, llama a tu centro de salud o al teléfono de urgencias de tu comunidad.
 - **Qué no hacer:** No te guíes solo por el termómetro, no esperes «a ver si se le pasa» ante un signo de alarma, no le des medicamentos para «dormirle» ni remedios caseros, y no le obligues a comer.
 - **Cuándo llamar al 112:** Si no responde o cuesta mucho despertarle, tiene una convulsión, respira con mucho esfuerzo o hace pausas, está azulado, gris o muy pálido y frío, o tiene manchas rojas o moradas que **no desaparecen al presionar**.
 
@@ -22,7 +22,7 @@ rel: enfermedades/fiebre-en-el-nino, urgencias/sepsis-en-la-infancia, urgencias/
 3. **Mira la piel**: color de labios y lengua, palidez, piel moteada o fría en manos y pies con el cuerpo caliente.
 4. **Busca manchas** rojas o moradas en la piel y presiónalas con un vaso de cristal transparente: si **no desaparecen**, ve a urgencias de inmediato.
 5. **Comprueba si bebe y si moja el pañal**: menos pañales mojados, boca seca o llanto sin lágrimas sugieren [deshidratación](../../enfermedades/deshidratacion/).
-6. Si tiene fiebre y malestar, dale un antitérmico según su peso ([manejo de la fiebre](../../tratamientos/antitermicos-y-manejo-de-la-fiebre/)) y **revalóralo al cabo de una hora**: el niño que mejora mucho al bajar la fiebre suele tranquilizar; el que sigue decaído, no.
+6. Si tiene fiebre y malestar, puedes darle un antitérmico según su peso ([manejo de la fiebre](../../tratamientos/antitermicos-y-manejo-de-la-fiebre/)) **para que esté más cómodo**, no para saber si es grave. **Ante signos de alarma, solicita atención sin esperar al efecto del antitérmico. La mejoría de la fiebre no descarta una enfermedad importante.**
 7. Ante cualquier signo de la columna roja de la tabla, **112 o urgencias**. Si estás en la columna amarilla, consulta el mismo día.
 
 ## Qué es
@@ -76,7 +76,7 @@ La guía NICE de fiebre en menores de 5 años (NG143) propone un sistema de «se
 | **Preescolar y escolar** | Dolor de cabeza intenso con vómitos o rigidez de nuca, confusión, dolor abdominal que no le deja moverse, cojera con fiebre, dolor testicular brusco |
 | **Adolescente** | Además de lo anterior: ideas de hacerse daño, consumo de sustancias o intoxicación, dolor torácico con desmayo, sangrados importantes |
 
-**Señales de alarma**: decaimiento o irritabilidad que no mejora al bajar la fiebre, dificultad para respirar, labios azulados, manchas que no desaparecen al presionar, convulsión, signos de deshidratación, fiebre en menores de 3 meses, vómitos verdes (biliosos) y rechazo de las tomas en el lactante.
+**Señales de alarma**: decaimiento o irritabilidad (aunque baje la fiebre), dificultad para respirar, labios azulados, manchas que no desaparecen al presionar, convulsión, signos de deshidratación, fiebre en menores de 3 meses, vómitos verdes (biliosos) y rechazo de las tomas en el lactante.
 
 ## Diagnóstico: qué hacen los profesionales
 

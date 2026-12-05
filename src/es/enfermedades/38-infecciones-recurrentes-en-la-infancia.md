@@ -142,7 +142,7 @@ Conviene revisar de nuevo si cambian el patrón, aparecen infecciones graves o e
 
 **Señales de alarma** para pedir cita pronto con el pediatra: neumonías repetidas, otitis que supuran continuamente, infecciones que no mejoran con el tratamiento, diarrea crónica, aftas persistentes en la boca después del año o estancamiento del peso.
 
-**Acude a urgencias** o llama al **112** si el niño tiene **dificultad para respirar** (se le marcan las costillas, respira muy rápido, se queja), **decaimiento** o irritabilidad que no cede cuando baja la fiebre, **manchas en la piel que no desaparecen al presionar**, **convulsión**, **rechazo de las tomas** o signos de **deshidratación**, o si es un **lactante menor de 3 meses con fiebre**. Ver [signos de alarma en el niño enfermo](../../urgencias/signos-de-alarma-en-el-nino-enfermo/).
+**Acude a urgencias** o llama al **112** si el niño tiene **dificultad para respirar** (se le marcan las costillas, respira muy rápido, se queja), **decaimiento** o irritabilidad (aunque baje la fiebre), **manchas en la piel que no desaparecen al presionar**, **convulsión**, **rechazo de las tomas** o signos de **deshidratación**, o si es un **lactante menor de 3 meses con fiebre**. Ver [signos de alarma en el niño enfermo](../../urgencias/signos-de-alarma-en-el-nino-enfermo/).
 
 ## Mitos y realidades
 

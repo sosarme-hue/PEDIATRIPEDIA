@@ -92,7 +92,7 @@ En España hay ibuprofeno en **suspensión oral de 20 mg/ml y de 40 mg/ml**, **s
 
 En atención primaria, el pediatra valora la causa de la fiebre o del dolor y la enfermera de pediatría revisa con la familia **qué concentración tienen en casa**, cómo se usa el dosificador y cuándo volver. Es buen momento para recordar que la fiebre de un niño que juega y bebe bien no necesita bajarse a toda costa y que el botiquín debe guardarse fuera del alcance de los niños ([prevención de accidentes en casa](../../nino-sano/prevencion-de-accidentes-en-casa/)).
 
-**Señales de alarma**: fiebre en menores de 3 meses, decaimiento o irritabilidad que no ceden al bajar la fiebre, dificultad para respirar, manchas que no desaparecen al presionar, signos de deshidratación o convulsión. Consulta los [signos de alarma en el niño enfermo](../../urgencias/signos-de-alarma-en-el-nino-enfermo/).
+**Señales de alarma**: fiebre en menores de 3 meses, decaimiento o irritabilidad (aunque baje la fiebre), dificultad para respirar, manchas que no desaparecen al presionar, signos de deshidratación o convulsión. Consulta los [signos de alarma en el niño enfermo](../../urgencias/signos-de-alarma-en-el-nino-enfermo/).
 
 ## Situación en España
 

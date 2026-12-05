@@ -1,6 +1,6 @@
 ---
 title: Childhood immunisation schedule
-desc: Which vaccines and immunisations children receive in Spain from pregnancy to age 14 under the Ministry of Health's 2026 common schedule, what the Spanish paediatricians' vaccine committee adds, how the UK schedule compares, catching up missed doses, preterm babies, side effects and myths.
+desc: Vaccines from birth to 14 in Spain's 2026 national common schedule (CISNS), how the CAV-AEP 2026 recommendations and some regions differ, the UK schedule, catching up, preterm babies, side effects and myths.
 img: nino-s-calendario-de-vacunacion-in
 img_alt: Paediatric nurse vaccinating a baby held in its mother's arms at a health centre
 img_pie: Routine vaccines are given at the health centre during well-child check-ups.
@@ -12,7 +12,7 @@ rel: nino-sano/vacuna-hexavalente, nino-sano/vacuna-triple-virica, nino-sano/vac
 
 - **What it is:** The **immunisation schedule** is the sequence of vaccines and immunisations, with their ages, offered free to every child. In Spain it is approved each year by the Interterritorial Council of the National Health System (**common vaccination and immunisation schedule throughout life, 2026**) and delivered by the regions, which may add vaccines. In the UK it is set by the NHS on the advice of the Joint Committee on Vaccination and Immunisation (JCVI) and UKHSA.
 - **Why it matters:** Vaccines have almost eliminated diphtheria, polio, neonatal tetanus, *Haemophilus influenzae* type b meningitis and congenital rubella. But when coverage falls, diseases return: in 2024 measles and whooping cough reached their highest levels in Europe for decades, and according to the WHO and UNICEF (2025) about **14 million children** worldwide received no vaccine doses at all in 2024.
-- **What guidelines recommend:** Vaccinate **on time**, starting at **2 months** (and in pregnancy), with the doses in the 2026 common schedule: hexavalent, pneumococcal, meningococcal B and ACWY, rotavirus, MMR, varicella, HPV, yearly flu vaccine from 6 to 59 months and the antibody **nirsevimab** against RSV. The **Spanish Paediatric Association's Vaccine Advisory Committee** (CAV-AEP) publishes its own very similar 2026 schedule with some extra recommendations.
+- **What guidelines recommend:** Vaccinate **on time**, starting at **2 months** (and in pregnancy), with the doses in Spain's **2026 national common schedule** (CISNS): hexavalent, pneumococcal, MenB in infancy, MenC at 4 months and MenACWY at 12 months and 12 years, rotavirus, MMR (12 months and 3-4 years), varicella (15 months and 3-4 years), HPV, yearly flu vaccine from 6 to 59 months and the antibody **nirsevimab** against RSV. The **CAV-AEP 2026 recommendations** of the Spanish Paediatric Association are a separate scientific proposal (for example, second MMR and varicella doses at 2 years and flu vaccine from 6 months to 17 years), and **some regions** made their own changes in 2026: what applies to each child is their region's schedule.
 - **When to get help:** If a dose is missing or late (you almost never need to start again), if your child was born preterm, has a long-term condition or a weakened immune system, is going to travel, or if you have questions. After a vaccine, call **112 (in Europe, or your local emergency number; 999 in the UK)** if there is difficulty breathing, swelling of the face or lips, or a seizure.
 
 ## What an immunisation schedule is
@@ -25,30 +25,42 @@ A schedule decides **which** vaccines, **at what age** and **how many doses**, b
 
 Since 2023 the common schedule has included **immunisations** that are not vaccines, such as the monoclonal antibody **[nirsevimab](../nirsevimab-y-prevencion-del-vrs/)** against respiratory syncytial virus (RSV). That is why it is called a "vaccination and immunisation" schedule.
 
-## The 2026 Spanish common schedule, age by age
+## Who sets each schedule: four different levels
 
-| Age | Vaccines and immunisations |
-|---|---|
-| **Pregnancy** | **Whooping cough** (Tdap) from week 27; **flu** in season; COVID-19 as advised in each campaign; maternal RSV vaccine in regions that use it |
-| **Birth / first RSV season** | **Nirsevimab** for babies born during the season (October-March) and those under 6 months at its start; **hepatitis B** at birth only if the mother is a carrier |
-| **2 months** | **[Hexavalent](../vacuna-hexavalente/)** (diphtheria, tetanus, whooping cough, polio, Hib, hepatitis B) + **pneumococcal** + **meningococcal B** + **[rotavirus](../vacuna-del-rotavirus/)** (oral) |
-| **3 months** | Rotavirus (only with 3-dose products) |
-| **4 months** | Hexavalent + pneumococcal + meningococcal B + **meningococcal ACWY** (replacing the meningococcal C vaccine from 2026) + rotavirus |
-| **From 6 months** | **[Flu](../vacuna-de-la-gripe-en-la-infancia/)** every autumn up to 59 months (two doses the first time in under-9s, as per the product information) |
-| **11 months** | Hexavalent + pneumococcal (booster) |
-| **12 months** | **[MMR](../vacuna-triple-virica/)** (measles, mumps, rubella) + **meningococcal ACWY**; **meningococcal B** booster in the second year (age depends on region) |
-| **15 months** | **[Varicella](../vacuna-de-la-varicela/)** (chickenpox) |
-| **Second RSV season** | Nirsevimab for under-24-month-olds at high risk (heart disease, chronic lung disease, immunosuppression and others) |
-| **2 years** | MMR second dose (moved forward from age 3 in 2026) + varicella, or **MMRV**; during 2026, 3-year-olds still due are also vaccinated |
-| **6 years** | Diphtheria, tetanus, whooping cough and polio booster |
-| **12 years** | **[HPV](../vacuna-del-virus-del-papiloma-humano/)** (girls and boys) + **meningococcal ACWY** + **MenB** (new in the 2026 schedule); varicella catch-up if never had chickenpox or the vaccine |
-| **14 years** | Tetanus and diphtheria (Td) |
+Vaccination ages quoted online and in the press do not always come from the same source. It helps to tell them apart:
 
-Source: 2026 common vaccination and immunisation schedule (Spanish Ministry of Health) and Pediatripedia's individual vaccine pages. Pneumococcal and meningococcal vaccines are covered in detail in [pneumococcal and meningococcal vaccines](../vacunas-frente-al-neumococo-y-el-meningococo/). **Always check your region's schedule**: the exact ages for MenB, the number of rotavirus doses and the pneumococcal vaccine used may vary.
+1. **Spain's national common schedule**: the Ministry schedule, set out in the document "Common vaccination and immunisation schedule throughout life 2026", approved by the Interterritorial Council (CISNS) on 12 December 2025. It is the common minimum for the whole country.
+2. **Spanish Paediatric Association recommendations (CAV-AEP 2026)**: the paediatricians' scientific proposal, published in *Anales de Pediatría* (2026;104(1)). It is not the official schedule, although it often anticipates later changes.
+3. **Regional schedule**: the one actually used at the health centre. Each region publishes it every year on its health department's website and may bring ages forward or add vaccines.
+4. **Individual vaccination**: the paediatrician or nurse reviews each child's history, previous doses, travel and risk factors.
 
-### What the CAV-AEP adds in 2026
+## Spain's 2026 national common schedule, age by age
 
-The paediatricians' schedule matches the common one in essentials. Its usual differences include a **whooping cough** booster (Tdap) in adolescence rather than tetanus-diphtheria alone, **higher-valency** pneumococcal vaccines, flu vaccination for all children aged 6-59 months and older children with risk factors, and RSV immunisation. It also provides schedules for **children with long-term conditions or immunosuppression** and accelerated catch-up schedules.
+The middle column shows only the national common schedule (CISNS); the right-hand column shows differences proposed by the CAV-AEP 2026 or introduced by **some regions**, which are not part of the common schedule.
+
+| Age | National common schedule 2026 (CISNS) | CAV-AEP 2026 recommendation / regional changes |
+|---|---|---|
+| **Pregnancy** | **Whooping cough** (Tdap) from week 27; **flu** in season; COVID-19 as advised in each campaign | Maternal RSV vaccine in regions that use it |
+| **Birth / first RSV season** | **Nirsevimab** for babies born during the season (October-March) and those under 6 months at its start; **hepatitis B** at birth only if the mother is a carrier | — |
+| **2 months** | **[Hexavalent](../vacuna-hexavalente/)** (diphtheria, tetanus, whooping cough, polio, Hib, hepatitis B) + **pneumococcal** + **meningococcal B** + **[rotavirus](../vacuna-del-rotavirus/)** (oral) | — |
+| **3 months** | Rotavirus (only with 3-dose products) | — |
+| **4 months** | Hexavalent + pneumococcal + meningococcal B + **meningococcal C** + rotavirus | The CAV-AEP prefers **MenACWY** instead of MenC; some regions already use it (e.g. the Basque Country, with MenACWY at 4 and 12 months in 2026) |
+| **From 6 months** | **[Flu](../vacuna-de-la-gripe-en-la-infancia/)** every autumn from 6 to 59 months (two doses the first time in under-9s, as per the product information) | CAV-AEP 2026: yearly flu vaccine from **6 months to 17 years** |
+| **11 months** | Hexavalent + pneumococcal (booster) | — |
+| **12 months** | **[MMR](../vacuna-triple-virica/)** (measles, mumps, rubella) + **meningococcal ACWY** + **meningococcal B** booster | — |
+| **15 months** | **[Varicella](../vacuna-de-la-varicela/)** (chickenpox) | — |
+| **Second RSV season** | Nirsevimab for under-24-month-olds at high risk (heart disease, chronic lung disease, immunosuppression and others) | — |
+| **2 years** | — | CAV-AEP 2026: **second MMR and varicella doses** (or MMRV) at 2 years. Some regions brought MMR forward to this age in 2026 (e.g. Galicia; Andalusia, in transition, is vaccinating 2- and 3-year-olds during 2026) |
+| **3-4 years** | **MMR** (second dose) + **varicella** (second dose), which can be given as **MMRV** | — |
+| **6 years** | Diphtheria, tetanus, whooping cough and polio booster | — |
+| **12 years** | **[HPV](../vacuna-del-virus-del-papiloma-humano/)** (girls and boys) + **meningococcal ACWY** (with adolescent catch-up); varicella catch-up if never had chickenpox or the vaccine | **MenB** at 12 years only in some regions (e.g. Galicia, from 2026) |
+| **14 years** | Tetanus and diphtheria (Td) | CAV-AEP: preference for Tdap (with whooping cough) |
+
+Sources: middle column, "Common vaccination and immunisation schedule throughout life 2026" (CISNS); right-hand column, CAV-AEP 2026 recommendations (*An Pediatr* 2026;104(1)) and the 2026 regional schedules of the regions named. Pneumococcal and meningococcal vaccines are covered in detail in [pneumococcal and meningococcal vaccines](../vacunas-frente-al-neumococo-y-el-meningococo/). **Always check your region's schedule** on its health department's website: the age of the second MMR dose, the type of meningococcal vaccine at 4 months, MenB in adolescence, the number of rotavirus doses and the pneumococcal vaccine used may vary. If your child was vaccinated on a different schedule, the paediatrician or nurse will work out which doses are still due.
+
+### What the CAV-AEP recommends separately in 2026
+
+The CAV-AEP recommendations match the common schedule in essentials, but **they are not the official schedule**. In 2026 they propose, among other things, bringing the **second MMR and varicella doses forward to 2 years** (the common schedule keeps them at 3-4 years), extending **yearly flu vaccination from 6 months to 17 years** and using **MenACWY** at 4 months as well. Its usual differences also include a **whooping cough** booster (Tdap) in adolescence rather than tetanus-diphtheria alone, **higher-valency** pneumococcal vaccines and RSV immunisation. It also provides schedules for **children with long-term conditions or immunosuppression** and accelerated catch-up schedules.
 
 ### The UK schedule in outline
 
@@ -125,12 +137,13 @@ The **paediatric nurse** (in the UK, the practice nurse) leads vaccination in pr
 
 ## Sources
 
-1. Spanish Ministry of Health. Common vaccination and immunisation schedule throughout life. Recommended schedule 2026 (approved by the CISNS on 12 December 2025). [sanidad.gob.es](https://www.sanidad.gob.es/).
-2. Vaccine Advisory Committee of the Spanish Association of Paediatrics (CAV-AEP). Immunisation schedule of the Spanish Association of Paediatrics: 2026 recommendations. *An Pediatr*. 2026. [vacunasaep.org](https://vacunasaep.org/).
+1. Interterritorial Council of the National Health System (CISNS), Spanish Ministry of Health. Calendario común de vacunación e inmunización a lo largo de toda la vida 2026 (common vaccination and immunisation schedule throughout life; approved by the CISNS on 12 December 2025). [sanidad.gob.es](https://www.sanidad.gob.es/).
+2. Vaccine Advisory Committee of the Spanish Association of Paediatrics (CAV-AEP). Immunisation schedule of the Spanish Association of Paediatrics: 2026 recommendations (CAV-AEP 2026). *An Pediatr*. 2026;104(1). A scientific recommendation, separate from the common schedule. [vacunasaep.org](https://vacunasaep.org/).
 3. WHO/UNICEF. Estimates of National Immunization Coverage (WUENIC), 2024 data. Geneva: WHO; July 2025.
 4. UK Health Security Agency. *Immunisation against infectious disease (the Green Book)* and the complete routine immunisation schedule, current version consulted in 2026. [gov.uk](https://www.gov.uk/government/collections/immunisation-against-infectious-disease-the-green-book).
 5. World Health Organization. WHO recommendations for routine immunization: summary tables. Geneva: WHO; current update consulted in 2026. [who.int](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/who-recommendations-for-routine-immunization---summary-tables).
 6. CAV-AEP. [AEP online immunisation manual](https://vacunasaep.org/documentos/manual/manual-de-vacunas): chapters on schedules, catch-up vaccination, preterm infants and immunocompromised children (consulted December 2026).
-7. Taddio A, McMurtry CM, Shah V, et al. Reducing pain during vaccine injections: clinical practice guideline. *CMAJ*. 2015;187(13):975-82.
+7. 2026 regional vaccination schedules (health department websites of Galicia, Andalusia and the Basque Country), consulted December 2026.
+8. Taddio A, McMurtry CM, Shah V, et al. Reducing pain during vaccine injections: clinical practice guideline. *CMAJ*. 2015;187(13):975-82.
 
 *Sources reviewed in December 2026.*

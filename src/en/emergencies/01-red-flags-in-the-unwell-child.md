@@ -11,7 +11,7 @@ rel: enfermedades/fiebre-en-el-nino, urgencias/sepsis-en-la-infancia, urgencias/
 **In brief**
 
 - **What it is:** A set of signs suggesting that an unwell child may be seriously ill and needs medical assessment without delay. What matters most is not the temperature reading but **how the child is**: whether they respond, how they breathe and what colour their skin is.
-- **What to do now:** Watch the child while awake and, if possible, after bringing the fever down. If any sign in the red column of the table applies, go to A&E or call **112 in Europe, or your local emergency number** (999 in the UK). If unsure, call your GP surgery or NHS 111.
+- **What to do now:** Watch the child while awake. If any sign in the red column of the table applies, go to A&E or call **112 in Europe, or your local emergency number** (999 in the UK). If there are warning signs, seek care without waiting for the antipyretic to work. A fall in temperature does not rule out a serious illness. If unsure, call your GP surgery or NHS 111.
 - **What not to do:** Do not rely on the thermometer alone, do not "wait and see" when a red flag is present, do not give medicines to "help them sleep" or home remedies, and do not force them to eat.
 - **When to call 112:** If they do not respond or are very hard to wake, have a seizure, breathe with great effort or have pauses in breathing, look blue, grey or very pale and cold, or have red or purple spots that **do not fade when pressed**.
 
@@ -22,7 +22,7 @@ rel: enfermedades/fiebre-en-el-nino, urgencias/sepsis-en-la-infancia, urgencias/
 3. **Check the skin**: colour of the lips and tongue, pallor, mottled skin, or cold hands and feet with a hot body.
 4. **Look for spots** that are red or purple and press a clear drinking glass against them: if they **do not fade**, go to A&E immediately.
 5. **Check whether they are drinking and wetting nappies**: fewer wet nappies, a dry mouth or crying without tears suggest [dehydration](../../enfermedades/deshidratacion/).
-6. If they have a fever and are miserable, give a fever medicine dosed for their weight ([managing fever](../../tratamientos/antitermicos-y-manejo-de-la-fiebre/)) and **reassess after an hour**: a child who perks up a lot as the fever falls is usually reassuring; one who stays listless is not.
+6. If they have a fever and are miserable, you can give a fever medicine dosed for their weight ([managing fever](../../tratamientos/antitermicos-y-manejo-de-la-fiebre/)) **to make them more comfortable**, not to find out whether it is serious. **If there are warning signs, seek care without waiting for the antipyretic to work. A fall in temperature does not rule out a serious illness.**
 7. With any sign in the red column of the table, **call 112 or go to A&E**. If you are in the amber column, get seen the same day.
 
 ## What it is
@@ -76,7 +76,7 @@ The NICE guideline on fever in under 5s (NG143) proposes a widely used "traffic 
 | **Preschool and school age** | Severe headache with vomiting or a stiff neck, confusion, abdominal pain that stops them moving, limp with fever, sudden testicular pain |
 | **Teenagers** | As above, plus thoughts of self-harm, substance use or poisoning, chest pain with fainting, heavy bleeding |
 
-**Warning signs**: listlessness or irritability that does not improve when the fever comes down, difficulty breathing, blue lips, spots that do not fade when pressed, a seizure, signs of dehydration, fever in a baby under 3 months, green (bilious) vomiting and refusing feeds in a baby.
+**Warning signs**: listlessness or irritability (even if the fever comes down), difficulty breathing, blue lips, spots that do not fade when pressed, a seizure, signs of dehydration, fever in a baby under 3 months, green (bilious) vomiting and refusing feeds in a baby.
 
 ## How professionals assess the child
 

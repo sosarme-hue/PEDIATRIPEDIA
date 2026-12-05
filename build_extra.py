@@ -61,22 +61,22 @@ HOME = {
         title="Pediatripedia · Pediatría y salud infantil",
         desc="Pediatría del recién nacido a la adolescencia, con enfoque de atención primaria: lactancia y alimentación, crecimiento y desarrollo, vacunas, enfermedades frecuentes, urgencias, pruebas, tratamientos y guías, con fuentes científicas actuales. Español e inglés.",
         top="Del primer día a la adolescencia", topr="Medpedia · Pediatría y salud infantil",
-        eyebrow="Conocimiento médico para crecer",
-        h1="Toda la infancia.<br>Una mirada completa.",
+        eyebrow="Pediatripedia · Del recién nacido a la adolescencia",
+        h1='Pediatría y salud infantil<span class="h1s">Toda la infancia. Una mirada completa.</span>',
         lead="Pediatría desde el recién nacido hasta la adolescencia: desarrollo, prevención, vacunas, enfermedades y cuidados, con la mirada de la atención primaria. Dos puertas de entrada a un mismo compromiso con el conocimiento riguroso.",
         pro_b="Para profesionales", fam_b="Para familias y cuidadores",
         ph="Buscar bronquiolitis, lactancia, vacunas, adolescencia…", go="Buscar",
         j_e="Acompañar cada etapa", j_h="Crecer cambia<br>las preguntas.",
         j_n="Los rangos sirven para navegar; no son límites universales del desarrollo ni de la atención pediátrica.",
-        st=[("@N@", "fichas en español e inglés"), ("@A@", "temas del catálogo por edades"), ("20 + 20", "pruebas y tratamientos"), ("5 × 200", "preguntas de examen")],
+        st=[("@N@", "temas disponibles en español y en inglés"), ("@A@", "entradas del catálogo por edades (varias comparten ficha)"), ("20 + 20", "pruebas y tratamientos"), ("5 × 200", "preguntas de examen")],
         al_h="Si crees que un niño está gravemente enfermo, busca atención inmediata: urgencias o 112.",
         al_p='Esta web no realiza triaje ni sustituye la valoración de tu pediatra o tu enfermera de pediatría. Consulta los <a href="@U@">signos de alarma en el niño enfermo</a> y, en caso de intoxicación, llama al Servicio de Información Toxicológica: 91 562 04 20.',
         et_e="Navegar por edades", et_h="Cada etapa tiene<br>su propio contexto.", et_p="Elige una etapa para ver las áreas relacionadas en el catálogo. Algunos temas abarcan varias edades y cada ficha explica las diferencias.",
         ca_e="Enciclopedia pediátrica", ca_h="Una especialidad.<br>Muchas conexiones.", ca_p="Índice de enfermedades, cuidados, pruebas y tratamientos. Cada tema enlaza con su ficha completa, escrita con fuentes actuales y fecha de revisión.",
         f_all="Todo", f_cond="Áreas pediátricas", f_test="Pruebas", f_tx="Tratamientos", f_age="Etapa: ", f_allages="Todas las edades", f_clear="Limpiar filtros", f_more="Ver más áreas", f_ph="Filtrar temas…",
-        f_n="@N@ temas en @G@ áreas", f_none="No hay coincidencias. Cambia la búsqueda o limpia los filtros.",
+        f_n=["tema","temas","área","áreas"], quick="Accesos rápidos:", f_tr="Para todas las edades", f_none="No hay coincidencias. Cambia la búsqueda o limpia los filtros.",
         k_cond="Área pediátrica", k_test="Pruebas", k_tx="Tratamientos",
-        ca_note="Las coincidencias por edad corresponden a áreas temáticas, no a indicaciones diagnósticas. El filtro funciona en ambos idiomas y sin tildes. Todas las secciones: ",
+        ca_note="Cada tema tiene asignadas sus etapas: al elegir una edad se muestran primero los temas propios de esa etapa y, aparte, los transversales. Es una ayuda para navegar, no una indicación diagnóstica. El enlace de la página conserva los filtros para compartirlos. El filtro funciona en ambos idiomas y sin tildes. Todas las secciones: ",
         fa_e="Para familias y cuidadores", fa_h="Comprender.<br>Preguntar. Acompañar.", fa_p="Una entrada comprensible al portal, con orientación para usar la información y preparar una conversación útil con el equipo de pediatría de tu centro de salud.",
         fa_g="Dudas frecuentes", fa_pc="Preparar la consulta", fa_pcp="Marca los puntos que tienes preparados. No se guardan ni se envían datos personales.",
         checks=["Desde cuándo pasa y cómo ha cambiado", "Fiebre: cifras, horas y cómo responde al antitérmico", "Cuánto come, bebe, moja pañales u orina y cómo duerme", "Medicamentos que toma (con la dosis), alergias y vacunas", "Informes, cartilla de salud y pruebas anteriores", "Tus preguntas y lo que más te preocupa"],
@@ -105,22 +105,22 @@ HOME = {
         title="Pediatripedia · Paediatrics and child health",
         desc="Paediatrics from the newborn to adolescence, with a primary care focus: breastfeeding and nutrition, growth and development, vaccines, common conditions, emergencies, tests, treatments and guidelines, with up-to-date scientific sources. Spanish and English.",
         top="From the first day to adolescence", topr="Medpedia · Paediatrics & Child Health",
-        eyebrow="Medical knowledge for growing lives",
-        h1="Every childhood.<br>A complete perspective.",
+        eyebrow="Pediatripedia · From newborn to adolescence",
+        h1='Paediatrics and child health<span class="h1s">Every childhood. A complete perspective.</span>',
         lead="Paediatrics from newborn life to adolescence: development, prevention, vaccines, conditions and care, seen through primary care. Two ways into a shared commitment to reliable medical knowledge.",
         pro_b="For professionals", fam_b="For families and caregivers",
         ph="Search bronchiolitis, breastfeeding, vaccines, adolescence…", go="Search",
         j_e="Supporting every stage", j_h="Growing changes<br>the questions.",
         j_n="Age ranges support navigation; they are not universal limits for development or paediatric care.",
-        st=[("@N@", "articles in Spanish and English"), ("@A@", "directory topics by age"), ("20 + 20", "tests and treatments"), ("5 × 200", "exam questions")],
+        st=[("@N@", "topics available in both Spanish and English"), ("@A@", "age-based directory entries (some share an article)"), ("20 + 20", "tests and treatments"), ("5 × 200", "exam questions")],
         al_h="If you think a child is seriously unwell, seek immediate help: A&E or call 112 in Europe, or your local emergency number.",
         al_p='This site does not provide triage or replace assessment by your paediatrician, GP or nurse. Read the <a href="@U@">red flags in the unwell child</a>.',
         et_e="Browse by age", et_h="Every stage has<br>its own context.", et_p="Choose a stage to see related areas in the directory. Some topics span several ages, and each article explains the differences.",
         ca_e="Paediatric encyclopaedia", ca_h="One specialty.<br>Many connections.", ca_p="A directory of conditions, care, tests and treatments. Each topic links to its full article, written with up-to-date sources and a review date.",
         f_all="All", f_cond="Paediatric areas", f_test="Tests", f_tx="Treatments", f_age="Age group: ", f_allages="All ages", f_clear="Clear filters", f_more="Show more areas", f_ph="Filter topics…",
-        f_n="@N@ topics in @G@ areas", f_none="No matches. Change your search or clear the filters.",
+        f_n=["topic","topics","area","areas"], quick="Quick links:", f_tr="For all ages", f_none="No matches. Change your search or clear the filters.",
         k_cond="Paediatric area", k_test="Tests", k_tx="Treatments",
-        ca_note="Age matches refer to topic areas, not diagnostic indications. The filter works in both languages and without accents. All sections: ",
+        ca_note="Each topic has its own age groups: choosing an age shows that stage's topics first and cross-cutting topics separately. It is a navigation aid, not a diagnostic indication. The page link keeps the filters so you can share them. The filter works in both languages and without accents. All sections: ",
         fa_e="For families and caregivers", fa_h="Understand.<br>Ask. Support.", fa_p="An accessible entry to the portal, with guidance on using information and preparing a useful conversation with your child's health team.",
         fa_g="Common questions", fa_pc="Prepare for an appointment", fa_pcp="Tick the items you have prepared. No personal information is stored or sent.",
         checks=["When it started and how it has changed", "Fever: readings, timing and response to fever medicine", "How much they eat, drink, wet nappies or pass urine, and how they sleep", "Medicines they take (with doses), allergies and vaccines", "Reports, the child health record and previous tests", "Your questions and what worries you most"],
@@ -185,13 +185,17 @@ def home(lang, g, allsec):
     data = []
     for grp in D:
         data.append({"t": grp["es"] if es else grp["en"], "d": grp["desc"] if es else grp["descen"], "k": grp["kind"], "a": grp["ages"],
-                     "x": [[t[0] if es else t[1], url_of(t[2]) or "", t[1] if es else t[0]] for t in grp["topics"]]})
+                     "x": [[t[0] if es else t[1], url_of(t[2]) or "", " ".join(t[3] if len(t) > 3 else grp["ages"])] for t in grp["topics"]]})
     stats = "".join(f'<div><b>{esc_(a.replace("@N@", f"{nall:,}".replace(",", ".") if es else f"{nall:,}").replace("@A@", str(ntop)))}</b><span>{esc_(b)}</span></div>' for a, b in h["st"])
+    QK = [("Fiebre", "Fever", "enfermedades/fiebre-en-el-nino"), ("Alimentación", "Feeding", "nino-sano/alimentacion-complementaria"),
+          ("Vacunas", "Vaccines", "nino-sano/calendario-de-vacunacion-infantil"), ("Desarrollo", "Development", "nino-sano/desarrollo-psicomotor"),
+          ("Tos", "Cough", None), ("Dificultad respiratoria", "Breathing difficulty", "urgencias/dificultad-respiratoria")]
+    quick = "".join(f'<a href="{(url_of(ref) if ref else None) or ("buscar/?q=tos" if es else "search/?q=cough")}">{esc_(a if es else b)}</a>' for a, b, ref in QK)
     agepath = "".join(f'<a href="#catalogo" data-age="{a[0]}"><b>{esc_(a[1] if es else a[2])}</b><span>{esc_(a[3] if es else a[4])}</span></a>' for a in AGES)
     hero = (f'<div class="gh-top"><div class="wrap"><span>{esc_(h["top"])}</span><span>{esc_(h["topr"])}</span></div></div>'
             f'<div class="wrap"><section class="hero-layout"><div><span class="eyebrow">{esc_(h["eyebrow"])}</span><h1>{h["h1"]}</h1><p class="hero-lead">{esc_(h["lead"])}</p>'
             f'<div class="audiences"><a class="pbtn" href="#profesionales">{esc_(h["pro_b"])}</a><a class="pbtn sec" href="#familias">{esc_(h["fam_b"])}</a></div>'
-            f'<form class="search" id="hero-search" role="search"><input id="hero-q" type="search" placeholder="{esc_(h["ph"])}" aria-label="{esc_(h["go"])}" autocomplete="off"><button type="submit">{esc_(h["go"])}</button></form></div>'
+            f'<form class="search" id="hero-search" role="search"><input id="hero-q" type="search" placeholder="{esc_(h["ph"])}" aria-label="{esc_(h["go"])}" autocomplete="off"><button type="submit">{esc_(h["go"])}</button></form><p class="quick"><span>{esc_(h["quick"])}</span>{quick}</p></div>'
             f'<aside class="journey"><div class="orb" aria-hidden="true"></div><span class="smallcaps">{esc_(h["j_e"])}</span><h3>{h["j_h"]}</h3><div class="agepath">{agepath}</div>'
             f'<p class="mini" style="margin:18px 0 0">{esc_(h["j_n"])}</p></aside></section>'
             f'<div class="stats">{stats}</div>'
@@ -202,9 +206,9 @@ def home(lang, g, allsec):
     # catálogo: HTML completo (sin JS se ve todo) + filtro en JS
     def gcard(grp):
         kind = {"condition": h["k_cond"], "test": h["k_test"], "treatment": h["k_tx"]}[grp["k"]]
-        tl = "".join((f'<a class="ptopic" href="{u}">{esc_(t)}</a>' if u else f'<span class="ptopic">{esc_(t)}</span>') for t, u, _ in grp["x"])
+        tl = "".join((f'<a class="ptopic" data-a="{ta}" href="{u}">{esc_(t)}</a>' if u else f'<span class="ptopic" data-a="{ta}">{esc_(t)}</span>') for t, u, ta in grp["x"])
         return (f'<article class="pcard" data-k="{grp["k"]}" data-a="{" ".join(grp["a"])}"><span class="smallcaps">{esc_(kind)}</span><h3>{esc_(grp["t"])}</h3><p>{esc_(grp["d"])}</p>'
-                f'<div class="ptopics">{tl}</div></article>')
+                f'<div class="ptopics">{tl}</div><p class="trl mini" hidden>{esc_(h["f_tr"])}</p><div class="ptopics tr"></div></article>')
     opts = f'<option value="all">{esc_(h["f_allages"])}</option>' + "".join(f'<option value="{a[0]}">{esc_(a[1] if es else a[2])} ({esc_(a[3] if es else a[4])})</option>' for a in AGES)
     secl = " · ".join(f'<a href="{s[0]}/">{esc_(s[1])}</a>' for s in g["SECTIONS"][lang])
     cat = (f'<section class="psec" id="catalogo"><div class="wrap"><div class="atitle"><div><span class="alabel">{esc_(h["ca_e"])}</span><h2>{h["ca_h"]}</h2></div><p>{esc_(h["ca_p"])}</p></div>'
@@ -216,29 +220,37 @@ def home(lang, g, allsec):
            f'<button class="pbtn more" id="pd-more" hidden>{esc_(h["f_more"])}</button><div class="notice">{esc_(h["ca_note"])}{secl}</div></div></section>')
     cat_js = ("<script>(function(){var C=document.getElementById('pd-cards');if(!C)return;var cards=[].slice.call(C.children),scope='all',exp=false,"
               "age=document.getElementById('pd-age'),q=document.getElementById('pd-q'),n=document.getElementById('pd-n'),more=document.getElementById('pd-more'),none=document.getElementById('pd-none'),"
-              "fb=[].slice.call(document.querySelectorAll('.pdh .filter[data-scope]')),T=" + json.dumps({"n": h["f_n"]}, ensure_ascii=False) + ";"
+              "fb=[].slice.call(document.querySelectorAll('.pdh .filter[data-scope]')),W=" + json.dumps(h["f_n"], ensure_ascii=False) + ",L=" + json.dumps("es" if es else "en") + ";"
               "function nm(s){return s.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase();}"
-              "cards.forEach(function(c){c._t=[].slice.call(c.querySelectorAll('.ptopic'));c._h=nm(c.querySelector('h3').textContent);});"
-              "function run(){var a=age.value,s=nm(q.value.trim()),shown=0,nt=0,ng=0;cards.forEach(function(c){var ok=(scope==='all'||c.dataset.k===scope)&&(a==='all'||c.dataset.a==='all'||c.dataset.a.split(' ').indexOf(a)>=0);"
-              "var vis=0;c._t.forEach(function(t){var m=!s||c._h.indexOf(s)>=0||nm(t.textContent).indexOf(s)>=0;t.hidden=!m;if(m)vis++;});ok=ok&&vis>0;"
-              "if(ok){ng++;nt+=vis;}c.hidden=!ok||(!exp&&!s&&a==='all'&&scope==='all'&&shown>=6);if(ok&&!c.hidden)shown++;});"
-              "more.hidden=exp||!!s||a!=='all'||scope!=='all'||ng<=6;none.hidden=ng>0;n.textContent=T.n.replace('@N@',nt).replace('@G@',ng);}"
+              "cards.forEach(function(c){var b=c.querySelector('.ptopics');c._b=b;c._x=c.querySelector('.ptopics.tr');c._l=c.querySelector('.trl');c._t=[].slice.call(b.children);c._h=nm(c.querySelector('h3').textContent);c._i=cards.indexOf(c);});"
+              "function url(){var p=new URLSearchParams();if(age.value!=='all')p.set('age',age.value);if(scope!=='all')p.set('type',scope);if(q.value.trim())p.set('q',q.value.trim());"
+              "var u=location.pathname+(p.toString()?'?'+p.toString():'')+(p.toString()?'#catalogo':location.hash);try{history.replaceState(null,'',u);}catch(e){}}"
+              "function run(noUrl){var a=age.value,s=nm(q.value.trim()),shown=0,nt=0,ng=0,order=[];cards.forEach(function(c){var ok=(scope==='all'||c.dataset.k===scope);"
+              "var vis=0,spec=0;c._t.forEach(function(t){var ta=t.dataset.a.split(' '),tr=ta.indexOf('all')>=0,okA=a==='all'||tr||ta.indexOf(a)>=0;"
+              "var m=okA&&(!s||c._h.indexOf(s)>=0||nm(t.textContent).indexOf(s)>=0);t.hidden=!m;if(m){vis++;if(!tr)spec++;}"
+              "(a!=='all'&&tr?c._x:c._b).appendChild(t);});c._l.hidden=a==='all'||!c._x.querySelector('.ptopic:not([hidden])');"
+              "ok=ok&&vis>0;c._sp=spec;if(ok){ng++;nt+=vis;}c._ok=ok;});"
+              "var srt=cards.slice().sort(function(x,y){return a==='all'?x._i-y._i:((y._sp>0)-(x._sp>0))||x._i-y._i;});srt.forEach(function(c){C.appendChild(c);"
+              "c.hidden=!c._ok||(!exp&&!s&&a==='all'&&scope==='all'&&shown>=6);if(c._ok&&!c.hidden)shown++;});"
+              "more.hidden=exp||!!s||a!=='all'||scope!=='all'||ng<=6;none.hidden=ng>0;n.textContent=nt+' '+(nt===1?W[0]:W[1])+(L==='es'?' en ':' in ')+ng+' '+(ng===1?W[2]:W[3]);if(!noUrl)url();}"
               "fb.forEach(function(b){b.addEventListener('click',function(){scope=b.dataset.scope;fb.forEach(function(x){x.setAttribute('aria-pressed',x===b);});run();});});"
-              "age.addEventListener('change',run);q.addEventListener('input',run);more.addEventListener('click',function(){exp=true;run();});"
+              "age.addEventListener('change',function(){run();});q.addEventListener('input',function(){run();});more.addEventListener('click',function(){exp=true;run();});"
               "document.getElementById('pd-clear').addEventListener('click',function(){scope='all';age.value='all';q.value='';exp=false;fb.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.scope==='all');});run();});"
-              "[].slice.call(document.querySelectorAll('.pdh [data-age]')).forEach(function(l){l.addEventListener('click',function(){age.value=l.dataset.age;exp=true;run();});});"
-              "run();})();</script>")
+              "[].slice.call(document.querySelectorAll('.pdh [data-age]')).forEach(function(l){if(l.tagName==='A')l.addEventListener('click',function(){age.value=l.dataset.age;exp=true;run();});});"
+              "var P=new URLSearchParams(location.search);if(P.get('age')&&age.querySelector('option[value=\"'+P.get('age')+'\"]'))age.value=P.get('age');"
+              "if(P.get('type')&&['condition','test','treatment'].indexOf(P.get('type'))>=0){scope=P.get('type');fb.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.scope===scope);});}"
+              "if(P.get('q'))q.value=P.get('q');run(true);})();</script>")
 
     ex_href = "examenes/" if es else "exams/"
     MP = {"es": ("Aprende haciendo exámenes · Medpedia", "Estudia pediatría con 1.000 preguntas tipo test",
                  "Prueba gratis 5 preguntas aquí. En Medpedia tienes los 5 exámenes completos de pediatría, de 200 preguntas cada uno, con preguntas de medicina y de enfermería pediátrica, la explicación de cada respuesta, las fichas para repasar y el resultado en PDF. La suscripción anual de 45 € incluye todas las especialidades de la red de enciclopedias médicas.",
-                 "Suscribirse en Medpedia ↗", "Examen gratuito", "Sin promesas de acreditación oficial. Las preguntas no sustituyen el temario de MIR, EIR ni de otros exámenes."),
+                 "Ver los exámenes completos en Medpedia ↗", "Probar 5 preguntas gratis", "Sin promesas de acreditación oficial. Las preguntas no sustituyen el temario de MIR, EIR ni de otros exámenes."),
           "en": ("Learn by doing exams · Medpedia", "Study paediatrics with 1,000 multiple-choice questions",
                  "Try 5 free questions here. Medpedia has the 5 full paediatrics exams, 200 questions each, covering medicine and paediatric nursing, with an explanation for every answer, the articles to revise and a PDF result. The €45 annual subscription covers every specialty in the medical encyclopedia network.",
-                 "Subscribe on Medpedia ↗", "Free sample exam", "No claim of official accreditation. Questions do not replace the syllabus of MIR, EIR or other examinations.")}[lang]
-    free = f' <a class="btn mpfree" href="{ex_href}">{esc_(MP[4])}</a>' if os.path.isdir(os.path.join(g["OUT"], lp + ex_href)) else ""
+                 "See the full exams on Medpedia ↗", "Try 5 free questions", "No claim of official accreditation. Questions do not replace the syllabus of MIR, EIR or other examinations.")}[lang]
+    free = f'<a class="btn mpfree" href="{ex_href}">{esc_(MP[4])}</a>'
     mp = (f'<section class="wrap section"><div class="mpband"><div><span class="eyebrow">{esc_(MP[0])}</span><h2>{esc_(MP[1])}</h2><p>{esc_(MP[2])}</p>'
-          f'<p class="mpbtns"><a class="btn mpgo" href="https://medpedia.net/cuenta/?banco=pediatria" target="_blank" rel="noopener">{esc_(MP[3])}</a>{free}</p>'
+          f'<p class="mpbtns">{free} <a class="btn mpgo" href="https://medpedia.net/cuenta/?banco=pediatria" target="_blank" rel="noopener">{esc_(MP[3])}</a></p>'
           f'<p class="mini">{esc_(MP[5])}</p></div></div></section>')
 
     faq = sec_of("preguntas-frecuentes")

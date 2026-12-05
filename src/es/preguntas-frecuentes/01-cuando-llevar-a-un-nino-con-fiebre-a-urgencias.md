@@ -47,7 +47,7 @@ Conviene saber que la fiebre **no daña el cerebro** ni sube sin límite: el org
 | Fiebre de **más de 5 días** | Pediatra (descartar, entre otras, la [enfermedad de Kawasaki](../../enfermedades/enfermedad-de-kawasaki/)) |
 | Fiebre con dolor de oídos, de garganta, al orinar o tos persistente | Centro de salud |
 | Fiebre que vuelve tras 24-48 horas sin ella | Centro de salud |
-| Niño mayor de 6 meses, activo, que juega cuando le baja la fiebre y bebe bien | Casa, vigilando |
+| Niño mayor de 6 meses, activo, que juega y bebe bien, sin signos de alarma | Casa, vigilando |
 
 Estos criterios siguen la lógica del «semáforo» de la guía NICE NG143 y de los protocolos de la SEUP. Si dudas, llama al centro de salud o al teléfono de consejo sanitario de tu comunidad.
 

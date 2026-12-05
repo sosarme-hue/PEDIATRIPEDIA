@@ -23,7 +23,7 @@ Most episodes last **between 2 and 4 days**. In infants, a **urinary tract infec
 
 ## What really matters: how the child is
 
-A temperature of 39.5 °C in a child who plays, smiles and drinks once the fever comes down is more reassuring than 38.5 °C in a child who is pale, whimpering and not responding normally. The number alone cannot tell a viral infection from a bacterial one, and **whether or not the fever comes down with medicine does not tell you whether the illness is mild or serious either**.
+A temperature of 39.5 °C in a child who plays, smiles and drinks is more reassuring than 38.5 °C in a child who is pale, whimpering and not responding normally. The number alone cannot tell a viral infection from a bacterial one, and **whether or not the fever comes down with medicine does not tell you whether the illness is mild or serious either**. If there are warning signs, seek care without waiting for the antipyretic to work. A fall in temperature does not rule out a serious illness.
 
 Paediatric emergency doctors use the **paediatric assessment triangle**, which families can apply at home with three questions: **how they are** (whether they respond, look at you, can be comforted), **how they breathe** (noises, effort, ribs drawing in) and **what colour they are** (pale, mottled or bluish skin). A single abnormal side is already a reason to seek advice.
 

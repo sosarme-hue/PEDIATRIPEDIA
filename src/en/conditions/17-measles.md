@@ -106,7 +106,7 @@ There is no effective licensed antiviral for measles. Treatment is **supportive*
 
 The **[MMR vaccine](../../nino-sano/vacuna-triple-virica/)** (measles, mumps and rubella), a live attenuated vaccine, is the key tool. Its modern development owes much to [Maurice Hilleman](../../personajes/maurice-hilleman/).
 
-- In Spain, the Ministry of Health [routine schedule](../../nino-sano/calendario-de-vacunacion-infantil/) and the [AEP Vaccine Advisory Committee](../../guias/comite-asesor-de-vacunas-de-la-aep/) include **two doses: at 12 months and at 3-4 years** (in some regions the second is given as MMRV, with chickenpox). In the UK, since January 2026 the NHS schedule gives the doses at 12 and 18 months, as MMRV.
+- In Spain, the [2026 national common schedule](../../nino-sano/calendario-de-vacunacion-infantil/) (CISNS) includes **two doses: at 12 months and at 3-4 years** (the second can be given as MMRV, with chickenpox). The [AEP Vaccine Advisory Committee](../../guias/comite-asesor-de-vacunas-de-la-aep/) recommendations (CAV-AEP 2026) propose bringing the second dose forward to **2 years**, and some regions did so in 2026 (e.g. Galicia; Andalusia, in transition). Check your region's schedule and, if unsure about your child's doses, ask their paediatrician or nurse. In the UK, since January 2026 the NHS schedule gives the doses at 12 and 18 months, as MMRV.
 - **Effectiveness**: one dose protects about 93% of those vaccinated and two doses about **97%**, with very long-lasting protection.
 - **Teenagers and adults** without two documented doses should catch up.
 - **Travel and outbreaks**: an early dose can be given from **6 to 11 months**; it does not count, and the two routine doses are still given later.

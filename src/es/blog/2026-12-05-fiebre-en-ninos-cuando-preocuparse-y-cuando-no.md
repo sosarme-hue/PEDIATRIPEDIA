@@ -22,7 +22,7 @@ La mayoría de los episodios duran **entre 2 y 4 días**. En el lactante, la **i
 
 ## Lo que de verdad importa: cómo está el niño
 
-Una temperatura de 39,5 °C en un niño que, al bajar la fiebre, juega, sonríe y bebe tranquiliza más que 38,5 °C en un niño pálido, quejoso y que no responde bien. La cifra por sí sola no distingue una infección vírica de una bacteriana, y **que la fiebre baje o no con el antitérmico tampoco indica si es leve o grave**.
+Una temperatura de 39,5 °C en un niño que juega, sonríe y bebe tranquiliza más que 38,5 °C en un niño pálido, quejoso y que no responde bien. La cifra por sí sola no distingue una infección vírica de una bacteriana, y **que la fiebre baje o no con el antitérmico tampoco indica si es leve o grave**. Ante signos de alarma, solicita atención sin esperar al efecto del antitérmico. La mejoría de la fiebre no descarta una enfermedad importante.
 
 Los pediatras de urgencias usan el **triángulo de evaluación pediátrica**, que las familias pueden aplicar en casa con tres preguntas: **cómo está** (si reacciona, mira, se consuela), **cómo respira** (ruidos, esfuerzo, costillas que se hunden) y **qué color tiene** (palidez, piel moteada o azulada). Un solo lado alterado ya justifica consultar.
 

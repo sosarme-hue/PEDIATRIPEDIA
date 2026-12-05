@@ -12,7 +12,7 @@ rel: enfermedades/enfermedad-meningococica, enfermedades/meningitis, enfermedade
 
 - **What it is:** A group of **inactivated** vaccines that protect against two bacteria that cause **meningitis, sepsis and pneumonia**: **pneumococcus** (*Streptococcus pneumoniae*) and **meningococcus** (*Neisseria meningitidis*), groups B, C, W and Y (and A, for travel).
 - **Why it matters:** Meningococcal disease is uncommon but can kill within hours or leave amputations and deafness: Spain reported **336 cases in 2024**, most of them group B. Pneumococcus is the leading bacterial cause of pneumonia and ear infections in childhood.
-- **What the guidelines recommend:** Spain's 2026 common schedule and the Spanish Paediatric Association's Vaccine Advisory Committee (CAV-AEP) include **pneumococcal conjugate vaccine at 2, 4 and 11 months**, **MenB** in the first and second years of life and at **12 years**, and **MenACWY** at 4 months (replacing MenC since 1 January 2026), 12 months and **12 years**, with catch-up for teenagers. In the UK, the NHS gives MenB at 8 and 12 weeks and 1 year, PCV at 16 weeks and 1 year, and MenACWY at about 14 years.
+- **What the guidelines recommend:** Spain's **2026 national common schedule** (CISNS) includes **pneumococcal conjugate vaccine at 2, 4 and 11 months**, **MenB** at 2, 4 and 12 months, **MenC** at 4 months and **MenACWY** at 12 months and **12 years**, with catch-up for teenagers. The **CAV-AEP 2026 recommendations** of the Spanish Paediatric Association prefer MenACWY at 4 months too, and **some regions** went further in 2026 (e.g. the Basque Country, with MenACWY at 4 and 12 months, and Galicia, with MenB at 12 years). In the UK, the NHS gives MenB at 8 and 12 weeks and 1 year, PCV at 16 weeks and 1 year, and MenACWY at about 14 years.
 - **When to get help:** If after the vaccine the fever is very high or lasts more than 48 hours, or the baby is very drowsy. With **fever and spots that do not fade when pressed**, go to A&E or call **112 in Europe, or your local emergency number** (999 in the UK), even if the child is vaccinated.
 
 ## What they are and how they work
@@ -42,14 +42,14 @@ PCV13 (Prevenar 13), used for years, is being replaced by higher-valency vaccine
 | Age | Pneumococcus | Meningococcus |
 |---|---|---|
 | **2 months** | PCV | **MenB** |
-| **4 months** | PCV | **MenB** · **MenACWY** (replacing MenC since 2026) |
+| **4 months** | PCV | **MenB** · **MenC** (the CAV-AEP prefers MenACWY; some regions, such as the Basque Country, already use it) |
 | **11 months** | PCV (booster) | — |
 | **12 months** | — | **MenACWY** |
-| **12-15 months** | — | **MenB** (booster; exact age depends on the region) |
-| **12 years** | — | **MenACWY** and **MenB** (new in the 2026 schedule) |
+| **12 months** | — | **MenB** (booster) |
+| **12 years** | — | **MenACWY**. **MenB** at this age is not part of the common schedule: only some regions include it (e.g. Galicia, from 2026) |
 | 13-18 years | — | MenACWY catch-up if not received |
 
-Source: Spain's 2026 common lifelong immunisation schedule (Ministry of Health, approved on 12 December 2025) and the CAV-AEP 2026 schedule. Regions choose PCV15 or PCV20 and may differ slightly: check the [childhood immunisation schedule](../calendario-de-vacunacion-infantil/). The CAV-AEP prefers PCV20 for its broader serotype coverage.
+Source: "Common vaccination and immunisation schedule throughout life 2026" (CISNS, approved on 12 December 2025); the differences in brackets come from the CAV-AEP 2026 recommendations or 2026 regional schedules, not from the common schedule. Regions choose PCV15 or PCV20 and may differ slightly: check the [childhood immunisation schedule](../calendario-de-vacunacion-infantil/). The CAV-AEP prefers PCV20 for its broader serotype coverage.
 
 In the **UK**, since July 2025 the routine schedule gives MenB at 8 weeks, 12 weeks and 1 year; PCV at 16 weeks and 1 year; and MenACWY at about 14 years (school year 9), with catch-up for first-time university students up to age 25 (UKHSA).
 
@@ -126,8 +126,8 @@ More questions answered in [is it safe to vaccinate my child?](../../preguntas-f
 
 ## Sources
 
-1. Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida. Calendario recomendado 2026 (approved by the CISNS on 12 December 2025).
-2. Comité Asesor de Vacunas e Inmunizaciones de la AEP. Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026. *An Pediatr (Barc)*. 2026.
+1. Consejo Interterritorial del Sistema Nacional de Salud (CISNS), Spanish Ministry of Health. Calendario común de vacunación e inmunización a lo largo de toda la vida 2026 (approved by the CISNS on 12 December 2025).
+2. Comité Asesor de Vacunas e Inmunizaciones de la AEP. Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026 (CAV-AEP 2026). *An Pediatr (Barc)*. 2026;104(1). A scientific recommendation, separate from the common schedule.
 3. Comité Asesor de Vacunas de la AEP. [AEP online immunisation manual](https://vacunasaep.org/documentos/manual/manual-de-vacunas): chapters on pneumococcus and meningococcus (accessed November 2026).
 4. Centro Nacional de Epidemiología (ISCIII). Surveillance reports on meningococcal disease and invasive pneumococcal disease in Spain, 2024-2025.
 5. Ladhani SN, et al. Vaccination of infants with meningococcal group B vaccine (4CMenB) in England. *N Engl J Med*. 2020;382:309-17.
