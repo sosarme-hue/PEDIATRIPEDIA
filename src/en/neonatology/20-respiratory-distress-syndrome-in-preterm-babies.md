@@ -11,7 +11,7 @@ rel: neonatologia/prematuridad, tratamientos/surfactante-y-ventilacion-en-el-pre
 **In brief**
 
 - **What it is:** Difficulty breathing that starts in the first hours of life in preterm babies because their lungs do not yet produce enough **surfactant**, the substance that keeps the air sacs open. It used to be called **hyaline membrane disease**.
-- **How common it is:** It affects most babies born before 28 weeks and becomes less common as gestational age increases; it is much rarer from 34 weeks, although it can occur in late preterm babies and after planned caesarean sections before term (European consensus, Sweet and colleagues, 2023).
+- **How common it is:** It affects most babies born before 28 weeks and becomes less common as gestational age increases; it is much rarer from 34 weeks, although it can occur in late preterm babies and after planned caesarean sections before term (European consensus, Sweet and colleagues, 2025 edition).
 - **Symptoms or how it is found:** Fast breathing, grunting on breathing out, nasal flaring, indrawing of the ribs and a bluish colour, from birth or within the first hours. It is confirmed by the clinical course, a chest X-ray or lung ultrasound.
 - **Treatment and follow-up:** **CPAP** (continuous positive airway pressure) from the delivery room, **surfactant** through a thin tube if needed, carefully titrated oxygen and, in some cases, mechanical ventilation. Most babies improve within a few days.
 - **When to get help:** It is treated in the neonatal unit. After discharge, go to A&E or call **112 (or 999 in the UK)** if your baby is working hard to breathe, has pauses or turns blue.
@@ -32,7 +32,7 @@ The history of this disease is the history of modern neonatology: the paediatric
 ## How common it is
 
 - It is the most common cause of breathing difficulty in **preterm babies**, and the risk is **inversely related to gestational age**: very common below 28-30 weeks, less so between 30 and 34, and uncommon after that.
-- In **Spain** around **6-7%** of babies are born preterm (INE), in the **UK** about 1 in 13, and **worldwide** about 13.4 million a year (Ohuma, *Lancet*, 2023): see [preterm birth](../prematuridad/).
+- In **Spain** around **7%** of babies are born preterm (INE), in the **UK** about 1 in 13, and **worldwide** about 13.4 million a year (Ohuma, *Lancet*, 2023): see [preterm birth](../prematuridad/).
 - Thanks to antenatal steroids, CPAP and surfactant, **mortality** from the syndrome itself is now low in high-income countries; the challenge is to reduce its complications, especially [bronchopulmonary dysplasia](../displasia-broncopulmonar/). In low-income countries, where these treatments are not always available, it remains an important cause of newborn death.
 
 ## Causes and risk factors
@@ -83,7 +83,7 @@ Diagnosis is **clinical** (a preterm baby with early, progressive breathing diff
 
 ## Treatment
 
-The reference recommendations in Europe are those of the **European Consensus Guidelines on the Management of Respiratory Distress Syndrome** (Sweet and colleagues, *Neonatology*, 2023) and, for the delivery room, the **2025 ERC and ILCOR** newborn resuscitation guidelines. In the UK, NICE guideline NG124 covers specialist neonatal respiratory care for preterm babies. The procedures are explained in [surfactant and ventilation in preterm babies](../../tratamientos/surfactante-y-ventilacion-en-el-prematuro/).
+The reference recommendations in Europe are those of the **European Consensus Guidelines on the Management of Respiratory Distress Syndrome** (Sweet and colleagues, *Neonatology*; 2025 edition, published in 2026) and, for the delivery room, the **2025 ERC and ILCOR** newborn resuscitation guidelines. In the UK, NICE guideline NG124 covers specialist neonatal respiratory care for preterm babies. The procedures are explained in [surfactant and ventilation in preterm babies](../../tratamientos/surfactante-y-ventilacion-en-el-prematuro/).
 
 ### In the delivery room
 
@@ -98,7 +98,7 @@ The reference recommendations in Europe are those of the **European Consensus Gu
 - **Surfactant** if the baby needs increasing oxygen despite CPAP. **Minimally invasive techniques** (**LISA** or **MIST**) are now preferred: a thin catheter is passed into the trachea while the baby breathes on CPAP, without mechanical ventilation. Compared with the classic technique (intubate, give surfactant, extubate, known as INSURE), minimally invasive techniques are associated in meta-analyses with less bronchopulmonary dysplasia or death; in the **OPTIMIST-A** trial (*JAMA*, 2021), in babies of 25 to 28 weeks, the difference in the primary outcome was not significant, but there was less dysplasia among survivors. The available surfactants are of animal origin (porcine or bovine); sometimes more than one dose is needed.
 - **Mechanical ventilation** if non-invasive support fails, with lung-protective strategies (volume-targeted ventilation, early weaning).
 - **Caffeine** for apnoea and to help weaning from the ventilator; the CAP trial showed it also reduces bronchopulmonary dysplasia.
-- **Saturation targets** of about 90-94% while on oxygen, according to the European consensus.
+- **Saturation targets** of about 90-94% while on oxygen (the usual target in European units; each unit sets its own).
 - **Supportive care**: fluids and parenteral nutrition, temperature, blood pressure, infection control, minimal handling and early feeding with breast milk.
 
 Doses of surfactant and caffeine depend on weight and are set by the neonatal team; there is no home treatment for the acute phase.
@@ -157,8 +157,8 @@ The syndrome is treated in hospital, but later follow-up is shared with primary 
 
 ## Sources
 
-1. Sweet DG, et al. European Consensus Guidelines on the Management of Respiratory Distress Syndrome: 2022 Update. *Neonatology*. 2023;120:3-23.
-2. European Resuscitation Council. ERC Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025.
+1. Sweet DG, et al. European Consensus Guidelines on the Management of Respiratory Distress Syndrome: 2025. *Neonatology*. 2026. [doi:10.1159/000551062](https://doi.org/10.1159/000551062).
+2. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025;215(Suppl 1).
 3. International Liaison Committee on Resuscitation (ILCOR). 2025 International Consensus on Cardiopulmonary Resuscitation and Emergency Cardiovascular Care Science With Treatment Recommendations: Neonatal Life Support. 2025.
 4. Dargaville PA, et al. Effect of minimally invasive surfactant therapy vs sham treatment on death or bronchopulmonary dysplasia in preterm infants with respiratory distress syndrome (OPTIMIST-A). *JAMA*. 2021;326:2478-87.
 5. Schmidt B, et al. Caffeine therapy for apnea of prematurity (CAP). *N Engl J Med*. 2006;354:2112-21.

@@ -166,7 +166,7 @@ As with other congenital heart defects: **folic acid**, good diabetes control, a
 4. Baumgartner H, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. *Eur Heart J*. 2021;42:563-645.
 5. Delgado V, et al. 2023 ESC Guidelines for the management of endocarditis. *Eur Heart J*. 2023;44:3948-4042.
 6. Instituto Nacional de Estadística (Spain). [Monthly Birth Estimate, 2025](https://www.ine.es/dyngs/Prensa/EDES_EMN2025.htm). Press release, 18 February 2026.
-7. American Academy of Pediatrics (Oster ME, et al.). Clinical report updating pulse oximetry screening for critical congenital heart disease. *Pediatrics*. 2025.
+7. Oster ME, Pinto NM, et al.; American Academy of Pediatrics. Newborn screening for critical congenital heart disease: a new algorithm and other updated recommendations. *Pediatrics*. 2025;155(1):e2024069667.
 8. Comité Asesor de Vacunas e Inmunizaciones de la AEP. [AEP immunisation schedule 2026](https://vacunasaep.org/).
 
 *Sources reviewed in December 2026.*

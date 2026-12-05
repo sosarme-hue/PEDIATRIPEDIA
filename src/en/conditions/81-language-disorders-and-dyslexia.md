@@ -39,7 +39,7 @@ The term **DLD** replaced the older "specific language impairment (SLI)" after t
 - **DLD:** the SCALES population study (Surrey, England; Norbury and colleagues, 2016) found that **7.6%** of children aged 4-5 had DLD and a further 2.3% had a language disorder associated with another condition. Despite being so common, it is **under-recognised**.
 - **Dyslexia:** figures depend on the criteria used; a 2022 meta-analysis (Yang and colleagues, *Brain Sciences*) estimated around 7% of primary schoolchildren, more boys than girls.
 - **Overlap:** many children with DLD later struggle with reading, and co-occurrence with [ADHD](../tdah/), [developmental coordination disorder](../trastorno-del-desarrollo-de-la-coordinacion/) and dyscalculia is common.
-- In **Spain**, the LOMLOE education law (2020) recognises "developmental language and communication disorders" and "specific learning difficulties" as specific educational support needs, giving a right to support and adjustments at school. In the **UK**, children may receive SEN support and, where needs are greater, an Education, Health and Care plan in England.
+- In **Spain**, the LOMLOE education law (2020) includes, among pupils needing educational provision different from the ordinary (article 71), "developmental language and communication disorders" and "attention or learning disorders" as specific educational support needs, giving a right to support and adjustments at school. In the **UK**, children may receive SEN support and, where needs are greater, an Education, Health and Care plan in England.
 
 ## Causes and risk factors
 
@@ -175,12 +175,10 @@ Heredity cannot be avoided, but the impact can: **early detection**, checking he
 1. Bishop DVM, Snowling MJ, Thompson PA, Greenhalgh T; CATALISE-2 consortium. Phase 2 of CATALISE: a multinational and multidisciplinary Delphi consensus study of problems with language development: terminology. *J Child Psychol Psychiatry*. 2017;58:1068-80.
 2. Norbury CF, et al. The impact of nonverbal ability on prevalence and clinical presentation of language disorder: evidence from a population study. *J Child Psychol Psychiatry*. 2016;57:1247-57.
 3. Carroll JM, Holden C, Kirby P, Thompson PA, Snowling MJ; Dyslexia Delphi Panel. Toward a consensus on dyslexia: findings from a Delphi study. *J Child Psychol Psychiatry*. 2025. doi:10.1111/jcpp.14123.
-4. Review on the optimal timing of screening for developmental language disorder. *Front Pediatr*. 2025. doi:10.3389/fped.2025.1646686.
-5. Systematic review of vocabulary interventions in developmental language disorder. *Front Psychol*. 2025. doi:10.3389/fpsyg.2025.1517311.
-6. Yang L, et al. Prevalence of developmental dyslexia in primary school children: a systematic review and meta-analysis. *Brain Sci*. 2022;12:240.
-7. Peterson RL, Pennington BF. Developmental dyslexia. *Lancet*. 2012;379:1997-2007.
-8. American Academy of Pediatrics, Section on Ophthalmology and Council on Children with Disabilities, et al. Joint statement—Learning disabilities, dyslexia, and vision. *Pediatrics*. 2009;124:837-44.
-9. American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders, DSM-5-TR*. 2022.
-10. Organic Law 3/2020 of 29 December amending Organic Law 2/2006 on Education (LOMLOE). [BOE](https://www.boe.es/eli/es/lo/2020/12/29/3).
+4. Yang L, et al. Prevalence of developmental dyslexia in primary school children: a systematic review and meta-analysis. *Brain Sci*. 2022;12:240.
+5. Peterson RL, Pennington BF. Developmental dyslexia. *Lancet*. 2012;379:1997-2007.
+6. American Academy of Pediatrics, Section on Ophthalmology and Council on Children with Disabilities, et al. Joint statement—Learning disabilities, dyslexia, and vision. *Pediatrics*. 2009;124:837-44.
+7. American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders, DSM-5-TR*. 2022.
+8. Organic Law 3/2020 of 29 December amending Organic Law 2/2006 on Education (LOMLOE). [BOE](https://www.boe.es/eli/es/lo/2020/12/29/3).
 
 *Sources reviewed in December 2026.*

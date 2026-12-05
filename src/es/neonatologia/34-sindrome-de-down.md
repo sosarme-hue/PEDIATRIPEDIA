@@ -31,7 +31,7 @@ El síndrome de Down **no es una enfermedad que se contagie ni algo que los padr
 ## Cuánto afecta
 
 - **Mundo:** es la cromosomopatía más frecuente en nacidos vivos. Su prevalencia al nacer varía mucho según la edad materna, el acceso al cribado y la legislación sobre interrupción del embarazo.
-- **Europa:** según la estimación de De Graaf, Buckley y Skotko (2021), en Europa vivían en torno a **400.000 personas con síndrome de Down** a finales de la década de 2010. Los registros EUROCAT recogen la prevalencia total (incluyendo interrupciones), que ha crecido con el retraso de la maternidad.
+- **Europa:** según la estimación de De Graaf, Buckley y Skotko (2021), en Europa vivían en torno a **400.000 personas con síndrome de Down** en 2015. Los registros EUROCAT recogen la prevalencia total (incluyendo interrupciones), que ha crecido con el retraso de la maternidad.
 - **España:** las asociaciones como DOWN ESPAÑA calculan que viven en el país unas **35.000 personas con síndrome de Down**. Los nacimientos han disminuido mucho desde la generalización del cribado prenatal.
 - **Esperanza de vida:** ha pasado de unos 10 años a mediados del siglo XX a **alrededor de 60 años** en los países de ingresos altos, gracias sobre todo a la cirugía cardiaca y al mejor cuidado de la salud.
 

@@ -87,8 +87,8 @@ More useful than any product is knowing how to act when a child is [choking](../
 
 ## Sources
 
-1. European Resuscitation Council. ERC Guidelines 2025: First Aid. *Resuscitation*. 2025.
-2. European Resuscitation Council. ERC Guidelines 2025: Paediatric Life Support. *Resuscitation*. 2025.
+1. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Executive Summary (includes first aid). *Resuscitation*. 2025;215(Suppl 1):110770.
+2. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Paediatric Life Support. *Resuscitation*. 2025;215(Suppl 1):110767.
 3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). [CIMA: online medicines information centre](https://cima.aemps.es/) (summaries of product characteristics and leaflets; accessed 2026).
 4. Medicines and Healthcare products Regulatory Agency (MHRA) and AEMPS. Codeine: restrictions on use for pain and cough in children. Safety communications 2013 and 2015.
 5. Instituto Nacional de Toxicología y Ciencias Forenses. Toxicology Information Service (telephone 91 562 04 20).

@@ -143,7 +143,7 @@ En España, la atención primaria pediátrica llega habitualmente hasta los **14
 
 ## Fuentes
 
-1. American Academy of Pediatrics, Committee on Adolescence. Confidentiality in the care of adolescents: policy statement. *Pediatrics*. 2024.
+1. Chung RJ, et al.; American Academy of Pediatrics, Committee on Adolescence, Committee on Practice and Ambulatory Medicine. Confidentiality in the care of adolescents: policy statement. *Pediatrics*. 2024;153(5):e2024066326. Acompañado de un informe técnico del mismo título.
 2. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2024 (capítulos de medicina de la adolescencia).
 3. PrevInfad (AEPap) / PAPPS. Recomendaciones de actividades preventivas en la infancia y la adolescencia. Actualizaciones 2024-2026. [previnfad.aepap.org](https://previnfad.aepap.org/).
 4. Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente (modificada por la Ley 26/2015). [BOE](https://www.boe.es/).

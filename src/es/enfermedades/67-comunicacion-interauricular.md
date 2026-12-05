@@ -165,7 +165,7 @@ Como en otras cardiopatías congénitas: **ácido fólico**, buen control de la 
 4. Baumgartner H, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. *Eur Heart J*. 2021;42:563-645.
 5. Delgado V, et al. 2023 ESC Guidelines for the management of endocarditis. *Eur Heart J*. 2023;44:3948-4042.
 6. Instituto Nacional de Estadística. [Estimación Mensual de Nacimientos. Año 2025](https://www.ine.es/dyngs/Prensa/EDES_EMN2025.htm). Nota de prensa, 18 de febrero de 2026.
-7. American Academy of Pediatrics (Oster ME, et al.). Informe clínico de actualización del cribado de cardiopatías congénitas críticas mediante pulsioximetría. *Pediatrics*. 2025.
+7. Oster ME, Pinto NM, et al.; American Academy of Pediatrics. Newborn screening for critical congenital heart disease: a new algorithm and other updated recommendations. *Pediatrics*. 2025;155(1):e2024069667.
 8. Comité Asesor de Vacunas e Inmunizaciones de la AEP. [Calendario de vacunaciones e inmunizaciones de la AEP 2026](https://vacunasaep.org/).
 
 *Fuentes revisadas en diciembre de 2026.*

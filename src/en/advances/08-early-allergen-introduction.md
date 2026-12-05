@@ -12,7 +12,7 @@ rel: enfermedades/alergia-alimentaria, nino-sano/alimentacion-complementaria, en
 
 - **What it is:** Offering **allergenic foods** (well-cooked egg, smooth peanut butter or peanut powder, fish, wheat, ground tree nuts) **within the first year**, as soon as [complementary feeding](../../nino-sano/alimentacion-complementaria/) begins (around 6 months and never before 4), and **keeping them in the diet regularly** afterwards. This is the opposite of the advice given until two decades ago.
 - **What it has shown:** In the **LEAP** trial (*NEJM*, 2015), in high-risk babies, eating peanut from 4-11 months reduced peanut allergy at age 5 by **81%** (from 17.2% to 3.2%). The **LEAP-Trio** follow-up (*NEJM Evidence*, 2024) showed that protection **persists at age 12** (15.4% versus 4.4%). For cooked egg the results are similar (**PETIT** trial, *Lancet*, 2017).
-- **Current status:** The **AAP** (2019), **EAACI** (2020, published 2021) and the UK and Australian authorities recommend **not delaying** egg or peanut. The Spanish Paediatric Association (AEP) and ESPGHAN include this in their complementary feeding advice. A US study published in *Pediatrics* in 2025 found a **fall** in peanut allergy among infants after these guidelines.
+- **Current status:** The **AAP** (2019), **EAACI** (2020, published 2021) and the UK and Australian authorities recommend **not delaying** egg or peanut. The Spanish Paediatric Association (AEP) and ESPGHAN include this in their complementary feeding advice. A US study published in *Pediatrics* in 2025 found a **fall** in peanut allergy among children aged 0 to 3 after these guidelines.
 - **What we still don't know:** How much, and how often, each food must be kept up, whether it works for every allergen (milk, tree nuts, sesame, shellfish), and how to help families stick to it.
 
 ## From avoiding to offering: a twenty-year turnaround
@@ -92,6 +92,6 @@ At the 4- and 6-month contacts of the [child health programme](../../nino-sano/p
 6. Greer FR, Sicherer SH, Burks AW; Committee on Nutrition, Section on Allergy and Immunology. The effects of early nutritional interventions on the development of atopic disease in infants and children. *Pediatrics*. 2019;143:e20190281.
 7. Halken S, Muraro A, de Silva D, et al. EAACI guideline: Preventing the development of food allergy in infants and young children (2020 update). *Pediatr Allergy Immunol*. 2021;32:843-58.
 8. Santos AF, Riggioni C, Agache I, et al. EAACI guidelines on the management of IgE-mediated food allergy. *Allergy*. 2025;80(1):14-36.
-9. Hill DA, et al. [Food allergy incidence in infants before and after LEAP and the 2017 guidelines; US primary care records study]. *Pediatrics*. 2025.
+9. Hill DA, et al. Guidelines for early food introduction and patterns of food allergy. *Pediatrics*. 2025 (published November 2025).
 10. Fewtrell M, Bronsky J, Campoy C, et al. Complementary feeding: a position paper by the ESPGHAN Committee on Nutrition. *J Pediatr Gastroenterol Nutr*. 2017;64:119-32.
 11. Osborne NJ, Koplin JJ, Martin PE, et al. Prevalence of challenge-proven IgE-mediated food allergy using population-based sampling and predetermined challenge criteria in infants (HealthNuts). *J Allergy Clin Immunol*. 2011;127:668-76.

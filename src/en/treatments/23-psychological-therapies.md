@@ -88,7 +88,7 @@ The paediatrician, GP and nurse listen, **detect** problems at [adolescent menta
 
 ## The situation in Spain and the UK
 
-In Spain, public psychological care is provided in **child and adolescent mental health units**, with clinical psychologists and psychiatrists; since Royal Decree 689/2021 there has been a specialty of **Child and Adolescent Psychiatry**. The Ministry of Health's **Mental Health Action Plan 2022-2024** promoted adding psychologists to primary care, with uneven progress across autonomous communities, and waiting lists remain a problem. In the UK, NHS **CAMHS** and school **Mental Health Support Teams** offer low-intensity therapies.
+In Spain, public psychological care is provided in **child and adolescent mental health units**, with clinical psychologists and psychiatrists; since Royal Decree 689/2021 there has been a specialty of **Child and Adolescent Psychiatry**. The Ministry of Health's **Mental Health Action Plan 2022-2024** promoted adding psychologists to primary care, with uneven progress across autonomous communities; in April 2025 the Interterritorial Council approved a **Mental Health Action Plan 2025-2027**, which includes widening access to psychotherapy, and waiting lists remain a problem. In the UK, NHS **CAMHS** and school **Mental Health Support Teams** offer low-intensity therapies.
 
 ## Sources
 
@@ -101,6 +101,6 @@ In Spain, public psychological care is provided in **child and adolescent mental
 7. McCauley E, et al. Efficacy of dialectical behavior therapy for adolescents at high risk for suicide: a randomized clinical trial. *JAMA Psychiatry*. 2018;75(8):777-85.
 8. Kuyken W, et al. Effectiveness and cost-effectiveness of universal school-based mindfulness training compared with normal school provision in reducing risk of mental health problems and promoting well-being in adolescence: the MYRIAD cluster randomised controlled trial. *Evid Based Ment Health*. 2022;25(3):99-109.
 9. World Health Organization. [Mental health of adolescents. Fact sheet](https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health). Accessed November 2026.
-10. Ministerio de Sanidad. [Mental Health Action Plan 2022-2024 and 024 suicide helpline](https://www.sanidad.gob.es/). Accessed November 2026.
+10. Ministerio de Sanidad. [Mental Health Action Plan 2025-2027 and 024 suicide helpline](https://www.sanidad.gob.es/). Accessed November 2026.
 
 *Sources reviewed in December 2026.*

@@ -12,7 +12,7 @@ rel: enfermedades/diabetes-tipo-1-en-la-infancia, urgencias/cetoacidosis-diabeti
 
 - **Qué es:** Un anticuerpo monoclonal **anti-CD3** que se administra en una única tanda de **14 días de infusiones intravenosas** y que modula los linfocitos T que destruyen las células productoras de insulina. Es el primer tratamiento que **retrasa** la diabetes tipo 1 clínica; no la cura ni la evita para siempre.
 - **Qué ha demostrado:** En el ensayo **TN-10** (*N Engl J Med*, 2019), en familiares de personas con diabetes que ya tenían autoanticuerpos y alteración de la glucemia (**estadio 2**), retrasó el diagnóstico una mediana de **unos dos años** frente a placebo, y casi **tres años** con un seguimiento más largo (2021). En niños recién diagnosticados (ensayo **PROTECT**, 2023) conservó mejor la insulina propia, sin cambios claros en el control diario.
-- **Estado actual:** La FDA lo aprobó en **noviembre de 2022** (Tzield) para mayores de 8 años en estadio 2. El comité de medicamentos de la **EMA** emitió una opinión favorable en **noviembre de 2025** (Teizeild) para la misma indicación. Su disponibilidad y financiación en España deben comprobarse en CIMA; se usa solo en unidades hospitalarias de diabetes pediátrica.
+- **Estado actual:** La FDA lo aprobó en **noviembre de 2022** (Tzield) para mayores de 8 años en estadio 2. En la Unión Europea, tras la opinión favorable de la **EMA** en noviembre de 2025, **Teizeild** quedó autorizado en **enero de 2026** para la misma indicación. Su disponibilidad y financiación en España deben comprobarse en CIMA; se usa solo en unidades hospitalarias de diabetes pediátrica.
 - **Qué falta por saber:** Si repetir el tratamiento prolonga el efecto, quién responde mejor, su seguridad a muy largo plazo y si compensa cribar autoanticuerpos a toda la población infantil.
 
 ## Qué es y por qué es una novedad
@@ -53,7 +53,7 @@ En jóvenes recién diagnosticados, el **baricitinib** (ensayo BANDIT, *NEJM*, 2
 ## Estado actual
 
 - **Estados Unidos:** la FDA aprobó el teplizumab (**Tzield**) el **17 de noviembre de 2022** para retrasar el estadio 3 en personas de **8 años o más** en estadio 2.
-- **Europa:** el comité de medicamentos de la EMA (CHMP) emitió en **noviembre de 2025** una opinión favorable para **Teizeild** en adultos y niños de 8 años o más en estadio 2; la autorización la concede después la Comisión Europea y es válida en toda la Unión.
+- **Europa:** el comité de medicamentos de la EMA (CHMP) emitió en **noviembre de 2025** una opinión favorable para **Teizeild** en adultos y niños de 8 años o más en estadio 2, y la autorización de comercialización, válida en toda la Unión, entró en vigor el **8 de enero de 2026**.
 - **España:** que un fármaco esté autorizado en Europa no significa que esté ya comercializado ni financiado. Conviene comprobar su situación en [CIMA de la AEMPS](https://cima.aemps.es). Su uso queda en manos de las **unidades de diabetes pediátrica** hospitalarias, que confirman el estadio, valoran la indicación y vigilan la infusión.
 - **Guías:** el **consenso internacional de 2024** sobre personas con autoanticuerpos (Phillip y colaboradores, *Diabetes Care*) y las **guías ISPAD 2024** recogen la estadificación, el seguimiento en centros con experiencia y el teplizumab en el estadio 2.
 
@@ -73,7 +73,7 @@ Según los ensayos y la ficha técnica:
 
 ## El cribado: la otra mitad de la novedad
 
-Para tratar a alguien en estadio 2 primero hay que **encontrarlo**. El **90 %** de los niños que desarrollan diabetes tipo 1 **no tiene familiares** con la enfermedad, así que cribar solo a familiares deja fuera a la mayoría.
+Para tratar a alguien en estadio 2 primero hay que **encontrarlo**. La **gran mayoría** (en torno al 85-90 %) de los niños que desarrollan diabetes tipo 1 **no tiene familiares** con la enfermedad, así que cribar solo a familiares deja fuera a la mayoría.
 
 - El estudio alemán **Fr1da** (Ziegler y colaboradores, *JAMA*, 2020) cribó a más de **90.000 niños** de 2 a 5 años en Baviera y halló diabetes presintomática en el **0,3 %**; los niños identificados y seguidos llegaron al diagnóstico con muchas menos [cetoacidosis](../../urgencias/cetoacidosis-diabetica/).
 - Programas similares se desarrollan en otros países europeos, Australia y Estados Unidos.
@@ -115,3 +115,4 @@ Para tratar a alguien en estadio 2 primero hay que **encontrarlo**. El **90 %** 
 9. U.S. Food and Drug Administration. FDA approves first drug that can delay onset of type 1 diabetes. Noviembre de 2022.
 10. Waibel M, Wentworth JM, So M, et al. Baricitinib and β-cell function in patients with new-onset type 1 diabetes (BANDIT). *N Engl J Med*. 2023;389:2140-50.
 11. AEMPS. Centro de Información de Medicamentos (CIMA). [cima.aemps.es](https://cima.aemps.es)
+12. European Medicines Agency. [Teizeild: EPAR](https://www.ema.europa.eu/en/medicines/human/EPAR/teizeild). Autorización de comercialización en vigor desde el 8 de enero de 2026.

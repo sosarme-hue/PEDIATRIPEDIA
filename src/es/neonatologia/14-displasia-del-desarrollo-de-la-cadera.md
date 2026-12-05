@@ -12,7 +12,7 @@ rel: pruebas/ecografia-pediatrica, pruebas/exploracion-fisica-del-nino, nino-san
 
 - **Qué es:** Un desarrollo anómalo de la articulación de la cadera en el que la cabeza del fémur y su cavidad (el acetábulo) no encajan bien: desde una cavidad poco profunda hasta una cadera **luxable** o **luxada**.
 - **Cuánto afecta:** Algún grado de inestabilidad aparece en 1-2 de cada 100 recién nacidos, pero la mayoría se normaliza sola en semanas; la displasia que necesita tratamiento afecta a alrededor de **1-5 de cada 1.000** niños, según el país y el método de cribado (*Nelson Textbook of Pediatrics*, 22.ª ed., 2024).
-- **Síntomas o cómo se detecta:** No duele ni se ve. Se detecta en las **revisiones del niño sano** (maniobras de Ortolani y Barlow, limitación para abrir las piernas) y con **ecografía de caderas** a las 4-6 semanas en los bebés con factores de riesgo.
+- **Síntomas o cómo se detecta:** No duele ni se ve. Se detecta en las **revisiones del niño sano** (maniobras de Ortolani y Barlow, limitación para abrir las piernas) y con **ecografía de caderas** a las 4-8 semanas en los bebés con factores de riesgo.
 - **Tratamiento y seguimiento:** Si se diagnostica en los primeros meses, un **arnés de Pavlik** lo corrige en la mayoría; más tarde puede requerir reducción con anestesia, yeso o cirugía. Seguimiento por traumatología infantil hasta el final del crecimiento en muchos casos.
 - **Cuándo consultar:** Si notas que una pierna se abre menos, parece más corta, hay un «clic» con resalte al mover la cadera o, cuando ya anda, **cojea** o camina balanceándose, consulta con su pediatra. No es una urgencia, pero sí un problema que no debe esperar.
 
@@ -77,7 +77,7 @@ Los «clics» de cadera sin resalte, debidos a ligamentos o tendones, son frecue
 En España, la exploración de las caderas forma parte del [programa del niño sano](../../nino-sano/programa-del-nino-sano/) desde la maternidad y en cada revisión del primer año, hasta que el niño anda con normalidad. Las recomendaciones de **PrevInfad (AEPap)**, de la **Academia Americana de Pediatría** y del programa británico **NIPE** coinciden en:
 
 - **Exploración física** sistemática de todos los recién nacidos y lactantes. Ver [exploración física del niño](../../pruebas/exploracion-fisica-del-nino/).
-- **Ecografía selectiva** de caderas a las **4-6 semanas** en los bebés con exploración dudosa o con factores de riesgo mayores (nalgas en el tercer trimestre y antecedente familiar). Hacerla antes de las 4 semanas detecta muchas inmadureces que se normalizan solas y aumenta los tratamientos innecesarios.
+- **Ecografía selectiva** de caderas a las **4-8 semanas** en los bebés con exploración dudosa o con factores de riesgo mayores (nalgas en el tercer trimestre y antecedente familiar). Hacerla antes de las 4 semanas detecta muchas inmadureces que se normalizan solas y aumenta los tratamientos innecesarios.
 - Algunos países de Europa central (Austria, Alemania) hacen **ecografía universal**; no ha demostrado con claridad reducir los diagnósticos tardíos frente a la estrategia selectiva y aumenta el sobretratamiento, por lo que no se recomienda en España ni en el Reino Unido.
 
 Es importante distinguir el **cribado** (buscar en bebés sin síntomas) del **diagnóstico**, que confirma o descarta el problema con pruebas de imagen y la valoración del especialista.
@@ -94,13 +94,13 @@ Clics benignos, limitación de la abducción por espasticidad (por ejemplo, en l
 
 ## Qué se hace en el centro de salud y cuándo derivar
 
-El pediatra y la enfermera de atención primaria exploran las caderas en cada revisión, identifican los factores de riesgo, solicitan o derivan para la ecografía a las 4-6 semanas según el circuito de cada comunidad y explican a la familia cómo cuidar la postura.
+El pediatra y la enfermera de atención primaria exploran las caderas en cada revisión, identifican los factores de riesgo, solicitan o derivan para la ecografía a las 4-8 semanas según el circuito de cada comunidad y explican a la familia cómo cuidar la postura.
 
 | Situación | Actitud |
 |---|---|
 | Ortolani o Barlow positivo | Derivación preferente a traumatología u ortopedia infantil (en días) |
 | Abducción limitada, asimetría o exploración dudosa | Ecografía (o radiografía a partir de los 4-6 meses) y derivación según resultado |
-| Nalgas en el tercer trimestre o antecedente familiar, exploración normal | Ecografía a las 4-6 semanas |
+| Nalgas en el tercer trimestre o antecedente familiar, exploración normal | Ecografía a las 4-8 semanas |
 | Cojera sin dolor al empezar a andar | Radiografía y derivación |
 | Fiebre, dolor o rechazo a mover la pierna | Urgencias el mismo día |
 
@@ -156,7 +156,7 @@ Con diagnóstico y tratamiento en los primeros meses, la mayoría de los niños 
 1. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2024. Capítulo de displasia del desarrollo de la cadera.
 2. Shaw BA, Segal LS; Section on Orthopaedics. Evaluation and referral for developmental dysplasia of the hip in infants. *Pediatrics*. 2016;138:e20163107.
 3. Kuitunen I, et al. Incidence of neonatal developmental dysplasia of the hip and late detection rates based on screening strategy: a systematic review and meta-analysis. *JAMA Netw Open*. 2022;5:e2227638.
-4. PrevInfad/AEPap. [Cribado de la displasia evolutiva de la cadera](https://previnfad.aepap.org/).
+4. PrevInfad/AEPap. [Cribado de la displasia evolutiva de la cadera](https://previnfad.aepap.org/). Actualización de 2026.
 5. UK National Screening Committee / NHS England. [Newborn and infant physical examination (NIPE) screening programme](https://www.gov.uk/government/collections/newborn-and-infant-physical-examination-clinical-guidance).
 6. American Academy of Orthopaedic Surgeons. Management of developmental dysplasia of the hip in infants up to six months of age: evidence-based clinical practice guideline. 2022.
 7. Ministerio de Sanidad. [Calendario común de vacunación e inmunización a lo largo de toda la vida 2026](https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/calendario/home.htm). 2026.

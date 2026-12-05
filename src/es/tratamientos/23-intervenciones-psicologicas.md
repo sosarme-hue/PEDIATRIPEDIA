@@ -88,7 +88,7 @@ El pediatra y la enfermera de atención primaria escuchan, **detectan** problema
 
 ## Situación en España
 
-La atención psicológica pública se presta en las **unidades de salud mental infanto-juvenil**, con psicólogos clínicos y psiquiatras; desde el Real Decreto 689/2021 existe la especialidad de **Psiquiatría Infantil y de la Adolescencia**. El **Plan de Acción de Salud Mental 2022-2024** del Ministerio de Sanidad impulsó la incorporación de psicólogos a atención primaria, con un desarrollo desigual entre comunidades autónomas, y las listas de espera siguen siendo un problema. En el Reino Unido, los servicios **CAMHS** del NHS y los equipos de apoyo en salud mental de los colegios (*Mental Health Support Teams*) ofrecen terapias de baja intensidad.
+La atención psicológica pública se presta en las **unidades de salud mental infanto-juvenil**, con psicólogos clínicos y psiquiatras; desde el Real Decreto 689/2021 existe la especialidad de **Psiquiatría Infantil y de la Adolescencia**. El **Plan de Acción de Salud Mental 2022-2024** del Ministerio de Sanidad impulsó la incorporación de psicólogos a atención primaria, con un desarrollo desigual entre comunidades autónomas; en abril de 2025 el Consejo Interterritorial aprobó el **Plan de Acción de Salud Mental 2025-2027**, que incluye ampliar el acceso a la psicoterapia, y las listas de espera siguen siendo un problema. En el Reino Unido, los servicios **CAMHS** del NHS y los equipos de apoyo en salud mental de los colegios (*Mental Health Support Teams*) ofrecen terapias de baja intensidad.
 
 ## Fuentes
 
@@ -101,6 +101,6 @@ La atención psicológica pública se presta en las **unidades de salud mental i
 7. McCauley E, et al. Efficacy of dialectical behavior therapy for adolescents at high risk for suicide: a randomized clinical trial. *JAMA Psychiatry*. 2018;75(8):777-85.
 8. Kuyken W, et al. Effectiveness and cost-effectiveness of universal school-based mindfulness training compared with normal school provision in reducing risk of mental health problems and promoting well-being in adolescence: the MYRIAD cluster randomised controlled trial. *Evid Based Ment Health*. 2022;25(3):99-109.
 9. Organización Mundial de la Salud. [Salud mental de los adolescentes. Nota descriptiva](https://www.who.int/es/news-room/fact-sheets/detail/adolescent-mental-health). Consultado en noviembre de 2026.
-10. Ministerio de Sanidad. [Plan de Acción de Salud Mental 2022-2024 y Línea 024 de atención a la conducta suicida](https://www.sanidad.gob.es/). Consultado en noviembre de 2026.
+10. Ministerio de Sanidad. [Plan de Acción de Salud Mental 2025-2027 y Línea 024 de atención a la conducta suicida](https://www.sanidad.gob.es/). Consultado en noviembre de 2026.
 
 *Fuentes revisadas en diciembre de 2026.*

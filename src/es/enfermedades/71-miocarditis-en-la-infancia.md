@@ -123,7 +123,7 @@ No existe un antiviral eficaz para la mayoría de los virus implicados; el trata
 
 ## Cuidados en casa
 
-- **Reposo deportivo**: no hacer deporte de competición ni ejercicio intenso durante el tiempo indicado, habitualmente **entre 3 y 6 meses**, aunque se encuentre bien. La vuelta se decide tras repetir pruebas (ecocardiografía, Holter, prueba de esfuerzo y, a menudo, resonancia), como recomiendan la ESC (2025) y la Heart Rhythm Society (Lampert, 2024). Ver [actividad física y juego](../../nino-sano/actividad-fisica-y-juego/).
+- **Reposo deportivo**: no hacer deporte de competición ni ejercicio intenso durante el tiempo indicado, aunque se encuentre bien: la guía de la ESC de 2025 aconseja **al menos un mes** y, en todo caso, hasta la remisión completa (síntomas, marcadores y pruebas de imagen normalizados), por lo que a menudo son varios meses. La vuelta se decide tras repetir pruebas (ecocardiografía, Holter, prueba de esfuerzo y, a menudo, resonancia), como recomiendan la ESC (2025) y la Heart Rhythm Society (Lampert, 2024). Ver [actividad física y juego](../../nino-sano/actividad-fisica-y-juego/).
 - La **actividad cotidiana** (ir al colegio, pasear) suele estar permitida.
 - Dar la **medicación** tal como se pautó y no suspenderla sin indicación.
 - Vigilar **síntomas de alarma** (abajo) y acudir a las revisiones.

@@ -86,7 +86,7 @@ Paediatric oncology is the clearest example of what **cooperative research** can
 2. Pui CH, Evans WE. A 50-year journey to cure childhood acute lymphoblastic leukemia. *Semin Hematol*. 2013;50(3):185-196.
 3. Mukherjee S. *The Emperor of All Maladies: A Biography of Cancer*. New York: Scribner; 2010.
 4. Siegel RL, Kratzer TB, Giaquinto AN, Sung H, Jemal A. Cancer statistics, 2025. *CA Cancer J Clin*. 2025;75(1):10-45.
-5. Gupta S, et al. Blinatumomab in standard-risk B-cell acute lymphoblastic leukemia in children. *N Engl J Med*. 2025.
+5. Gupta S, et al. Blinatumomab in standard-risk B-cell acute lymphoblastic leukemia in children. *N Engl J Med*. 2025;392(9):875-91.
 6. World Health Organization. [Childhood cancer](https://www.who.int/news-room/fact-sheets/detail/cancer-in-children). Fact sheet; and *CureAll framework: WHO Global Initiative for Childhood Cancer*. Geneva: WHO; 2021.
 7. Spanish Childhood Tumour Registry (RETI-SEHOP). [Statistical reports](https://www.uv.es/rnti/). University of Valencia.
 8. Lam CG, Howard SC, Bouffet E, Pritchard-Jones K. Science and health for all children with cancer. *Science*. 2019;363(6432):1182-1186.

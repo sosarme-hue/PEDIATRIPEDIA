@@ -113,7 +113,7 @@ Bronchiolitis in infants, [croup](../../enfermedades/laringitis-aguda/) (noisy b
 
 ## Follow-up: the review that prevents the next attack
 
-Guidelines recommend **seeing the GP or paediatrician within a few days** of an attack that needed urgent care (BTS/SIGN suggests within two working days). At that appointment:
+Guidelines recommend **seeing the GP or paediatrician within a few days** of an attack that needed urgent care (the 2019 BTS/SIGN guideline suggested within two working days). At that appointment:
 
 - **Inhaler technique** and **adherence** are checked.
 - The need to **step up preventer treatment** is assessed.

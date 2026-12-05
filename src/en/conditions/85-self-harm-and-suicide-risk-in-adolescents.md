@@ -101,7 +101,7 @@ Self-harm must be distinguished from **accidental injuries**, injuries **inflict
 
 The aim is to **keep the young person safe** and treat the suffering behind the behaviour.
 
-- **Safety plan:** a short, personal document drawn up with the professional, listing the person's own warning signs, ways to calm down, people and places that help, adults to contact, phone numbers and how to make the surroundings safer. In people seen in emergency departments it has been associated with less subsequent suicidal behaviour.
+- **Safety plan:** a short, personal document drawn up with the professional, listing the person's own warning signs, ways to calm down, people and places that help, adults to contact, phone numbers and how to make the surroundings safer. In people seen in emergency departments, mainly in studies of adults, it has been associated with less subsequent suicidal behaviour.
 - **Restricting access to means:** removing or locking away medicines (including over-the-counter ones such as [paracetamol](../../farmacos/paracetamol-en-la-infancia/)), sharp objects, alcohol and any firearms. It is one of the best-evidenced preventive measures.
 - **Psychological therapy** ([psychological interventions](../../tratamientos/intervenciones-psicologicas/)): **dialectical behaviour therapy for adolescents (DBT-A)** has reduced repeat self-harm most in clinical trials, according to the 2021 Cochrane review (Witt and colleagues). Cognitive behavioural therapy, mentalisation-based therapy and family interventions are also used.
 - **Treating the underlying cause:** depression, anxiety, eating disorders, drug use, bullying.

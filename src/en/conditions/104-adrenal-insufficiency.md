@@ -74,7 +74,7 @@ These [blood tests](../../pruebas/analisis-de-sangre-en-la-infancia/) can be sta
 
 ### Finding the cause
 
-- **17-hydroxyprogesterone** and genetic testing for congenital adrenal hyperplasia (part of [newborn screening](../../neonatologia/cribado-neonatal-de-metabolopatias/) in several Spanish regions; not currently part of the UK newborn blood spot programme).
+- **17-hydroxyprogesterone** and genetic testing for congenital adrenal hyperplasia (part of Spain's national heel-prick [newborn screening](../../neonatologia/cribado-neonatal-de-metabolopatias/) programme; not currently part of the UK newborn blood spot programme).
 - **21-hydroxylase antibodies** (autoimmune).
 - **Very long-chain fatty acids** in every boy with primary insufficiency of unclear cause (adrenoleukodystrophy).
 - **Pituitary MRI** and testing of other hormones in secondary forms.
@@ -185,7 +185,7 @@ In a child without a diagnosis, see a doctor if there is **tiredness and weight 
 4. Husebye ES, et al. Adrenal insufficiency. *Lancet*. 2021;397:613-29.
 5. Kliegman RM, St Geme JW, et al., eds. *Nelson Textbook of Pediatrics*. 22nd ed. Philadelphia: Elsevier; 2024. Adrenal gland chapters.
 6. European Medicines Agency. [Alkindi (hydrocortisone granules): medicine overview](https://www.ema.europa.eu/en/medicines/human/EPAR/alkindi).
-7. Vaccine Advisory Committee of the Spanish Association of Paediatrics. [AEP immunisation schedule 2026](https://vacunasaep.org/).
+7. Vaccine Advisory Committee of the Spanish Association of Paediatrics. [AEP immunisation schedule 2026](https://vacunasaep.org/). *An Pediatr*. 2026;104(1).
 8. Spanish Agency of Medicines and Medical Devices. [CIMA: summaries of product characteristics for hydrocortisone and fludrocortisone](https://cima.aemps.es/).
 
 *Sources reviewed in December 2026.*

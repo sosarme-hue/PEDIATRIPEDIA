@@ -12,7 +12,7 @@ rel: enfermedades/fibrosis-quistica, pruebas/prueba-del-sudor, neonatologia/crib
 
 - **Qué es:** Fármacos orales que **corrigen o potencian la proteína CFTR**, defectuosa en la [fibrosis quística](../../enfermedades/fibrosis-quistica/). El más usado es la triple combinación **elexacaftor/tezacaftor/ivacaftor** (ETI; Kaftrio en Europa, Trikafta en Estados Unidos), útil en personas con al menos una copia de la variante **F508del**, presente en la gran mayoría de los pacientes.
 - **Qué ha demostrado:** En adolescentes y adultos, ETI mejoró el FEV₁ unos **14 puntos porcentuales** y redujo las exacerbaciones pulmonares un **63 %** (*NEJM*, 2019). En niños de 6 a 11 años y de 2 a 5 años normalizó o casi normalizó la **prueba del sudor** y mejoró la ventilación pulmonar y el estado nutricional (2021-2023).
-- **Estado actual:** ETI está autorizado en la Unión Europea **desde los 2 años** (finales de 2023) y financiado en España. En **2024-2025** se aprobó en Estados Unidos y en la Unión Europea una nueva triple combinación de toma única diaria, **vanzacaftor/tezacaftor/deutivacaftor** (Alyftrek), desde los 6 años. El ivacaftor solo puede usarse desde el primer mes de vida en algunas variantes.
+- **Estado actual:** ETI está autorizado en la Unión Europea **desde los 2 años** (finales de 2023) y financiado en España. En **2024-2025** se aprobó en Estados Unidos y en la Unión Europea una nueva triple combinación de toma única diaria, **vanzacaftor/tezacaftor/deutivacaftor** (Alyftrek), desde los 6 años. El ivacaftor solo puede usarse desde los primeros meses de vida en algunas variantes.
 - **Qué falta por saber:** Si empezar en el **lactante** evita por completo el daño pulmonar y pancreático, el efecto a lo largo de toda la vida, la seguridad a largo plazo (salud mental, hígado, cataratas) y qué hacer con el **10 %** de personas cuyas variantes no responden.
 
 ## Qué es la fibrosis quística y por qué los moduladores son distintos
@@ -45,7 +45,7 @@ Durante décadas el tratamiento consistió en **tratar las consecuencias**: fisi
 
 ### En niños
 
-- **6 a 11 años**: un estudio abierto (Zemanick y colaboradores, *Am J Respir Crit Care Med*, 2021) y un ensayo controlado (Mall y colaboradores, *JAMA*, 2022) mostraron **descensos grandes del cloro en el sudor** y mejora del **índice de aclaramiento pulmonar (LCI)**, una medida más sensible que la [espirometría](../../pruebas/espirometria-infantil/) para detectar daño precoz, en niños que a menudo tenían un FEV₁ todavía normal.
+- **6 a 11 años**: un estudio abierto (Zemanick y colaboradores, *Am J Respir Crit Care Med*, 2021) y un ensayo controlado (Mall y colaboradores, *Am J Respir Crit Care Med*, 2022) mostraron **descensos grandes del cloro en el sudor** y mejora del **índice de aclaramiento pulmonar (LCI)**, una medida más sensible que la [espirometría](../../pruebas/espirometria-infantil/) para detectar daño precoz, en niños que a menudo tenían un FEV₁ todavía normal.
 - **2 a 5 años**: Goralski y colaboradores (*Am J Respir Crit Care Med*, 2023) observaron en un estudio abierto que el cloro en el sudor bajaba a valores cercanos a la normalidad en muchos niños, con mejora del LCI, del peso y de marcadores de función pancreática.
 - **Vanzacaftor/tezacaftor/deutivacaftor**: los ensayos **SKYLINE 102 y 103** (Keating y colaboradores, *Lancet Respiratory Medicine*, 2025) en mayores de 12 años demostraron que es **no inferior** a ETI en el FEV₁ y logra **cloro en el sudor aún más bajo**; el estudio **RIDGELINE** apoyó su uso desde los 6 años.
 
@@ -55,7 +55,7 @@ Los registros de pacientes (europeo de la ECFS, estadounidense y británico) pub
 
 ## Estado actual (diciembre de 2026)
 
-- **Unión Europea**: ETI está autorizado desde los **2 años** (ampliación de finales de 2023) y, tras varias extensiones, para personas con al menos una variante que responde. Ivacaftor en monoterapia está autorizado desde el primer mes de vida para variantes concretas. Vanzacaftor/tezacaftor/deutivacaftor fue autorizado por la FDA en **diciembre de 2024** y por la Comisión Europea en **2025**, desde los 6 años.
+- **Unión Europea**: ETI está autorizado desde los **2 años** (ampliación de finales de 2023) y, tras varias extensiones, para personas con al menos una variante que responde. Ivacaftor en monoterapia está autorizado desde los primeros meses de vida para variantes concretas. Vanzacaftor/tezacaftor/deutivacaftor fue autorizado por la FDA en **diciembre de 2024** y por la Comisión Europea en **2025**, desde los 6 años.
 - **España**: ETI se financia por el Sistema Nacional de Salud desde finales de **2021**, con ampliaciones posteriores por edad. Se prescribe y controla desde las **unidades de fibrosis quística** de los hospitales de referencia. Para comprobar la indicación y financiación vigentes de cada combinación, consulta [CIMA](https://cima.aemps.es) y el informe de posicionamiento terapéutico de la AEMPS.
 - **Menores de 2 años**: hay ensayos en marcha con ETI en lactantes de 1 a 2 años. A fecha de redacción, su uso por debajo de esa edad depende de las autorizaciones vigentes y del criterio de la unidad.
 
@@ -92,9 +92,9 @@ El pediatra y la enfermera del centro de salud siguen siendo clave: **vacunació
 
 1. Middleton PG, Mall MA, Dřevínek P, et al. Elexacaftor-tezacaftor-ivacaftor for cystic fibrosis with a single Phe508del allele. *N Engl J Med*. 2019;381:1809-1819.
 2. Heijerman HGM, McKone EF, Downey DG, et al. Efficacy and safety of the elexacaftor plus tezacaftor plus ivacaftor combination regimen in people with cystic fibrosis homozygous for the F508del mutation. *Lancet*. 2019;394:1940-1948.
-3. Mall MA, et al. Efficacy and safety of elexacaftor/tezacaftor/ivacaftor in children 6 through 11 years of age with cystic fibrosis heterozygous for F508del and a minimal function mutation. *JAMA*. 2022.
+3. Mall MA, Brugha R, Gartner S, et al. Efficacy and safety of elexacaftor/tezacaftor/ivacaftor in children 6 through 11 years of age with cystic fibrosis heterozygous for F508del and a minimal function mutation: a phase 3b, randomized, placebo-controlled study. *Am J Respir Crit Care Med*. 2022;206:1361-9.
 4. Goralski JL, et al. Phase 3 open-label clinical trial of elexacaftor/tezacaftor/ivacaftor in children aged 2-5 years with cystic fibrosis. *Am J Respir Crit Care Med*. 2023.
 5. Keating C, et al. Vanzacaftor-tezacaftor-deutivacaftor versus elexacaftor-tezacaftor-ivacaftor in individuals with cystic fibrosis aged 12 years and older (SKYLINE 102 y 103). *Lancet Respir Med*. 2025.
-6. European Cystic Fibrosis Society. ECFS Patient Registry Annual Data Report (datos de 2023), publicado en 2025. ecfs.eu
-7. Agencia Europea de Medicamentos (EMA). Kaftrio, Kalydeco y Alyftrek: información de producto (EPAR), actualizaciones 2024-2025. ema.europa.eu
+6. European Cystic Fibrosis Society. ECFS Patient Registry Annual Data Report (ediciones recientes). ecfs.eu
+7. Agencia Europea de Medicamentos (EMA). Kaftrio, Kalydeco y Alyftrek: información de producto (EPAR). ema.europa.eu. Consultado en diciembre de 2026.
 8. AEMPS. Centro de Información de Medicamentos (CIMA). [cima.aemps.es](https://cima.aemps.es)

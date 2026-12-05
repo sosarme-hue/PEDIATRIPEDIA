@@ -87,8 +87,8 @@ Más útil que cualquier producto es saber actuar ante un [atragantamiento](../.
 
 ## Fuentes
 
-1. European Resuscitation Council. ERC Guidelines 2025: First Aid. *Resuscitation*. 2025.
-2. European Resuscitation Council. ERC Guidelines 2025: Paediatric Life Support. *Resuscitation*. 2025.
+1. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Executive Summary (incluye primeros auxilios). *Resuscitation*. 2025;215(Suppl 1):110770.
+2. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Paediatric Life Support. *Resuscitation*. 2025;215(Suppl 1):110767.
 3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). [CIMA: Centro de Información online de Medicamentos](https://cima.aemps.es/) (fichas técnicas y prospectos; consultado en 2026).
 4. Agencia Española de Medicamentos y Productos Sanitarios. Codeína: restricciones de uso como analgésico y antitusígeno en pediatría. Notas de seguridad 2013 y 2015.
 5. Instituto Nacional de Toxicología y Ciencias Forenses. Servicio de Información Toxicológica (teléfono 91 562 04 20).

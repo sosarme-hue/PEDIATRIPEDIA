@@ -35,7 +35,7 @@ Importan los **factores de riesgo y de protección**:
 
 ## Cuánto afecta
 
-- **España.** La encuesta **ESTUDES** del Ministerio de Sanidad (Observatorio Español de las Drogas y las Adicciones), que pregunta cada dos años a estudiantes de 14 a 18 años, sitúa en su edición 2023 (informe publicado en 2024) al **alcohol** como la sustancia más extendida: alrededor de **tres de cada cuatro** estudiantes lo han probado y más de la mitad ha bebido en el último mes; una parte importante refiere **atracones** (*binge drinking*) o borracheras recientes. El **cigarrillo electrónico** se ha convertido en la segunda sustancia más probada, por encima del tabaco convencional: más de la mitad de los estudiantes lo ha usado alguna vez. El **cannabis** sigue siendo la droga ilegal más consumida, y los **hipnosedantes** (tranquilizantes y pastillas para dormir) sin receta tienen un consumo preocupante, más frecuente en chicas. Las chicas igualan o superan a los chicos en alcohol y tabaco.
+- **España.** La encuesta **ESTUDES** del Ministerio de Sanidad (Observatorio Español de las Drogas y las Adicciones), que pregunta cada dos años a estudiantes de 14 a 18 años, sitúa en su edición 2025 (resultados publicados en noviembre de 2025) al **alcohol** como la sustancia más extendida: alrededor de **tres de cada cuatro** estudiantes lo han probado y más de la mitad ha bebido en el último mes; una parte importante refiere **atracones** (*binge drinking*) o borracheras recientes. El **cigarrillo electrónico** se ha convertido en la segunda sustancia más probada, por encima del tabaco convencional: casi la mitad de los estudiantes lo ha usado alguna vez (49,5 %), aunque el consumo de tabaco y cannabis está en mínimos históricos. El **cannabis** sigue siendo la droga ilegal más consumida, y los **hipnosedantes** (tranquilizantes y pastillas para dormir) sin receta tienen un consumo preocupante, más frecuente en chicas. Las chicas igualan o superan a los chicos en alcohol y tabaco.
 - **Europa.** El informe **ESPAD 2024** (publicado en 2025) y el estudio **HBSC** de la Oficina Regional Europea de la OMS (2024) describen un descenso a largo plazo del tabaco convencional y del alcohol entre escolares, pero un **aumento del vapeo**, especialmente en chicas, y la llegada de nuevos productos (bolsas de nicotina, vapeadores desechables con sabores).
 
 ## Las sustancias, una a una
@@ -117,7 +117,7 @@ Las [intervenciones psicológicas](../../tratamientos/intervenciones-psicologica
 
 ## Prevención
 
-Las medidas más eficaces son **poblacionales**: limitar el acceso de menores, subir los precios, prohibir la publicidad dirigida a jóvenes y los sabores atractivos, y aplicar programas escolares de habilidades para la vida. España ha contado con la **Estrategia Nacional sobre Adicciones 2017-2024**, y en los últimos años se ha tramitado una ley específica de prevención del consumo de alcohol en menores. En el Reino Unido se **prohibieron los vapeadores desechables en junio de 2025**. PrevInfad y el PAPPS recomiendan el cribado y el consejo breve en atención primaria; la [AEPap](../../guias/aepap-y-la-pediatria-de-atencion-primaria/) ofrece materiales para familias y profesionales.
+Las medidas más eficaces son **poblacionales**: limitar el acceso de menores, subir los precios, prohibir la publicidad dirigida a jóvenes y los sabores atractivos, y aplicar programas escolares de habilidades para la vida. España ha contado con la **Estrategia Nacional sobre Adicciones 2017-2024**, y en 2025 el Gobierno aprobó un proyecto de ley de prevención del consumo de bebidas alcohólicas en menores de edad, en tramitación parlamentaria. En el Reino Unido se **prohibieron los vapeadores desechables en junio de 2025**. PrevInfad y el PAPPS recomiendan el cribado y el consejo breve en atención primaria; la [AEPap](../../guias/aepap-y-la-pediatria-de-atencion-primaria/) ofrece materiales para familias y profesionales.
 
 **Importante:** el consumo de alcohol, tabaco y drogas durante el embarazo afecta al bebé (espectro alcohólico fetal, [síndrome de abstinencia neonatal](../../neonatologia/sindrome-de-abstinencia-neonatal/)); en adolescentes embarazadas, la ayuda es prioritaria.
 
@@ -138,7 +138,7 @@ Las medidas más eficaces son **poblacionales**: limitar el acceso de menores, s
 
 ## Fuentes
 
-1. Observatorio Español de las Drogas y las Adicciones. Encuesta sobre uso de drogas en Enseñanzas Secundarias en España (ESTUDES) 2023. Madrid: Ministerio de Sanidad; 2024.
+1. Observatorio Español de las Drogas y las Adicciones. Encuesta sobre uso de drogas en Enseñanzas Secundarias en España (ESTUDES) 2025. Madrid: Ministerio de Sanidad; 2025.
 2. ESPAD Group. *ESPAD Report 2024: results from the European School Survey Project on Alcohol and Other Drugs*. Lisboa: EUDA; 2025.
 3. WHO Regional Office for Europe. *A focus on adolescent substance use in Europe, central Asia and Canada. Health Behaviour in School-aged Children international report from the 2021/2022 survey*. Copenhague: OMS; 2024.
 4. World Health Organization. *WHO global report on trends in prevalence of tobacco use 2000–2030*. Ginebra: OMS; 2024.

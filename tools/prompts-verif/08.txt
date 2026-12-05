@@ -1,0 +1,1 @@
+Lee /home/user/pediatripedia/tools/prompt-verif.txt y cúmplelo. Tus archivos de dudas: tools/dudas/24.txt, tools/dudas/44.txt, tools/dudas/64.txt, tools/dudas/84.txt.

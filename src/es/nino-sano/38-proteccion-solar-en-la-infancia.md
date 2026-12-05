@@ -135,7 +135,7 @@ Para una quemadura leve: sombra, compresas frescas, crema hidratante sin perfume
 ## Fuentes
 
 1. Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2024;74(3):229-63.
-2. International Agency for Research on Cancer (IARC). Código Europeo contra el Cáncer, 5.ª edición. Lyon: IARC; 2025.
+2. International Agency for Research on Cancer (IARC). Código Europeo contra el Cáncer, 5.ª edición. Lyon: IARC; 2026.
 3. World Health Organization. Radiation: the ultraviolet (UV) index y Global Solar UV Index: a practical guide. Ginebra: OMS (consultado en 2026).
 4. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2024 (capítulos sobre fotosensibilidad y lesiones por el sol).
 5. American Academy of Pediatrics. Sun safety: information for parents about sunburn and sunscreen (HealthyChildren.org, consultada en 2026).

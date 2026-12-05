@@ -115,7 +115,7 @@ Varios antihistamínicos de segunda generación (como la loratadina o la cetiriz
 ## Fuentes
 
 1. Zuberbier T, Abdul Latiff AH, Abuzakouk M, et al. The international EAACI/GA²LEN/EuroGuiDerm/APAAACI guideline for the definition, classification, diagnosis, and management of urticaria. *Allergy*. 2022;77:734-66.
-2. ARIA-EAACI Guideline Panel. Allergic Rhinitis and its Impact on Asthma (ARIA)-EAACI guidelines 2024-2025 revision. Part II: guidelines on oral and ocular treatments. *Allergy*. 2025.
+2. ARIA-EAACI Guideline Panel. Allergic Rhinitis and its Impact on Asthma (ARIA)-EAACI guidelines 2024-2025 revision. Part II: guidelines on oral and ocular treatments. 2025.
 3. Golden DBK, Wang J, Waserman S, et al. Anaphylaxis: a 2023 practice parameter update. *Ann Allergy Asthma Immunol*. 2024;132(2):124-76.
 4. Muraro A, Worm M, Alviani C, et al. EAACI guidelines: anaphylaxis (2021 update). *Allergy*. 2022;77(2):357-77.
 5. U.S. Food and Drug Administration. FDA requires warning about rare but severe itching after stopping long-term use of oral allergy medicines cetirizine or levocetirizine. Drug Safety Communication. Mayo de 2025.

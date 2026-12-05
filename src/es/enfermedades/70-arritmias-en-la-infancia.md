@@ -189,7 +189,7 @@ La enfermera de pediatría hace e interpreta de forma básica el ECG, toma la fr
 ## Fuentes
 
 1. Djakow J, Turner NM, Skellett S, et al. [European Resuscitation Council Guidelines 2025: Paediatric Life Support](https://doi.org/10.1016/j.resuscitation.2025.110767). *Resuscitation*. 2025;215(Suppl 1):110767.
-2. Lampert R, et al. 2024 HRS expert consensus statement on arrhythmias in the athlete: evaluation, treatment, and return to play. *Heart Rhythm*. 2024.
+2. Lampert R, et al. 2024 HRS expert consensus statement on arrhythmias in the athlete: evaluation, treatment, and return to play. *Heart Rhythm*. 2024;21(10):e151-e252.
 3. Zeppenfeld K, et al. 2022 ESC Guidelines for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death. *Eur Heart J*. 2022;43:3997-4126.
 4. Brugada J, Blom N, et al. Pharmacological and non-pharmacological therapy for arrhythmias in the pediatric population: EHRA and AEPC-Arrhythmia Working Group joint consensus statement. *Europace*. 2013;15:1337-82.
 5. Schwartz PJ, et al. Prevalence of the congenital long-QT syndrome. *Circulation*. 2009;120:1761-7.

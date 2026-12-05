@@ -54,7 +54,7 @@ Los niños pasan la mayor parte del día bajo techo.
 
 - **Mercurio**: el pescado es muy saludable y debe formar parte de la [alimentación infantil](../alimentacion-saludable-en-la-infancia-y-la-adolescencia/), pero los grandes depredadores acumulan metilmercurio. La AESAN recomienda que los **menores de 10 años eviten el pez espada, el tiburón, el atún rojo y el lucio**, y que entre los 10 y los 14 años los limiten. Las especies pequeñas (sardina, boquerón, merluza, salmón) son buenas opciones.
 - **Agua**: la de la red pública en España está controlada. El **agua de pozo** sin análisis no debe usarse para preparar biberones: puede contener **nitratos**, peligrosos en lactantes pequeños, y microorganismos.
-- **Arsénico en el arroz**: las autoridades europeas desaconsejan las bebidas de arroz en menores de 6 años y recomiendan variar los cereales.
+- **Arsénico en el arroz**: la Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) desaconseja las bebidas de arroz en menores de 6 años y recomiendan variar los cereales.
 - **Pesticidas**: lavar bien la fruta y la verdura y variar la dieta; en casa, evitar insecticidas domésticos innecesarios.
 
 ## Disruptores endocrinos y plásticos
@@ -106,7 +106,7 @@ Los **espacios verdes** cercanos a casa y al colegio se asocian a más [activida
 2. Health Effects Institute, UNICEF. *State of Global Air 2024*. Boston: HEI; 2024. Disponible en [stateofglobalair.org](https://www.stateofglobalair.org/).
 3. Organización Mundial de la Salud. *WHO global air quality guidelines: particulate matter (PM2.5 and PM10), ozone, nitrogen dioxide, sulfur dioxide and carbon monoxide*. Ginebra: OMS; 2021.
 4. Directiva (UE) 2024/2881 del Parlamento Europeo y del Consejo, relativa a la calidad del aire ambiente y a una atmósfera más limpia en Europa. *Diario Oficial de la Unión Europea*; 2024.
-5. Romanello M, et al. The 2024 report of the Lancet Countdown on health and climate change. *Lancet*. 2024.
+5. Romanello M, et al. The 2024 report of the Lancet Countdown on health and climate change. *Lancet*. 2024;404(10465):1847-96.
 6. Sunyer J, et al. Association between traffic-related air pollution in schools and cognitive development in primary school children: a prospective cohort study. *PLoS Med*. 2015;12:e1001792.
 7. American Academy of Pediatrics, Council on Environmental Health. Etzel RA, Balk SJ, eds. *Pediatric Environmental Health*. 4.ª ed. Itasca (IL): AAP; 2019.
 8. Centers for Disease Control and Prevention. Blood lead reference value. Atlanta: CDC; 2021.

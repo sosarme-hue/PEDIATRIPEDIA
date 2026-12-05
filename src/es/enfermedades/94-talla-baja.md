@@ -48,7 +48,7 @@ Se calcula con la talla de los padres: **(talla del padre + talla de la madre + 
 - Por definición, **2-3 de cada 100 niños** están por debajo del percentil 3. Es uno de los motivos más frecuentes de derivación a la endocrinología pediátrica en España.
 - En las series de consulta, alrededor de **ocho de cada diez** niños derivados por talla baja tienen una **variante normal** del crecimiento.
 - El **déficit de hormona de crecimiento** aparece en torno a 1 de cada 3.500-4.000 niños; el **síndrome de Turner**, en 1 de cada 2.000-2.500 niñas nacidas; la **acondroplasia**, en alrededor de 1 de cada 25.000 nacimientos.
-- En el **mundo**, la causa principal de talla baja sigue siendo la **desnutrición crónica** (retraso del crecimiento, *stunting*), que según UNICEF, OMS y el Banco Mundial afectaba a unos 150 millones de menores de 5 años en 2022 (ver [desnutrición infantil](../../nino-sano/desnutricion-infantil/)).
+- En el **mundo**, la causa principal de talla baja sigue siendo la **desnutrición crónica** (retraso del crecimiento, *stunting*), que según UNICEF, OMS y el Banco Mundial afectaba a unos 148 millones de menores de 5 años en 2022 (ver [desnutrición infantil](../../nino-sano/desnutricion-infantil/)).
 
 ## Causas
 
@@ -121,7 +121,7 @@ Una dieta sin gluten en la celiaquía, la levotiroxina en el hipotiroidismo o me
 
 ### Hormona de crecimiento (GH)
 
-Se administra en **inyección subcutánea**: la formulación clásica, a diario por la noche; desde 2022 hay en Europa **formulaciones semanales** (somatrogón, somapacitán, lonapegsomatropina). Según una revisión de 2025, el somatrogón es la de acción prolongada comercializada en España para niños desde los 3 años con déficit de GH. La dosis depende del peso o la superficie corporal y la ajusta la endocrinología.
+Se administra en **inyección subcutánea**: la formulación clásica, a diario por la noche; desde 2022 hay en Europa **formulaciones semanales** (somatrogón, somapacitán, lonapegsomatropina). Su disponibilidad y financiación en España son más limitadas que las de la GH diaria y deben consultarse en CIMA y con la unidad de endocrinología. La dosis depende del peso o la superficie corporal y la ajusta la endocrinología.
 
 En España, su uso con financiación pública se rige por los **criterios del Comité Asesor para la Hormona de Crecimiento** del Ministerio de Sanidad. Las indicaciones pediátricas autorizadas en Europa son:
 
@@ -140,7 +140,7 @@ En Estados Unidos también se autoriza en la **talla baja idiopática** y el sí
 
 ### Displasias esqueléticas
 
-En la **acondroplasia**, el **vosoritide** (inyección diaria, autorizado en la Unión Europea en 2021) aumenta la velocidad de crecimiento. En 2026 se publicó en el *N Engl J Med* el ensayo de fase 3 **PROPEL 3** con **infigratinib oral**, que aumentó la velocidad de crecimiento unos **2,1 cm al año** frente a placebo; su autorización está en trámite.
+En la **acondroplasia**, el **vosoritide** (inyección diaria, autorizado en la Unión Europea en 2021) aumenta la velocidad de crecimiento. En 2026 se publicó en el *N Engl J Med* el ensayo de fase 3 **PROPEL 3** con **infigratinib oral**, que aumentó la velocidad de crecimiento en torno a **1,7-2 cm al año** más que con placebo; su autorización está en trámite.
 
 ### Lo que no funciona
 
@@ -188,15 +188,14 @@ Los niños con talla baja familiar o retraso constitucional **no necesitan trata
 
 ## Fuentes
 
-1. Revisión sobre las formulaciones de hormona de crecimiento de acción prolongada y su uso en España. *Front Endocrinol*. 2025;16:1718161.
-2. Ensayo PROPEL 3: infigratinib oral en niños con acondroplasia. *N Engl J Med*. 2026.
-3. Grimberg A, et al. Guidelines for growth hormone and insulin-like growth factor-I treatment in children and adolescents: growth hormone deficiency, idiopathic short stature, and primary insulin-like growth factor-I deficiency. *Horm Res Paediatr*. 2016;86:361-97.
-4. Gravholt CH, et al. Clinical practice guidelines for the care of girls and women with Turner syndrome. *Eur J Endocrinol*. 2024;190:G53-G151.
-5. Carrascosa A, et al. Estudios Españoles de Crecimiento 2010. Fundación Faustino Orbegozo / Sociedad Española de Endocrinología Pediátrica.
-6. Ministerio de Sanidad. [Comité Asesor para la Hormona de Crecimiento y sustancias relacionadas](https://www.sanidad.gob.es/).
-7. Organización Mundial de la Salud. [Patrones de crecimiento infantil](https://www.who.int/tools/child-growth-standards).
-8. UNICEF, OMS, Banco Mundial. [Joint Child Malnutrition Estimates, edición 2023](https://data.unicef.org/resources/jme-report-2023/).
-9. Savarirayan R, et al. Once-daily, subcutaneous vosoritide therapy in children with achondroplasia: a randomised, double-blind, phase 3, placebo-controlled, multicentre trial. *Lancet*. 2020;396:684-92.
-10. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas de somatropina y análogos](https://cima.aemps.es/).
+1. Ensayo PROPEL 3: infigratinib oral en niños con acondroplasia. *N Engl J Med*. 2026.
+2. Grimberg A, et al. Guidelines for growth hormone and insulin-like growth factor-I treatment in children and adolescents: growth hormone deficiency, idiopathic short stature, and primary insulin-like growth factor-I deficiency. *Horm Res Paediatr*. 2016;86:361-97.
+3. Gravholt CH, et al. Clinical practice guidelines for the care of girls and women with Turner syndrome. *Eur J Endocrinol*. 2024;190:G53-G151.
+4. Carrascosa A, et al. Estudios Españoles de Crecimiento 2010. Fundación Faustino Orbegozo / Sociedad Española de Endocrinología Pediátrica.
+5. Ministerio de Sanidad. [Comité Asesor para la Hormona de Crecimiento y sustancias relacionadas](https://www.sanidad.gob.es/).
+6. Organización Mundial de la Salud. [Patrones de crecimiento infantil](https://www.who.int/tools/child-growth-standards).
+7. UNICEF, OMS, Banco Mundial. [Joint Child Malnutrition Estimates, edición 2023](https://data.unicef.org/resources/jme-report-2023/).
+8. Savarirayan R, et al. Once-daily, subcutaneous vosoritide therapy in children with achondroplasia: a randomised, double-blind, phase 3, placebo-controlled, multicentre trial. *Lancet*. 2020;396:684-92.
+9. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas de somatropina y análogos](https://cima.aemps.es/).
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

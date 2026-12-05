@@ -113,7 +113,7 @@ La **GINA** (informes 2024 y 2025) recomienda en adolescentes y adultos usar com
 
 ## Seguimiento: la revisión que evita la siguiente crisis
 
-Las guías recomiendan **revisar al niño con su pediatra pocos días después** de una crisis que requirió atención urgente (la BTS/SIGN propone dentro de los dos días laborables siguientes). En esa consulta:
+Las guías recomiendan **revisar al niño con su pediatra pocos días después** de una crisis que requirió atención urgente (la guía BTS/SIGN de 2019 proponía hacerlo dentro de los dos días laborables siguientes). En esa consulta:
 
 - Se comprueba la **técnica inhalatoria** y la **adherencia**.
 - Se valora si hay que **subir el tratamiento de fondo**.

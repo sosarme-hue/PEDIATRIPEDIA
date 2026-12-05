@@ -123,7 +123,7 @@ There is no effective antiviral for most of the viruses involved; treatment focu
 
 ## Care at home
 
-- **Rest from sport**: no competitive sport or intense exercise for the period advised, usually **3 to 6 months**, even if the child feels well. Return is decided after repeat tests (echocardiography, Holter, exercise test and often MRI), as recommended by the ESC (2025) and the Heart Rhythm Society (Lampert, 2024). See [physical activity and play](../../nino-sano/actividad-fisica-y-juego/).
+- **Rest from sport**: no competitive sport or intense exercise for the period advised, even if the child feels well: the 2025 ESC guideline advises **at least one month** and, in any case, until complete remission (symptoms, biomarkers and imaging back to normal), so it is often several months. Return is decided after repeat tests (echocardiography, Holter, exercise test and often MRI), as recommended by the ESC (2025) and the Heart Rhythm Society (Lampert, 2024). See [physical activity and play](../../nino-sano/actividad-fisica-y-juego/).
 - **Everyday activity** (going to school, walking) is usually allowed.
 - Give **medicines** exactly as prescribed and do not stop them without advice.
 - Watch for **warning signs** (below) and attend follow-up appointments.

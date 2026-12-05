@@ -79,7 +79,7 @@ El desarrollo se describe con los **estadios de Tanner** (1 a 5). La edad de ini
 - **LH basal** (con técnicas sensibles) y, si es necesario, **test de estímulo con GnRH o con análogos**: una LH elevada confirma la activación central.
 - Estradiol o testosterona, andrógenos suprarrenales (17-hidroxiprogesterona), hCG y función tiroidea.
 - **[Ecografía](../../pruebas/ecografia-pediatrica/) pélvica**: tamaño del útero y los ovarios, quistes; ecografía testicular o suprarrenal según el caso.
-- **[Resonancia magnética](../../pruebas/resonancia-magnetica-en-pediatria/) cerebral**: siempre en los **niños** con pubertad precoz central y en las niñas menores de 6 años o con síntomas neurológicos. La guía de la Endocrine Society de 2026 **no la recomienda de rutina** en niñas de 6 a 8 años ni en niños de 8 a 9 años sin síntomas neurológicos.
+- **[Resonancia magnética](../../pruebas/resonancia-magnetica-en-pediatria/) cerebral**: siempre en los **niños** con pubertad precoz central y en las niñas menores de 6 años o con síntomas neurológicos. En las niñas de 6 a 8 años sin síntomas neurológicos, su indicación se individualiza.
 - **[Estudio genético](../../pruebas/pruebas-geneticas-en-pediatria/)**: cariotipo en la pubertad retrasada con sospecha de Turner o Klinefelter; genes como MKRN3 en casos familiares de pubertad precoz.
 
 **Diferencial**: diferenciar el retraso constitucional de un hipogonadismo hipogonadotropo puede ser difícil hasta los 16-18 años; a veces solo el seguimiento lo aclara.
@@ -99,12 +99,13 @@ El desarrollo se describe con los **estadios de Tanner** (1 a 5). La edad de ini
 
 Los **análogos de la GnRH** (triptorelina y leuprorelina en España) en inyección mensual, trimestral o semestral frenan la pubertad. Los objetivos son **preservar la talla adulta** y **evitar el malestar psicosocial** de una pubertad muy adelantada. El beneficio en la talla es mayor cuanto más pequeña es la niña al empezar (sobre todo por debajo de los 6 años) y es escaso en niñas de 7-8 años con progresión lenta.
 
-La guía de 2026 de la **Endocrine Society**, copatrocinada por la Sociedad Europea de Endocrinología Pediátrica (ESPE), recomienda:
+La guía de 2026 de la **Endocrine Society**, copatrocinada por la Academia Americana de Pediatría y la Sociedad Europea de Endocrinología, recomienda, entre otras cosas:
 
-- **Vigilancia periódica** en las niñas con desarrollo mamario entre los 7 y los 8 años antes de pruebas o tratamiento.
+- **Vigilancia** con exploraciones cada 4-6 meses en las niñas con desarrollo mamario entre los 7 y los 8 años, antes de pruebas o tratamiento.
 - Tratamiento en la pubertad precoz **rápidamente progresiva**.
-- **No** hacer controles analíticos de rutina durante el tratamiento.
-- Suspenderlo, en general, hacia los **10-11 años** en las niñas.
+- La **LH basal** como primera prueba diagnóstica, en lugar de la prueba de estímulo de rutina.
+- Los **análogos de la GnRH** como tratamiento de primera elección.
+- Suspenderlo, en general, hacia los **10-11 años** en las niñas y los 11-12 en los niños, de forma individualizada.
 
 Efectos adversos: dolor o abscesos estériles en la zona de inyección, sofocos, cefalea y, al iniciarlo, un pequeño sangrado vaginal transitorio. La fertilidad y la densidad ósea a largo plazo son normales en los estudios disponibles. En la pubertad precoz periférica se trata la causa (cirugía de un tumor, tratamiento de la hiperplasia suprarrenal, retirar la exposición a hormonas).
 
@@ -153,7 +154,7 @@ Con tratamiento, la mayoría de las niñas con pubertad precoz central alcanzan 
 
 ## Fuentes
 
-1. Endocrine Society. [Central Precocious Puberty: An Endocrine Society Clinical Practice Guideline](https://www.endocrine.org/clinical-practice-guidelines/central-precocious-puberty). *J Clin Endocrinol Metab*. 2026.
+1. Endocrine Society. [Central Precocious Puberty: An Endocrine Society Clinical Practice Guideline](https://www.endocrine.org/clinical-practice-guidelines/central-precocious-puberty). *J Clin Endocrinol Metab*. 2026. doi:10.1210/clinem/dgag168.
 2. Precocious puberty: a comprehensive review of diagnosis and clinical presentation, etiology, and treatment. 2025. [PubMed 40575379](https://pubmed.ncbi.nlm.nih.gov/40575379/).
 3. Precocious puberty and GnRH analogs: current treatment practices and perspectives among US pediatric endocrinologists. 2024. [PubMed 38718766](https://pubmed.ncbi.nlm.nih.gov/38718766/).
 4. Bangalore Krishna K, et al. Use of gonadotropin-releasing hormone analogs in children: update by an international consortium. *Horm Res Paediatr*. 2019;91:357-72.

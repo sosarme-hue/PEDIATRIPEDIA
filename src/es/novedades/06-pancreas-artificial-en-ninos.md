@@ -97,7 +97,7 @@ Para la historia del tratamiento, ver [la insulina y los niños con diabetes](..
 1. Breton MD, Kanapka LG, Beck RW, et al. A randomized trial of closed-loop control in children with type 1 diabetes. *N Engl J Med*. 2020;383:836-45.
 2. Ware J, Allen JM, Boughton CK, et al. Randomized trial of closed-loop control in very young children with type 1 diabetes (KidsAP). *N Engl J Med*. 2022;386:209-19.
 3. Wadwa RP, Reed ZW, Buckingham BA, et al. Trial of hybrid closed-loop control in young children with type 1 diabetes (PEDAP). *N Engl J Med*. 2023;388:991-1001.
-4. Bionic Pancreas Research Group; Russell SJ, Beck RW, et al. Multicenter, randomized trial of a bionic pancreas in type 1 diabetes. *N Engl J Med*. 2022;387:869-81.
+4. Bionic Pancreas Research Group; Russell SJ, Beck RW, et al. Multicenter, randomized trial of a bionic pancreas in type 1 diabetes. *N Engl J Med*. 2022;387.
 5. Burnside MJ, Lewis DM, Crocket HR, et al. Open-source automated insulin delivery in type 1 diabetes (CREATE). *N Engl J Med*. 2022;387.
 6. Boughton CK, Allen JM, Ware J, et al. Closed-loop therapy and preservation of C-peptide secretion in type 1 diabetes (CLOuD). *NEJM Evid*. 2022.
 7. Battelino T, Danne T, Bergenstal RM, et al. Clinical targets for continuous glucose monitoring data interpretation: recommendations from the international consensus on time in range. *Diabetes Care*. 2019;42:1593-603.

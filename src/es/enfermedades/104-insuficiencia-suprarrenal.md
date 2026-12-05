@@ -74,7 +74,7 @@ Estos [análisis](../../pruebas/analisis-de-sangre-en-la-infancia/) pueden inici
 
 ### Buscar la causa
 
-- **17-hidroxiprogesterona** y estudio genético para la hiperplasia suprarrenal congénita (que en varias comunidades autónomas forma parte del [cribado neonatal](../../neonatologia/cribado-neonatal-de-metabolopatias/)).
+- **17-hidroxiprogesterona** y estudio genético para la hiperplasia suprarrenal congénita (incluida en el [cribado neonatal](../../neonatologia/cribado-neonatal-de-metabolopatias/) de la prueba del talón del Sistema Nacional de Salud).
 - **Anticuerpos anti-21-hidroxilasa** (autoinmune).
 - **Ácidos grasos de cadena muy larga** en todo varón con insuficiencia primaria sin causa clara (adrenoleucodistrofia).
 - **Resonancia de la hipófisis** y estudio de otras hormonas en la secundaria.
@@ -185,7 +185,7 @@ En un niño sin diagnóstico, consulta si hay **cansancio y pérdida de peso** d
 4. Husebye ES, et al. Adrenal insufficiency. *Lancet*. 2021;397:613-29.
 5. Kliegman RM, St Geme JW, et al., eds. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2024. Capítulos de la glándula suprarrenal.
 6. European Medicines Agency. [Alkindi (hidrocortisona en gránulos): información del medicamento](https://www.ema.europa.eu/en/medicines/human/EPAR/alkindi).
-7. Comité Asesor de Vacunas de la AEP. [Calendario de vacunaciones de la AEP 2026](https://vacunasaep.org/).
+7. Comité Asesor de Vacunas de la AEP. [Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026](https://vacunasaep.org/). *An Pediatr*. 2026;104(1).
 8. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas de hidrocortisona y fludrocortisona](https://cima.aemps.es/).
 
 *Fuentes revisadas en diciembre de 2026.*

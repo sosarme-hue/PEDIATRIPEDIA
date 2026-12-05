@@ -116,7 +116,7 @@ Se decide en un **comité multidisciplinar** de un centro con oncología y neuro
   - **Dabrafenib más trametinib** en gliomas de bajo grado con *BRAF* V600E: en un ensayo de fase 2 (Bouffet y colaboradores, *N Engl J Med*, 2023) mejoraron la respuesta frente a la quimioterapia clásica, con mejor tolerancia.
   - **Tovorafenib** en gliomas de bajo grado con alteraciones de *BRAF* que recaen (ensayo FIREFLY-1, Kilburn y colaboradores, *Nature Medicine*, 2024); la FDA lo aprobó en 2024.
   - **Inhibidores de MEK** en gliomas asociados a neurofibromatosis tipo 1 y **everolimus** en los astrocitomas de la esclerosis tuberosa.
-- En el **glioma difuso de línea media** se investigan nuevos fármacos (como la dordaviprona, dirigida a la alteración *H3 K27M*) e inmunoterapias, y se recomienda ofrecer ensayos clínicos.
+- En el **glioma difuso de línea media** la FDA concedió en 2025 una aprobación acelerada a la **dordaviprona** para los tumores con la alteración *H3 K27M* que progresan tras el tratamiento previo; se investigan otros fármacos e inmunoterapias, y se recomienda ofrecer ensayos clínicos.
 
 ### Efectos adversos
 

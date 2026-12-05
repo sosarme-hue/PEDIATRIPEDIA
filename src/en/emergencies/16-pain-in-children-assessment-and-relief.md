@@ -141,7 +141,7 @@ Pain lasting more than three months is a problem in its own right. It is managed
 
 ## Sources
 
-1. Comité Asesor de Vacunas de la AEP. [Calendario de vacunaciones de la Asociación Española de Pediatría: recomendaciones 2026](https://vacunasaep.org/) and online vaccine manual: chapter on pain and vaccination.
+1. Comité Asesor de Vacunas de la AEP. [Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026](https://vacunasaep.org/) and online vaccine manual: chapter on pain and vaccination.
 2. Ministerio de Sanidad. [Calendario común de vacunación e inmunización a lo largo de toda la vida 2026](https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/).
 3. World Health Organization. Reducing pain at the time of vaccination: WHO position paper. *Wkly Epidemiol Rec*. 2015;90(39):505-10.
 4. World Health Organization. Guidelines on the management of chronic pain in children. 2020.

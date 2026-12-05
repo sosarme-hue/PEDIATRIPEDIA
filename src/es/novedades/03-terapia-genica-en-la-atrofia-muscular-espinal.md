@@ -74,7 +74,7 @@ Para niños mayores, en los que la vía intravenosa supondría dosis muy altas d
 
 El gran mensaje de SPR1NT es que **el tiempo es neurona**: cuantas menos neuronas motoras se hayan perdido, mejor es el resultado. En la AME tipo 1, gran parte de las neuronas se pierde en las primeras semanas de vida.
 
-Por eso varios países europeos han incorporado la AME a la **prueba del talón** (ver [cribado neonatal de metabolopatías](../../neonatologia/cribado-neonatal-de-metabolopatias/)). La técnica detecta la **ausencia del exón 7 de SMN1** mediante una PCR en la misma gota de sangre. En **España**, varias comunidades autónomas empezaron programas piloto o de rutina entre 2023 y 2025, y el Ministerio de Sanidad ha impulsado su inclusión en la cartera común; conviene consultar la situación de cada comunidad.
+Por eso varios países europeos han incorporado la AME a la **prueba del talón** (ver [cribado neonatal de metabolopatías](../../neonatologia/cribado-neonatal-de-metabolopatias/)). La técnica detecta la **ausencia del exón 7 de SMN1** mediante una PCR en la misma gota de sangre. En **España**, varias comunidades autónomas empezaron programas piloto o de rutina en los últimos años, y la Comisión de Salud Pública del Consejo Interterritorial aprobó su incorporación al programa de cribado neonatal del Sistema Nacional de Salud, con una implantación progresiva; conviene consultar la situación de cada comunidad.
 
 Un resultado positivo en el cribado **no es todavía un diagnóstico**: se confirma con un estudio genético y se cuentan las copias de SMN2 (ver [pruebas genéticas en pediatría](../../pruebas/pruebas-geneticas-en-pediatria/)). El objetivo es empezar tratamiento en las **primeras semanas** de vida.
 
@@ -100,7 +100,7 @@ Un resultado positivo en el cribado **no es todavía un diagnóstico**: se confi
 2. Day JW, Finkel RS, Chiriboga CA, et al. Onasemnogene abeparvovec gene therapy for symptomatic infantile-onset spinal muscular atrophy in patients with two copies of SMN2 (STR1VE). *Lancet Neurol*. 2021;20:284-293.
 3. Mercuri E, Muntoni F, Baranello G, et al. Onasemnogene abeparvovec gene therapy for symptomatic infantile-onset spinal muscular atrophy type 1 (STR1VE-EU). *Lancet Neurol*. 2021;20:832-841.
 4. Strauss KA, Farrar MA, Muntoni F, et al. Onasemnogene abeparvovec for presymptomatic infants with two or three SMN2 copies at risk for spinal muscular atrophy (SPR1NT). *Nat Med*. 2022;28:1381-1389 y 1390-1397.
-5. Agencia Europea de Medicamentos (EMA). Zolgensma (onasemnogén abeparvovec): información de producto (EPAR), actualizaciones 2024-2025. ema.europa.eu
+5. Agencia Europea de Medicamentos (EMA). Zolgensma (onasemnogén abeparvovec): información de producto (EPAR). ema.europa.eu. Consultado en diciembre de 2026.
 6. AEMPS. Centro de Información de Medicamentos (CIMA): Zolgensma, Spinraza y Evrysdi. cima.aemps.es
-7. Ministerio de Sanidad. Programa de cribado neonatal del Sistema Nacional de Salud: actualización de la cartera común, 2024-2025. sanidad.gob.es
+7. Ministerio de Sanidad. Programa de cribado neonatal del Sistema Nacional de Salud. sanidad.gob.es. Consultado en diciembre de 2026.
 8. Mercuri E, Sumner CJ, Muntoni F, Darras BT, Finkel RS. Spinal muscular atrophy. *Nat Rev Dis Primers*. 2022;8:52.

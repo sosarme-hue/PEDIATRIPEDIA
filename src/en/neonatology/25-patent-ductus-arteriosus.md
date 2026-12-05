@@ -175,7 +175,7 @@ The term-born ductus cannot be prevented, apart from cases linked to rubella (MM
 2. Hundscheid T, Onland W, Kooi EMW, et al. Expectant management or early ibuprofen for patent ductus arteriosus (BeNeDuctus). *N Engl J Med*. 2023;388:980-90.
 3. Instituto Nacional de Estadística (Spain). [Vital statistics: births 2024](https://www.ine.es/). 2025.
 4. Ohuma EO, Moller AB, Bradley E, et al. National, regional, and global estimates of preterm birth in 2020, with trends from 2010. *Lancet*. 2023;402:1261-71.
-5. Mitra S, et al. Cochrane reviews on ibuprofen, indometacin and paracetamol for patent ductus arteriosus in preterm infants. [Cochrane Library](https://www.cochranelibrary.com/).
+5. Mitra S, de Boode WP, Weisz DE, Shah PS. Interventions for patent ductus arteriosus (PDA) in preterm infants: an overview of Cochrane systematic reviews. *Cochrane Database Syst Rev*. 2023;4:CD013588. [Cochrane Library](https://www.cochranelibrary.com/).
 6. Spanish Society of Neonatology (SENeo). [Protocols and the SEN1500 network](https://www.seneo.es/).
 7. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. Elsevier, current edition: chapter on patent ductus arteriosus.
 8. Ministerio de Sanidad (Spain). [Common vaccination and immunisation schedule throughout life 2026](https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/).

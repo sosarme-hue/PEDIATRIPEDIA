@@ -30,7 +30,7 @@ The [Convention on the Rights of the Child](../../historia/la-convencion-sobre-l
 
 ## How common it is
 
-- The **WHO** estimates that **nearly 3 in 4 children aged 2-4** regularly suffer physical punishment or psychological violence from caregivers, and that **1 in 5 women and 1 in 7 men** report having been sexually abused as a child.
+- The **WHO** estimates that **nearly 3 in 4 children aged 2-4** regularly suffer physical punishment or psychological violence from caregivers, and that **around 1 in 5 women** and a smaller but substantial proportion of men report having been sexually abused as a child.
 - **UNICEF** reported in 2024 that around **400 million children under 5** experience violent discipline at home, and that more than **370 million girls and women** alive today were raped or sexually assaulted before the age of 18.
 - In **Spain**, cases reported to protection services are recorded in the **Unified Register of Suspected Child Maltreatment (RUMI)** and in the Ministry's annual statistics bulletin; in the UK, each nation publishes child protection statistics. Reported figures are only **the tip of the iceberg**: most abuse never comes to light.
 

@@ -11,7 +11,7 @@ rel: nino-sano/sueno-infantil, enfermedades/hipertrofia-de-amigdalas-y-adenoides
 **In brief**
 
 - **What it is:** A group of problems that disturb the amount, quality or timing of a child's sleep, or cause abnormal behaviour at night: insomnia, breathing disorders (snoring and apnoea), parasomnias (sleepwalking, night terrors, nightmares), movement disorders (restless legs), circadian rhythm disorders and hypersomnias such as narcolepsy.
-- **How common it is:** Between a quarter and a third of children have a sleep problem at some point; behavioural insomnia affects **20-30%** of infants and pre-school children (European guidance by Bruni and colleagues, 2024), and the figure is much higher in children with ADHD, autism or intellectual disability.
+- **How common it is:** Between a quarter and a third of children have a sleep problem at some point; behavioural insomnia is the most common problem in infants and pre-school children (around one in four in classic studies), and the figure is much higher in children with ADHD, autism or intellectual disability.
 - **Symptoms or how it is found:** Trouble falling asleep or frequent waking, snoring with pauses, unusual behaviour during sleep, daytime sleepiness, irritability, poor concentration. It is picked up with simple questions at check-ups (the BEARS questionnaire) and a two-week **sleep diary**.
 - **Treatment and follow-up:** Routines and behavioural measures in most cases; specific treatment depending on the cause (removal of tonsils and adenoids for apnoea, iron if levels are low, melatonin in selected cases and always under medical supervision).
 - **When to get help:** See your GP or paediatrician if the problem lasts weeks and affects the child or the family, if they snore with breathing pauses or fall asleep during the day. Go to A&E or call **112 (in Europe, or your local emergency number)** if there are **breathing pauses with a bluish colour**, a **seizure** or a night-time episode with **injury** or that does not stop.
@@ -35,7 +35,7 @@ The International Classification of Sleep Disorders (ICSD-3-TR, American Academy
 
 ## How common it is
 
-- Classic population studies put sleep problems at **25-40%** of children. **Behavioural insomnia** affects 20-30% of infants and pre-school children, according to the European guidance by Bruni and colleagues (*Eur J Pediatr*, 2024).
+- Classic population studies put sleep problems at **25-40%** of children. **Behavioural insomnia** is the most common disorder in infants and pre-school children: in classic studies it affects roughly one in four.
 - **Habitual snoring** is common, whereas **obstructive sleep apnoea** affects roughly **1-5%** of children, peaking between 2 and 8 years.
 - **Sleepwalking** occurs at some point in many school-age children and **night terrors** are typical of pre-schoolers; they almost always disappear with age.
 - **Delayed sleep phase syndrome** affects a substantial proportion of teenagers, encouraged by screens and early school start times.

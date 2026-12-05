@@ -109,7 +109,7 @@ A partir de los **6 años**, cuando los síntomas causan dificultades importante
 
 Más detalles en [metilfenidato y otros fármacos para el TDAH](../../farmacos/metilfenidato-y-otros-farmacos-para-el-tdah/). Las **dosis dependen del peso y de la respuesta**, las ajusta el médico de forma gradual y deben consultarse en la ficha técnica (CIMA, AEMPS).
 
-**Efectos adversos y controles**: pérdida de apetito, dificultad para dormir, dolor de cabeza o de barriga, irritabilidad al pasar el efecto y, en algunos niños, **menor ganancia de peso y talla**. Los fármacos aumentan ligeramente la **frecuencia cardiaca y la tensión arterial**; los estudios recientes (metaanálisis en red en *Lancet Psychiatry*, 2025; estudio sueco de Zhang y colaboradores en *JAMA Psychiatry*, 2024) apoyan vigilarlas en cada revisión, sobre todo en tratamientos largos. Por eso se controlan **peso, talla, tensión arterial y pulso** antes de empezar y periódicamente.
+**Efectos adversos y controles**: pérdida de apetito, dificultad para dormir, dolor de cabeza o de barriga, irritabilidad al pasar el efecto y, en algunos niños, **menor ganancia de peso y talla**. Los fármacos aumentan ligeramente la **frecuencia cardiaca y la tensión arterial**; los estudios recientes (metaanálisis en red de Farhat y colaboradores en *Lancet Psychiatry*, 2025, con 102 ensayos; estudio sueco de Zhang y colaboradores en *JAMA Psychiatry*, 2024) apoyan vigilarlas en cada revisión, sobre todo en tratamientos largos. Por eso se controlan **peso, talla, tensión arterial y pulso** antes de empezar y periódicamente.
 
 **Beneficios más allá de los síntomas**: en grandes registros nórdicos, el tratamiento farmacológico se asocia a **menos accidentes, lesiones, delitos y consumo de sustancias**, y un estudio sueco (Li y colaboradores, *JAMA*, 2024) lo asoció a una menor mortalidad, sobre todo por causas no naturales.
 
@@ -167,7 +167,7 @@ Con apoyo adecuado, la mayoría de los niños con TDAH estudia, trabaja y constr
 7. Faraone SV, et al. The World Federation of ADHD International Consensus Statement: 208 evidence-based conclusions about the disorder. *Neurosci Biobehav Rev*. 2021;128:789-818.
 8. Li L, et al. ADHD pharmacotherapy and mortality in individuals with ADHD. *JAMA*. 2024;331(10):850-60.
 9. Zhang L, et al. Attention-deficit/hyperactivity disorder medications and long-term risk of cardiovascular diseases. *JAMA Psychiatry*. 2024;81(2):178-87.
-10. Metaanálisis en red sobre los efectos cardiovasculares de los fármacos para el TDAH en niños, adolescentes y adultos. *Lancet Psychiatry*. 2025.
+10. Farhat LC, et al. Comparative cardiovascular safety of medications for attention-deficit hyperactivity disorder in children, adolescents, and adults: a systematic review and network meta-analysis. *Lancet Psychiatry*. 2025;12(5):355-65.
 11. Ahlqvist VH, et al. Acetaminophen use during pregnancy and children's risk of autism, ADHD, and intellectual disability. *JAMA*. 2024;331(14):1205-14.
 12. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: Centro de Información online de Medicamentos](https://cima.aemps.es/).
 

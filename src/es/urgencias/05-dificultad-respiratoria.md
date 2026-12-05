@@ -67,7 +67,7 @@ La frecuencia respiratoria normal baja con la edad. Valores orientativos en repo
 | 1 a 5 años | 40 por minuto |
 | Mayores de 5 años | 30 por minuto aprox. |
 
-Son los umbrales de la OMS para sospechar neumonía en menores de 5 años; la fiebre y el llanto también aceleran la respiración, así que conviene contar con el niño tranquilo.
+Las tres primeras filas son los umbrales de la OMS para sospechar neumonía en menores de 5 años; la cifra para mayores de 5 años es solo orientativa; la fiebre y el llanto también aceleran la respiración, así que conviene contar con el niño tranquilo.
 
 ### Signos de esfuerzo
 

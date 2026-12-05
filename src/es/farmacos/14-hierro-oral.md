@@ -92,7 +92,7 @@ Errores frecuentes:
 
 - **Alimentación**: carne, pescado, huevo, legumbres y cereales enriquecidos, con alimentos ricos en vitamina C. El hierro de origen animal (hemo) se absorbe mejor que el vegetal. Por sí sola suele bastar para prevenir, pero no para corregir una anemia establecida.
 - **Otro preparado oral** con mejor sabor o tolerancia si el niño rechaza el primero.
-- **Hierro intravenoso** (en el hospital): cuando no se absorbe el oral (enfermedad celíaca activa, enfermedad inflamatoria intestinal), no se tolera, no funciona pese a buena adherencia o la anemia es grave con pérdidas continuas. Varios preparados intravenosos tienen autorización pediátrica.
+- **Hierro intravenoso** (en el hospital): cuando no se absorbe el oral (enfermedad celíaca activa, enfermedad inflamatoria intestinal), no se tolera, no funciona pese a buena adherencia o la anemia es grave con pérdidas continuas. La edad a partir de la cual está autorizado cada preparado intravenoso figura en su ficha técnica.
 - **Transfusión**: excepcional, en anemias muy graves con repercusión.
 
 ## En el centro de salud y cuándo derivar

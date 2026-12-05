@@ -139,7 +139,7 @@ After discharge, complete the treatment, attend follow-up appointments and watch
 
 ## Prevention
 
-- **Vaccines**: Spain's 2026 [childhood vaccination schedule](../../nino-sano/calendario-de-vacunacion-infantil/) includes vaccines against *Haemophilus influenzae* type b (the hexavalent vaccine), [pneumococcus and meningococcus](../../nino-sano/vacunas-frente-al-neumococo-y-el-meningococo/) (C, ACWY and B), influenza and chickenpox. The Spanish Paediatric Association's Vaccine Advisory Committee reviews its recommendations every year. The UK routine programme, overseen by UKHSA, includes Hib, pneumococcal, MenB and MenACWY vaccines.
+- **Vaccines**: Spain's 2026 [childhood vaccination schedule](../../nino-sano/calendario-de-vacunacion-infantil/) includes vaccines against *Haemophilus influenzae* type b (the hexavalent vaccine), [pneumococcus and meningococcus](../../nino-sano/vacunas-frente-al-neumococo-y-el-meningococo/) (B and ACWY), influenza and chickenpox. The Spanish Paediatric Association's Vaccine Advisory Committee reviews its recommendations every year. The UK routine programme, overseen by UKHSA, includes Hib, pneumococcal, MenB and MenACWY vaccines.
 - **Pregnancy and birth**: screening and prophylaxis for [group B streptococcus](../../neonatologia/infeccion-por-estreptococo-del-grupo-b-en-el-recien-nacido/).
 - **Hand hygiene** and wound care.
 - **Prudent antibiotic use** to curb resistance: see [prudent use of antibiotics](../../tratamientos/uso-prudente-de-antibioticos-en-la-infancia/).
@@ -169,9 +169,9 @@ Most children treated early make a full recovery. However, some survivors are le
 3. Weiss SL, et al. Surviving Sepsis Campaign international guidelines for the management of septic shock and sepsis-associated organ dysfunction in children. *Pediatr Crit Care Med*. 2020;21(2):e52-e106.
 4. Rudd KE, et al. Global, regional, and national sepsis incidence and mortality, 1990-2017. *Lancet*. 2020;395:200-11.
 5. European Resuscitation Council. [European Resuscitation Council Guidelines 2025: Paediatric Life Support](https://www.erc.edu/). *Resuscitation*. 2025.
-6. National Institute for Health and Care Excellence. [Suspected sepsis: recognition, diagnosis and early management (NG51)](https://www.nice.org.uk/guidance/ng51). Updated 2024.
+6. National Institute for Health and Care Excellence. [Suspected sepsis in under 16s: recognition, diagnosis and early management (NG254)](https://www.nice.org.uk/guidance/ng254). Replaces NG51 for under 16s.
 7. National Institute for Health and Care Excellence. [Fever in under 5s: assessment and initial management (NG143)](https://www.nice.org.uk/guidance/ng143).
-8. Comité Asesor de Vacunas de la AEP. [Calendario de vacunaciones de la Asociación Española de Pediatría: recomendaciones 2026](https://vacunasaep.org/).
+8. Comité Asesor de Vacunas de la AEP. [Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026](https://vacunasaep.org/). *An Pediatr*. 2026;104(1).
 9. Ministerio de Sanidad. [Calendario común de vacunación e inmunización a lo largo de toda la vida 2026](https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/).
 10. Sociedad Española de Urgencias de Pediatría (SEUP). [Protocolos diagnósticos y terapéuticos en urgencias de pediatría](https://seup.org/).
 

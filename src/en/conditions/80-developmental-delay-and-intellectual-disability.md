@@ -51,7 +51,7 @@ Current language is **"person with an intellectual disability"** (in the UK "lea
 
 ## Causes
 
-Thanks mainly to genetics, the cause is now identified in a growing proportion of children, which in some fully investigated series **exceeds half**.
+Thanks mainly to genetics, the cause is now identified in a growing proportion of children, especially in severe forms, where genetic testing has a much higher diagnostic yield than in mild ones.
 
 | Timing | Main causes |
 |---|---|
@@ -97,7 +97,7 @@ Other clues: abnormal **head circumference** (see [microcephaly and macrocephaly
 | **[Electroencephalogram](../../pruebas/electroencefalograma/)** | Suspected seizures or language regression | Epilepsy |
 | **Psychological assessment** | From age 5-6 (IQ and adaptive behaviour) | Confirms ID and its level, guides support |
 
-In July 2025 the American Academy of Pediatrics updated its clinical report on the genetic evaluation of the child with ID or GDD and recommended **exome or genome sequencing as a first-line test**, in line with the American College of Medical Genetics and Genomics. Knowing the cause helps anticipate health problems, offer the family **genetic counselling**, connect with condition-specific support groups and, sometimes, provide a specific treatment.
+In July 2025 the American Academy of Pediatrics updated its clinical report on the genetic evaluation of the child with ID or GDD (Rodan and colleagues): it advises choosing the test by clinical features when they point to a specific disorder and, otherwise, a broad genomic approach, with **exome or genome sequencing as a first-line test**, in line with the American College of Medical Genetics and Genomics. Knowing the cause helps anticipate health problems, offer the family **genetic counselling**, connect with condition-specific support groups and, sometimes, provide a specific treatment.
 
 ### Differential diagnosis
 
@@ -163,7 +163,7 @@ The outlook depends on the **cause** and the **level** of disability, but also o
 
 ## Sources
 
-1. American Academy of Pediatrics, Council on Genetics. Genetic evaluation of the child with intellectual disability or global developmental delay: clinical report. *Pediatrics*. 2025 (July).
+1. Rodan LH, Stoler J, Chen E, Geleske T; American Academy of Pediatrics, Council on Genetics. Genetic evaluation of the child with intellectual disability or global developmental delay: clinical report. *Pediatrics*. 2025 (July). doi:10.1542/peds.2025-072219.
 2. Manickam K, et al. Exome and genome sequencing for pediatric patients with congenital anomalies or intellectual disability: an evidence-based clinical guideline of the American College of Medical Genetics and Genomics (ACMG). *Genet Med*. 2021;23(11):2029-37.
 3. Srivastava S, et al. Meta-analysis and multidisciplinary consensus statement: exome sequencing is a first-tier clinical diagnostic test for individuals with neurodevelopmental disorders. *Genet Med*. 2019;21(11):2413-21.
 4. Maulik PK, et al. Prevalence of intellectual disability: a meta-analysis of population-based studies. *Res Dev Disabil*. 2011;32(2):419-36.

@@ -68,7 +68,7 @@ The study of birth defects also became more professional: malformation registrie
 - **A late withdrawal.** Grünenthal had received warnings of adverse effects (neuropathy) before 1961 and kept promoting the drug as harmless. In some countries, such as **Spain**, it stayed on the market well after the German withdrawal.
 - **Slow justice.** In Germany, the criminal trial of Grünenthal executives ended in 1970 without conviction, in exchange for a financial settlement that created a foundation for those affected. In the UK, compensation came in the 1970s after a long newspaper campaign. In Spain, the victims' association (AVITE) obtained a **royal decree providing financial support** in 2010; its civil claim against Grünenthal was finally rejected by the Supreme Court as time-barred. The company did not publicly apologise until **2012**.
 - **A return that demands vigilance.** Thalidomide turned out to be effective for a complication of **leprosy** (discovered in 1964) and, since the late 1990s, for **multiple myeloma**. It is used under mandatory pregnancy prevention programmes. In countries where it was handed out for leprosy without adequate controls, such as Brazil, affected children continued to be born.
-- **Lessons not fully learned.** In 2022-2023, syrups contaminated with diethylene glycol killed dozens of children in The Gambia, Indonesia and Uzbekistan, according to WHO alerts: the same toxin as in 1937.
+- **Lessons not fully learned.** In 2022-2023, syrups contaminated with diethylene glycol killed hundreds of children in The Gambia, Indonesia and Uzbekistan, according to WHO alerts: the same toxin as in 1937.
 
 ## Legacy today
 

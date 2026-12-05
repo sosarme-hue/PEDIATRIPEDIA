@@ -108,7 +108,7 @@ Spain is one of the few European countries where children's primary care is prov
 ## Sources
 
 1. Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida. Interterritorial Council of the National Health System. 2026.
-2. Comité Asesor de Vacunas de la AEP. Calendario de inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026. *An Pediatr (Barc)*. 2026.
+2. Comité Asesor de Vacunas e Inmunizaciones de la AEP. Vaccination and immunization schedule of the Pediatric Spanish Association: 2026 recommendations. *An Pediatr (Barc)*. 2026;104(1).
 3. PrevInfad/PAPPS. Recommendations for preventive activities in childhood and adolescence. AEPap; 2024-2025 updates. [previnfad.aepap.org](https://previnfad.aepap.org/).
 4. Royal Decree 1030/2006 of 15 September establishing the common service portfolio of the Spanish National Health System. BOE.
 5. Organic Law 8/2021 of 4 June on the comprehensive protection of children and adolescents against violence. BOE.

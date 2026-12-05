@@ -41,7 +41,7 @@ There are two consequences at birth:
 
 - **Worldwide and Europe:** a study of 18 birth defect surveillance programmes (Nassar and colleagues, *Birth Defects Res A*, 2012) found a prevalence of about **2.4 per 10,000 births**; European **EUROCAT** registries report similar figures.
 - **Spain:** with about 320,000 births a year (INE), around **70-90 cases a year** would be expected, treated in paediatric surgery departments of referral hospitals.
-- **United Kingdom:** with around 600,000 births a year, roughly 150 babies a year would be expected; care is concentrated in specialist neonatal surgical centres.
+- **United Kingdom:** with around 650,000 births a year, roughly 150 babies a year would be expected; care is concentrated in specialist neonatal surgical centres.
 - **Associated anomalies** occur in **about half** of children:
   - [Congenital heart disease](../cardiopatias-congenitas/): the most common and the most important for outlook.
   - **VACTERL** association (vertebral, anorectal, cardiac, tracheo-oesophageal, renal and limb anomalies).

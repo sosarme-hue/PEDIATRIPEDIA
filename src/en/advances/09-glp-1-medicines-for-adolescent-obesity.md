@@ -45,7 +45,7 @@ The dose is increased gradually to improve digestive tolerance. **We give no dos
 
 ### Liraglutide in children aged 6 to 11: SCALE Kids (2024-2025)
 
-**Fox and colleagues** (*NEJM*, presented in 2024 and published in 2025) enrolled **82 children aged 6 to 11** with obesity. After 56 weeks, BMI fell by **5.8%** with liraglutide and rose by **1.6%** with placebo. It is the first trial of a GLP-1 medicine in primary school-age children, although small and short.
+**Fox and colleagues** (*NEJM*, published online in September 2024) enrolled **82 children aged 6 to 11** with obesity. After 56 weeks, BMI fell by **5.8%** with liraglutide and rose by **1.6%** with placebo. It is the first trial of a GLP-1 medicine in primary school-age children, although small and short.
 
 ### Tirzepatide and youth-onset type 2 diabetes
 
@@ -94,7 +94,7 @@ For more common questions from families, see [my child is overweight](../../preg
 
 1. Kelly AS, Auerbach P, Barrientos-Perez M, et al. A randomized, controlled trial of liraglutide for adolescents with obesity. *N Engl J Med*. 2020;382:2117-2128.
 2. Weghuber D, Barrett T, Barrientos-Pérez M, et al. Once-weekly semaglutide in adolescents with obesity (STEP TEENS). *N Engl J Med*. 2022;387:2245-2257.
-3. Fox CK, Barrientos-Pérez M, Bomberg EM, et al. Liraglutide for children 6 to less than 12 years of age with obesity (SCALE Kids). *N Engl J Med*. 2025.
+3. Fox CK, Barrientos-Pérez M, Bomberg EM, et al. Liraglutide for children 6 to less than 12 years of age with obesity: a randomized trial (SCALE Kids). *N Engl J Med*. 2024.
 4. Hannon TS, et al. Tirzepatide in youth with type 2 diabetes (SURPASS-PEDS). *Lancet*. 2025.
 5. Hampl SE, Hassink SG, Skinner AC, et al. Clinical practice guideline for the evaluation and treatment of children and adolescents with obesity. *Pediatrics*. 2023;151(2):e2022060640.
 6. World Health Organization. Obesity and overweight. Fact sheet, 2024. who.int

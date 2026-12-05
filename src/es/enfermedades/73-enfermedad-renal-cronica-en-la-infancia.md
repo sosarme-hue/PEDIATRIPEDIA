@@ -172,7 +172,7 @@ La **transición** a la nefrología de adultos es un momento de riesgo de abando
 ## Fuentes
 
 1. KDIGO CKD Work Group. [KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease](https://kdigo.org/guidelines/ckd-evaluation-and-management/). *Kidney Int*. 2024;105(4S):S117-S314.
-2. Stevens PE, Levin A, et al. Executive summary of the KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD. *Kidney Int*. 2024;105(4):684-701.
+2. Levin A, Ahmed SB, Carrero JJ, et al. Executive summary of the KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease: known knowns and known unknowns. *Kidney Int*. 2024;105(4):684-701.
 3. Ten-year trends in epidemiology and outcomes of pediatric kidney replacement therapy in Europe: data from the ESPN/ERA-EDTA Registry. *Pediatr Nephrol*. 2021;36:2337-48.
 4. Areses Trapote R, et al. Epidemiología de la enfermedad renal crónica no terminal en la población pediátrica española. Proyecto REPIR II. *Nefrología*. 2010;30(5):508-17.
 5. ESCAPE Trial Group. Strict blood-pressure control and progression of renal failure in children. *N Engl J Med*. 2009;361:1639-50.

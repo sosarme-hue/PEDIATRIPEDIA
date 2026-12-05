@@ -161,7 +161,7 @@ The outlook for a lower-risk BRUE is **excellent**: the great majority of babies
 2. Merritt JL, et al. A framework for evaluation of the higher-risk infant after a brief resolved unexplained event. *Pediatrics*. 2019;144(2).
 3. Moon RY, et al. Sleep-related infant deaths: updated 2022 recommendations for reducing infant deaths in the sleep environment. *Pediatrics*. 2022;150(1):e2022057990.
 4. European Resuscitation Council. [European Resuscitation Council Guidelines 2025: Paediatric Life Support](https://www.erc.edu/). *Resuscitation*. 2025.
-5. Comité Asesor de Vacunas de la AEP. [Calendario de vacunaciones de la Asociación Española de Pediatría: recomendaciones 2026](https://vacunasaep.org/).
+5. Comité Asesor de Vacunas de la AEP. [Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026](https://vacunasaep.org/). *An Pediatr*. 2026;104(1).
 6. Ministerio de Sanidad. [Calendario común de vacunación e inmunización a lo largo de toda la vida 2026](https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/).
 7. Sociedad Española de Urgencias de Pediatría (SEUP). [Protocolos diagnósticos y terapéuticos en urgencias de pediatría](https://seup.org/).
 

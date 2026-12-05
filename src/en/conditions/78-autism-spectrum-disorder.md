@@ -78,7 +78,7 @@ Usual additional tests:
 
 ### Differential diagnosis and co-occurring conditions
 
-Autism must be distinguished from deafness, [language disorders](../trastornos-del-lenguaje-y-dislexia/), [global developmental delay](../retraso-del-desarrollo-y-discapacidad-intelectual/), social anxiety, selective mutism, the effects of severe emotional deprivation and some genetic syndromes. These often **coexist**: [intellectual disability](../retraso-del-desarrollo-y-discapacidad-intelectual/) (in around a third), [ADHD](../tdah/), [anxiety and depression](../ansiedad-y-depresion-en-la-infancia/), [epilepsy](../epilepsia-infantil/), [sleep disorders](../trastornos-del-sueno-en-la-infancia/), [constipation](../estrenimiento-infantil/) and selective eating.
+Autism must be distinguished from deafness, [language disorders](../trastornos-del-lenguaje-y-dislexia/), [global developmental delay](../retraso-del-desarrollo-y-discapacidad-intelectual/), social anxiety, selective mutism, the effects of severe emotional deprivation and some genetic syndromes. These often **coexist**: [intellectual disability](../retraso-del-desarrollo-y-discapacidad-intelectual/) (in around a third or more), [ADHD](../tdah/), [anxiety and depression](../ansiedad-y-depresion-en-la-infancia/), [epilepsy](../epilepsia-infantil/), [sleep disorders](../trastornos-del-sueno-en-la-infancia/), [constipation](../estrenimiento-infantil/) and selective eating.
 
 ## Treatment and support
 
@@ -133,7 +133,7 @@ Autism is lifelong, but a person's profile **changes a great deal** with age and
 ## Myths and facts
 
 - **"Vaccines cause autism."** False. Wakefield's 1998 study was retracted for fraud, and studies of millions of children rule it out: in Denmark, the cohort of 657,461 children by Hviid and colleagues (2019) for MMR and the cohort of 1.2 million children on vaccine aluminium (*Ann Intern Med*, 2025). See [vaccine safety](../../nino-sano/seguridad-de-las-vacunas-y-dudas-de-las-familias/).
-- **"Gluten-free and casein-free diets, chelation or chlorine dioxide (MMS) cure it."** False; some of these practices are **dangerous**. In September 2025 the US FDA announced approval of leucovorin (folinic acid) for a rare condition, cerebral folate deficiency; the evidence in autism comes from small trials and does not justify widespread use.
+- **"Gluten-free and casein-free diets, chelation or chlorine dioxide (MMS) cure it."** False; some of these practices are **dangerous**. In March 2026 the US FDA approved leucovorin (folinic acid) for a rare genetic condition, cerebral folate deficiency due to *FOLR1* variants, but not for autism; the evidence in autism comes from small trials and does not justify widespread use.
 - **"If they talk well, they cannot be autistic."** False: many autistic people have extensive language.
 
 ## Questions to ask
@@ -149,7 +149,7 @@ Autism is lifelong, but a person's profile **changes a great deal** with age and
 2. Shaw KA, et al. Prevalence and early identification of autism spectrum disorder among children aged 4 and 8 years. Autism and Developmental Disabilities Monitoring Network, 16 sites, United States, 2022. *MMWR Surveill Summ*. 2025;74(SS-2).
 3. Ozonoff S, et al. Familial recurrence of autism: updates from the Baby Siblings Research Consortium. *Pediatrics*. 2024;154(2):e2023065297.
 4. Ahlqvist VH, et al. Acetaminophen use during pregnancy and children's risk of autism, ADHD, and intellectual disability. *JAMA*. 2024;331(14):1205-14.
-5. Andersson NW, et al. Aluminum-adsorbed vaccines and chronic diseases in childhood: a nationwide cohort study. *Ann Intern Med*. 2025.
+5. Andersson NW, Bech Svalgaard I, Hoffmann SS, Hviid A. Aluminum-adsorbed vaccines and chronic diseases in childhood: a nationwide cohort study. *Ann Intern Med*. 2025. doi:10.7326/ANNALS-25-00997.
 6. Hviid A, et al. Measles, mumps, rubella vaccination and autism: a nationwide cohort study. *Ann Intern Med*. 2019;170(8):513-20.
 7. Lord C, et al. The Lancet Commission on the future of care and clinical research in autism. *Lancet*. 2022;399(10321):271-334.
 8. Hyman SL, et al. Identification, evaluation, and management of children with autism spectrum disorder. *Pediatrics*. 2020;145(1):e20193447.

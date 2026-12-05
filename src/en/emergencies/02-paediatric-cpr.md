@@ -95,7 +95,7 @@ In October 2025, the **European Resuscitation Council (ERC)** and the **American
 | Compression to ventilation ratio | 15:2 in paediatric CPR; 30:2 acceptable for bystanders trained only in adult CPR |
 | Rate | 100-120 per minute |
 | Depth | At least one third of the chest |
-| Technique in infants | The two-thumb encircling technique is preferred |
+| Technique in infants | The two-thumb encircling technique is preferred; AHA 2025 drops the two-finger technique (it often fails to reach adequate depth) and accepts the heel of one hand |
 | Compression-only CPR | Better than nothing if you cannot or do not know how to give breaths |
 | AED | As early as possible; safe in infants and children |
 | Calling | On speakerphone; the 112 call handler can guide CPR |
@@ -146,7 +146,7 @@ The outcome depends mainly on **how long the child went without CPR**, the cause
 
 ## Sources
 
-1. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Paediatric Life Support. *Resuscitation*. 2025. [www.erc.edu](https://www.erc.edu/).
+1. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Paediatric Life Support. *Resuscitation*. 2025;215(Suppl 1):110767. [www.erc.edu](https://www.erc.edu/).
 2. American Heart Association. 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care: Pediatric Basic and Advanced Life Support. *Circulation*. 2025.
 3. International Liaison Committee on Resuscitation (ILCOR). 2025 International Consensus on Cardiopulmonary Resuscitation and Emergency Cardiovascular Care Science with Treatment Recommendations. *Resuscitation* and *Circulation*. 2025.
 4. Van de Voorde P, et al. European Resuscitation Council Guidelines 2021: Paediatric Life Support. *Resuscitation*. 2021;161:327-87.

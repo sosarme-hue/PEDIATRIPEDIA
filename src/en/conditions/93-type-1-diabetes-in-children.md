@@ -124,7 +124,7 @@ Fever, vomiting or diarrhoea can raise or lower glucose. **Basal insulin is neve
 
 ### Preventive immunotherapy
 
-**Teplizumab**, an anti-CD3 antibody, delayed the onset of clinical diabetes by a median of about two years in relatives at stage 2 (Herold and colleagues, *N Engl J Med*, 2019). The FDA approved it in 2022 and the **EMA's medicines committee gave a positive opinion in November 2025** for people aged 8 and over at stage 2. Availability in each country should be checked with the national regulator. More in [teplizumab and delaying type 1 diabetes](../../novedades/teplizumab-y-prevencion-de-la-diabetes-tipo-1/).
+**Teplizumab**, an anti-CD3 antibody, delayed the onset of clinical diabetes by a median of about two years in relatives at stage 2 (Herold and colleagues, *N Engl J Med*, 2019). The FDA approved it in 2022 and the **EMA's medicines committee gave a positive opinion in November 2025**, and the European Commission authorised it in early 2026 for people aged 8 and over at stage 2. Availability in each country should be checked with the national regulator. More in [teplizumab and delaying type 1 diabetes](../../novedades/teplizumab-y-prevencion-de-la-diabetes-tipo-1/).
 
 ## What happens in primary care
 
@@ -193,7 +193,7 @@ See a doctor **the same day** if you notice great thirst, lots of urine or new b
 
 1. de Bock M, et al. ISPAD Clinical Practice Consensus Guidelines 2024: Glycemic Targets. *Horm Res Paediatr*. 2024;97(6):546-54.
 2. International Society for Pediatric and Adolescent Diabetes. [ISPAD Clinical Practice Consensus Guidelines 2024](https://www.ispad.org/). *Horm Res Paediatr*. 2024 (chapters on definition, ketoacidosis, sick-day management and associated conditions).
-3. Review estimating the incidence and prevalence of type 1 diabetes in the paediatric population in Spain. *Endocrinol Diabetes Nutr*. 2025.
+3. Conde Barreiro S, et al. Estimation of the incidence and prevalence of type 1 diabetes mellitus in children under 15 years of age in Spain. *Endocrinol Diabetes Nutr*. 2025;72(7).
 4. Phillip M, et al. Consensus guidance for monitoring individuals with islet autoantibody-positive pre-stage 3 type 1 diabetes. *Diabetes Care*. 2024;47:1276-98.
 5. European Medicines Agency. [First-in-class treatment to delay onset of type 1 diabetes (Teizeild, teplizumab)](https://www.ema.europa.eu/en/news/first-class-treatment-delay-onset-type-1-diabetes). November 2025.
 6. Herold KC, et al. An anti-CD3 antibody, teplizumab, in relatives at risk for type 1 diabetes. *N Engl J Med*. 2019;381:603-13.

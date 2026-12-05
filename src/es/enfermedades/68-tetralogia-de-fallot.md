@@ -160,7 +160,7 @@ En **1944**, en el Hospital Johns Hopkins, la cardióloga pediátrica **[Helen T
 3. 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. American College of Cardiology / American Heart Association. 2025.
 4. Baumgartner H, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. *Eur Heart J*. 2021;42:563-645.
 5. Delgado V, et al. 2023 ESC Guidelines for the management of endocarditis. *Eur Heart J*. 2023;44:3948-4042.
-6. American Academy of Pediatrics (Oster ME, et al.). Informe clínico de actualización del cribado de cardiopatías congénitas críticas mediante pulsioximetría. *Pediatrics*. 2025.
+6. Oster ME, Pinto NM, et al.; American Academy of Pediatrics. Newborn screening for critical congenital heart disease: a new algorithm and other updated recommendations. *Pediatrics*. 2025;155(1):e2024069667.
 7. Instituto Nacional de Estadística. [Estimación Mensual de Nacimientos. Año 2025](https://www.ine.es/dyngs/Prensa/EDES_EMN2025.htm). Nota de prensa, 18 de febrero de 2026.
 8. Murphy JG, et al. Long-term outcome in patients undergoing surgical repair of tetralogy of Fallot. *N Engl J Med*. 1993;329:593-9.
 9. Blalock A, Taussig HB. The surgical treatment of malformations of the heart in which there is pulmonary stenosis or pulmonary atresia. *JAMA*. 1945;128:189-202.

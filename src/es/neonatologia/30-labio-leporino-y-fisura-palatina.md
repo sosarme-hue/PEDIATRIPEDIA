@@ -109,7 +109,7 @@ El tratamiento es largo, desde el nacimiento hasta el final del crecimiento, y l
 | **8-11 años** | **Injerto óseo** en la encía (alveolar) antes de que salga el canino definitivo |
 | Adolescencia | Ortodoncia; a veces cirugía de los maxilares y retoques de nariz y labio |
 
-El ensayo internacional **TOPS** (*N Engl J Med*, 2023) comparó el cierre del paladar a los 6 y a los 12 meses y observó menos insuficiencia velofaríngea con el cierre más precoz, lo que apoya no retrasarlo. El momento concreto lo decide cada equipo.
+El ensayo internacional **TOPS** (*N Engl J Med*, 2023) comparó en niños con fisura palatina aislada el cierre del paladar a los 6 y a los 12 meses, con la función del velo del paladar (insuficiencia velofaríngea) a los 5 años como resultado principal. El momento concreto lo decide cada equipo según la evidencia disponible.
 
 Ver también [cirugía pediátrica frecuente](../../tratamientos/cirugia-pediatrica-frecuente/).
 

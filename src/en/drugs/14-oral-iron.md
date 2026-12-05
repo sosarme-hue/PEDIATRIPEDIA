@@ -92,7 +92,7 @@ Common mistakes:
 
 - **Diet**: meat, fish, eggs, pulses and fortified cereals, with foods rich in vitamin C. Animal (haem) iron is absorbed better than plant iron. Diet alone usually prevents deficiency but does not correct established anaemia.
 - **A different oral product** with better taste or tolerance if the child refuses the first.
-- **Intravenous iron** (in hospital): when oral iron is not absorbed (active coeliac disease, inflammatory bowel disease), not tolerated, or not working despite good adherence, or when anaemia is severe with ongoing losses. Several intravenous products are licensed for children.
+- **Intravenous iron** (in hospital): when oral iron is not absorbed (active coeliac disease, inflammatory bowel disease), not tolerated, or not working despite good adherence, or when anaemia is severe with ongoing losses. The age from which each intravenous product is licensed is stated in its product information.
 - **Transfusion**: exceptional, for very severe anaemia with symptoms.
 
 ## In primary care and when to refer

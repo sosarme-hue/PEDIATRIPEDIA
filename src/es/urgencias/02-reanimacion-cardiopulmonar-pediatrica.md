@@ -95,7 +95,7 @@ En octubre de 2025, el **European Resuscitation Council (ERC)** y la **American 
 | Relación compresiones:ventilaciones | 15:2 en RCP pediátrica; 30:2 aceptable para testigos formados solo en adultos |
 | Frecuencia | 100-120 por minuto |
 | Profundidad | Al menos un tercio del tórax |
-| Técnica en lactantes | Se prefiere la técnica de los dos pulgares abrazando el tórax |
+| Técnica en lactantes | Se prefiere la técnica de los dos pulgares abrazando el tórax; la AHA 2025 abandona la de dos dedos (poco eficaz para lograr la profundidad) y admite el talón de una mano |
 | Solo compresiones | Mejor que no hacer nada si no se sabe o no se puede ventilar |
 | DEA | Lo antes posible; seguro en lactantes y niños |
 | Llamada | Con altavoz; el operador del 112 puede guiar la RCP |
@@ -146,7 +146,7 @@ El pronóstico depende sobre todo del **tiempo sin RCP**, de la causa y del luga
 
 ## Fuentes
 
-1. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Paediatric Life Support. *Resuscitation*. 2025. [www.erc.edu](https://www.erc.edu/).
+1. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Paediatric Life Support. *Resuscitation*. 2025;215(Suppl 1):110767. [www.erc.edu](https://www.erc.edu/).
 2. American Heart Association. 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care: Pediatric Basic and Advanced Life Support. *Circulation*. 2025.
 3. International Liaison Committee on Resuscitation (ILCOR). 2025 International Consensus on Cardiopulmonary Resuscitation and Emergency Cardiovascular Care Science with Treatment Recommendations. *Resuscitation* y *Circulation*. 2025.
 4. Van de Voorde P, et al. European Resuscitation Council Guidelines 2021: Paediatric Life Support. *Resuscitation*. 2021;161:327-87.

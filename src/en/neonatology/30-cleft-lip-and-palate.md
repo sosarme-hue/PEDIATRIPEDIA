@@ -110,7 +110,7 @@ Treatment is long, from birth to the end of growth, and is coordinated by a **mu
 | **8-11 years** | **Alveolar bone graft** to the gum before the permanent canine erupts |
 | Adolescence | Orthodontics; sometimes jaw surgery and revisions of the nose and lip |
 
-The international **TOPS** trial (*N Engl J Med*, 2023) compared palate repair at 6 and at 12 months and found less velopharyngeal insufficiency with earlier repair, supporting not delaying it. The exact timing is decided by each team.
+The international **TOPS** trial (*N Engl J Med*, 2023) compared palate repair at 6 and at 12 months in children with isolated cleft palate, with velopharyngeal function (velopharyngeal insufficiency) at 5 years as the main outcome. The exact timing is decided by each team in light of the available evidence.
 
 See also [common paediatric surgery](../../tratamientos/cirugia-pediatrica-frecuente/).
 

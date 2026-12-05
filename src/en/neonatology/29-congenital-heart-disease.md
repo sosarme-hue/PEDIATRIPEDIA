@@ -38,7 +38,7 @@ Before birth almost all defects are well tolerated: the placenta oxygenates the 
 - **Worldwide:** the meta-analysis by **Liu and colleagues** (*International Journal of Epidemiology*, 2019) estimated a birth prevalence of **9.4 per 1,000** in 2010-2017, rising over the decades mainly because more mild defects are now diagnosed. The Global Burden of Disease study (**GBD 2017**, *Lancet Child Adolesc Health*, 2020) attributed about **261,000 deaths** in 2017 to congenital heart disease, most in low- and middle-income countries, where many children never reach surgery.
 - **Europe:** the **EUROCAT** network of registries reports congenital heart defects as the most frequent group of anomalies, with a total prevalence of around 7-8 per 1,000 births.
 - **Spain:** with about **320,000 births a year** (INE), an estimated **2,500-3,000 children** are born each year with congenital heart disease, several hundred of whom will need surgery or a catheter procedure in the first year. The Spanish Collaborative Study of Congenital Malformations (**ECEMC**) monitors its frequency.
-- **United Kingdom:** with around 600,000 births a year in the UK, the same rates mean several thousand babies a year; the national congenital heart disease audit (NICOR) collects outcomes of paediatric cardiac surgery.
+- **United Kingdom:** with around 650,000 births a year in the UK, the same rates mean several thousand babies a year; the national congenital heart disease audit (NICOR) collects outcomes of paediatric cardiac surgery.
 - **Survival:** in well-resourced countries **more than 90%** of children reach adulthood. There are now **more adults than children** living with congenital heart disease.
 
 ## Causes and risk factors
@@ -79,7 +79,7 @@ The **20-week anomaly scan** checks the four chambers and the outflow of the gre
 ### At birth: examination and pulse oximetry
 
 - The **newborn physical examination** includes colour, breathing, listening to the heart and feeling the **femoral pulses** (absent pulses suggest coarctation).
-- **[Pulse oximetry](../../pruebas/pulsioximetria/) screening** measures oxygen saturation in the right hand and a foot after 24 hours of age. A Cochrane review (Plana and colleagues, 2018) estimated a **sensitivity of 76%** and a **specificity of 99.9%** for critical heart defects: it picks up many that would otherwise be missed, with very few false alarms. A **normal result does not rule out** every defect (left-sided obstructions such as coarctation can be missed). In Spain it is recommended by the Spanish Society of Neonatology and is used in most maternity units; in the UK it is not part of the national NIPE programme, although some units use it.
+- **[Pulse oximetry](../../pruebas/pulsioximetria/) screening** measures oxygen saturation in the right hand and a foot after 24 hours of age. A Cochrane review (Plana and colleagues, 2018) estimated a **sensitivity of 76%** and a **specificity of 99.9%** for critical heart defects: it picks up many that would otherwise be missed, with very few false alarms. A **normal result does not rule out** every defect (left-sided obstructions such as coarctation can be missed). In Spain it is recommended by the Spanish Society of Neonatology and is used in many maternity units; in the UK it is not part of the national NIPE programme, although some units use it.
 
 ### Confirmation
 
@@ -134,7 +134,7 @@ The GP, health visitor and primary care paediatric team do not treat the heart d
 ## Care at home
 
 - **Feeding**: more frequent, shorter feeds if the baby tires; sometimes fortified milk or a temporary feeding tube is needed. Breastfeeding is possible and recommended in most cases.
-- **Vaccines**: a child with heart disease should receive **all vaccines** in the [schedule](../../nino-sano/calendario-de-vacunacion-infantil/), plus the yearly **flu** vaccine from 6 months and RSV protection with [nirsevimab](../../nino-sano/nirsevimab-y-prevencion-del-vrs/); Spain's 2026 common schedule includes children under 2 with haemodynamically significant heart disease among the risk groups for a second season. In the UK, RSV protection for high-risk infants follows UKHSA advice.
+- **Vaccines**: a child with heart disease should receive **all vaccines** in the [schedule](../../nino-sano/calendario-de-vacunacion-infantil/), plus the yearly **flu** vaccine from 6 months and RSV protection with [nirsevimab](../../nino-sano/nirsevimab-y-prevencion-del-vrs/); the Spanish Ministry of Health's recommendations include children under 2 with haemodynamically significant heart disease among the risk groups for a second season (details are reviewed every season). In the UK, RSV protection for high-risk infants follows UKHSA advice.
 - **Dental health**: very important to reduce the risk of **infective endocarditis**. Antibiotic cover before dental treatment is only advised in **high-risk** situations (unrepaired cyanotic defects, prosthetic valves, recent repairs with prosthetic material), according to European guidelines.
 - **Physical activity**: most children can and should be active; the cardiologist will say if there are restrictions.
 
@@ -180,7 +180,7 @@ The GP, health visitor and primary care paediatric team do not treat the heart d
 2. GBD 2017 Congenital Heart Disease Collaborators. Global, regional, and national burden of congenital heart disease, 1990–2017. *Lancet Child Adolesc Health*. 2020;4:185-200.
 3. Plana MN, Zamora J, Suresh G, et al. Pulse oximetry screening for critical congenital heart defects. *Cochrane Database Syst Rev*. 2018;3:CD011912.
 4. Sood E, Newburger JW, Anixt JS, et al. Neurodevelopmental outcomes for individuals with congenital heart disease: updates in neuroprotection, risk-stratification, evaluation, and management. A scientific statement from the American Heart Association. *Circulation*. 2024.
-5. European Society of Cardiology. 2025 ESC Guidelines for the management of adult congenital heart disease. *Eur Heart J*. 2025.
+5. Baumgartner H, De Backer J, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. *Eur Heart J*. 2021;42:563-645.
 6. Delgado V, et al. 2023 ESC Guidelines for the management of endocarditis. *Eur Heart J*. 2023;44:3948-4042.
 7. Ministerio de Sanidad. [Calendario común de vacunación e inmunización a lo largo de toda la vida 2026](https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/).
 8. Comité Asesor de Vacunas de la AEP. [AEP immunisation schedule 2026](https://vacunasaep.org/).

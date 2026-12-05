@@ -114,7 +114,7 @@ The **paediatric or practice nurse** carries out most dressings in primary care:
 
 | Refer to hospital emergency care or a burns service if… |
 |---|
-| Burned area (excluding redness) larger than the palm in an infant, or around 5-10% in older children (exact thresholds vary between guidelines; UK burns networks use lower thresholds for referral discussion) |
+| Burned area (excluding redness) larger than the palm in an infant; in children, UK burns networks refer burns of 2% TBSA or more to a specialist burn service (exact thresholds vary between guidelines and local protocols) |
 | Deep partial-thickness or full-thickness burn of any size |
 | Face, neck, hands, feet, genitals, perineum or major joints |
 | Circumferential burn of a finger, limb or chest |

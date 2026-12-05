@@ -67,7 +67,7 @@ The normal respiratory rate falls with age. Approximate thresholds at rest (refe
 | 1 to 5 years | 40 per minute |
 | Over 5 years | about 30 per minute |
 
-These are the WHO thresholds used to suspect pneumonia in children under 5; fever and crying also speed up breathing, so count while the child is calm.
+The first three rows are the WHO thresholds used to suspect pneumonia in children under 5; the figure for over-5s is only a guide; fever and crying also speed up breathing, so count while the child is calm.
 
 ### Signs of effort
 

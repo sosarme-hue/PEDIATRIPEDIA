@@ -48,7 +48,7 @@ This is calculated from the parents' heights: **(father's height + mother's heig
 - By definition, **2-3 in 100 children** are below the 3rd centile. Short stature is one of the most common reasons for referral to paediatric endocrinology in Spain and the UK.
 - In clinic series, about **eight in ten** children referred for short stature have a **normal variant** of growth.
 - **Growth hormone deficiency** occurs in about 1 in 3,500-4,000 children; **Turner syndrome** in 1 in 2,000-2,500 live-born girls; **achondroplasia** in about 1 in 25,000 births.
-- **Worldwide**, the main cause of short stature is still **chronic undernutrition** (stunting), which according to UNICEF, WHO and the World Bank affected around 150 million children under 5 in 2022 (see [child undernutrition](../../nino-sano/desnutricion-infantil/)).
+- **Worldwide**, the main cause of short stature is still **chronic undernutrition** (stunting), which according to UNICEF, WHO and the World Bank affected around 148 million children under 5 in 2022 (see [child undernutrition](../../nino-sano/desnutricion-infantil/)).
 
 ## Causes
 
@@ -121,7 +121,7 @@ A gluten-free diet in coeliac disease, levothyroxine in hypothyroidism or better
 
 ### Growth hormone (GH)
 
-It is given by **subcutaneous injection**: the classic formulation daily at night; since 2022 **weekly formulations** have been available in Europe (somatrogon, somapacitan, lonapegsomatropin). According to a 2025 review, somatrogon is the long-acting product marketed in Spain for children from 3 years with GH deficiency. The dose depends on weight or body surface area and is adjusted by endocrinology.
+It is given by **subcutaneous injection**: the classic formulation daily at night; since 2022 **weekly formulations** have been available in Europe (somatrogon, somapacitan, lonapegsomatropin). In Spain their availability and public funding are more limited than for daily GH and should be checked in CIMA and with the endocrinology unit. The dose depends on weight or body surface area and is adjusted by endocrinology.
 
 In Spain, publicly funded use follows the criteria of the Ministry of Health's **Growth Hormone Advisory Committee**; in the UK, NICE technology appraisal TA188 sets the indications. The paediatric indications authorised in Europe are:
 
@@ -140,7 +140,7 @@ In the United States it is also licensed for **idiopathic short stature** and No
 
 ### Skeletal dysplasias
 
-In **achondroplasia**, **vosoritide** (a daily injection, authorised in the European Union in 2021) increases growth velocity. In 2026 the phase 3 **PROPEL 3** trial of **oral infigratinib** was published in the *N Engl J Med*: it increased growth velocity by about **2.1 cm a year** compared with placebo; regulatory review is under way.
+In **achondroplasia**, **vosoritide** (a daily injection, authorised in the European Union in 2021) increases growth velocity. In 2026 the phase 3 **PROPEL 3** trial of **oral infigratinib** was published in the *N Engl J Med*: it increased growth velocity by around **1.7-2 cm a year** more than placebo; regulatory review is under way.
 
 ### What does not work
 
@@ -188,15 +188,14 @@ Children with familial short stature or constitutional delay **need no treatment
 
 ## Sources
 
-1. Review of long-acting growth hormone formulations and their use in Spain. *Front Endocrinol*. 2025;16:1718161.
-2. PROPEL 3 trial: oral infigratinib in children with achondroplasia. *N Engl J Med*. 2026.
-3. Grimberg A, et al. Guidelines for growth hormone and insulin-like growth factor-I treatment in children and adolescents: growth hormone deficiency, idiopathic short stature, and primary insulin-like growth factor-I deficiency. *Horm Res Paediatr*. 2016;86:361-97.
-4. Gravholt CH, et al. Clinical practice guidelines for the care of girls and women with Turner syndrome. *Eur J Endocrinol*. 2024;190:G53-G151.
-5. Carrascosa A, et al. Spanish Growth Studies 2010 (Estudios Españoles de Crecimiento). Fundación Faustino Orbegozo / Spanish Society for Paediatric Endocrinology.
-6. National Institute for Health and Care Excellence. [Human growth hormone (somatropin) for the treatment of growth failure in children (TA188)](https://www.nice.org.uk/guidance/ta188).
-7. World Health Organization. [Child growth standards](https://www.who.int/tools/child-growth-standards).
-8. UNICEF, WHO, World Bank. [Joint Child Malnutrition Estimates, 2023 edition](https://data.unicef.org/resources/jme-report-2023/).
-9. Savarirayan R, et al. Once-daily, subcutaneous vosoritide therapy in children with achondroplasia: a randomised, double-blind, phase 3, placebo-controlled, multicentre trial. *Lancet*. 2020;396:684-92.
-10. Royal College of Paediatrics and Child Health. [UK-WHO growth charts](https://www.rcpch.ac.uk/resources/growth-charts).
+1. PROPEL 3 trial: oral infigratinib in children with achondroplasia. *N Engl J Med*. 2026.
+2. Grimberg A, et al. Guidelines for growth hormone and insulin-like growth factor-I treatment in children and adolescents: growth hormone deficiency, idiopathic short stature, and primary insulin-like growth factor-I deficiency. *Horm Res Paediatr*. 2016;86:361-97.
+3. Gravholt CH, et al. Clinical practice guidelines for the care of girls and women with Turner syndrome. *Eur J Endocrinol*. 2024;190:G53-G151.
+4. Carrascosa A, et al. Spanish Growth Studies 2010 (Estudios Españoles de Crecimiento). Fundación Faustino Orbegozo / Spanish Society for Paediatric Endocrinology.
+5. National Institute for Health and Care Excellence. [Human growth hormone (somatropin) for the treatment of growth failure in children (TA188)](https://www.nice.org.uk/guidance/ta188).
+6. World Health Organization. [Child growth standards](https://www.who.int/tools/child-growth-standards).
+7. UNICEF, WHO, World Bank. [Joint Child Malnutrition Estimates, 2023 edition](https://data.unicef.org/resources/jme-report-2023/).
+8. Savarirayan R, et al. Once-daily, subcutaneous vosoritide therapy in children with achondroplasia: a randomised, double-blind, phase 3, placebo-controlled, multicentre trial. *Lancet*. 2020;396:684-92.
+9. Royal College of Paediatrics and Child Health. [UK-WHO growth charts](https://www.rcpch.ac.uk/resources/growth-charts).
 
 *Sources reviewed and updated in December 2026.*

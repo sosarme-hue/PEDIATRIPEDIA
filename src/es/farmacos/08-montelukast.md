@@ -112,7 +112,7 @@ El montelukast está autorizado por la AEMPS y financiado por el Sistema Naciona
 
 1. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2025 update](https://ginasthma.org/reports/). 2025.
 2. National Institute for Health and Care Excellence, British Thoracic Society, Scottish Intercollegiate Guidelines Network. [Asthma: diagnosis, monitoring and chronic asthma management (NG245)](https://www.nice.org.uk/guidance/ng245). Noviembre de 2024.
-3. GEMA. [Guía Española para el Manejo del Asma, versión 5.4](https://www.gemasma.com/). 2024.
+3. GEMA. [Guía Española para el Manejo del Asma, versión 5.5](https://www.gemasma.com/). 2025.
 4. US Food and Drug Administration. [FDA requires Boxed Warning about serious mental health side effects for asthma and allergy drug montelukast (Singulair)](https://www.fda.gov/drugs/drug-safety-and-availability/). Drug Safety Communication, marzo de 2020.
 5. Chauhan BF, Ducharme FM. Anti-leukotriene agents compared to inhaled corticosteroids in the management of recurrent and/or chronic asthma in adults and children. *Cochrane Database Syst Rev*. 2012;(5):CD002314.
 6. Lemanske RF Jr, et al. Step-up therapy for children with uncontrolled asthma receiving inhaled corticosteroids (BADGER). *N Engl J Med*. 2010;362:975-85.

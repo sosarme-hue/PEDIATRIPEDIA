@@ -78,7 +78,7 @@ La reanimación en la sala de partos tiene su propio capítulo (apoyo a la trans
 
 ## Algunas cifras
 
-La parada cardiaca extrahospitalaria en niños es poco frecuente (del orden de pocos casos por 100.000 niños al año en los registros europeos y norteamericanos), pero su pronóstico es malo: la supervivencia con buena función neurológica fuera del hospital ronda **1 de cada 10**, y es claramente mayor cuando un testigo empieza la RCP. Las causas más frecuentes según la edad son la [muerte súbita del lactante](../../nino-sano/muerte-subita-del-lactante-y-sueno-seguro/), los problemas respiratorios, el ahogamiento, los traumatismos y, en adolescentes deportistas, las cardiopatías y canalopatías.
+La parada cardiaca extrahospitalaria en niños es poco frecuente (del orden de pocos casos por 100.000 niños al año en los registros europeos y norteamericanos), pero su pronóstico es malo: en muchos registros sobrevive hasta el alta **alrededor de 1 de cada 10 niños o menos**, y menos aún con buena función neurológica; la supervivencia es claramente mayor cuando un testigo empieza la RCP. Las causas más frecuentes según la edad son la [muerte súbita del lactante](../../nino-sano/muerte-subita-del-lactante-y-sueno-seguro/), los problemas respiratorios, el ahogamiento, los traumatismos y, en adolescentes deportistas, las cardiopatías y canalopatías.
 
 ## Cómo usar la guía
 
@@ -105,8 +105,8 @@ Lo importante es aplicar **una sola secuencia, bien aprendida**.
 
 ## Fuentes
 
-1. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Paediatric Life Support. *Resuscitation*. 2025. [cprguidelines.eu](https://cprguidelines.eu/).
-2. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025.
+1. Djakow J, et al. European Resuscitation Council Guidelines 2025: Paediatric Life Support. *Resuscitation*. 2025;215(Suppl 1):110767. doi:10.1016/j.resuscitation.2025.110767. [cprguidelines.eu](https://cprguidelines.eu/).
+2. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025;215(Suppl 1).
 3. International Liaison Committee on Resuscitation. 2025 International Consensus on Cardiopulmonary Resuscitation and Emergency Cardiovascular Care Science With Treatment Recommendations (CoSTR). *Resuscitation* y *Circulation*. 2025.
 4. American Heart Association. 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care: Pediatric Advanced Life Support y Pediatric Basic Life Support. *Circulation*. 2025.
 5. Van de Voorde P, Turner NM, Djakow J, et al. European Resuscitation Council Guidelines 2021: Paediatric Life Support. *Resuscitation*. 2021;161:327-87.

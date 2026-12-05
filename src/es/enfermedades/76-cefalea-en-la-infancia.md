@@ -94,7 +94,7 @@ Un **diario de cefaleas** (en papel o en una aplicación) durante unas semanas a
 
 - **Analgésico pronto**, al inicio del dolor: el **[ibuprofeno](../../farmacos/ibuprofeno-en-la-infancia/)** es el que tiene más pruebas en la migraña infantil; el **[paracetamol](../../farmacos/paracetamol-en-la-infancia/)** es una alternativa. La dosis se calcula según el peso y debe consultarse con el pediatra o la ficha técnica.
 - **Reposo** en un lugar tranquilo y oscuro, líquidos y, si es posible, **dormir**.
-- **Triptanes** en adolescentes con migraña que no responde a los analgésicos: la guía de la Academia Americana de Neurología y la American Headache Society (2019, reafirmada en 2025) los recomienda; en EE. UU. varios tienen autorización para adolescentes, pero en España las indicaciones pediátricas son más limitadas y deben consultarse en CIMA.
+- **Triptanes** en adolescentes con migraña que no responde a los analgésicos: la guía de la Academia Americana de Neurología y la American Headache Society (2019) los recomienda; en EE. UU. varios tienen autorización para adolescentes, pero en España las indicaciones pediátricas son más limitadas y deben consultarse en CIMA.
 - **Antieméticos** si hay muchos vómitos; en urgencias, tratamiento intravenoso si la crisis no cede.
 - **No se recomiendan opioides** ni ergóticos.
 

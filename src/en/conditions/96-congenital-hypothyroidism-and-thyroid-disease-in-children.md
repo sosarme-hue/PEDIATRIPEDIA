@@ -24,8 +24,8 @@ When the thyroid produces too little hormone, the pituitary responds by increasi
 
 ## How common it is
 
-- **Congenital hypothyroidism**: before screening it was estimated at 1 in 7,000 newborns; with screening it is found in around **1 in 2,000-3,000**, and in some countries its incidence has doubled in two decades (review in *Frontiers in Endocrinology*, 2025; data from Chile for 1997-2023 published in 2025). It is more common in girls, preterm babies, twins and children with [Down syndrome](../../neonatologia/sindrome-de-down/).
-- **Spain**: screening began in stages in 1978 and now reaches practically 100% of newborns. It is part of the national health system's **common newborn screening programme**.
+- **Congenital hypothyroidism**: before screening it was estimated at 1 in 7,000 newborns; with screening it is found in around **1 in 2,000-3,000**, and in some countries its incidence has doubled in two decades (data from Chile for 1997-2023 published in 2025). It is more common in girls, preterm babies, twins and children with [Down syndrome](../../neonatologia/sindrome-de-down/).
+- **Spain**: screening began in stages in the late 1970s and now reaches practically 100% of newborns. It is part of the national health system's **common newborn screening programme**.
 - **United Kingdom**: congenital hypothyroidism is one of the conditions in the NHS **newborn blood spot test**, taken ideally on day 5 of life.
 - **Hashimoto's thyroiditis**: the most common cause of acquired hypothyroidism in children and teenagers in iodine-sufficient countries, more often in girls and in adolescence, and especially common in children with [type 1 diabetes](../diabetes-tipo-1-en-la-infancia/), [coeliac disease](../enfermedad-celiaca/), Down syndrome or Turner syndrome.
 - **Worldwide**: according to the WHO, **iodine deficiency** remains the leading preventable cause of brain damage in childhood.
@@ -133,7 +133,7 @@ They are rare in children but are **more likely to be malignant** than in adults
 ## Prevention
 
 - **Universal newborn screening**: the public health measure that has made intellectual disability from congenital hypothyroidism almost disappear in the countries that use it.
-- **Enough iodine** in pregnancy and breastfeeding (iodised salt and, according to current recommendations, supplements in pregnancy in some countries, such as Spain).
+- **Enough iodine** in pregnancy and breastfeeding (iodised salt and, according to current recommendations, supplements in pregnancy in some countries).
 - Avoid **iodine antiseptics** in newborns, especially preterm babies.
 
 ## Follow-up and outlook
@@ -167,13 +167,12 @@ Hashimoto's thyroiditis may progress to hypothyroidism over the years, so it is 
 ## Sources
 
 1. van Trotsenburg P, et al. Congenital hypothyroidism: a 2020-2021 consensus guidelines update. An ENDO-European Reference Network initiative endorsed by the European Society for Pediatric Endocrinology and the European Society for Endocrinology. *Thyroid*. 2021;31:387-419.
-2. Clinical review of congenital hypothyroidism. *Front Endocrinol*. 2025;16:1592655.
-3. Incidence of congenital hypothyroidism is increasing in Chile. 2025. [PMC12372009](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12372009/).
-4. International Society for Pediatric and Adolescent Diabetes. ISPAD Clinical Practice Consensus Guidelines 2024: other complications and associated conditions. *Horm Res Paediatr*. 2024.
-5. Gravholt CH, et al. Clinical practice guidelines for the care of girls and women with Turner syndrome. *Eur J Endocrinol*. 2024;190:G53-G151.
-6. Spanish Ministry of Health. [National Health System newborn screening programme](https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/cribadoNeonatal/home.htm).
-7. Mooij CF, et al. 2022 European Thyroid Association guideline for the management of pediatric Graves' disease. *Eur Thyroid J*. 2022;11:e210073.
-8. World Health Organization. [Iodine deficiency](https://www.who.int/health-topics/iodine-deficiency).
-9. UK Health Security Agency / NHS. [Newborn blood spot screening programme](https://www.gov.uk/government/collections/newborn-blood-spot-screening-programme-supporting-publications).
+2. Incidence of congenital hypothyroidism is increasing in Chile. 2025. [PMC12372009](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12372009/).
+3. International Society for Pediatric and Adolescent Diabetes. ISPAD Clinical Practice Consensus Guidelines 2024: other complications and associated conditions. *Horm Res Paediatr*. 2024.
+4. Gravholt CH, et al. Clinical practice guidelines for the care of girls and women with Turner syndrome. *Eur J Endocrinol*. 2024;190:G53-G151.
+5. Spanish Ministry of Health. [National Health System newborn screening programme](https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/cribadoNeonatal/home.htm).
+6. Mooij CF, et al. 2022 European Thyroid Association guideline for the management of pediatric Graves' disease. *Eur Thyroid J*. 2022;11:e210073.
+7. World Health Organization. [Iodine deficiency](https://www.who.int/health-topics/iodine-deficiency).
+8. NHS. [Newborn blood spot test](https://www.nhs.uk/conditions/baby/newborn-screening/blood-spot-test/).
 
 *Sources reviewed and updated in December 2026.*

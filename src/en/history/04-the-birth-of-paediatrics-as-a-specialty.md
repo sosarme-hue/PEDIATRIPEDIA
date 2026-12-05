@@ -40,7 +40,7 @@ Three forces changed that attitude in the 18th and 19th centuries:
 | 1877 | **Niño Jesús Hospital** in Madrid, founded by the Duchess of Santoña |
 | 1888 | The American Pediatric Society is founded, with Jacobi as president; in Spain, [Martínez Vargas](../../personajes/andreu-martinez-vargas/) wins the chair of Diseases of Childhood in Granada |
 | 1892 | Martínez Vargas moves to the Barcelona chair |
-| 1894 | Otto Heubner becomes the first full professor of paediatrics in Berlin |
+| 1894 | Otto Heubner takes over the chair and the paediatric clinic of the Charité in Berlin |
 | 1892-1894 | Pierre Budin and Léon Dufour create infant consultations and [milk depots](../las-gotas-de-leche-y-la-lucha-contra-la-mortalidad-infantil/) |
 | 1928-1930 | The British Paediatric Association (1928) and the [American Academy of Pediatrics](../../guias/american-academy-of-pediatrics/) (1930) are founded |
 | 20th century | In Spain the [Spanish Association of Paediatrics](../../guias/asociacion-espanola-de-pediatria/) is consolidated; since 1978 training has followed the MIR residency system |

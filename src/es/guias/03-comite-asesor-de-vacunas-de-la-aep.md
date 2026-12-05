@@ -51,13 +51,14 @@ Ambos coinciden en lo esencial. Las vacunas y las edades detalladas están en el
 |---|---|---|
 | [Hexavalente](../../nino-sano/vacuna-hexavalente/) | 2, 4 y 11 meses | Igual |
 | [Neumococo](../../nino-sano/vacunas-frente-al-neumococo-y-el-meningococo/) | 2, 4 y 11 meses | Preferencia por las vacunas conjugadas de **mayor valencia** |
-| Meningococo B | En el primer y segundo año, según comunidad | Igual; vacunación también en la adolescencia |
+| Meningococo B | En el primer y segundo año, según comunidad | Igual |
 | Meningococo C / ACWY | C o ACWY en el primer año según comunidad; ACWY a los 12 meses y 12 años | Preferencia por **ACWY** también en el primer año |
 | [Rotavirus](../../nino-sano/vacuna-del-rotavirus/) | Desde los 2 meses | Igual |
 | [Triple vírica](../../nino-sano/vacuna-triple-virica/) y [varicela](../../nino-sano/vacuna-de-la-varicela/) | 12 y 15 meses; segunda dosis a los 3-4 años | Igual; posibilidad de tetravírica |
 | [VPH](../../nino-sano/vacuna-del-virus-del-papiloma-humano/) | 12 años, chicas y chicos | Igual; el CAV-AEP lo recomendó en varones antes que el calendario común |
 | Tétanos, difteria y tos ferina en la adolescencia | Td a los 14 años | Preferencia por **dTpa** (incluye tos ferina) |
-| [Gripe](../../nino-sano/vacuna-de-la-gripe-en-la-infancia/) | Anual de 6 a 59 meses y grupos de riesgo | Igual; insiste en vacunar a convivientes de grupos de riesgo |
+| [Gripe](../../nino-sano/vacuna-de-la-gripe-en-la-infancia/) | Anual de 6 a 59 meses y grupos de riesgo | Vacunación **universal** desde los 6 meses hasta los 17 años; insiste en vacunar a convivientes de grupos de riesgo |
+| Hepatitis A | No sistemática en el calendario común (grupos de riesgo) | **Novedad 2026**: vacunación sistemática con dosis única a los 12-15 meses |
 | VRS | [Nirsevimab](../../nino-sano/nirsevimab-y-prevencion-del-vrs/) en la primera temporada y en la segunda en grupos de riesgo | Igual; valora también la [vacuna materna](../../novedades/vacuna-materna-frente-al-vrs/) como alternativa |
 
 Fuente: calendario común de vacunación e inmunización a lo largo de toda la vida 2026 (Ministerio de Sanidad) y calendario de la AEP 2026 (CAV-AEP). Las edades exactas y los preparados pueden variar entre comunidades.

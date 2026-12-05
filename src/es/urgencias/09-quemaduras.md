@@ -114,7 +114,7 @@ La **enfermera de pediatría** realiza la mayoría de las curas en el centro de 
 
 | Derivar a urgencias hospitalarias o a una unidad de quemados si… |
 |---|
-| Superficie quemada (sin contar el enrojecimiento) superior a la palma de la mano en el lactante, o en torno al 5-10 % en niños mayores (los umbrales concretos varían entre guías) |
+| Superficie quemada (sin contar el enrojecimiento) superior a la palma de la mano en el lactante; en niños, las redes británicas remiten a la unidad de quemados a partir de un 2 % (los umbrales concretos varían entre guías y protocolos locales) |
 | Quemadura dérmica profunda o de espesor total, de cualquier tamaño |
 | Cara, cuello, manos, pies, genitales, periné o grandes articulaciones |
 | Quemadura circunferencial de un dedo, una extremidad o el tórax |

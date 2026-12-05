@@ -173,7 +173,7 @@ No se puede prevenir la mayoría de las CIV, pero ayudan: el control de la **dia
 4. 2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease. American College of Cardiology / American Heart Association. 2025.
 5. Baumgartner H, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. *Eur Heart J*. 2021;42:563-645.
 6. Delgado V, et al. 2023 ESC Guidelines for the management of endocarditis. *Eur Heart J*. 2023;44:3948-4042.
-7. American Academy of Pediatrics (Oster ME, et al.). Informe clínico de actualización del cribado de cardiopatías congénitas críticas mediante pulsioximetría. *Pediatrics*. 2025.
+7. Oster ME, Pinto NM, et al.; American Academy of Pediatrics. Newborn screening for critical congenital heart disease: a new algorithm and other updated recommendations. *Pediatrics*. 2025;155(1):e2024069667.
 8. Sánchez Luna M, et al. Recomendaciones para el cribado de cardiopatías congénitas críticas mediante pulsioximetría. *An Pediatr (Barc)*. 2018.
 9. Comité Asesor de Vacunas e Inmunizaciones de la AEP. [Calendario de vacunaciones e inmunizaciones de la AEP 2026](https://vacunasaep.org/).
 

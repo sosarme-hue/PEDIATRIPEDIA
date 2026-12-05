@@ -63,7 +63,7 @@ If fever is your main worry, see [When should a child with a fever go to A&E?](.
 
 1. National Institute for Health and Care Excellence. [Fever in under 5s: assessment and initial management (NG143)](https://www.nice.org.uk/guidance/ng143).
 2. National Institute for Health and Care Excellence. [Head injury: assessment and early management (NG232)](https://www.nice.org.uk/guidance/ng232). 2023.
-3. European Resuscitation Council. ERC Guidelines 2025: Paediatric Life Support. *Resuscitation*. 2025.
+3. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Paediatric Life Support. *Resuscitation*. 2025;215(Suppl 1):110767.
 4. Ministerio de Sanidad. [Common vaccination and immunisation schedule throughout life 2026](https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/).
 5. Sociedad Española de Urgencias de Pediatría. Diagnostic and therapeutic protocols in paediatric emergencies. 4th ed. [seup.org](https://seup.org/).
 6. Asociación Española de Pediatría de Atención Primaria. [Familia y Salud](https://www.familiaysalud.es/).

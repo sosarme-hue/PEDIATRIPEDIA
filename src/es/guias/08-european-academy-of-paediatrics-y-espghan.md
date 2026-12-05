@@ -72,7 +72,7 @@ La ESPGHAN nació en 1968 como sociedad europea de gastroenterología pediátric
 ## Fuentes
 
 1. Vandenplas Y, Broekaert I, Domellöf M, et al. An ESPGHAN position paper on the diagnosis, management, and prevention of cow's milk allergy. *J Pediatr Gastroenterol Nutr*. 2024;78:386-413.
-2. Homan M, et al. Joint ESPGHAN/NASPGHAN guidelines for the management of *Helicobacter pylori* in children and adolescents (2023 update). *J Pediatr Gastroenterol Nutr*. 2024.
+2. Homan M, Jones NL, Bontems P, et al. Updated joint ESPGHAN/NASPGHAN guidelines for management of *Helicobacter pylori* infection in children and adolescents (2023). *J Pediatr Gastroenterol Nutr*. 2024;79(3):758-85.
 3. Amil-Dias J, et al. Diagnosis and management of eosinophilic esophagitis in children: an update from the ESPGHAN EGID working group. *J Pediatr Gastroenterol Nutr*. 2024.
 4. Szajewska H, et al. Probiotics for the management of pediatric gastrointestinal disorders: position paper of the ESPGHAN Special Interest Group on Gut Microbiota and Modifications. *J Pediatr Gastroenterol Nutr*. 2023;76:232-47.
 5. Husby S, Koletzko S, Korponay-Szabó I, et al. European Society Paediatric Gastroenterology, Hepatology and Nutrition guidelines for diagnosing coeliac disease 2020. *J Pediatr Gastroenterol Nutr*. 2020;70:141-56.

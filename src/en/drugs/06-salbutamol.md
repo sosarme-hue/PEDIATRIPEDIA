@@ -117,7 +117,7 @@ Salbutamol is authorised by the Spanish medicines agency (AEMPS) as a pMDI, dry 
 
 1. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2025 update](https://ginasthma.org/reports/). 2025.
 2. National Institute for Health and Care Excellence, British Thoracic Society, Scottish Intercollegiate Guidelines Network. [Asthma: diagnosis, monitoring and chronic asthma management (NG245)](https://www.nice.org.uk/guidance/ng245). November 2024.
-3. GEMA. [Spanish Guideline on the Management of Asthma, version 5.4](https://www.gemasma.com/). 2024.
+3. GEMA. [Spanish Guideline on the Management of Asthma, version 5.5](https://www.gemasma.com/). 2025.
 4. Nwaru BI, et al. Overuse of short-acting β2-agonists in asthma is associated with increased risk of exacerbation and mortality: a nationwide cohort study of the global SABINA programme. *Eur Respir J*. 2020;55:1901872.
 5. Cates CJ, Welsh EJ, Rowe BH. Holding chambers (spacers) versus nebulisers for beta-agonist treatment of acute asthma. *Cochrane Database Syst Rev*. 2013;(9):CD000052.
 6. Gadomski AM, Scribani MB. Bronchodilators for bronchiolitis. *Cochrane Database Syst Rev*. 2014;(6):CD001266.

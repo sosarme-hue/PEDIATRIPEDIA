@@ -116,7 +116,7 @@ Decisions are made by a **multidisciplinary team** in a centre with paediatric o
   - **Dabrafenib plus trametinib** in low-grade gliomas with *BRAF* V600E: in a phase 2 trial (Bouffet and colleagues, *N Engl J Med*, 2023) they improved response compared with standard chemotherapy, and were better tolerated.
   - **Tovorafenib** in relapsed low-grade gliomas with *BRAF* changes (FIREFLY-1 trial, Kilburn and colleagues, *Nature Medicine*, 2024); the FDA approved it in 2024.
   - **MEK inhibitors** in gliomas linked to neurofibromatosis type 1 and **everolimus** for the astrocytomas of tuberous sclerosis.
-- In **diffuse midline glioma** new drugs (such as dordaviprone, aimed at the *H3 K27M* alteration) and immunotherapies are being studied, and clinical trials should be offered.
+- In **diffuse midline glioma** in 2025 the FDA granted accelerated approval to **dordaviprone** for tumours with the *H3 K27M* alteration that progress after previous treatment; other drugs and immunotherapies are being studied, and clinical trials should be offered.
 
 ### Side effects
 

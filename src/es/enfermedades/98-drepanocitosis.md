@@ -66,7 +66,7 @@ La anemia crónica suele ser bien tolerada, porque el niño se adapta, pero da *
 
 ## Diagnóstico
 
-- **Cribado neonatal**: con la gota de sangre de la [prueba del talón](../../neonatologia/cribado-neonatal-de-metabolopatias/) se separan las hemoglobinas (cromatografía o electroforesis). Detecta la enfermedad antes de los síntomas y también a los **portadores**. En España, el cribado de la drepanocitosis empezó por comunidades (la Comunidad de Madrid fue pionera, en 2003) y su extensión varía; conviene consultar el programa de cada comunidad.
+- **Cribado neonatal**: con la gota de sangre de la [prueba del talón](../../neonatologia/cribado-neonatal-de-metabolopatias/) se separan las hemoglobinas (cromatografía o electroforesis). Detecta la enfermedad antes de los síntomas y también a los **portadores**. En España, el cribado de la drepanocitosis empezó por comunidades (la Comunidad de Madrid fue pionera, en 2003) y desde 2014 forma parte de la cartera común del Sistema Nacional de Salud, por lo que se ofrece a todos los recién nacidos.
 - **Confirmación** en la unidad de hematología pediátrica con un nuevo estudio de hemoglobinas y, si hace falta, [estudio genético](../../pruebas/pruebas-geneticas-en-pediatria/) del niño y de los padres.
 - **Hemograma**: anemia con reticulocitos altos, drepanocitos en el frotis y bilirrubina elevada. Ver [análisis de sangre](../../pruebas/analisis-de-sangre-en-la-infancia/).
 - **Consejo genético** a la familia: los hermanos y la pareja de un portador pueden estudiarse. Existe diagnóstico prenatal y preimplantacional.

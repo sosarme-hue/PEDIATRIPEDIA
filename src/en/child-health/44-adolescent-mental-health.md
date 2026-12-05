@@ -125,7 +125,7 @@ The paediatrician or GP and the nurse are often **the first point of contact** b
 
 ## Sources
 
-1. World Health Organization. Mental health of adolescents: fact sheet (2024 update). Available at [who.int](https://www.who.int/).
+1. World Health Organization. Mental health of adolescents: fact sheet (current version). Available at [who.int](https://www.who.int/).
 2. McGorry PD, et al. The Lancet Psychiatry Commission on youth mental health. *Lancet Psychiatry*. 2024;11:731-74.
 3. Solmi M, et al. Age at onset of mental disorders worldwide: large-scale meta-analysis of 192 epidemiological studies. *Mol Psychiatry*. 2022;27:281-95.
 4. UNICEF. *The State of the World's Children 2021. On My Mind: Promoting, protecting and caring for children's mental health*. New York: UNICEF; 2021.

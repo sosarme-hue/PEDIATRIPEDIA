@@ -39,7 +39,7 @@ La **dislexia** es la forma más conocida de los trastornos específicos del apr
 - **TDL:** el estudio poblacional SCALES (Surrey, Inglaterra; Norbury y colaboradores, 2016) encontró que el **7,6 %** de los niños de 4-5 años tenía TDL y un 2,3 % más un trastorno del lenguaje asociado a otra condición. Pese a ser tan frecuente, está **infradiagnosticado**.
 - **Dislexia:** las cifras dependen del criterio; un metaanálisis de 2022 (Yang y colaboradores, *Brain Sciences*) estimó alrededor del 7 % en escolares de primaria, más en niños que en niñas.
 - **Superposición:** muchos niños con TDL tienen después dificultades de lectura, y es frecuente la coexistencia con [TDAH](../tdah/), [trastorno del desarrollo de la coordinación](../trastorno-del-desarrollo-de-la-coordinacion/) y discalculia.
-- En **España**, la LOMLOE (Ley Orgánica 3/2020) reconoce los «trastornos del desarrollo del lenguaje y la comunicación» y las «dificultades específicas de aprendizaje» como necesidades específicas de apoyo educativo, lo que da derecho a apoyos y adaptaciones en la escuela.
+- En **España**, la LOMLOE (Ley Orgánica 3/2020) recoge, entre el alumnado que requiere una atención educativa diferente a la ordinaria (art. 71), los «trastornos del desarrollo del lenguaje y la comunicación» y los «trastornos de atención o de aprendizaje» como necesidades específicas de apoyo educativo, lo que da derecho a apoyos y adaptaciones en la escuela.
 
 ## Causas y factores de riesgo
 
@@ -175,12 +175,10 @@ La herencia no se puede evitar, pero sí el impacto: **detección precoz**, revi
 1. Bishop DVM, Snowling MJ, Thompson PA, Greenhalgh T; CATALISE-2 consortium. Phase 2 of CATALISE: a multinational and multidisciplinary Delphi consensus study of problems with language development: terminology. *J Child Psychol Psychiatry*. 2017;58:1068-80.
 2. Norbury CF, et al. The impact of nonverbal ability on prevalence and clinical presentation of language disorder: evidence from a population study. *J Child Psychol Psychiatry*. 2016;57:1247-57.
 3. Carroll JM, Holden C, Kirby P, Thompson PA, Snowling MJ; Dyslexia Delphi Panel. Toward a consensus on dyslexia: findings from a Delphi study. *J Child Psychol Psychiatry*. 2025. doi:10.1111/jcpp.14123.
-4. Revisión sobre el momento óptimo para el cribado del trastorno del desarrollo del lenguaje. *Front Pediatr*. 2025. doi:10.3389/fped.2025.1646686.
-5. Revisión sistemática de intervenciones de vocabulario en el trastorno del desarrollo del lenguaje. *Front Psychol*. 2025. doi:10.3389/fpsyg.2025.1517311.
-6. Yang L, et al. Prevalence of developmental dyslexia in primary school children: a systematic review and meta-analysis. *Brain Sci*. 2022;12:240.
-7. Peterson RL, Pennington BF. Developmental dyslexia. *Lancet*. 2012;379:1997-2007.
-8. American Academy of Pediatrics, Section on Ophthalmology and Council on Children with Disabilities, et al. Joint statement—Learning disabilities, dyslexia, and vision. *Pediatrics*. 2009;124:837-44.
-9. American Psychiatric Association. *Manual diagnóstico y estadístico de los trastornos mentales, DSM-5-TR*. 2022.
-10. Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de Educación (LOMLOE). [BOE](https://www.boe.es/eli/es/lo/2020/12/29/3).
+4. Yang L, et al. Prevalence of developmental dyslexia in primary school children: a systematic review and meta-analysis. *Brain Sci*. 2022;12:240.
+5. Peterson RL, Pennington BF. Developmental dyslexia. *Lancet*. 2012;379:1997-2007.
+6. American Academy of Pediatrics, Section on Ophthalmology and Council on Children with Disabilities, et al. Joint statement—Learning disabilities, dyslexia, and vision. *Pediatrics*. 2009;124:837-44.
+7. American Psychiatric Association. *Manual diagnóstico y estadístico de los trastornos mentales, DSM-5-TR*. 2022.
+8. Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de Educación (LOMLOE). [BOE](https://www.boe.es/eli/es/lo/2020/12/29/3).
 
 *Fuentes revisadas en diciembre de 2026.*

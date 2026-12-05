@@ -163,7 +163,7 @@ Consulta pronto si tu hijo tiene palidez, cansancio, moratones, fiebre o dolor d
 
 ## Fuentes
 
-1. Gupta S, et al. Blinatumomab in standard-risk B-cell acute lymphoblastic leukemia in children (AALL1731). *N Engl J Med*. 2025.
+1. Gupta S, Rau RE, Kairalla JA, et al. Blinatumomab in standard-risk B-cell acute lymphoblastic leukemia in children (AALL1731). *N Engl J Med*. 2025;392:875-91.
 2. Organización Mundial de la Salud. [El cáncer infantil: nota descriptiva](https://www.who.int/es/news-room/fact-sheets/detail/cancer-in-children). Consultada en 2026.
 3. Registro Español de Tumores Infantiles (RETI-SEHOP). [Informes estadísticos](https://www.uv.es/rnti/). Consultado en 2026.
 4. Kliegman RM, et al. *Nelson Textbook of Pediatrics*. 22.ª ed. Filadelfia: Elsevier; 2024 (capítulos de leucemias).

@@ -71,7 +71,7 @@ Es la herramienta más importante para interpretar el desarrollo de un prematuro
 ### Respiración
 
 - Los niños con [displasia broncopulmonar](../displasia-broncopulmonar/) pueden irse a casa con oxígeno y tienen más ingresos por infecciones respiratorias en los primeros años.
-- **Virus respiratorio sincitial (VRS)**: la [bronquiolitis](../../enfermedades/bronquiolitis/) puede ser grave en el prematuro. España incluye el anticuerpo **[nirsevimab](../../nino-sano/nirsevimab-y-prevencion-del-vrs/)** en el calendario para todos los lactantes en su primera temporada y para niños con factores de riesgo (como la displasia broncopulmonar) en la segunda; consulta las recomendaciones de la temporada vigente.
+- **Virus respiratorio sincitial (VRS)**: la [bronquiolitis](../../enfermedades/bronquiolitis/) puede ser grave en el prematuro. España incluye el anticuerpo **[nirsevimab](../../nino-sano/nirsevimab-y-prevencion-del-vrs/)** en el calendario para todos los lactantes en su primera temporada y para niños con factores de riesgo (como la displasia broncopulmonar) en la segunda; el Comité Asesor de Vacunas e Inmunizaciones de la AEP lo recomienda además hasta los 12 meses en los nacidos antes de las 35 semanas; consulta las recomendaciones de la temporada vigente.
 - Más **sibilancias recurrentes** y asma en la infancia.
 - **Hogar sin humo** de tabaco ni vapeo, y lavado de manos y evitar aglomeraciones en los meses de más virus.
 - **Sueño seguro**: boca arriba, en su cuna, sin colchón blando ni almohadas. El prematuro tiene más riesgo de [muerte súbita del lactante](../../nino-sano/muerte-subita-del-lactante-y-sueno-seguro/), por lo que las recomendaciones son aún más importantes.
@@ -108,7 +108,7 @@ Cada hospital adapta su programa; esta tabla resume lo habitual en los grandes p
 ## Vacunas e inmunizaciones
 
 - Los prematuros se vacunan según el [calendario infantil](../../nino-sano/calendario-de-vacunacion-infantil/) por **edad cronológica**, aunque sigan ingresados; su respuesta es buena y el riesgo de infección es mayor que el de un niño a término. Algunos grandes prematuros se vigilan con monitor tras las primeras vacunas por la posibilidad de apneas.
-- **Gripe**: recomendada en España para todos los niños de 6 a 59 meses, y en mayores con factores de riesgo; también para convivientes y cuidadores.
+- **Gripe**: recomendada en España para todos los niños de 6 a 59 meses, y en mayores con factores de riesgo (la AEP, en su calendario de 2026, la recomienda a todos los niños y adolescentes de 6 meses a 17 años); también para convivientes y cuidadores.
 - **Nirsevimab** frente al VRS según las recomendaciones de cada temporada.
 - Vacunación de los **convivientes** (gripe, COVID-19 y tos ferina en el embarazo), la llamada «estrategia del nido».
 
@@ -160,7 +160,7 @@ Haber pasado semanas o meses en una [unidad neonatal](../la-unidad-neonatal-y-lo
 1. Ohuma EO, Moller AB, Bradley E, et al. National, regional, and global estimates of preterm birth in 2020, with trends from 2010. *Lancet*. 2023;402:1261-71.
 2. Okwaraji YB, Krasevec J, Bradley E, et al. National, regional, and global estimates of low birthweight in 2020, with trends from 2000. *Lancet*. 2024;403:1071-80.
 3. Ministerio de Sanidad. [Calendario común de vacunación e inmunización a lo largo de toda la vida 2026](https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/).
-4. Comité Asesor de Vacunas e Inmunizaciones de la AEP. [Calendario de vacunaciones e inmunizaciones de la AEP 2026](https://vacunasaep.org/). 2026.
+4. Comité Asesor de Vacunas e Inmunizaciones de la AEP. Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026. *An Pediatr (Barc)*. 2026;104(1). [vacunasaep.org](https://vacunasaep.org/).
 5. National Institute for Health and Care Excellence. [Developmental follow-up of children and young people born preterm (NG72)](https://www.nice.org.uk/guidance/ng72). 2017.
 6. Sociedad Española de Neonatología. [Protocolo de seguimiento para el recién nacido menor de 1.500 g o menor de 32 semanas de gestación](https://www.seneo.es/).
 7. Pierrat V, Marchand-Martin L, Marret S, et al. Neurodevelopmental outcomes at age 5 among children born preterm: EPIPAGE-2 cohort study. *BMJ*. 2021;373:n741.

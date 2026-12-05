@@ -11,7 +11,7 @@ rel: neonatologia/contacto-piel-con-piel-y-metodo-canguro, neonatologia/prematur
 **En resumen**
 
 - **Qué es:** La unidad neonatal es la zona del hospital donde ingresan los recién nacidos que necesitan vigilancia o tratamiento: prematuros, bebés con dificultad respiratoria, infecciones, ictericia grave, hipoglucemia o malformaciones. Los **cuidados centrados en la familia** son un modelo en el que madres y padres están presentes las 24 horas y participan en el cuidado y en las decisiones.
-- **Cuánto afecta:** En los países europeos ingresa en una unidad neonatal aproximadamente **1 de cada 10 recién nacidos**; en el Reino Unido, la organización Bliss estima unos 100.000 bebés al año. En el mundo, la OMS calcula que cada año nacen unos **13 millones de prematuros**.
+- **Cuánto afecta:** En los países europeos ingresa en una unidad neonatal una parte importante de los recién nacidos (del orden de **1 de cada 10**, con diferencias entre países); en el Reino Unido, la organización Bliss estima unos 100.000 bebés al año. En el mundo, la OMS calcula que cada año nacen unos **13 millones de prematuros**.
 - **Síntomas o cómo se detecta:** El ingreso lo decide el equipo de neonatología en el paritorio o en la planta de maternidad, según la edad gestacional, el peso y el estado del bebé.
 - **Tratamiento y seguimiento:** Según la gravedad, desde vigilancia y ayuda con la alimentación hasta cuidados intensivos. Las medidas centradas en la familia (**método canguro**, **leche materna**, participación en los cuidados, control del dolor y del ambiente) mejoran la evolución del bebé y el bienestar de los padres.
 - **Cuándo consultar o ir a urgencias:** Durante el ingreso, pregunta siempre que lo necesites; tras el alta, llama al **112** si el bebé tiene dificultad para respirar, pausas con color azulado, decaimiento importante, fiebre o rechazo de las tomas.
@@ -158,7 +158,7 @@ El pediatra y la enfermera del centro de salud deben ver al bebé en los **prime
 6. Ministerio de Sanidad. [Unidades de neonatología: estándares y recomendaciones de calidad](https://www.sanidad.gob.es/). 2014.
 7. European Foundation for the Care of Newborn Infants (EFCNI). [European Standards of Care for Newborn Health](https://www.efcni.org/). 2018.
 8. Sociedad Española de Neonatología. [Recomendaciones sobre cuidados centrados en el desarrollo y la familia](https://www.seneo.es/).
-9. European Resuscitation Council. [ERC Guidelines 2025: soporte vital del recién nacido y apoyo a la transición al nacer](https://www.erc.edu/). 2025.
+9. European Resuscitation Council. European Resuscitation Council Guidelines 2025: newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025;215(Suppl 1). [erc.edu](https://www.erc.edu/).
 10. Agencia Estatal Boletín Oficial del Estado. [Real Decreto Legislativo 2/2015, texto refundido del Estatuto de los Trabajadores (artículos 37 y 48, versión consolidada)](https://www.boe.es/). Consultado en 2026.
 
 *Fuentes revisadas en diciembre de 2026.*

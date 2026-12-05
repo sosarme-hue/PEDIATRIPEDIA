@@ -135,7 +135,7 @@ For mild sunburn: shade, cool compresses, unperfumed moisturiser, extra fluids a
 ## Sources
 
 1. Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2024;74(3):229-63.
-2. International Agency for Research on Cancer (IARC). European Code Against Cancer, 5th edition. Lyon: IARC; 2025.
+2. International Agency for Research on Cancer (IARC). European Code Against Cancer, 5th edition. Lyon: IARC; 2026.
 3. World Health Organization. Radiation: the ultraviolet (UV) index, and Global Solar UV Index: a practical guide. Geneva: WHO (accessed 2026).
 4. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Philadelphia: Elsevier; 2024 (chapters on photosensitivity and sun-related injury).
 5. American Academy of Pediatrics. Sun safety: information for parents about sunburn and sunscreen (HealthyChildren.org, accessed 2026).

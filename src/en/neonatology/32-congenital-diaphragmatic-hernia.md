@@ -38,7 +38,7 @@ The main problem is **not the hole** itself but its effect on the lungs:
 
 - **Worldwide and Europe:** prevalence is around **2-3 per 10,000 births**, according to **EUROCAT** registries and key reviews.
 - **Spain:** with about 320,000 births a year (INE), around **60-90 cases a year** would be expected, concentrated in a few hospitals with neonatal surgery, ECMO and experience of the condition.
-- **United Kingdom:** with around 600,000 births a year, roughly 150 babies a year would be expected; care is centralised in specialist neonatal surgical centres, and ECMO is provided by a small number of national centres.
+- **United Kingdom:** with around 650,000 births a year, roughly 150 babies a year would be expected; care is centralised in specialist neonatal surgical centres, and ECMO is provided by a small number of national centres.
 - **Associated anomalies:** in around **30-40%** of cases, especially [congenital heart disease](../cardiopatias-congenitas/), chromosomal conditions (trisomies 13 and 18) and genetic syndromes. When the hernia is **isolated**, the outlook is better.
 - **Survival:** in high-volume centres, survival for **isolated** hernia is around **70-80%**, but varies widely with the severity estimated before birth.
 

@@ -36,11 +36,11 @@ Asthma is **chronic inflammation of the airways**: the lining contains eosinophi
 | Active ingredient | Usual age of use (per product information) | Devices |
 |---|---|---|
 | **Budesonide** | From infancy (nebulised); inhaler through childhood | Nebuliser suspension, pMDI, dry powder |
-| **Fluticasone propionate** | From about 1 year in some products (pMDI with spacer) | pMDI, dry powder |
+| **Fluticasone propionate** | Childhood, with a spacer (minimum age varies by product) | pMDI, dry powder |
 | **Beclometasone** | Childhood | pMDI, nebuliser solution (Spain) |
 | **Ciclesonide** | From 12 years in the Spanish product information | pMDI |
 | **Mometasone, fluticasone furoate** | Teenagers (12 and over) | Dry powder |
-| **Combinations with a LABA**: fluticasone-salmeterol, budesonide-formoterol, beclometasone-formoterol | Depends on product: some from 4-6 years, others from 12 | pMDI, dry powder |
+| **Combinations with a LABA**: fluticasone-salmeterol, budesonide-formoterol, beclometasone-formoterol | Depends on product: some from 4-6 years, others only in adolescents or adults | pMDI, dry powder |
 
 Ages are a guide only: they depend on each product and change as the product information is revised. **The dose is decided by the doctor according to age, severity and response**; guidelines describe "low", "medium" and "high" doses for each molecule, and the aim is always **the lowest dose that keeps asthma controlled**.
 
@@ -113,7 +113,7 @@ Most childhood asthma is diagnosed and managed in primary care: the doctor adjus
 
 ## Situation in Spain and the UK
 
-All the inhaled steroids mentioned are authorised by the Spanish medicines agency (AEMPS) and funded by the National Health System on prescription, with generic budesonide, fluticasone and beclometasone and some generic combinations. Spacers are not always funded in Spain; it depends on the model and the region. In the UK they are prescribed on the NHS, and NG245 encourages prescribing by brand and keeping the same device where possible.
+All the inhaled steroids mentioned are authorised by the Spanish medicines agency (AEMPS) and funded by the National Health System on prescription, with generic budesonide, fluticasone and beclometasone and some generic combinations. Spacers are not always funded in Spain; it depends on the model and the region. In the UK they are prescribed on the NHS, and it is good practice to keep the same inhaler device where possible rather than switching without review.
 
 ## Frequently asked questions
 
@@ -125,7 +125,7 @@ All the inhaled steroids mentioned are authorised by the Spanish medicines agenc
 
 1. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2025 update](https://ginasthma.org/reports/). 2025.
 2. National Institute for Health and Care Excellence, British Thoracic Society, Scottish Intercollegiate Guidelines Network. [Asthma: diagnosis, monitoring and chronic asthma management (NG245)](https://www.nice.org.uk/guidance/ng245). November 2024.
-3. GEMA. [Spanish Guideline on the Management of Asthma, version 5.4](https://www.gemasma.com/). 2024.
+3. GEMA. [Spanish Guideline on the Management of Asthma, version 5.5](https://www.gemasma.com/). 2025.
 4. Childhood Asthma Management Program Research Group. Long-term effects of budesonide or nedocromil in children with asthma. *N Engl J Med*. 2000;343:1054-63.
 5. Kelly HW, et al. Effect of inhaled glucocorticoids in childhood on adult height. *N Engl J Med*. 2012;367:904-12.
 6. Zhang L, et al. Inhaled corticosteroids in children with persistent asthma: effects on growth. *Cochrane Database Syst Rev*. 2014;(7):CD009471.

@@ -72,7 +72,7 @@ Type 1 accounts for just over half of cases.
 
 Screening uses the same sample as the [heel-prick test](../../neonatologia/cribado-neonatal-de-metabolopatias/), taken at 24-72 hours of life, looking for absence of *SMN1* exon 7 by PCR. If positive, it is confirmed with a genetic test that also counts the **copies of *SMN2***.
 
-In Spain, the National Health System's Population Screening Panel agreed in **November 2024** to add SMA to the common programme (the [Order SND/454/2025](https://www.boe.es/boe/dias/2025/05/13/pdfs/BOE-A-2025-9277.pdf) set 12 endocrine-metabolic disorders, still without it), and in **November 2025** the Interterritorial Council approved processing the expansion of the common newborn screening portfolio. Meanwhile several regions (including the Canary Islands, Galicia, Madrid, Castile and León and the Basque Country) already include it. In the UK, the National Screening Committee has been reviewing SMA screening, so check the current NHS position. Ask at each maternity unit which conditions are currently screened.
+In Spain, the National Health System's Population Screening Panel agreed in **November 2024** to add SMA to the common programme (the [Order SND/454/2025](https://www.boe.es/boe/dias/2025/05/13/pdfs/BOE-A-2025-9277.pdf) set 12 endocrine-metabolic disorders, still without it), and the expansion of the common newborn screening portfolio was later published as **Order SND/356/2026 of 13 April**, which raises the common programme to 21 conditions; each region is implementing it progressively, and the Ministry of Health keeps a specific page on SMA screening. Several regions (including the Canary Islands, Galicia, Madrid, Castile and León and the Basque Country) already include it. In the UK, the National Screening Committee has been reviewing SMA screening, so check the current NHS position. Ask at each maternity unit which conditions are currently screened.
 
 Screening **does not replace clinical vigilance**: it does not detect point mutations.
 
@@ -106,7 +106,7 @@ The aim is to **increase SMN protein** as early as possible: **timing matters**,
 More detail in [gene therapies in children](../../tratamientos/terapias-genicas-en-pediatria/) and in the advance on [gene therapy for SMA](../../novedades/terapia-genica-en-la-atrofia-muscular-espinal/).
 
 - **Presymptomatic treatment**: in the NURTURE (nusinersen), SPR1NT (onasemnogene) and RAINBOWFISH (risdiplam) studies, most children with two or three *SMN2* copies treated before symptoms reached age-appropriate milestones such as sitting and walking, something unthinkable without treatment.
-- **2025 development**: in November 2025 the US FDA approved an **intrathecal** version of the gene therapy (Itvisma) for patients aged 2 and over; in Europe it was under assessment at the end of 2025.
+- **2025 development**: in November 2025 the US FDA approved an **intrathecal** version of the gene therapy (Itvisma) for patients aged 2 and over; in the European Union, the EMA gave a positive opinion in April 2026 and it was authorised in June 2026 for 5q SMA in patients aged 2 and over.
 - The medicines do not restore motor neurones already lost: they improve or stabilise, but do not "cure". The choice depends on age, weight, *SMN2* copies, antibodies against AAV9 and the family's preferences, and is made at specialist centres.
 
 ### Supportive care (still essential)
@@ -177,11 +177,12 @@ Follow-up takes place in multidisciplinary neuromuscular services using standard
 2. Mercuri E, et al. Diagnosis and management of spinal muscular atrophy: Part 1. *Neuromuscul Disord*. 2018;28:103-15.
 3. Finkel RS, et al. Nusinersen versus sham control in infantile-onset spinal muscular atrophy (ENDEAR). *N Engl J Med*. 2017;377:1723-32.
 4. Strauss KA, et al. Onasemnogene abeparvovec for presymptomatic infants with two copies of SMN2 at risk for spinal muscular atrophy type 1: the phase III SPR1NT trial. *Nat Med*. 2022;28:1381-9.
-5. Finkel RS, et al. Risdiplam in presymptomatic spinal muscular atrophy (RAINBOWFISH). *N Engl J Med*. 2025.
+5. Finkel RS, et al. Risdiplam in presymptomatic spinal muscular atrophy (RAINBOWFISH). *N Engl J Med*. 2025;393:671-82.
 6. U.S. Food and Drug Administration. [FDA approves gene therapy treatment for spinal muscular atrophy (Itvisma)](https://www.fda.gov/news-events/press-announcements/fda-approves-gene-therapy-treatment-spinal-muscular-atrophy). November 2025.
-7. European Commission / Roche. Authorisation of the risdiplam 5 mg tablet (Evrysdi). June 2025.
-8. Spanish Ministry of Health. [Newborn screening programme: spinal muscular atrophy](https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/cribadoNeonatal/enfermedadesEndocrinoMetabolicas/atrofiaMuscularespinal.htm). Updated 2025.
-9. Order SND/454/2025 of 9 May updating the common services portfolio of the Spanish NHS. [BOE no. 115, 13 May 2025](https://www.boe.es/boe/dias/2025/05/13/pdfs/BOE-A-2025-9277.pdf).
-10. Spanish Agency of Medicines and Medical Devices. [CIMA: summaries of product characteristics for nusinersen, onasemnogene abeparvovec and risdiplam](https://cima.aemps.es/).
+7. European Medicines Agency. [Itvisma (onasemnogene abeparvovec): EPAR](https://www.ema.europa.eu/en/medicines/human/EPAR/itvisma). 2026.
+8. European Commission / Roche. Authorisation of the risdiplam 5 mg tablet (Evrysdi). June 2025.
+9. Spanish Ministry of Health. [Newborn screening programme: spinal muscular atrophy](https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/cribadoNeonatal/enfermedadesEndocrinoMetabolicas/atrofiaMuscularespinal.htm). Updated 2025.
+10. Order SND/454/2025 of 9 May updating the common services portfolio of the Spanish NHS. [BOE no. 115, 13 May 2025](https://www.boe.es/boe/dias/2025/05/13/pdfs/BOE-A-2025-9277.pdf).
+11. Spanish Agency of Medicines and Medical Devices. [CIMA: summaries of product characteristics for nusinersen, onasemnogene abeparvovec and risdiplam](https://cima.aemps.es/).
 
 *Sources reviewed in December 2026.*

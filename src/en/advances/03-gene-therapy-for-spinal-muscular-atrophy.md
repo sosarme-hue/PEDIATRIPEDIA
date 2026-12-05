@@ -74,7 +74,7 @@ For older children, in whom the intravenous route would mean very high vector do
 
 The big message of SPR1NT is that **time is neurons**: the fewer motor neurons lost, the better the outcome. In type 1 SMA, many neurons are lost in the first weeks of life.
 
-That is why several European countries have added SMA to the **heel-prick test** (see [newborn metabolic screening](../../neonatologia/cribado-neonatal-de-metabolopatias/)). The test detects **the absence of exon 7 of SMN1** by PCR on the same blood spot. In **Spain**, several regions started pilot or routine programmes between 2023 and 2025, and the Ministry of Health has pushed for its inclusion in the common national programme; check the situation in each region. In the **UK**, SMA screening has been evaluated in an in-service pilot, and the National Screening Committee's position should be checked for the latest decision.
+That is why several European countries have added SMA to the **heel-prick test** (see [newborn metabolic screening](../../neonatologia/cribado-neonatal-de-metabolopatias/)). The test detects **the absence of exon 7 of SMN1** by PCR on the same blood spot. In **Spain**, several regions started pilot or routine programmes in recent years, and the Public Health Commission of the Interterritorial Council approved its addition to the National Health System newborn screening programme, with gradual roll-out; check the situation in each region. In the **UK**, SMA screening has been evaluated in an in-service pilot, and the National Screening Committee's position should be checked for the latest decision.
 
 A positive screening result **is not yet a diagnosis**: it is confirmed with genetic testing and SMN2 copies are counted (see [genetic testing in children](../../pruebas/pruebas-geneticas-en-pediatria/)). The aim is to start treatment in the **first weeks** of life.
 
@@ -100,7 +100,7 @@ A positive screening result **is not yet a diagnosis**: it is confirmed with gen
 2. Day JW, Finkel RS, Chiriboga CA, et al. Onasemnogene abeparvovec gene therapy for symptomatic infantile-onset spinal muscular atrophy in patients with two copies of SMN2 (STR1VE). *Lancet Neurol*. 2021;20:284-293.
 3. Mercuri E, Muntoni F, Baranello G, et al. Onasemnogene abeparvovec gene therapy for symptomatic infantile-onset spinal muscular atrophy type 1 (STR1VE-EU). *Lancet Neurol*. 2021;20:832-841.
 4. Strauss KA, Farrar MA, Muntoni F, et al. Onasemnogene abeparvovec for presymptomatic infants with two or three SMN2 copies at risk for spinal muscular atrophy (SPR1NT). *Nat Med*. 2022;28:1381-1389 and 1390-1397.
-5. European Medicines Agency (EMA). Zolgensma (onasemnogene abeparvovec): product information (EPAR), 2024-2025 updates. ema.europa.eu
+5. European Medicines Agency (EMA). Zolgensma (onasemnogene abeparvovec): product information (EPAR). ema.europa.eu. Accessed December 2026.
 6. Spanish Agency of Medicines and Medical Devices (AEMPS). CIMA medicines database: Zolgensma, Spinraza and Evrysdi. cima.aemps.es
-7. Spanish Ministry of Health. National Health System newborn screening programme: update of the common programme, 2024-2025. sanidad.gob.es
+7. Spanish Ministry of Health. National Health System newborn screening programme. sanidad.gob.es. Accessed December 2026.
 8. Mercuri E, Sumner CJ, Muntoni F, Darras BT, Finkel RS. Spinal muscular atrophy. *Nat Rev Dis Primers*. 2022;8:52.

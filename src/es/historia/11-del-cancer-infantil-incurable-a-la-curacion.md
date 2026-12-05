@@ -86,7 +86,7 @@ La oncología pediátrica es el ejemplo más claro de lo que logra la **investig
 2. Pui CH, Evans WE. A 50-year journey to cure childhood acute lymphoblastic leukemia. *Semin Hematol*. 2013;50(3):185-196.
 3. Mukherjee S. *El emperador de todos los males: una biografía del cáncer*. Madrid: Taurus; 2011.
 4. Siegel RL, Kratzer TB, Giaquinto AN, Sung H, Jemal A. Cancer statistics, 2025. *CA Cancer J Clin*. 2025;75(1):10-45.
-5. Gupta S, et al. Blinatumomab in standard-risk B-cell acute lymphoblastic leukemia in children. *N Engl J Med*. 2025.
+5. Gupta S, et al. Blinatumomab in standard-risk B-cell acute lymphoblastic leukemia in children. *N Engl J Med*. 2025;392(9):875-91.
 6. Organización Mundial de la Salud. [Cáncer infantil](https://www.who.int/es/news-room/fact-sheets/detail/cancer-in-children). Nota descriptiva; y *CureAll framework: WHO Global Initiative for Childhood Cancer*. Ginebra: OMS; 2021.
 7. Registro Español de Tumores Infantiles (RETI-SEHOP). [Informes estadísticos](https://www.uv.es/rnti/). Universitat de València.
 8. Lam CG, Howard SC, Bouffet E, Pritchard-Jones K. Science and health for all children with cancer. *Science*. 2019;363(6432):1182-1186.

@@ -68,7 +68,7 @@ El estudio de los defectos congénitos también se profesionalizó: registros de
 - **Una retirada tardía.** Grünenthal había recibido avisos de efectos adversos (neuropatía) antes de 1961 y siguió promocionando el fármaco como inocuo. En algunos países, como **España**, siguió en el mercado bastante después de la retirada alemana.
 - **Justicia lenta.** En Alemania, el juicio penal contra directivos de Grünenthal terminó en 1970 sin condena, a cambio de un acuerdo económico que dio lugar a una fundación para los afectados. En el Reino Unido, la indemnización llegó en los años setenta tras una larga campaña periodística. En España, la asociación de afectados (AVITE) logró en 2010 un **real decreto de ayudas**; su demanda civil contra Grünenthal fue finalmente desestimada por el Tribunal Supremo por considerar prescrita la acción. La empresa no pidió disculpas públicas hasta **2012**.
 - **Un regreso que exige vigilancia.** La talidomida resultó eficaz para una complicación de la **lepra** (descubierto en 1964) y, desde finales de los noventa, para el **mieloma múltiple**. Se usa con programas obligatorios de prevención del embarazo. En países donde se repartió para la lepra sin controles suficientes, como Brasil, siguieron naciendo niños afectados.
-- **Lecciones aún no aprendidas del todo.** En 2022-2023, jarabes contaminados con dietilenglicol causaron la muerte de decenas de niños en Gambia, Indonesia y Uzbekistán, según alertas de la OMS: el mismo tóxico de 1937.
+- **Lecciones aún no aprendidas del todo.** En 2022-2023, jarabes contaminados con dietilenglicol causaron la muerte de cientos de niños en Gambia, Indonesia y Uzbekistán, según alertas de la OMS: el mismo tóxico de 1937.
 
 ## Legado hoy
 

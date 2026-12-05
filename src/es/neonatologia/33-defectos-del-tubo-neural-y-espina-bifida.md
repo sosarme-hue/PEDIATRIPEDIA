@@ -156,9 +156,9 @@ Depende del **nivel de la lesión**, de la hidrocefalia y de la calidad del segu
 6. Adzick NS, Thom EA, Spong CY, et al. A randomized trial of prenatal versus postnatal repair of myelomeningocele. *N Engl J Med*. 2011;364:993-1004.
 7. Houtrow AJ, Thom EA, Fletcher JM, et al. Prenatal repair of myelomeningocele and school-age functional outcomes. *Pediatrics*. 2020;145(2):e20191544.
 8. Spina Bifida Association. [Guidelines for the Care of People with Spina Bifida](https://www.spinabifidaassociation.org/). 4.ª ed. 2018.
-9. UK Department of Health and Social Care. [Folic acid fortification of non-wholemeal wheat flour: The Bread and Flour (Amendment) Regulations](https://www.gov.uk/). 2024.
+9. UK Department of Health and Social Care. [Birth defects prevented by fortifying flour with folic acid](https://www.gov.uk/government/news/birth-defects-prevented-by-fortifying-flour-with-folic-acid). Nota de prensa, 14 de noviembre de 2024.
 10. NICE. [Maternal and child nutrition: nutrition and weight management in pregnancy, and nutrition in children up to 5 years (NG247)](https://www.nice.org.uk/). 2025.
-11. European Medicines Agency. [Valproate: measures to avoid exposure in pregnancy and precautionary measures for men](https://www.ema.europa.eu/). Actualización de 2024.
+11. European Medicines Agency. Medicamentos con valproato: información de seguridad sobre la exposición en el embarazo y medidas de precaución en hombres (PRAC, 2024). [ema.europa.eu](https://www.ema.europa.eu/).
 12. Ministerio de Sanidad. [Calendario común de vacunación e inmunización a lo largo de toda la vida 2026](https://www.sanidad.gob.es/).
 
 *Fuentes revisadas en diciembre de 2026.*

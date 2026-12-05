@@ -139,7 +139,7 @@ Tras el alta, completa el tratamiento, acude a las revisiones y vigila si reapar
 
 ## Prevención
 
-- **Vacunas**: el [calendario de vacunación infantil](../../nino-sano/calendario-de-vacunacion-infantil/) de 2026 incluye vacunas frente a *Haemophilus influenzae* tipo b (hexavalente), [neumococo y meningococo](../../nino-sano/vacunas-frente-al-neumococo-y-el-meningococo/) (C, ACWY y B), gripe y varicela. El Comité Asesor de Vacunas de la AEP revisa cada año sus recomendaciones.
+- **Vacunas**: el [calendario de vacunación infantil](../../nino-sano/calendario-de-vacunacion-infantil/) de 2026 incluye vacunas frente a *Haemophilus influenzae* tipo b (hexavalente), [neumococo y meningococo](../../nino-sano/vacunas-frente-al-neumococo-y-el-meningococo/) (B y ACWY), gripe y varicela. El Comité Asesor de Vacunas de la AEP revisa cada año sus recomendaciones.
 - **Prevención en el embarazo y el parto**: cribado y profilaxis del [estreptococo del grupo B](../../neonatologia/infeccion-por-estreptococo-del-grupo-b-en-el-recien-nacido/).
 - **Higiene de manos** y cuidado de heridas.
 - **Uso prudente de antibióticos** para frenar las resistencias: ver [uso prudente de antibióticos](../../tratamientos/uso-prudente-de-antibioticos-en-la-infancia/).
@@ -169,9 +169,9 @@ La mayoría de los niños que reciben tratamiento precoz se recupera por complet
 3. Weiss SL, et al. Surviving Sepsis Campaign international guidelines for the management of septic shock and sepsis-associated organ dysfunction in children. *Pediatr Crit Care Med*. 2020;21(2):e52-e106.
 4. Rudd KE, et al. Global, regional, and national sepsis incidence and mortality, 1990-2017. *Lancet*. 2020;395:200-11.
 5. European Resuscitation Council. [European Resuscitation Council Guidelines 2025: Paediatric Life Support](https://www.erc.edu/). *Resuscitation*. 2025.
-6. National Institute for Health and Care Excellence. [Suspected sepsis: recognition, diagnosis and early management (NG51)](https://www.nice.org.uk/guidance/ng51). Actualizada en 2024.
+6. National Institute for Health and Care Excellence. [Suspected sepsis in under 16s: recognition, diagnosis and early management (NG254)](https://www.nice.org.uk/guidance/ng254). Sustituye en menores de 16 años a la guía NG51.
 7. National Institute for Health and Care Excellence. [Fever in under 5s: assessment and initial management (NG143)](https://www.nice.org.uk/guidance/ng143).
-8. Comité Asesor de Vacunas de la AEP. [Calendario de vacunaciones de la Asociación Española de Pediatría: recomendaciones 2026](https://vacunasaep.org/).
+8. Comité Asesor de Vacunas de la AEP. [Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026](https://vacunasaep.org/). *An Pediatr*. 2026;104(1).
 9. Ministerio de Sanidad. [Calendario común de vacunación e inmunización a lo largo de toda la vida 2026](https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/).
 10. Sociedad Española de Urgencias de Pediatría (SEUP). [Protocolos diagnósticos y terapéuticos en urgencias de pediatría](https://seup.org/).
 

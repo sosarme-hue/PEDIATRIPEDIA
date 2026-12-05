@@ -94,7 +94,7 @@ A **headache diary** (on paper or in an app) for a few weeks helps reveal the pa
 
 - **Pain relief early**, as soon as the pain starts: **[ibuprofen](../../farmacos/ibuprofeno-en-la-infancia/)** has the best evidence in childhood migraine; **[paracetamol](../../farmacos/paracetamol-en-la-infancia/)** is an alternative. The dose depends on weight; check with your doctor, pharmacist or the patient information leaflet.
 - **Rest** somewhere quiet and dark, fluids and, if possible, **sleep**.
-- **Triptans** for teenagers whose migraine does not respond to simple painkillers: the American Academy of Neurology and American Headache Society guideline (2019, reaffirmed in 2025) recommends them; in the United States several are licensed for adolescents, while licensed paediatric indications are more limited in Spain and the UK, so check the product information.
+- **Triptans** for teenagers whose migraine does not respond to simple painkillers: the American Academy of Neurology and American Headache Society guideline (2019) recommends them; in the United States several are licensed for adolescents, while licensed paediatric indications are more limited in Spain and the UK, so check the product information.
 - **Anti-sickness medicines** if there is a lot of vomiting; in A&E, intravenous treatment if the attack does not settle.
 - **Opioids** and ergot derivatives **are not recommended**.
 

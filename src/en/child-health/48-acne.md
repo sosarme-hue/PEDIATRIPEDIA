@@ -81,7 +81,7 @@ Common mistakes: applying only to individual spots (it should go on **the whole 
 
 - **Oral antibiotics** (doxycycline, lymecycline, minocycline): for moderate to severe inflammatory acne, **always alongside a topical treatment** (retinoid or benzoyl peroxide) and for the **shortest possible time** (usually around 3 months, then review) to limit resistance. Tetracyclines are not used under 8 years of age or in pregnancy, and can cause sun sensitivity and stomach upset. See [prudent use of antibiotics](../../tratamientos/uso-prudente-de-antibioticos-en-la-infancia/).
 - **Combined hormonal contraception**: effective in girls who also want contraception, after ruling out contraindications (see [sexual health and contraception](../salud-sexual-y-anticoncepcion-en-la-adolescencia/)). It takes a few months to work.
-- **Oral isotretinoin**: the most effective treatment and the only one that can produce **long-lasting remission**. It is kept for severe, nodular, scarring or treatment-resistant acne and is prescribed under dermatology supervision. Side effects include marked dryness of the lips and skin and changes in blood lipids and liver enzymes (blood tests are needed); above all, it is **highly teratogenic**: anyone who could become pregnant must follow a **pregnancy prevention programme** with effective contraception and pregnancy tests. In 2023 the European Medicines Agency strengthened warnings about **mood changes** and sexual dysfunction, and the UK's MHRA introduced extra safeguards for under-18s, including agreement by two prescribers before starting. Mood must be monitored, and families should seek help for low mood, irritability or thoughts of self-harm (see [self-harm and suicide risk](../../enfermedades/autolesiones-y-riesgo-de-suicidio-en-adolescentes/)).
+- **Oral isotretinoin**: the most effective treatment and the only one that can produce **long-lasting remission**. It is kept for severe, nodular, scarring or treatment-resistant acne and is prescribed under dermatology supervision. Side effects include marked dryness of the lips and skin and changes in blood lipids and liver enzymes (blood tests are needed); above all, it is **highly teratogenic**: anyone who could become pregnant must follow a **pregnancy prevention programme** with effective contraception and pregnancy tests. European and UK medicines regulators have strengthened warnings about **mood changes** and sexual dysfunction in recent years, and in 2023 the UK's MHRA introduced extra safeguards for under-18s, including agreement by two prescribers before starting. Mood must be monitored, and families should seek help for low mood, irritability or thoughts of self-harm (see [self-harm and suicide risk](../../enfermedades/autolesiones-y-riesgo-de-suicidio-en-adolescentes/)).
 
 ### Procedures
 
@@ -135,11 +135,10 @@ Mild and moderate acne is treated in **primary care**. The GP or paediatrician a
 ## Sources
 
 1. Reynolds RV, Yeung H, Cheng CE, et al. Guidelines of care for the management of acne vulgaris. *J Am Acad Dermatol*. 2024;90(5):1006.e1-1006.e30.
-2. National Institute for Health and Care Excellence. Acne vulgaris: management (NG198). London: NICE; 2021 (updated).
-3. European Medicines Agency. Isotretinoin: PRAC recommendations on neuropsychiatric disorders and sexual dysfunction. Amsterdam: EMA; 2023.
-4. Medicines and Healthcare products Regulatory Agency. Isotretinoin: introduction of new safety measures, including additional oversight of initiation of treatment for patients under 18 years of age. London: MHRA; 2023.
-5. Teede HJ, Tay CT, Laven J, et al. Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome. *J Clin Endocrinol Metab*. 2023;108(10):2447-69.
-6. Eichenfield LF, Krakowski AC, Piggott C, et al. Evidence-based recommendations for the diagnosis and treatment of pediatric acne. *Pediatrics*. 2013;131(Suppl 3):S163-86.
-7. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Philadelphia: Elsevier; 2024 (acne chapter).
+2. National Institute for Health and Care Excellence. Acne vulgaris: management (NG198). London: NICE; 2021.
+3. Medicines and Healthcare products Regulatory Agency. Isotretinoin: introduction of new safety measures, including additional oversight of initiation of treatment for patients under 18 years of age. London: MHRA; 2023.
+4. Teede HJ, Tay CT, Laven J, et al. Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome. *J Clin Endocrinol Metab*. 2023;108(10):2447-69.
+5. Eichenfield LF, Krakowski AC, Piggott C, et al. Evidence-based recommendations for the diagnosis and treatment of pediatric acne. *Pediatrics*. 2013;131(Suppl 3):S163-86.
+6. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Philadelphia: Elsevier; 2024 (acne chapter).
 
 *Sources reviewed in December 2026.*

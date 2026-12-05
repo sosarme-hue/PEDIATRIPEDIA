@@ -71,7 +71,7 @@ This is the most important tool for interpreting a preterm baby's development: t
 ### Breathing
 
 - Children with [bronchopulmonary dysplasia](../displasia-broncopulmonar/) may go home on oxygen and have more admissions for chest infections in the early years.
-- **Respiratory syncytial virus (RSV)**: [bronchiolitis](../../enfermedades/bronquiolitis/) can be severe in preterm babies. Spain includes the antibody **[nirsevimab](../../nino-sano/nirsevimab-y-prevencion-del-vrs/)** in its schedule for all infants in their first season and for children with risk factors (such as bronchopulmonary dysplasia) in their second; in the UK, RSV protection relies on maternal vaccination plus antibodies for high-risk infants. Check the current season's recommendations.
+- **Respiratory syncytial virus (RSV)**: [bronchiolitis](../../enfermedades/bronquiolitis/) can be severe in preterm babies. Spain includes the antibody **[nirsevimab](../../nino-sano/nirsevimab-y-prevencion-del-vrs/)** in its schedule for all infants in their first season and for children with risk factors (such as bronchopulmonary dysplasia) in their second, and the AEP Vaccine Advisory Committee also recommends it up to 12 months of age for babies born before 35 weeks; in the UK, RSV protection relies on maternal vaccination plus antibodies for high-risk infants. Check the current season's recommendations.
 - More **recurrent wheeze** and asthma in childhood.
 - A **smoke-free and vape-free home**, handwashing and avoiding crowds in the peak virus months.
 - **Safe sleep**: on the back, in their own cot, with no soft mattress or pillows. Preterm babies have a higher risk of [sudden infant death](../../nino-sano/muerte-subita-del-lactante-y-sueno-seguro/), so the advice is even more important.
@@ -108,7 +108,7 @@ Each hospital adapts its programme; this table summarises the usual pattern for 
 ## Vaccines and immunisations
 
 - Preterm babies are vaccinated according to the [childhood schedule](../../nino-sano/calendario-de-vacunacion-infantil/) by **chronological age**, even if still in hospital; they respond well and their infection risk is higher than that of a term-born baby. Some very preterm babies are monitored after their first vaccines because of the possibility of apnoeas.
-- **Flu**: recommended in Spain for all children aged 6 to 59 months and for older children with risk factors; also for household members and carers. In the UK, preterm children with chronic lung disease are in the clinical risk groups for flu vaccination.
+- **Flu**: recommended in Spain for all children aged 6 to 59 months and for older children with risk factors (in its 2026 schedule the AEP recommends it for all children and adolescents from 6 months to 17 years); also for household members and carers. In the UK, preterm children with chronic lung disease are in the clinical risk groups for flu vaccination.
 - **Nirsevimab** or other RSV protection according to each season's recommendations.
 - Vaccinating **household contacts** (flu, COVID-19, and whooping cough in pregnancy), the so-called "cocooning" strategy.
 
@@ -160,7 +160,7 @@ Weeks or months in a [neonatal unit](../la-unidad-neonatal-y-los-cuidados-centra
 1. Ohuma EO, Moller AB, Bradley E, et al. National, regional, and global estimates of preterm birth in 2020, with trends from 2010. *Lancet*. 2023;402:1261-71.
 2. Okwaraji YB, Krasevec J, Bradley E, et al. National, regional, and global estimates of low birthweight in 2020, with trends from 2000. *Lancet*. 2024;403:1071-80.
 3. Ministerio de Sanidad (Spain). [Common vaccination and immunisation schedule throughout life 2026](https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/).
-4. Vaccine Advisory Committee of the Spanish Association of Paediatrics (CAV-AEP). [AEP immunisation schedule 2026](https://vacunasaep.org/). 2026.
+4. Vaccine Advisory Committee of the Spanish Association of Paediatrics (CAV-AEP). Vaccination and immunization schedule of the Pediatric Spanish Association: 2026 recommendations. *An Pediatr (Barc)*. 2026;104(1). [vacunasaep.org](https://vacunasaep.org/).
 5. National Institute for Health and Care Excellence. [Developmental follow-up of children and young people born preterm (NG72)](https://www.nice.org.uk/guidance/ng72). 2017.
 6. Spanish Society of Neonatology. [Follow-up protocol for newborns under 1,500 g or under 32 weeks' gestation](https://www.seneo.es/).
 7. Pierrat V, Marchand-Martin L, Marret S, et al. Neurodevelopmental outcomes at age 5 among children born preterm: EPIPAGE-2 cohort study. *BMJ*. 2021;373:n741.

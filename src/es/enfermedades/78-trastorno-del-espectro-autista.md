@@ -78,7 +78,7 @@ Pruebas complementarias habituales:
 
 ### Diagnóstico diferencial y condiciones asociadas
 
-Hay que diferenciarlo de la sordera, los [trastornos del lenguaje](../trastornos-del-lenguaje-y-dislexia/), el [retraso global del desarrollo](../retraso-del-desarrollo-y-discapacidad-intelectual/), la ansiedad social, el mutismo selectivo, las consecuencias de la privación afectiva grave y algunos síndromes genéticos. A menudo **coexisten**: [discapacidad intelectual](../retraso-del-desarrollo-y-discapacidad-intelectual/) (en alrededor de un tercio), [TDAH](../tdah/), [ansiedad y depresión](../ansiedad-y-depresion-en-la-infancia/), [epilepsia](../epilepsia-infantil/), [trastornos del sueño](../trastornos-del-sueno-en-la-infancia/), [estreñimiento](../estrenimiento-infantil/) y selectividad alimentaria.
+Hay que diferenciarlo de la sordera, los [trastornos del lenguaje](../trastornos-del-lenguaje-y-dislexia/), el [retraso global del desarrollo](../retraso-del-desarrollo-y-discapacidad-intelectual/), la ansiedad social, el mutismo selectivo, las consecuencias de la privación afectiva grave y algunos síndromes genéticos. A menudo **coexisten**: [discapacidad intelectual](../retraso-del-desarrollo-y-discapacidad-intelectual/) (en alrededor de un tercio o más), [TDAH](../tdah/), [ansiedad y depresión](../ansiedad-y-depresion-en-la-infancia/), [epilepsia](../epilepsia-infantil/), [trastornos del sueño](../trastornos-del-sueno-en-la-infancia/), [estreñimiento](../estrenimiento-infantil/) y selectividad alimentaria.
 
 ## Tratamiento y apoyos
 
@@ -133,7 +133,7 @@ El autismo acompaña a la persona toda la vida, pero su perfil **cambia mucho** 
 ## Mitos y realidades
 
 - **«Las vacunas causan autismo.»** Falso. El estudio de Wakefield de 1998 fue retirado por fraude, y estudios con millones de niños lo descartan: en Dinamarca, la cohorte de 657.461 niños de Hviid y colaboradores (2019) para la triple vírica y la de 1,2 millones de niños sobre el aluminio de las vacunas (*Ann Intern Med*, 2025). Ver [seguridad de las vacunas](../../nino-sano/seguridad-de-las-vacunas-y-dudas-de-las-familias/).
-- **«Las dietas sin gluten ni caseína, la quelación o el dióxido de cloro (MMS) lo curan.»** Falso; algunas de estas prácticas son **peligrosas**. En septiembre de 2025 la FDA anunció la autorización de la leucovorina (ácido folínico) para una enfermedad rara, la deficiencia cerebral de folato; las pruebas en autismo proceden de ensayos pequeños y no justifican su uso generalizado.
+- **«Las dietas sin gluten ni caseína, la quelación o el dióxido de cloro (MMS) lo curan.»** Falso; algunas de estas prácticas son **peligrosas**. En marzo de 2026 la FDA autorizó la leucovorina (ácido folínico) para una enfermedad genética rara, la deficiencia cerebral de folato por variantes del gen *FOLR1*, pero no para el autismo; las pruebas en autismo proceden de ensayos pequeños y no justifican su uso generalizado.
 - **«Si habla bien, no puede ser autista.»** Falso: muchas personas autistas tienen un lenguaje amplio.
 
 ## Preguntas para la consulta
@@ -149,7 +149,7 @@ El autismo acompaña a la persona toda la vida, pero su perfil **cambia mucho** 
 2. Shaw KA, et al. Prevalence and early identification of autism spectrum disorder among children aged 4 and 8 years. Autism and Developmental Disabilities Monitoring Network, 16 sites, United States, 2022. *MMWR Surveill Summ*. 2025;74(SS-2).
 3. Ozonoff S, et al. Familial recurrence of autism: updates from the Baby Siblings Research Consortium. *Pediatrics*. 2024;154(2):e2023065297.
 4. Ahlqvist VH, et al. Acetaminophen use during pregnancy and children's risk of autism, ADHD, and intellectual disability. *JAMA*. 2024;331(14):1205-14.
-5. Andersson NW, et al. Aluminum-adsorbed vaccines and chronic diseases in childhood: a nationwide cohort study. *Ann Intern Med*. 2025.
+5. Andersson NW, Bech Svalgaard I, Hoffmann SS, Hviid A. Aluminum-adsorbed vaccines and chronic diseases in childhood: a nationwide cohort study. *Ann Intern Med*. 2025. doi:10.7326/ANNALS-25-00997.
 6. Hviid A, et al. Measles, mumps, rubella vaccination and autism: a nationwide cohort study. *Ann Intern Med*. 2019;170(8):513-20.
 7. Lord C, et al. The Lancet Commission on the future of care and clinical research in autism. *Lancet*. 2022;399(10321):271-334.
 8. Hyman SL, et al. Identification, evaluation, and management of children with autism spectrum disorder. *Pediatrics*. 2020;145(1):e20193447.

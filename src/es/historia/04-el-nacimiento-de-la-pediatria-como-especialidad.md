@@ -40,7 +40,7 @@ Tres fuerzas cambiaron esa actitud en los siglos XVIII y XIX:
 | 1877 | **Hospital del Niño Jesús** en Madrid, fundado por la duquesa de Santoña |
 | 1888 | Se funda la American Pediatric Society, presidida por Jacobi; en España, [Martínez Vargas](../../personajes/andreu-martinez-vargas/) gana la cátedra de Enfermedades de la Infancia de Granada |
 | 1892 | Martínez Vargas pasa a la cátedra de Barcelona |
-| 1894 | Otto Heubner, primer catedrático de pediatría con plena dedicación en Berlín |
+| 1894 | Otto Heubner asume en Berlín la cátedra y la clínica pediátrica de la Charité |
 | 1892-1894 | Pierre Budin y Léon Dufour crean las consultas de lactantes y las [gotas de leche](../las-gotas-de-leche-y-la-lucha-contra-la-mortalidad-infantil/) |
 | 1928-1930 | Nacen la British Paediatric Association (1928) y la [American Academy of Pediatrics](../../guias/american-academy-of-pediatrics/) (1930) |
 | Siglo XX | En España se consolida la [Asociación Española de Pediatría](../../guias/asociacion-espanola-de-pediatria/); desde 1978 la formación se hace por el sistema MIR |

@@ -51,7 +51,7 @@ Hasta ahora, los estudios de vigilancia en Estados Unidos y en el Reino Unido **
 
 ## Lo que han mostrado las primeras temporadas reales
 
-- **Argentina** fue el primer país en incluirla en su calendario público (2024). El estudio **BERNI** (Pérez Marc y colaboradores, *Lancet Infectious Diseases*, 2025) estimó una efectividad de alrededor del **70 %** frente a la hospitalización por VRS en los primeros 3 meses de vida.
+- **Argentina** fue el primer país en incluirla en su calendario público (2024). El estudio **BERNI** (Pérez Marc y colaboradores, *Lancet Infectious Diseases*, 2025) estimó una efectividad del orden del **70-80 %** frente a la hospitalización por VRS en los primeros meses de vida.
 - **Reino Unido**: el programa empezó el **1 de septiembre de 2024** para todas las embarazadas desde la semana 28. Los primeros análisis de la UKHSA y de grupos académicos publicados en 2025 mostraron efectividades frente al ingreso en lactantes del orden del **60-70 %**, más altas cuando la vacuna se ponía al menos dos semanas antes del parto. La cobertura, en torno a la mitad de las embarazadas en la primera temporada, fue **menor que la lograda con nirsevimab en España**, y menor en los grupos más desfavorecidos.
 - **Estados Unidos**: los CDC recomiendan **una de las dos estrategias** (vacuna materna entre las semanas 32 y 36 durante la temporada, o anticuerpo al bebé), no ambas en general. Los primeros estudios de efectividad de 2024-2025 dieron resultados similares a los del ensayo.
 
@@ -97,5 +97,5 @@ Hasta ahora, los estudios de vigilancia en Estados Unidos y en el Reino Unido **
 4. UK Health Security Agency. Respiratory syncytial virus (RSV) vaccination programme for pregnant women: information for healthcare practitioners. 2024-2025. gov.uk
 5. Centers for Disease Control and Prevention (CDC). Use of the Pfizer RSVpreF vaccine during pregnancy for the prevention of RSV in infants: recommendations of the ACIP. *MMWR*. 2023.
 6. Agencia Europea de Medicamentos (EMA). Abrysvo: información de producto (EPAR). ema.europa.eu
-7. Ministerio de Sanidad. Recomendaciones de prevención frente al virus respiratorio sincitial, temporada 2025-2026. sanidad.gob.es
+7. Ministerio de Sanidad. Recomendaciones de inmunización pasiva para la prevención de enfermedad grave por VRS en la población infantil a partir de la temporada 2025-2026 (Comisión de Salud Pública, noviembre de 2024). sanidad.gob.es
 8. Comité Asesor de Vacunas e Inmunizaciones de la AEP. Calendario de vacunaciones e inmunizaciones de la AEP 2026. vacunasaep.org

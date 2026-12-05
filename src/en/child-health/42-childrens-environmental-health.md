@@ -54,7 +54,7 @@ Children spend most of the day indoors.
 
 - **Mercury**: fish is very healthy and should be part of [children's diets](../alimentacion-saludable-en-la-infancia-y-la-adolescencia/), but large predators accumulate methylmercury. The Spanish Food Safety Agency (AESAN) advises that **children under 10 avoid swordfish, shark, bluefin tuna and pike**, and that children aged 10 to 14 limit them; the NHS advises children under 16 not to eat shark, swordfish or marlin. Small species (sardines, anchovies, hake, salmon) are good choices.
 - **Water**: mains water is monitored. Untested **well water** should not be used to make up infant feeds: it may contain **nitrates**, which are dangerous for young infants, and microorganisms.
-- **Arsenic in rice**: European authorities advise against rice drinks for young children (in the UK, the Food Standards Agency advises against them as a milk substitute for young children) and recommend varying cereals.
+- **Arsenic in rice**: Spain's food safety agency (AESAN) advises against rice drinks for children under 6 (in the UK, the Food Standards Agency advises against them as a milk substitute for young children) and recommend varying cereals.
 - **Pesticides**: wash fruit and vegetables well and vary the diet; avoid unnecessary household insecticides.
 
 ## Endocrine disruptors and plastics
@@ -106,7 +106,7 @@ Simple, reasonable measures:
 2. Health Effects Institute, UNICEF. *State of Global Air 2024*. Boston: HEI; 2024. Available at [stateofglobalair.org](https://www.stateofglobalair.org/).
 3. World Health Organization. *WHO global air quality guidelines: particulate matter (PM2.5 and PM10), ozone, nitrogen dioxide, sulfur dioxide and carbon monoxide*. Geneva: WHO; 2021.
 4. Directive (EU) 2024/2881 of the European Parliament and of the Council on ambient air quality and cleaner air for Europe. *Official Journal of the European Union*; 2024.
-5. Romanello M, et al. The 2024 report of the Lancet Countdown on health and climate change. *Lancet*. 2024.
+5. Romanello M, et al. The 2024 report of the Lancet Countdown on health and climate change. *Lancet*. 2024;404(10465):1847-96.
 6. Sunyer J, et al. Association between traffic-related air pollution in schools and cognitive development in primary school children: a prospective cohort study. *PLoS Med*. 2015;12:e1001792.
 7. American Academy of Pediatrics, Council on Environmental Health. Etzel RA, Balk SJ, eds. *Pediatric Environmental Health*. 4th ed. Itasca (IL): AAP; 2019.
 8. Centers for Disease Control and Prevention. Blood lead reference value. Atlanta: CDC; 2021.

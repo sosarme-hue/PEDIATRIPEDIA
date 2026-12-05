@@ -12,7 +12,7 @@ rel: enfermedades/sarampion, enfermedades/tos-ferina, nino-sano/vacuna-triple-vi
 
 - **Qué es:** El regreso, desde 2023, de grandes brotes de dos enfermedades prevenibles con vacunas: el **sarampión**, uno de los virus más contagiosos que existen, y la **tos ferina**, muy peligrosa en los lactantes pequeños.
 - **Qué ha demostrado:** La Región Europea de la OMS notificó **127.350 casos de sarampión en 2024**, el doble que en 2023 y la cifra más alta desde 1997 (OMS/UNICEF, 2025). En la Unión Europea se notificaron casi **60.000 casos de tos ferina** entre 2023 y el primer trimestre de 2024 (ECDC, 2024), con muertes de lactantes.
-- **Estado actual:** Canadá perdió en noviembre de 2025 su estatus de eliminación del sarampión y Estados Unidos vivió en 2025 su peor año desde 1992. Varios países europeos han visto revisado su estatus. Las vacunas siguen siendo muy eficaces: el problema es la **caída de coberturas** en bolsas de población.
+- **Estado actual:** Canadá perdió en noviembre de 2025 su estatus de eliminación del sarampión y Estados Unidos vivió en 2025 su peor año desde 1992. En enero de 2026 la OMS Europa comunicó que seis países europeos, entre ellos **España y el Reino Unido**, habían restablecido la transmisión endémica (es decir, perdido la eliminación) según los datos de 2024. Las vacunas siguen siendo muy eficaces: el problema es la **caída de coberturas** en bolsas de población.
 - **Qué falta por saber:** Cómo recuperar la confianza en las vacunas, cómo prolongar la protección de las vacunas frente a la tos ferina y qué impacto tendrán las resistencias a macrólidos.
 
 ## Por qué vuelven
@@ -47,7 +47,7 @@ La [tos ferina](../../enfermedades/tos-ferina/) es cíclica: cada **3 a 5 años*
 | Canadá, sarampión | Pérdida del estatus de eliminación tras más de un año de transmisión continua | OPS, noviembre de 2025 |
 | UE/EEE, tos ferina | Unos **25.000 casos en 2023** y más de **30.000 solo en el primer trimestre de 2024** | ECDC, mayo de 2024 |
 
-**España** recibió de la OMS el estatus de **eliminación del sarampión** en 2017, mantiene coberturas de primera dosis de triple vírica por encima del 95 % y algo menores en la segunda, y ha tenido brotes ligados a casos importados. También registró en 2024 un fuerte aumento de casos de tos ferina, como el resto de Europa. El **Reino Unido**, con coberturas de triple vírica más bajas (en torno al 85 % para dos dosis a los 5 años en Inglaterra), sufrió brotes importantes en 2024 y la muerte de varios lactantes por tos ferina. Conviene consultar el estatus de eliminación vigente de cada país en la web de la OMS Europa, porque se revisa cada año.
+**España** recibió de la OMS el estatus de **eliminación del sarampión** en 2017, mantiene coberturas de primera dosis de triple vírica por encima del 95 % y algo menores en la segunda, y ha tenido brotes ligados a casos importados. También registró en 2024 un fuerte aumento de casos de tos ferina, como el resto de Europa. El **Reino Unido**, con coberturas de triple vírica más bajas (en torno al 85 % para dos dosis a los 5 años en Inglaterra), sufrió brotes importantes en 2024 y la muerte de varios lactantes por tos ferina. En enero de 2026 la OMS Europa comunicó que, con los datos de 2024, **ambos países habían restablecido la transmisión endémica** del sarampión y perdido así el estatus de eliminación, junto con Armenia, Austria, Azerbaiyán y Uzbekistán. El estatus se revisa cada año y puede recuperarse.
 
 ## Qué significa «perder la eliminación»
 
@@ -93,4 +93,5 @@ La historia recuerda lo que costó llegar aquí: ver [Maurice Hilleman](../../pe
 5. Organización Panamericana de la Salud (OPS). Comunicado sobre el estatus de eliminación del sarampión en Canadá, noviembre de 2025. paho.org
 6. Comité Asesor de Vacunas e Inmunizaciones de la AEP. Calendario de vacunaciones e inmunizaciones de la AEP 2026. vacunasaep.org
 7. Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida 2026. sanidad.gob.es
-8. Mina MJ, Kula T, Leng Y, et al. Measles virus infection diminishes preexisting antibodies that offer protection from other pathogens. *Science*. 2019;366:599-606.
+8. Organización Mundial de la Salud (Oficina Regional para Europa). *Six countries have re-established endemic measles transmission based on 2024 reporting*. Comunicado de prensa, enero de 2026. who.int/europe
+9. Mina MJ, Kula T, Leng Y, et al. Measles virus infection diminishes preexisting antibodies that offer protection from other pathogens. *Science*. 2019;366:599-606.

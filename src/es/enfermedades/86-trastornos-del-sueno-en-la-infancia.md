@@ -11,7 +11,7 @@ rel: nino-sano/sueno-infantil, enfermedades/hipertrofia-de-amigdalas-y-adenoides
 **En resumen**
 
 - **Qué es:** Un conjunto de problemas que alteran la cantidad, la calidad o el horario del sueño del niño o que producen conductas anormales durante la noche: insomnio, trastornos respiratorios (ronquido y apnea), parasomnias (sonambulismo, terrores nocturnos, pesadillas), movimientos (piernas inquietas), alteraciones del ritmo circadiano e hipersomnias como la narcolepsia.
-- **Cuánto afecta:** Entre una cuarta parte y un tercio de los niños tiene en algún momento un problema de sueño; el insomnio conductual afecta a un **20-30 %** de lactantes y preescolares (guía europea de Bruni y colaboradores, 2024), y la cifra es mucho mayor en niños con TDAH, autismo o discapacidad intelectual.
+- **Cuánto afecta:** Entre una cuarta parte y un tercio de los niños tiene en algún momento un problema de sueño; el insomnio conductual es el más frecuente en lactantes y preescolares (en torno a uno de cada cuatro en estudios clásicos), y la cifra es mucho mayor en niños con TDAH, autismo o discapacidad intelectual.
 - **Síntomas o cómo se detecta:** Dificultad para dormirse o despertares frecuentes, ronquido con pausas, conductas extrañas al dormir, somnolencia diurna, irritabilidad, problemas de atención. Se detecta con preguntas sencillas en las revisiones (cuestionario BEARS) y una **agenda de sueño** de dos semanas.
 - **Tratamiento y seguimiento:** Rutinas y medidas conductuales en la mayoría de los casos; tratamiento específico según la causa (adenoamigdalectomía en la apnea, hierro si hay déficit, melatonina en casos seleccionados y siempre con control del pediatra).
 - **Cuándo consultar o ir a urgencias:** Consulta si el problema dura semanas y afecta al niño o a la familia, si ronca con pausas respiratorias o si se duerme de día. Ve a urgencias o llama al **112** si hay **pausas respiratorias con color azulado**, una **convulsión** o un episodio nocturno con **lesiones** o que no ceda.
@@ -35,7 +35,7 @@ La Clasificación Internacional de los Trastornos del Sueño (ICSD-3-TR, Academi
 
 ## Cuánto afecta
 
-- Los estudios poblacionales clásicos sitúan los problemas de sueño en el **25-40 %** de los niños. El **insomnio conductual** afecta a un 20-30 % de los lactantes y preescolares, según la guía europea de Bruni y colaboradores (*Eur J Pediatr*, 2024).
+- Los estudios poblacionales clásicos sitúan los problemas de sueño en el **25-40 %** de los niños. El **insomnio conductual** es el trastorno más frecuente en lactantes y preescolares: en los estudios clásicos afecta aproximadamente a uno de cada cuatro.
 - El **ronquido habitual** es frecuente, mientras que la **apnea obstructiva del sueño** afecta aproximadamente a un **1-5 %** de los niños, con un pico entre los 2 y los 8 años.
 - El **sonambulismo** aparece alguna vez en muchos escolares y los **terrores nocturnos** son propios de los preescolares; casi siempre desaparecen con la edad.
 - El **síndrome de retraso de fase** afecta a una proporción notable de adolescentes, favorecido por las pantallas y el horario escolar temprano.

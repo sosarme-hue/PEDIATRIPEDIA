@@ -63,7 +63,7 @@ Si la fiebre es la duda principal, consulta [¿Cuándo llevar a un niño con fie
 
 1. National Institute for Health and Care Excellence. [Fever in under 5s: assessment and initial management (NG143)](https://www.nice.org.uk/guidance/ng143).
 2. National Institute for Health and Care Excellence. [Head injury: assessment and early management (NG232)](https://www.nice.org.uk/guidance/ng232). 2023.
-3. European Resuscitation Council. ERC Guidelines 2025: Paediatric Life Support. *Resuscitation*. 2025.
+3. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Paediatric Life Support. *Resuscitation*. 2025;215(Suppl 1):110767.
 4. Ministerio de Sanidad. [Calendario común de vacunación e inmunización a lo largo de toda la vida 2026](https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/).
 5. Sociedad Española de Urgencias de Pediatría. Protocolos diagnósticos y terapéuticos en urgencias de pediatría. 4.ª ed. [seup.org](https://seup.org/).
 6. Asociación Española de Pediatría de Atención Primaria. [Familia y Salud](https://www.familiaysalud.es/).

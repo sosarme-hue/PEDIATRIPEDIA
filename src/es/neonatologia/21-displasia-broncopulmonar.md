@@ -39,7 +39,7 @@ La de Jensen es la que mejor predice la evolución respiratoria y neurológica a
 ## Cuánto afecta
 
 - **Mundo:** la OMS estima que cada año nacen unos **13 millones de prematuros** (datos de 2020); la DBP es la complicación crónica más frecuente de los supervivientes muy prematuros.
-- **Países de ingresos altos:** en la red estadounidense NICHD, la DBP afectaba a alrededor del **40 %** de los nacidos entre las 22 y las 28 semanas, y su frecuencia **no ha bajado**, porque sobreviven niños cada vez más inmaduros (Stoll y colaboradores, *JAMA*, 2015). Es excepcional por encima de las 32 semanas y la regla a las 23-24 semanas.
+- **Países de ingresos altos:** en la red estadounidense NICHD, la DBP afectaba a **cuatro de cada diez o más** nacidos entre las 22 y las 28 semanas, y su frecuencia **no ha bajado**, porque sobreviven niños cada vez más inmaduros (Stoll y colaboradores, *JAMA*, 2015). Es excepcional por encima de las 32 semanas y la regla a las 23-24 semanas.
 - **España:** la red **SEN1500** de la Sociedad Española de Neonatología registra la DBP de los menores de 1.500 g o de 32 semanas. En España nacen prematuros alrededor del 6-7 % de los niños, y en torno al 1 % antes de las 32 semanas.
 
 ## Causas y factores de riesgo

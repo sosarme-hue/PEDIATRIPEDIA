@@ -31,7 +31,7 @@ Down syndrome **is not catching and is not something parents cause**. The only c
 ## How common it is
 
 - **World:** it is the most common chromosomal condition in live births. Birth prevalence varies widely with maternal age, access to screening and abortion law.
-- **Europe:** according to de Graaf, Buckley and Skotko (2021), around **400,000 people with Down syndrome** were living in Europe in the late 2010s. EUROCAT registries record total prevalence (including terminations), which has risen as people have children later.
+- **Europe:** according to de Graaf, Buckley and Skotko (2021), around **400,000 people with Down syndrome** were living in Europe in 2015. EUROCAT registries record total prevalence (including terminations), which has risen as people have children later.
 - **Spain:** organisations such as DOWN ESPAÑA estimate that about **35,000 people with Down syndrome** live in the country. Births have fallen sharply since prenatal screening became widespread. In the UK, births are recorded by the National Down Syndrome Cytogenetic Register.
 - **Life expectancy:** it has risen from about 10 years in the mid-20th century to **around 60 years** in high-income countries, mainly thanks to heart surgery and better healthcare.
 

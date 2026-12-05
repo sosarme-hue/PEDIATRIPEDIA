@@ -125,7 +125,7 @@ El pediatra o el médico de familia y la enfermera son a menudo **el primer cont
 
 ## Fuentes
 
-1. Organización Mundial de la Salud. Salud mental de los adolescentes: nota descriptiva (actualización de 2024). Disponible en [who.int](https://www.who.int/).
+1. Organización Mundial de la Salud. Salud mental de los adolescentes: nota descriptiva (versión vigente). Disponible en [who.int](https://www.who.int/).
 2. McGorry PD, et al. The Lancet Psychiatry Commission on youth mental health. *Lancet Psychiatry*. 2024;11:731-74.
 3. Solmi M, et al. Age at onset of mental disorders worldwide: large-scale meta-analysis of 192 epidemiological studies. *Mol Psychiatry*. 2022;27:281-95.
 4. UNICEF. *Estado Mundial de la Infancia 2021. En mi mente: promover, proteger y cuidar la salud mental de la infancia*. Nueva York: UNICEF; 2021.

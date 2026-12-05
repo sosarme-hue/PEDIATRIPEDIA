@@ -51,7 +51,7 @@ So far, surveillance studies in the United States and the UK **have not confirme
 
 ## What the first real-world seasons have shown
 
-- **Argentina** was the first country to include it in its public schedule (2024). The **BERNI** study (Pérez Marc and colleagues, *Lancet Infectious Diseases*, 2025) estimated effectiveness of about **70%** against RSV hospital admission in the first 3 months of life.
+- **Argentina** was the first country to include it in its public schedule (2024). The **BERNI** study (Pérez Marc and colleagues, *Lancet Infectious Diseases*, 2025) estimated effectiveness of the order of **70-80%** against RSV hospital admission in the first months of life.
 - **United Kingdom**: the programme began on **1 September 2024** for all pregnant women from 28 weeks. The first analyses by UKHSA and academic groups published in 2025 showed effectiveness against infant admission of around **60-70%**, higher when the vaccine was given at least two weeks before birth. Uptake, around half of pregnant women in the first season, was **lower than that achieved with nirsevimab in Spain**, and lower in more deprived groups.
 - **United States**: the CDC recommends **one of the two strategies** (maternal vaccine at 32-36 weeks during the season, or antibody for the baby), generally not both. The first effectiveness studies from 2024-2025 gave results similar to the trial.
 
@@ -97,5 +97,5 @@ So far, surveillance studies in the United States and the UK **have not confirme
 4. UK Health Security Agency. Respiratory syncytial virus (RSV) vaccination programme for pregnant women: information for healthcare practitioners. 2024-2025. gov.uk
 5. Centers for Disease Control and Prevention (CDC). Use of the Pfizer RSVpreF vaccine during pregnancy for the prevention of RSV in infants: recommendations of the ACIP. *MMWR*. 2023.
 6. European Medicines Agency (EMA). Abrysvo: product information (EPAR). ema.europa.eu
-7. Spanish Ministry of Health. Recommendations on RSV prevention, 2025-2026 season. sanidad.gob.es
+7. Spanish Ministry of Health. Recomendaciones de inmunización pasiva para la prevención de enfermedad grave por VRS en la población infantil a partir de la temporada 2025-2026 [Recommendations on passive immunisation to prevent severe RSV disease in children from the 2025-2026 season] (Public Health Commission, November 2024). sanidad.gob.es
 8. Vaccine Advisory Committee of the Spanish Paediatric Association (CAV-AEP). AEP immunisation schedule 2026. vacunasaep.org

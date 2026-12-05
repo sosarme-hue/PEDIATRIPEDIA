@@ -12,7 +12,7 @@ rel: enfermedades/sarampion, enfermedades/tos-ferina, nino-sano/vacuna-triple-vi
 
 - **What it is:** The return, since 2023, of large outbreaks of two vaccine-preventable diseases: **measles**, one of the most contagious viruses known, and **whooping cough (pertussis)**, which is very dangerous for young babies.
 - **What it has shown:** The WHO European Region reported **127,350 measles cases in 2024**, twice as many as in 2023 and the highest figure since 1997 (WHO/UNICEF, 2025). In the European Union almost **60,000 whooping cough cases** were reported between 2023 and the first quarter of 2024 (ECDC, 2024), with deaths of infants.
-- **Current status:** Canada lost its measles elimination status in November 2025 and the United States had its worst year since 1992 in 2025. Several European countries have had their status reviewed. Vaccines remain highly effective: the problem is **falling coverage** in pockets of the population.
+- **Current status:** Canada lost its measles elimination status in November 2025 and the United States had its worst year since 1992 in 2025. In January 2026 WHO Europe reported that six European countries, including **Spain and the United Kingdom**, had re-established endemic transmission (that is, lost elimination) based on 2024 data. Vaccines remain highly effective: the problem is **falling coverage** in pockets of the population.
 - **What we still don't know:** How to rebuild trust in vaccines, how to make whooping cough vaccine protection last longer and what impact macrolide resistance will have.
 
 ## Why they are coming back
@@ -47,7 +47,7 @@ The causes of the resurgence are well known:
 | Canada, measles | Loss of elimination status after more than a year of continuous transmission | PAHO, November 2025 |
 | EU/EEA, whooping cough | About **25,000 cases in 2023** and over **30,000 in the first quarter of 2024 alone** | ECDC, May 2024 |
 
-**Spain** was granted **measles elimination** status by the WHO in 2017, keeps first-dose MMR coverage above 95% (slightly lower for the second dose) and has had outbreaks linked to imported cases. It also recorded a sharp rise in whooping cough in 2024, like the rest of Europe. The **United Kingdom**, with lower MMR coverage (around 85% for two doses by age 5 in England), had major measles outbreaks in 2024 and several infant deaths from whooping cough. The current elimination status of each country should be checked on the WHO Europe website, as it is reviewed every year.
+**Spain** was granted **measles elimination** status by the WHO in 2017, keeps first-dose MMR coverage above 95% (slightly lower for the second dose) and has had outbreaks linked to imported cases. It also recorded a sharp rise in whooping cough in 2024, like the rest of Europe. The **United Kingdom**, with lower MMR coverage (around 85% for two doses by age 5 in England), had major measles outbreaks in 2024 and several infant deaths from whooping cough. In January 2026 WHO Europe reported that, based on 2024 data, **both countries had re-established endemic measles transmission** and so lost elimination status, along with Armenia, Austria, Azerbaijan and Uzbekistan. Status is reviewed every year and can be regained.
 
 ## What "losing elimination" means
 
@@ -93,4 +93,5 @@ History reminds us what it took to get here: see [Maurice Hilleman](../../person
 5. Pan American Health Organization (PAHO). Statement on Canada's measles elimination status, November 2025. paho.org
 6. UK Health Security Agency (UKHSA). *Immunisation against infectious disease* (the Green Book): chapters on measles and pertussis. gov.uk
 7. Spanish Ministry of Health. Common lifelong vaccination and immunisation schedule 2026. sanidad.gob.es
-8. Mina MJ, Kula T, Leng Y, et al. Measles virus infection diminishes preexisting antibodies that offer protection from other pathogens. *Science*. 2019;366:599-606.
+8. World Health Organization (Regional Office for Europe). *Six countries have re-established endemic measles transmission based on 2024 reporting*. Press release, January 2026. who.int/europe
+9. Mina MJ, Kula T, Leng Y, et al. Measles virus infection diminishes preexisting antibodies that offer protection from other pathogens. *Science*. 2019;366:599-606.

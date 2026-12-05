@@ -173,7 +173,7 @@ If the testis is saved, it is checked in clinic to monitor its size: some **shri
 4. Barbosa JA, et al. Development and initial validation of a scoring system to diagnose testicular torsion in children. *J Urol*. 2013;189:1859-64.
 5. Frohlich LC, et al. Prospective validation of clinical score for males presenting with an acute scrotum. *Acad Emerg Med*. 2017;24:1474-82.
 6. Diagnosing with a TWIST: systematic review and meta-analysis of a testicular torsion risk score. 2022. [PubMed](https://pubmed.ncbi.nlm.nih.gov/35238603/).
-7. Optimizing the management of pediatric acute scrotum: clinical and surgical benefits of the TWIST scoring application. 2026. [PubMed](https://pubmed.ncbi.nlm.nih.gov/41549039/).
+7. Deliağa H, et al. Optimizing the management of pediatric acute scrotum: clinical and surgical benefits of the TWIST scoring application. *J Pediatr Urol*. 2026;22(2). [PubMed](https://pubmed.ncbi.nlm.nih.gov/41549039/).
 8. Ministerio de Sanidad (Spain). Calendario común de vacunación a lo largo de toda la vida 2026. Consejo Interterritorial del Sistema Nacional de Salud.
 
 *Sources reviewed in December 2026.*

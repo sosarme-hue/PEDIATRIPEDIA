@@ -40,7 +40,7 @@ España fue, junto con Luxemburgo y Francia, uno de los primeros países en apli
 
 - **Galicia (NIRSE-GAL)**: Ares-Gómez y colaboradores, *Lancet Infectious Diseases*, 2024. Con una cobertura superior al 90 %, la efectividad frente a la hospitalización por infección respiratoria baja por VRS fue de alrededor del **82 %**, y los ingresos por VRS en menores de 6 meses fueron los más bajos de la serie histórica.
 - **Cataluña**: Coma y colaboradores, *Archives of Disease in Childhood*, 2024. Cohorte de lactantes con datos de hospitales y de atención primaria: reducción de los ingresos por VRS cercana al **88 %** y descensos también de las urgencias y de las consultas por bronquiolitis en el centro de salud.
-- **Francia (estudio ENVIE)**: Assad y colaboradores, *New England Journal of Medicine*, 2024. Estudio de casos y controles: efectividad de alrededor del **83 %** frente a la hospitalización por bronquiolitis por VRS y algo mayor frente al ingreso en cuidados intensivos.
+- **Francia (estudio ENVIE)**: Assad y colaboradores, *New England Journal of Medicine*, 2024. Estudio de casos y controles: efectividad de alrededor del **83 %** frente a la hospitalización por bronquiolitis por VRS y algo menor, en torno al 70 %, frente al ingreso en cuidados intensivos.
 
 Las temporadas siguientes (2024-2025 y 2025-2026) mantuvieron coberturas altas y efectividades del mismo orden según los informes de vigilancia de las comunidades autónomas y del Ministerio de Sanidad. Se observó además un efecto esperable: **los niños que ingresan por VRS son ahora algo mayores**, porque el grupo más vulnerable (los menores de 6 meses) está protegido.
 
@@ -51,7 +51,7 @@ Las temporadas siguientes (2024-2025 y 2025-2026) mantuvieron coberturas altas y
 - **Quién lo recibe**: según las recomendaciones del Ministerio de Sanidad y del [Comité Asesor de Vacunas de la AEP](../../guias/comite-asesor-de-vacunas-de-la-aep/), todos los lactantes **nacidos durante la temporada** (habitualmente de octubre a marzo), los **menores de 6 meses** al inicio de la campaña y los niños de hasta 24 meses con **alto riesgo** de enfermedad grave en su segunda temporada (cardiopatías, enfermedad pulmonar crónica, inmunodepresión, algunas enfermedades neuromusculares, entre otros). Los detalles cambian ligeramente cada año: consulta el [calendario de vacunación infantil](../../nino-sano/calendario-de-vacunacion-infantil/) y la ficha de [nirsevimab y prevención del VRS](../../nino-sano/nirsevimab-y-prevencion-del-vrs/).
 - **Dónde**: en la maternidad para los nacidos en temporada y en el centro de salud para los demás, normalmente por la **enfermera de pediatría**, que además explica a la familia qué esperar y lo registra.
 - **Vacuna materna**: la vacuna frente al VRS en el embarazo es una **alternativa** autorizada; en general **no se usan las dos** en el mismo niño salvo situaciones concretas (ver [vacuna materna frente al VRS](../vacuna-materna-frente-al-vrs/)).
-- **Nuevos anticuerpos**: la FDA aprobó en **2025** un segundo anticuerpo de dosis única, **clesrovimab** (MSD). A fecha de redacción su papel en Europa está pendiente de las decisiones de la EMA y de las autoridades nacionales.
+- **Nuevos anticuerpos**: la FDA aprobó en **2025** un segundo anticuerpo de dosis única, **clesrovimab** (MSD). Su autorización y su papel en Europa dependen de las decisiones de la EMA y de las autoridades nacionales.
 
 En el Reino Unido la estrategia inicial fue la **vacuna materna** (desde septiembre de 2024), manteniendo los anticuerpos para lactantes de riesgo.
 
@@ -80,6 +80,6 @@ En el Reino Unido la estrategia inicial fue la **vacuna materna** (desde septiem
 4. Ares-Gómez S, Mallah N, Santiago-Pérez MI, et al. Effectiveness and impact of universal prophylaxis with nirsevimab in infants against hospitalisation for respiratory syncytial virus in Galicia, Spain (NIRSE-GAL). *Lancet Infect Dis*. 2024.
 5. Coma E, Martínez-Marcos M, Hermosilla E, et al. Effectiveness of nirsevimab immunoprophylaxis against respiratory syncytial virus-related outcomes in hospital and primary care settings in Catalonia. *Arch Dis Child*. 2024.
 6. Assad Z, Romain AS, Aupiais C, et al. Nirsevimab and hospitalization for RSV bronchiolitis. *N Engl J Med*. 2024;391:144-154.
-7. Ministerio de Sanidad. Recomendaciones de utilización de nirsevimab frente a virus respiratorio sincitial para las temporadas 2024-2025 y 2025-2026. sanidad.gob.es
+7. Ministerio de Sanidad. Recomendaciones de inmunización pasiva para la prevención de enfermedad grave por VRS en la población infantil a partir de la temporada 2025-2026 (Comisión de Salud Pública, noviembre de 2024). sanidad.gob.es
 8. Comité Asesor de Vacunas e Inmunizaciones de la AEP. Calendario de vacunaciones e inmunizaciones de la AEP 2026. vacunasaep.org
 9. Agencia Europea de Medicamentos (EMA). Beyfortus (nirsevimab): información de producto (EPAR). ema.europa.eu

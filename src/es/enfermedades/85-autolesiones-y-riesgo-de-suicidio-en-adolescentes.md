@@ -100,7 +100,7 @@ Hay que distinguirlas de las **lesiones accidentales**, de las **infligidas por 
 
 El objetivo es **mantener al adolescente a salvo** y tratar el sufrimiento que hay detrás.
 
-- **Plan de seguridad:** documento breve y personal, elaborado con el profesional, que recoge las señales de aviso propias, estrategias para calmarse, personas y lugares que ayudan, adultos a los que avisar, teléfonos (024, 112) y cómo hacer el entorno más seguro. En personas atendidas en urgencias se ha asociado a menos conducta suicida posterior.
+- **Plan de seguridad:** documento breve y personal, elaborado con el profesional, que recoge las señales de aviso propias, estrategias para calmarse, personas y lugares que ayudan, adultos a los que avisar, teléfonos (024, 112) y cómo hacer el entorno más seguro. En personas atendidas en urgencias, sobre todo en estudios con adultos, se ha asociado a menos conducta suicida posterior.
 - **Restricción de medios:** retirar o guardar bajo llave medicamentos (incluidos los de venta libre como el [paracetamol](../../farmacos/paracetamol-en-la-infancia/)), objetos cortantes, alcohol y, si existen, armas de fuego. Es una de las medidas preventivas con más evidencia.
 - **Psicoterapia** ([intervenciones psicológicas](../../tratamientos/intervenciones-psicologicas/)): la **terapia dialéctico-conductual para adolescentes (TDC-A)** es la que más ha reducido las autolesiones repetidas en ensayos clínicos, según la revisión Cochrane de 2021 (Witt y colaboradores). También se usan la terapia cognitivo-conductual, la terapia basada en la mentalización y las intervenciones con la familia.
 - **Tratamiento de la causa:** depresión, ansiedad, trastornos alimentarios, consumo de drogas, acoso escolar.

@@ -51,13 +51,14 @@ The two agree on the essentials. Vaccines and ages are detailed in [childhood va
 |---|---|---|
 | [Hexavalent](../../nino-sano/vacuna-hexavalente/) | 2, 4 and 11 months | Same |
 | [Pneumococcal](../../nino-sano/vacunas-frente-al-neumococo-y-el-meningococo/) | 2, 4 and 11 months | Preference for **higher-valency** conjugate vaccines |
-| Meningococcal B | First and second year, depending on region | Same; also vaccination in adolescence |
+| Meningococcal B | First and second year, depending on region | Same |
 | Meningococcal C / ACWY | C or ACWY in the first year depending on region; ACWY at 12 months and 12 years | Preference for **ACWY** in the first year too |
 | [Rotavirus](../../nino-sano/vacuna-del-rotavirus/) | From 2 months | Same |
 | [MMR](../../nino-sano/vacuna-triple-virica/) and [chickenpox](../../nino-sano/vacuna-de-la-varicela/) | 12 and 15 months; second dose at 3-4 years | Same; MMRV is an option |
 | [HPV](../../nino-sano/vacuna-del-virus-del-papiloma-humano/) | 12 years, girls and boys | Same; the CAV-AEP recommended it for boys before the common schedule did |
 | Tetanus, diphtheria and pertussis in adolescence | Td at 14 years | Preference for **Tdap** (includes pertussis) |
-| [Influenza](../../nino-sano/vacuna-de-la-gripe-en-la-infancia/) | Yearly from 6 to 59 months and at-risk groups | Same; stresses vaccinating household contacts of at-risk children |
+| [Influenza](../../nino-sano/vacuna-de-la-gripe-en-la-infancia/) | Yearly from 6 to 59 months and at-risk groups | **Universal** vaccination from 6 months to 17 years; stresses vaccinating household contacts of at-risk children |
+| Hepatitis A | Not routine in the common schedule (at-risk groups) | **New in 2026**: routine vaccination with a single dose at 12-15 months |
 | RSV | [Nirsevimab](../../nino-sano/nirsevimab-y-prevencion-del-vrs/) in the first season and in the second for at-risk groups | Same; also considers the [maternal vaccine](../../novedades/vacuna-materna-frente-al-vrs/) as an alternative |
 
 Source: 2026 common lifelong vaccination and immunisation schedule (Spanish Ministry of Health) and 2026 AEP schedule (CAV-AEP). Exact ages and products may vary between regions.

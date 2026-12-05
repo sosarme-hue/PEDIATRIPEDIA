@@ -78,7 +78,7 @@ La **ecografía morfológica de las 20 semanas** revisa las cuatro cavidades y l
 ### Al nacer: exploración y pulsioximetría
 
 - La **exploración física** del recién nacido incluye color, respiración, auscultación y **pulsos femorales** (su ausencia sugiere coartación).
-- El **cribado con [pulsioximetría](../../pruebas/pulsioximetria/)** mide la saturación de oxígeno en la mano derecha y en un pie a partir de las 24 horas de vida. Una revisión Cochrane (Plana y colaboradores, 2018) estimó una **sensibilidad del 76 %** y una **especificidad del 99,9 %** para las cardiopatías críticas: detecta muchas que pasarían desapercibidas, con muy pocas falsas alarmas. Una prueba **normal no descarta** todas las cardiopatías (las obstrucciones del lado izquierdo, como la coartación, pueden escaparse). En España la recomienda la Sociedad Española de Neonatología y se ha extendido en la mayoría de las maternidades.
+- El **cribado con [pulsioximetría](../../pruebas/pulsioximetria/)** mide la saturación de oxígeno en la mano derecha y en un pie a partir de las 24 horas de vida. Una revisión Cochrane (Plana y colaboradores, 2018) estimó una **sensibilidad del 76 %** y una **especificidad del 99,9 %** para las cardiopatías críticas: detecta muchas que pasarían desapercibidas, con muy pocas falsas alarmas. Una prueba **normal no descarta** todas las cardiopatías (las obstrucciones del lado izquierdo, como la coartación, pueden escaparse). En España la recomienda la Sociedad Española de Neonatología y su uso se ha extendido en muchas maternidades.
 
 ### Confirmación
 
@@ -133,7 +133,7 @@ El pediatra y la enfermera de atención primaria no tratan la cardiopatía, pero
 ## Cuidados en casa
 
 - **Alimentación**: tomas más frecuentes y menos largas si se cansa; a veces se necesita leche enriquecida o sonda temporal. La lactancia materna es posible y recomendable en la mayoría de los casos.
-- **Vacunas**: el niño con cardiopatía debe recibir **todas las vacunas** del [calendario](../../nino-sano/calendario-de-vacunacion-infantil/), además de la **gripe** anual desde los 6 meses y la protección frente al VRS con [nirsevimab](../../nino-sano/nirsevimab-y-prevencion-del-vrs/); el calendario común 2026 incluye a los menores de 2 años con cardiopatía con repercusión hemodinámica entre los grupos de riesgo para una segunda temporada.
+- **Vacunas**: el niño con cardiopatía debe recibir **todas las vacunas** del [calendario](../../nino-sano/calendario-de-vacunacion-infantil/), además de la **gripe** anual desde los 6 meses y la protección frente al VRS con [nirsevimab](../../nino-sano/nirsevimab-y-prevencion-del-vrs/); las recomendaciones del Ministerio de Sanidad incluyen a los menores de 2 años con cardiopatía con repercusión hemodinámica significativa entre los grupos de riesgo para una segunda temporada (los detalles se revisan cada temporada).
 - **Salud dental**: muy importante para reducir el riesgo de **endocarditis infecciosa**. La profilaxis antibiótica antes del dentista solo se indica en situaciones de **alto riesgo** (cardiopatías cianóticas no reparadas, prótesis valvulares, reparaciones recientes con material protésico), según las guías europeas.
 - **Actividad física**: la mayoría de los niños pueden y deben moverse; el cardiólogo indica si hay restricciones.
 
@@ -179,7 +179,7 @@ El pediatra y la enfermera de atención primaria no tratan la cardiopatía, pero
 2. GBD 2017 Congenital Heart Disease Collaborators. Global, regional, and national burden of congenital heart disease, 1990–2017. *Lancet Child Adolesc Health*. 2020;4:185-200.
 3. Plana MN, Zamora J, Suresh G, et al. Pulse oximetry screening for critical congenital heart defects. *Cochrane Database Syst Rev*. 2018;3:CD011912.
 4. Sood E, Newburger JW, Anixt JS, et al. Neurodevelopmental outcomes for individuals with congenital heart disease: updates in neuroprotection, risk-stratification, evaluation, and management. A scientific statement from the American Heart Association. *Circulation*. 2024.
-5. European Society of Cardiology. 2025 ESC Guidelines for the management of adult congenital heart disease. *Eur Heart J*. 2025.
+5. Baumgartner H, De Backer J, et al. 2020 ESC Guidelines for the management of adult congenital heart disease. *Eur Heart J*. 2021;42:563-645.
 6. Delgado V, et al. 2023 ESC Guidelines for the management of endocarditis. *Eur Heart J*. 2023;44:3948-4042.
 7. Ministerio de Sanidad. [Calendario común de vacunación e inmunización a lo largo de toda la vida 2026](https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/).
 8. Comité Asesor de Vacunas de la AEP. [Calendario de vacunaciones e inmunizaciones de la AEP 2026](https://vacunasaep.org/).

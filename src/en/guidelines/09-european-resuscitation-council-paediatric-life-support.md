@@ -78,7 +78,7 @@ Resuscitation in the delivery room has its own chapter (supporting transition, d
 
 ## Some figures
 
-Out-of-hospital cardiac arrest in children is rare (in the order of a few cases per 100,000 children a year in European and North American registries), but the outlook is poor: survival with good neurological function outside hospital is around **1 in 10**, and clearly higher when a bystander starts CPR. The commonest causes vary with age: [sudden infant death](../../nino-sano/muerte-subita-del-lactante-y-sueno-seguro/), respiratory problems, drowning, trauma and, in teenage athletes, heart disease and channelopathies.
+Out-of-hospital cardiac arrest in children is rare (in the order of a few cases per 100,000 children a year in European and North American registries), but the outlook is poor: in many registries **around 1 in 10 children or fewer** survive to hospital discharge, and fewer still with good neurological function; survival is clearly higher when a bystander starts CPR. The commonest causes vary with age: [sudden infant death](../../nino-sano/muerte-subita-del-lactante-y-sueno-seguro/), respiratory problems, drowning, trauma and, in teenage athletes, heart disease and channelopathies.
 
 ## How to use the guideline
 
@@ -106,8 +106,8 @@ What matters is to apply **one sequence, learned well**.
 
 ## Sources
 
-1. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Paediatric Life Support. *Resuscitation*. 2025. [cprguidelines.eu](https://cprguidelines.eu/).
-2. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025.
+1. Djakow J, et al. European Resuscitation Council Guidelines 2025: Paediatric Life Support. *Resuscitation*. 2025;215(Suppl 1):110767. doi:10.1016/j.resuscitation.2025.110767. [cprguidelines.eu](https://cprguidelines.eu/).
+2. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025;215(Suppl 1).
 3. International Liaison Committee on Resuscitation. 2025 International Consensus on Cardiopulmonary Resuscitation and Emergency Cardiovascular Care Science With Treatment Recommendations (CoSTR). *Resuscitation* and *Circulation*. 2025.
 4. American Heart Association. 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care: Pediatric Advanced Life Support and Pediatric Basic Life Support. *Circulation*. 2025.
 5. Van de Voorde P, Turner NM, Djakow J, et al. European Resuscitation Council Guidelines 2021: Paediatric Life Support. *Resuscitation*. 2021;161:327-87.

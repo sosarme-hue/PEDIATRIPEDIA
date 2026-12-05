@@ -35,7 +35,7 @@ The WHO's ICD-11 uses very similar criteria.
 - **Worldwide.** Meta-analyses estimate that around **5%** of children and adolescents meet ADHD criteria, with similar figures across continents when the same methods are used; differences between countries are mostly due to how diagnosis is made.
 - **Spain.** The meta-analysis by Catalá-López and colleagues (*BMC Psychiatry*, 2012), of Spanish studies, found a prevalence of **6.8%** in children and adolescents.
 - **United States.** The 2022 National Survey of Children's Health found that **7.1 million** children (11.4%) had ever been diagnosed (Danielson and colleagues, *J Clin Child Adolesc Psychol*, 2024), a figure that reflects more diagnosis rather than a true increase in frequency.
-- **UK.** NICE estimates that around 5% of children and young people have ADHD, and demand for assessment has risen sharply in recent years.
+- **UK.** Around 5% of children and young people are commonly estimated to have ADHD, and demand for assessment has risen sharply in recent years.
 - In **adulthood**, symptoms causing difficulties persist in a substantial proportion; adult prevalence is estimated at around 2.5-3%.
 
 ## Causes and risk factors
@@ -110,7 +110,7 @@ From age **6**, when symptoms cause significant difficulties despite the measure
 
 More in [methylphenidate and other ADHD medicines](../../farmacos/metilfenidato-y-otros-farmacos-para-el-tdah/). **Doses depend on weight and response**, are adjusted gradually by the doctor and should be checked in the product information (CIMA in Spain, BNF for Children in the UK).
 
-**Side effects and monitoring**: reduced appetite, difficulty sleeping, headache or tummy ache, irritability as the effect wears off and, in some children, **slower weight and height gain**. The medicines slightly increase **heart rate and blood pressure**; recent studies (network meta-analysis in *Lancet Psychiatry*, 2025; Swedish study by Zhang and colleagues in *JAMA Psychiatry*, 2024) support checking them at every review, especially in long-term treatment. That is why **weight, height, blood pressure and pulse** are checked before starting and regularly afterwards.
+**Side effects and monitoring**: reduced appetite, difficulty sleeping, headache or tummy ache, irritability as the effect wears off and, in some children, **slower weight and height gain**. The medicines slightly increase **heart rate and blood pressure**; recent studies (network meta-analysis of 102 trials by Farhat and colleagues in *Lancet Psychiatry*, 2025; Swedish study by Zhang and colleagues in *JAMA Psychiatry*, 2024) support checking them at every review, especially in long-term treatment. That is why **weight, height, blood pressure and pulse** are checked before starting and regularly afterwards.
 
 **Benefits beyond symptoms**: in large Nordic registers, medication is associated with **fewer accidents, injuries, crimes and substance use**, and a Swedish study (Li and colleagues, *JAMA*, 2024) linked it to lower mortality, mainly from unnatural causes.
 
@@ -168,7 +168,7 @@ With the right support, most children with ADHD study, work and build healthy re
 7. Faraone SV, et al. The World Federation of ADHD International Consensus Statement: 208 evidence-based conclusions about the disorder. *Neurosci Biobehav Rev*. 2021;128:789-818.
 8. Li L, et al. ADHD pharmacotherapy and mortality in individuals with ADHD. *JAMA*. 2024;331(10):850-60.
 9. Zhang L, et al. Attention-deficit/hyperactivity disorder medications and long-term risk of cardiovascular diseases. *JAMA Psychiatry*. 2024;81(2):178-87.
-10. Network meta-analysis of the cardiovascular effects of ADHD medications in children, adolescents and adults. *Lancet Psychiatry*. 2025.
+10. Farhat LC, et al. Comparative cardiovascular safety of medications for attention-deficit hyperactivity disorder in children, adolescents, and adults: a systematic review and network meta-analysis. *Lancet Psychiatry*. 2025;12(5):355-65.
 11. Ahlqvist VH, et al. Acetaminophen use during pregnancy and children's risk of autism, ADHD, and intellectual disability. *JAMA*. 2024;331(14):1205-14.
 12. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: online medicines information centre](https://cima.aemps.es/).
 

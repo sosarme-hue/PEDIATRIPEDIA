@@ -150,7 +150,7 @@ In Spain, paediatric primary care usually runs until **14** (some regions extend
 
 ## Sources
 
-1. American Academy of Pediatrics, Committee on Adolescence. Confidentiality in the care of adolescents: policy statement. *Pediatrics*. 2024.
+1. Chung RJ, et al.; American Academy of Pediatrics, Committee on Adolescence, Committee on Practice and Ambulatory Medicine. Confidentiality in the care of adolescents: policy statement. *Pediatrics*. 2024;153(5):e2024066326. Accompanied by a technical report of the same title.
 2. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Philadelphia: Elsevier; 2024 (adolescent medicine chapters).
 3. PrevInfad (AEPap) / PAPPS. Preventive recommendations for childhood and adolescence. Updates 2024-2026. [previnfad.aepap.org](https://previnfad.aepap.org/).
 4. Spain. Law 41/2002 on patient autonomy (amended by Law 26/2015). [BOE](https://www.boe.es/).

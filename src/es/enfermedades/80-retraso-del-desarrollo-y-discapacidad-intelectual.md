@@ -51,7 +51,7 @@ El lenguaje actual es **«persona con discapacidad intelectual»**; términos co
 
 ## Causas
 
-Gracias sobre todo a la genética, hoy se identifica la causa en una proporción creciente de niños, que en algunas series con estudio completo **supera la mitad**.
+Gracias sobre todo a la genética, hoy se identifica la causa en una proporción creciente de niños, sobre todo en las formas graves, en las que el rendimiento del estudio genético es mucho mayor que en las leves.
 
 | Momento | Causas principales |
 |---|---|
@@ -97,7 +97,7 @@ Pistas adicionales: **perímetro craneal** anormal (ver [microcefalia y macrocef
 | **[Electroencefalograma](../../pruebas/electroencefalograma/)** | Sospecha de crisis o regresión del lenguaje | Epilepsia |
 | **Evaluación psicológica** | Desde los 5-6 años (CI y conducta adaptativa) | Confirma la DI y su grado, orienta los apoyos |
 
-En julio de 2025 la Academia Americana de Pediatría actualizó su informe clínico sobre la evaluación genética del niño con DI o RGD y recomendó la **secuenciación del exoma o del genoma como prueba de primera línea**, en línea con el Colegio Americano de Genética Médica. Conocer la causa ayuda a prever problemas de salud, a dar **consejo genético** a la familia, a acceder a asociaciones específicas y, en ocasiones, a un tratamiento concreto.
+En julio de 2025 la Academia Americana de Pediatría actualizó su informe clínico sobre la evaluación genética del niño con DI o RGD (Rodan y colaboradores): recomienda elegir la prueba según los rasgos clínicos cuando apuntan a un trastorno concreto y, si no, un estudio genómico amplio, con la **secuenciación del exoma o del genoma como prueba de primera línea**, en línea con el Colegio Americano de Genética Médica. Conocer la causa ayuda a prever problemas de salud, a dar **consejo genético** a la familia, a acceder a asociaciones específicas y, en ocasiones, a un tratamiento concreto.
 
 ### Diagnóstico diferencial
 
@@ -163,7 +163,7 @@ El pronóstico depende de la **causa** y del **grado** de afectación, pero tamb
 
 ## Fuentes
 
-1. American Academy of Pediatrics, Council on Genetics. Genetic evaluation of the child with intellectual disability or global developmental delay: clinical report. *Pediatrics*. 2025 (julio).
+1. Rodan LH, Stoler J, Chen E, Geleske T; American Academy of Pediatrics, Council on Genetics. Genetic evaluation of the child with intellectual disability or global developmental delay: clinical report. *Pediatrics*. 2025 (julio). doi:10.1542/peds.2025-072219.
 2. Manickam K, et al. Exome and genome sequencing for pediatric patients with congenital anomalies or intellectual disability: an evidence-based clinical guideline of the American College of Medical Genetics and Genomics (ACMG). *Genet Med*. 2021;23(11):2029-37.
 3. Srivastava S, et al. Meta-analysis and multidisciplinary consensus statement: exome sequencing is a first-tier clinical diagnostic test for individuals with neurodevelopmental disorders. *Genet Med*. 2019;21(11):2413-21.
 4. Maulik PK, et al. Prevalence of intellectual disability: a meta-analysis of population-based studies. *Res Dev Disabil*. 2011;32(2):419-36.

@@ -153,7 +153,7 @@ Most children **improve with age**, and many stop having flares before adolescen
 ## Sources
 
 1. Chu DK, et al. Atopic dermatitis (eczema) guidelines: 2023 American Academy of Allergy, Asthma and Immunology/American College of Allergy, Asthma and Immunology Joint Task Force on Practice Parameters GRADE– and Institute of Medicine–based recommendations. *Ann Allergy Asthma Immunol*. 2024;132:274-312.
-2. Davis DMR, et al. Guidelines of care for the management of atopic dermatitis in adults with topical therapies. *J Am Acad Dermatol*. 2024;90:e43-e56.
+2. Davis DMR, et al. Guidelines of care for the management of atopic dermatitis in adults with phototherapy and systemic therapies. *J Am Acad Dermatol*. 2024;90:e43-e56.
 3. Wollenberg A, et al. European guideline (EuroGuiDerm) on atopic eczema: part I and part II. *J Eur Acad Dermatol Venereol*. 2022;36:1409-31 and 1904-26.
 4. National Institute for Health and Care Excellence. [Atopic eczema in under 12s: diagnosis and management (CG57)](https://www.nice.org.uk/guidance/cg57).
 5. Chalmers JR, et al. Daily emollient during infancy for prevention of eczema: the BEEP randomised controlled trial. *Lancet*. 2020;395:962-72.

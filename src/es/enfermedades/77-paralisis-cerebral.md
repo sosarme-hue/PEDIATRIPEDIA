@@ -46,7 +46,7 @@ El GMFCS permite estimar, a partir de los 2 años, cómo será la movilidad futu
 ## Cuánto afecta
 
 - **Mundo y países ricos.** El análisis sistemático de McIntyre y colaboradores (*Dev Med Child Neurol*, 2022) situó la prevalencia al nacimiento en **1,6 por 1.000 nacidos vivos** en los países de ingresos altos, frente a los 2,1 por 1.000 estimados en 2013: un descenso de alrededor de un 25 %, que se atribuye a mejores cuidados obstétricos y neonatales. En países de ingresos bajos y medios la cifra es mucho mayor (hasta 3,4 por 1.000).
-- **Europa y España.** La red europea de registros **SCPE** (Surveillance of Cerebral Palsy in Europe) muestra tendencias similares de descenso, sobre todo en prematuros. En España no hay un registro nacional; se manejan cifras próximas a las europeas, y las asociaciones de familias estiman que en el país viven más de 100.000 personas con parálisis cerebral.
+- **Europa y España.** La red europea de registros **SCPE** (Surveillance of Cerebral Palsy in Europe) muestra tendencias similares de descenso, sobre todo en prematuros. En España no hay un registro nacional y se manejan cifras próximas a las europeas.
 - **Problemas asociados** (metaanálisis de Novak y colaboradores, *Pediatrics*, 2012): de cada 4 niños con PC, unos 3 tienen dolor, 2 discapacidad intelectual, 1 epilepsia, 1 no habla, 1 problemas de conducta y 1 problemas de sueño; alrededor de 1 de cada 3 tiene desplazamiento de cadera y 1 de cada 10, ceguera o baja visión grave.
 
 ## Causas y factores de riesgo
@@ -160,7 +160,7 @@ El pediatra y la enfermera de atención primaria son el **punto fijo** de la fam
 
 ## Seguimiento y pronóstico
 
-La mayoría de los niños con PC llegan a la edad adulta. El pronóstico depende sobre todo del nivel funcional: los niños con **GMFCS I-II** suelen caminar sin ayudas, y casi todos los que caminarán lo hacen hacia los 6-7 años. La esperanza de vida se reduce sobre todo en los niveles IV-V con problemas respiratorios y de alimentación. Es clave preparar la [transición a la atención de adultos](../../nino-sano/transicion-a-la-atencion-de-adultos/) y, en los casos más graves, contar con [cuidados paliativos pediátricos](../el-nino-con-enfermedad-cronica-y-cuidados-paliativos-pediatricos/).
+La mayoría de los niños con PC llegan a la edad adulta. El pronóstico depende sobre todo del nivel funcional: los niños con **GMFCS I-II** suelen caminar sin ayudas, y la mayor parte del progreso motor grueso se alcanza durante los primeros años de la infancia. La esperanza de vida se reduce sobre todo en los niveles IV-V con problemas respiratorios y de alimentación. Es clave preparar la [transición a la atención de adultos](../../nino-sano/transicion-a-la-atencion-de-adultos/) y, en los casos más graves, contar con [cuidados paliativos pediátricos](../el-nino-con-enfermedad-cronica-y-cuidados-paliativos-pediatricos/).
 
 **Acude a urgencias** o llama al **112** si tu hijo tiene una **convulsión de más de 5 minutos** o varias seguidas, **dificultad para respirar**, fiebre con tos y respiración rápida tras atragantarse (posible neumonía por aspiración), **vómitos persistentes** o deja de comer y beber, está **muy somnoliento** o tiene un **dolor intenso** sin causa clara. Si lleva bomba de baclofeno, la fiebre, el picor intenso o el aumento brusco de la rigidez pueden indicar una retirada y requieren atención urgente.
 
@@ -188,7 +188,7 @@ La mayoría de los niños con PC llegan a la edad adulta. El pronóstico depende
 5. Novak I, et al. Clinical prognostic messages from a systematic review on cerebral palsy. *Pediatrics*. 2012;130(5):e1285-312.
 6. Gonzalez-Mantilla PJ, et al. Diagnostic yield of exome sequencing in cerebral palsy and implications for genetic testing guidelines: a systematic review and meta-analysis. *JAMA Pediatr*. 2023;177(5):472-8.
 7. Pharmacological and neurosurgical management of cerebral palsy and dystonia: clinical practice guideline update. *Dev Med Child Neurol*. 2024.
-8. American Academy of Pediatrics, Council on Genetics. Genetic evaluation of the child with intellectual disability or global developmental delay. *Pediatrics*. 2025 (julio).
+8. Rodan LH, Stoler J, Chen E, Geleske T; Council on Genetics. Genetic evaluation of the child with intellectual disability or global developmental delay: clinical report. *Pediatrics*. 2025 (julio). doi:10.1542/peds.2025-072219.
 9. National Institute for Health and Care Excellence. [Cerebral palsy in under 25s: assessment and management (NG62)](https://www.nice.org.uk/guidance/ng62). 2017.
 10. Surveillance of Cerebral Palsy in Europe (SCPE). Red europea de registros de parálisis cerebral, Joint Research Centre de la Comisión Europea.
 

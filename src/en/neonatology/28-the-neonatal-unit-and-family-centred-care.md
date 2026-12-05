@@ -11,7 +11,7 @@ rel: neonatologia/contacto-piel-con-piel-y-metodo-canguro, neonatologia/prematur
 **In brief**
 
 - **What it is:** The neonatal unit is the part of the hospital where newborns who need monitoring or treatment are admitted: preterm babies, babies with breathing difficulty, infections, severe jaundice, low blood sugar or malformations. **Family-centred care** is a model in which mothers and fathers are present 24 hours a day and take part in care and decisions.
-- **How common it is:** In European countries roughly **1 in 10 newborns** is admitted to a neonatal unit; in the UK, the charity Bliss estimates around 100,000 babies a year. Worldwide, WHO estimates that about **13 million babies** are born preterm each year.
+- **How common it is:** In European countries a substantial share of newborns is admitted to a neonatal unit (in the order of **1 in 10**, varying between countries); in the UK, the charity Bliss estimates around 100,000 babies a year. Worldwide, WHO estimates that about **13 million babies** are born preterm each year.
 - **Symptoms or how it is found:** Admission is decided by the neonatal team in the delivery room or on the postnatal ward, depending on gestational age, weight and the baby's condition.
 - **Treatment and follow-up:** Depending on severity, from monitoring and help with feeding to intensive care. Family-centred measures (**kangaroo care**, **breast milk**, involvement in care, control of pain and of the environment) improve the baby's progress and the parents' wellbeing.
 - **When to get help:** During the stay, ask whenever you need to; after discharge, call **112 (in Europe, or your local emergency number)** if your baby has difficulty breathing, pauses with a blue colour, is very drowsy or floppy, has a fever or refuses feeds.
@@ -158,7 +158,7 @@ The primary care paediatrician and nurse (in the UK, the GP and health visitor) 
 6. Ministerio de Sanidad (Spain). [Neonatal units: quality standards and recommendations](https://www.sanidad.gob.es/). 2014.
 7. European Foundation for the Care of Newborn Infants (EFCNI). [European Standards of Care for Newborn Health](https://www.efcni.org/). 2018.
 8. Spanish Society of Neonatology. [Recommendations on developmental and family-centred care](https://www.seneo.es/).
-9. European Resuscitation Council. [ERC Guidelines 2025: newborn resuscitation and support of transition of infants at birth](https://www.erc.edu/). 2025.
+9. European Resuscitation Council. European Resuscitation Council Guidelines 2025: newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025;215(Suppl 1). [erc.edu](https://www.erc.edu/).
 10. Agencia Estatal Boletín Oficial del Estado (Spain). [Royal Legislative Decree 2/2015, Workers' Statute (articles 37 and 48, consolidated text)](https://www.boe.es/). Accessed 2026.
 
 *Sources reviewed in December 2026.*

@@ -12,7 +12,7 @@ rel: pruebas/ecografia-pediatrica, pruebas/exploracion-fisica-del-nino, nino-san
 
 - **What it is:** Abnormal development of the hip joint in which the head of the thigh bone (femur) and its socket (the acetabulum) do not fit properly: from a shallow socket to a hip that is **dislocatable** or **dislocated**.
 - **How common it is:** Some hip instability is found in 1-2 in 100 newborns, but most settle on their own within weeks; dysplasia needing treatment affects around **1-5 in 1,000** children, depending on the country and screening method (*Nelson Textbook of Pediatrics*, 22nd ed., 2024).
-- **Symptoms or how it is found:** It is neither painful nor visible. It is found at **routine baby checks** (Ortolani and Barlow manoeuvres, limited hip opening) and with **hip ultrasound** at 4-6 weeks in babies with risk factors.
+- **Symptoms or how it is found:** It is neither painful nor visible. It is found at **routine baby checks** (Ortolani and Barlow manoeuvres, limited hip opening) and with **hip ultrasound** at 4-8 weeks in babies with risk factors.
 - **Treatment and follow-up:** If diagnosed in the first months, a **Pavlik harness** corrects most cases; later it may need reduction under anaesthetic, a cast or surgery. Many children are followed by paediatric orthopaedics until they stop growing.
 - **When to get help:** If one leg opens less, looks shorter, there is a "clunk" when the hip moves or, once walking, your child **limps** or waddles, see your GP or paediatrician. It is not an emergency, but it should not wait.
 
@@ -77,7 +77,7 @@ Hip "clicks" without a clunk, from ligaments or tendons, are common and do **not
 In Spain, hip examination is part of the [child health programme](../../nino-sano/programa-del-nino-sano/) from the maternity unit and at every check in the first year, until the child walks normally. Recommendations from **PrevInfad (Spanish primary care paediatricians, AEPap)**, the **American Academy of Pediatrics** and the UK **NIPE** programme agree on:
 
 - Systematic **physical examination** of every newborn and infant. See [physical examination of the child](../../pruebas/exploracion-fisica-del-nino/).
-- **Selective hip ultrasound** at **4-6 weeks** for babies with an uncertain examination or major risk factors (breech in the third trimester and family history). Scanning before 4 weeks picks up many immature hips that settle on their own and increases unnecessary treatment.
+- **Selective hip ultrasound** at **4-8 weeks** for babies with an uncertain examination or major risk factors (breech in the third trimester and family history). Scanning before 4 weeks picks up many immature hips that settle on their own and increases unnecessary treatment.
 - Some central European countries (Austria, Germany) scan **every baby**; this has not clearly reduced late diagnoses compared with the selective approach and increases overtreatment, so it is not recommended in Spain or the UK.
 
 It is important to distinguish **screening** (looking in babies without symptoms) from **diagnosis**, which confirms or rules out the problem with imaging and specialist assessment.
@@ -94,13 +94,13 @@ Benign clicks, limited abduction from spasticity (for example in [cerebral palsy
 
 ## What happens in primary care and when to refer
 
-The GP or paediatrician and the nurse examine the hips at each check, identify risk factors, request or refer for ultrasound at 4-6 weeks according to the local pathway, and explain to the family how to position the baby.
+The GP or paediatrician and the nurse examine the hips at each check, identify risk factors, request or refer for ultrasound at 4-8 weeks according to the local pathway, and explain to the family how to position the baby.
 
 | Situation | Action |
 |---|---|
 | Positive Ortolani or Barlow | Urgent referral to paediatric orthopaedics (within days; in the UK, NIPE sets a 2-week standard) |
 | Limited abduction, asymmetry or uncertain examination | Ultrasound (or X-ray from 4-6 months) and referral according to the result |
-| Third-trimester breech or family history, normal examination | Ultrasound at 4-6 weeks |
+| Third-trimester breech or family history, normal examination | Ultrasound at 4-8 weeks |
 | Painless limp when starting to walk | X-ray and referral |
 | Fever, pain or refusal to move the leg | A&E the same day |
 
@@ -156,7 +156,7 @@ With diagnosis and treatment in the first months, most children have a **normal 
 1. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Philadelphia: Elsevier; 2024. Chapter on developmental dysplasia of the hip.
 2. Shaw BA, Segal LS; Section on Orthopaedics. Evaluation and referral for developmental dysplasia of the hip in infants. *Pediatrics*. 2016;138:e20163107.
 3. Kuitunen I, et al. Incidence of neonatal developmental dysplasia of the hip and late detection rates based on screening strategy: a systematic review and meta-analysis. *JAMA Netw Open*. 2022;5:e2227638.
-4. PrevInfad/AEPap. [Cribado de la displasia evolutiva de la cadera](https://previnfad.aepap.org/).
+4. PrevInfad/AEPap. [Cribado de la displasia evolutiva de la cadera](https://previnfad.aepap.org/). 2026 update.
 5. UK National Screening Committee / NHS England. [Newborn and infant physical examination (NIPE) screening programme](https://www.gov.uk/government/collections/newborn-and-infant-physical-examination-clinical-guidance).
 6. American Academy of Orthopaedic Surgeons. Management of developmental dysplasia of the hip in infants up to six months of age: evidence-based clinical practice guideline. 2022.
 7. Ministerio de Sanidad. [Calendario común de vacunación e inmunización a lo largo de toda la vida 2026](https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/calendario/home.htm). 2026.

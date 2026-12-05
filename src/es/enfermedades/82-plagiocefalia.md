@@ -172,7 +172,7 @@ Desde el nacimiento: alternar la orientación de la cabeza al dormir boca arriba
 4. van Wijk RM, van Vlimmeren LA, Groothuis-Oudshoorn CG, et al. Helmet therapy in infants with positional skull deformation: randomised controlled trial. *BMJ*. 2014;348:g2741.
 5. Laughlin J, Luerssen TG, Dias MS; AAP Committee on Practice and Ambulatory Medicine, Section on Neurological Surgery. Prevention and management of positional skull deformities in infants. *Pediatrics*. 2011;128:1236-41.
 6. Moon RY, Carlin RF, Hand I; AAP Task Force on Sudden Infant Death Syndrome. Sleep-related infant deaths: updated 2022 recommendations for reducing infant deaths in the sleep environment. *Pediatrics*. 2022;150:e2022057990.
-7. Revisión sistemática y metaanálisis de los factores de riesgo no obstétricos de la plagiocefalia deformativa. *Interact J Med Res*. 2024;13:e55695.
+7. Hillyar et al. Assessing the evidence for nonobstetric risk factors for deformational plagiocephaly: systematic review and meta-analysis. *Interact J Med Res*. 2024;13:e55695. doi:10.2196/55695.
 8. Blanco-Diaz M, et al. Effectiveness of conservative treatments in positional plagiocephaly in infants: a systematic review. *Children (Basel)*. 2023.
 9. Ellwood J, Draper-Rodi J, Carnes D. The effectiveness and safety of conservative interventions for positional plagiocephaly and congenital muscular torticollis: a synthesis of systematic reviews and guidance. *Chiropr Man Therap*. 2020;28:31.
 

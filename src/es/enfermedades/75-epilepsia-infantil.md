@@ -181,6 +181,6 @@ Depende del síndrome y de la causa. Muchas epilepsias infantiles **desaparecen*
 7. Dwivedi R, et al. Surgery for drug-resistant epilepsy in children. *N Engl J Med*. 2017;377:1639-47.
 8. Neal EG, et al. The ketogenic diet for the treatment of childhood epilepsy: a randomised controlled trial. *Lancet Neurol*. 2008;7:500-6.
 9. Harden C, et al. Practice guideline summary: sudden unexpected death in epilepsy incidence rates and risk factors. *Neurology*. 2017;88:1674-80.
-10. Medicines and Healthcare products Regulatory Agency. Valproate: review of safety data and new regulatory measures in men. Drug Safety Update. 2024.
+10. Medicines and Healthcare products Regulatory Agency. Valproate use in men: as a precaution, men and their partners should use effective contraception. Drug Safety Update. Septiembre de 2024.
 
 *Fuentes revisadas en diciembre de 2026.*

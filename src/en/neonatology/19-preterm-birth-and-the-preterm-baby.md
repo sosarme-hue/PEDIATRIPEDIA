@@ -11,7 +11,7 @@ rel: neonatologia/seguimiento-del-prematuro-tras-el-alta, neonatologia/sindrome-
 **In brief**
 
 - **What it is:** Birth before **37 weeks** of pregnancy. The earlier a baby is born, the more immature the lungs, brain, gut and immune defences.
-- **How common it is:** In 2020 about **13.4 million babies** were born preterm worldwide, close to **1 in 10** (Ohuma and colleagues, *Lancet*, 2023). In Spain the proportion is around **6-7%** of births, and in the UK around 1 in 13 babies. It is the leading cause of death in children under 5 worldwide.
+- **How common it is:** In 2020 about **13.4 million babies** were born preterm worldwide, close to **1 in 10** (Ohuma and colleagues, *Lancet*, 2023). In Spain the proportion is around **7%** of births, and in the UK around 1 in 13 babies. It is the leading cause of death in children under 5 worldwide.
 - **Symptoms or how it is found:** It is defined by gestational age at birth. Problems depend on that age: breathing, temperature, feeding, jaundice, infections and, in the smallest babies, injury to the brain, gut or eyes.
 - **Treatment and follow-up:** Care in a neonatal unit of the right level, breast milk, kangaroo care, breathing support if needed, and **structured follow-up** of growth and development after discharge.
 - **When to get help:** After discharge, see your doctor about poor feeding, slow weight gain or jaundice; go to A&E or call **112 (or 999 in the UK)** if your baby is working hard to breathe, has pauses in breathing, turns blue, has a fever or is very drowsy.
@@ -37,7 +37,7 @@ A key concept for families is **corrected age**: the age the baby would be if bo
 
 - **Worldwide**: about **13.4 million** preterm births in 2020, **9.9%** of all births, with no clear improvement over the past decade (Ohuma, *Lancet*, 2023; WHO *Born too soon* report, 2023). Complications of prematurity cause around **900,000 deaths** a year in children under 5 according to WHO, and most could be prevented with simple care: warmth, breastfeeding, kangaroo care, treatment of infections and basic breathing support.
 - **Europe**: rates range roughly from 5% to 9% depending on the country.
-- **Spain**: around **6-7%** of live births are preterm (INE birth statistics), against a background of low birth rates and older mothers, with more assisted reproduction and multiple pregnancies.
+- **Spain**: around **7%** of live births are preterm (order of magnitude from INE birth statistics; the figure varies slightly from year to year), against a background of low birth rates and older mothers, with more assisted reproduction and multiple pregnancies.
 - **United Kingdom**: around **1 in 13 babies** (roughly 7-8%) is born preterm.
 - **Survival** has improved greatly. In experienced European centres, the vast majority of babies born from 28 weeks survive; at 22 to 24 weeks survival and disability vary widely between centres and countries, and decisions are made individually with the family.
 
@@ -112,7 +112,7 @@ The GP, paediatrician, practice nurse and health visitor are the **backbone of f
 
 - **Growth** using corrected age on [appropriate charts](../../nino-sano/curvas-de-crecimiento-y-percentiles/) and **development** with standardised scales, picking up warning signs early.
 - **Vaccination according to chronological age**, without delay: preterm babies respond well and are at higher risk of serious infections. See [immunisation schedule](../../nino-sano/calendario-de-vacunacion-infantil/).
-- **RSV prevention**: preterm babies are eligible for [nirsevimab](../../nino-sano/nirsevimab-y-prevencion-del-vrs/), with extended criteria under the 2026 Spanish Ministry of Health and CAV-AEP recommendations; [bronchiolitis](../../enfermedades/bronquiolitis/) is more severe in them. Flu vaccine from 6 months.
+- **RSV prevention**: preterm babies are eligible for [nirsevimab](../../nino-sano/nirsevimab-y-prevencion-del-vrs/), according to the criteria set each season by the Spanish Ministry of Health and the CAV-AEP; [bronchiolitis](../../enfermedades/bronquiolitis/) is more severe in them. Flu vaccine from 6 months.
 - **Paediatric nursing**: breastfeeding support, how to give supplements, education on warning signs, emotional support and coordination with [early intervention](../../tratamientos/atencion-temprana-y-rehabilitacion/).
 
 | Situation | Refer to |
@@ -148,7 +148,7 @@ Most preterm babies, especially moderate and late preterm ones, grow up healthy.
 
 1. Ohuma EO, et al. National, regional, and global estimates of preterm birth in 2020, with trends from 2010: a systematic analysis. *Lancet*. 2023;402:1261-71.
 2. World Health Organization, UNICEF, PMNCH. *Born too soon: decade of action on preterm birth*. Geneva: WHO; 2023.
-3. European Resuscitation Council. ERC Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025.
+3. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025;215(Suppl 1).
 4. Comité Asesor de Vacunas de la AEP. [AEP immunisation schedule 2026](https://vacunasaep.org/).
 5. Ministerio de Sanidad (Spain). [Common lifelong vaccination and immunisation schedule 2026](https://www.sanidad.gob.es/).
 6. WHO Immediate KMC Study Group (Arya S, et al.). Immediate "kangaroo mother care" and survival of infants with low birth weight. *N Engl J Med*. 2021;384:2028-38.

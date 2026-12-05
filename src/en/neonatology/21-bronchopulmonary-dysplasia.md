@@ -39,7 +39,7 @@ Jensen's definition best predicts respiratory and neurological outcomes at 18-26
 ## How common it is
 
 - **Worldwide:** the WHO estimates that about **13 million babies are born preterm** each year (2020 data); BPD is the most common chronic complication in survivors born very preterm.
-- **High-income countries:** in the US NICHD network, BPD affected about **40%** of babies born at 22-28 weeks, and its frequency **has not fallen**, because ever more immature babies survive (Stoll and colleagues, *JAMA*, 2015). It is exceptional above 32 weeks and the rule at 23-24 weeks.
+- **High-income countries:** in the US NICHD network, BPD affected **four in ten or more** babies born at 22-28 weeks, and its frequency **has not fallen**, because ever more immature babies survive (Stoll and colleagues, *JAMA*, 2015). It is exceptional above 32 weeks and the rule at 23-24 weeks.
 - **Spain:** the **SEN1500** network of the Spanish Society of Neonatology records BPD in babies under 1,500 g or 32 weeks. About 6-7% of babies in Spain are born preterm, and around 1% before 32 weeks.
 - **United Kingdom:** the **National Neonatal Audit Programme (NNAP)** monitors BPD and other outcomes of babies born before 32 weeks in every neonatal unit.
 

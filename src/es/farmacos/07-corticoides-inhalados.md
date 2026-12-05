@@ -36,11 +36,11 @@ El asma es una **inflamación crónica de los bronquios**: en la mucosa hay eosi
 | Principio activo | Edad habitual de uso (según ficha técnica) | Dispositivos en España |
 |---|---|---|
 | **Budesonida** | Desde lactantes (nebulizada); inhalador desde la infancia | Suspensión para nebulizar, cartucho presurizado, polvo seco |
-| **Propionato de fluticasona** | Desde 1 año (cartucho con cámara) | Cartucho presurizado, polvo seco |
+| **Propionato de fluticasona** | Infancia, con cámara (la edad mínima varía según la presentación) | Cartucho presurizado, polvo seco |
 | **Beclometasona** | Infancia | Cartucho presurizado, solución para nebulizar |
 | **Ciclesonida** | Desde 12 años en ficha española | Cartucho presurizado |
 | **Mometasona, furoato de fluticasona** | Adolescentes (12 años o más) | Polvo seco |
-| **Combinaciones con LABA**: fluticasona-salmeterol, budesonida-formoterol, beclometasona-formoterol | Según producto: desde los 4-6 años algunos, otros desde los 12 | Cartucho presurizado, polvo seco |
+| **Combinaciones con LABA**: fluticasona-salmeterol, budesonida-formoterol, beclometasona-formoterol | Según producto: algunos desde los 4-6 años, otros solo en adolescentes o adultos | Cartucho presurizado, polvo seco |
 
 Las edades son orientativas: dependen de cada presentación y cambian con las revisiones de la ficha técnica. La **dosis la decide el pediatra según la edad, la gravedad y la respuesta**; las guías hablan de dosis «bajas», «medias» y «altas» de cada molécula, y la idea es siempre usar **la dosis más baja que mantenga el control**.
 
@@ -125,7 +125,7 @@ Todos los corticoides inhalados citados están autorizados por la AEMPS y financ
 
 1. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2025 update](https://ginasthma.org/reports/). 2025.
 2. National Institute for Health and Care Excellence, British Thoracic Society, Scottish Intercollegiate Guidelines Network. [Asthma: diagnosis, monitoring and chronic asthma management (NG245)](https://www.nice.org.uk/guidance/ng245). Noviembre de 2024.
-3. GEMA. [Guía Española para el Manejo del Asma, versión 5.4](https://www.gemasma.com/). 2024.
+3. GEMA. [Guía Española para el Manejo del Asma, versión 5.5](https://www.gemasma.com/). 2025.
 4. Childhood Asthma Management Program Research Group. Long-term effects of budesonide or nedocromil in children with asthma. *N Engl J Med*. 2000;343:1054-63.
 5. Kelly HW, et al. Effect of inhaled glucocorticoids in childhood on adult height. *N Engl J Med*. 2012;367:904-12.
 6. Zhang L, et al. Inhaled corticosteroids in children with persistent asthma: effects on growth. *Cochrane Database Syst Rev*. 2014;(7):CD009471.

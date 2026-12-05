@@ -163,7 +163,7 @@ See a doctor soon if your child has pallor, tiredness, bruising, fever or bone p
 
 ## Sources
 
-1. Gupta S, et al. Blinatumomab in standard-risk B-cell acute lymphoblastic leukemia in children (AALL1731). *N Engl J Med*. 2025.
+1. Gupta S, Rau RE, Kairalla JA, et al. Blinatumomab in standard-risk B-cell acute lymphoblastic leukemia in children (AALL1731). *N Engl J Med*. 2025;392:875-91.
 2. World Health Organization. [Childhood cancer: fact sheet](https://www.who.int/news-room/fact-sheets/detail/cancer-in-children). Accessed 2026.
 3. Registro Español de Tumores Infantiles (RETI-SEHOP). [Statistical reports](https://www.uv.es/rnti/). Accessed 2026.
 4. Kliegman RM, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Philadelphia: Elsevier; 2024 (chapters on leukaemias).

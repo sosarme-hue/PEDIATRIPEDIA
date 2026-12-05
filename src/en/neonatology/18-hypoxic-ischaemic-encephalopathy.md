@@ -94,7 +94,7 @@ This is the only neuroprotective treatment with proven benefit. It is explained 
 - **How**: the whole body is cooled with a servo-controlled mattress or wrap to **33-34 °C** for **72 hours**, then slowly rewarmed. If the baby is born in a hospital without a cooling service, closely monitored **passive cooling** is started (switching off heat sources) and the baby is transferred.
 - **Effectiveness**: the Cochrane review by Jacobs and colleagues (2013), pooling 11 trials, showed that cooling reduces the combined risk of **death or major disability at 18 months** (one case prevented for every 7 babies treated), and follow-up of the UK **TOBY** trial confirmed benefits at 6-7 years.
 - **Risks**: sinus bradycardia (expected), low platelets, clotting problems, subcutaneous fat necrosis and, occasionally, later hypercalcaemia.
-- **Limits**: in **preterm babies of 33-35 weeks**, a US NICHD trial published in 2025 showed no benefit, and in low- and middle-income countries the **HELIX** trial (*Lancet Global Health*, 2021) found **higher mortality** with cooling; so it is not recommended outside the indications and settings studied. Mild HIE has no established indication either.
+- **Limits**: in **preterm babies of 33-35 weeks**, a US NICHD trial published in 2025 showed no benefit (and even higher mortality in the cooled group), and in low- and middle-income countries the **HELIX** trial (*Lancet Global Health*, 2021) found **higher mortality** with cooling; so it is not recommended outside the indications and settings studied. Mild HIE has no established indication either.
 
 ### Associated intensive care
 
@@ -161,14 +161,14 @@ Possible long-term effects include [cerebral palsy](../../enfermedades/paralisis
 
 ## Sources
 
-1. European Resuscitation Council. ERC Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025.
+1. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025;215(Suppl 1).
 2. International Liaison Committee on Resuscitation (ILCOR). 2025 International Consensus on Cardiopulmonary Resuscitation and Emergency Cardiovascular Care Science With Treatment Recommendations: Neonatal Life Support. 2025.
 3. Jacobs SE, et al. Cooling for newborns with hypoxic ischaemic encephalopathy. *Cochrane Database Syst Rev*. 2013;(1):CD003311.
 4. Azzopardi D, et al. Effects of hypothermia for perinatal asphyxia on childhood outcomes (TOBY). *N Engl J Med*. 2014;371:140-9.
 5. Thayyil S, et al. Hypothermia for moderate or severe neonatal encephalopathy in low-income and middle-income countries (HELIX). *Lancet Glob Health*. 2021;9:e1273-85.
 6. Wu YW, et al. Trial of erythropoietin for hypoxic-ischemic encephalopathy in newborns (HEAL). *N Engl J Med*. 2022;387:148-59.
 7. Lee AC, et al. Intrapartum-related neonatal encephalopathy incidence and impairment at regional and global levels for 2010 with trends from 1990. *Pediatr Res*. 2013;74(Suppl 1):50-72.
-8. Faix RG, et al. Whole-body hypothermia for neonatal encephalopathy in preterm infants 33 to 35 weeks' gestation: a randomized clinical trial. *JAMA Pediatr*. 2025.
+8. Faix RG, et al. Whole-body hypothermia for neonatal encephalopathy in preterm infants 33 to 35 weeks' gestation: a randomized clinical trial. *JAMA Pediatr*. 2025;179(4):396-406.
 9. World Health Organization. [Newborn mortality: fact sheet](https://www.who.int/news-room/fact-sheets/detail/newborn-mortality).
 
 *Sources reviewed in December 2026.*

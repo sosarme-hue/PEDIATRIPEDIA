@@ -30,7 +30,7 @@ La [Convención sobre los Derechos del Niño](../../historia/la-convencion-sobre
 
 ## Cuánto afecta
 
-- La **OMS** estima que **casi 3 de cada 4 niños de 2 a 4 años** sufren de forma habitual castigo físico o violencia psicológica por parte de sus cuidadores, y que **1 de cada 5 mujeres y 1 de cada 7 hombres** refieren haber sufrido abuso sexual en la infancia.
+- La **OMS** estima que **casi 3 de cada 4 niños de 2 a 4 años** sufren de forma habitual castigo físico o violencia psicológica por parte de sus cuidadores, y que **alrededor de 1 de cada 5 mujeres** y una proporción menor pero importante de hombres refieren haber sufrido abuso sexual en la infancia.
 - **UNICEF** publicó en 2024 que unos **400 millones de niños menores de 5 años** sufren disciplina violenta en casa, y que más de **370 millones de niñas y mujeres** vivas hoy sufrieron violación o agresión sexual antes de los 18 años.
 - En **España**, los casos que se notifican a los servicios de protección se recogen en el **Registro Unificado de casos de sospecha de Maltrato Infantil (RUMI)** y en el boletín estadístico anual del Ministerio. Las cifras notificadas son solo **la punta del iceberg**: la mayor parte del maltrato no llega a conocerse.
 

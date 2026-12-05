@@ -11,7 +11,7 @@ rel: neonatologia/seguimiento-del-prematuro-tras-el-alta, neonatologia/sindrome-
 **En resumen**
 
 - **Qué es:** El nacimiento antes de las **37 semanas** de gestación. Cuanto antes nace el bebé, más inmaduros están sus pulmones, su cerebro, su intestino y sus defensas.
-- **Cuánto afecta:** En 2020 nacieron en el mundo unos **13,4 millones de bebés prematuros**, cerca de **1 de cada 10** (Ohuma y colaboradores, *Lancet*, 2023). En España la proporción ronda el **6-7 %** de los nacimientos. Es la primera causa de muerte en menores de 5 años en el mundo.
+- **Cuánto afecta:** En 2020 nacieron en el mundo unos **13,4 millones de bebés prematuros**, cerca de **1 de cada 10** (Ohuma y colaboradores, *Lancet*, 2023). En España la proporción ronda el **7 %** de los nacimientos. Es la primera causa de muerte en menores de 5 años en el mundo.
 - **Síntomas o cómo se detecta:** Se define por la edad gestacional al nacer. Los problemas dependen de esa edad: respiración, temperatura, alimentación, ictericia, infecciones, y en los más pequeños lesiones cerebrales, intestinales u oculares.
 - **Tratamiento y seguimiento:** Cuidados en una unidad neonatal del nivel adecuado, leche materna, método canguro, apoyo respiratorio si hace falta, y un **seguimiento estructurado** del crecimiento y el desarrollo tras el alta.
 - **Cuándo consultar o ir a urgencias:** Tras el alta, consulta ante rechazo de tomas, poca ganancia de peso o ictericia; ve a urgencias o llama al **112** si respira con esfuerzo, hace pausas, se pone azulado, tiene fiebre o está muy decaído.
@@ -37,7 +37,7 @@ Un concepto clave para las familias es la **edad corregida**: la edad que tendr�
 
 - **Mundo**: unos **13,4 millones** de nacimientos prematuros en 2020, el **9,9 %** de todos, sin mejora clara en la última década (Ohuma, *Lancet*, 2023; informe OMS *Born too soon*, 2023). Las complicaciones de la prematuridad causan alrededor de **900.000 muertes** al año en menores de 5 años según la OMS, y la mayoría se podrían evitar con cuidados sencillos: calor, lactancia, método canguro, tratamiento de infecciones y apoyo respiratorio básico.
 - **Europa**: las tasas oscilan aproximadamente entre el 5 % y el 9 % según el país.
-- **España**: alrededor del **6-7 %** de los nacidos vivos son prematuros (INE, estadística de nacimientos), en un contexto de natalidad baja y de madres de mayor edad, con más técnicas de reproducción asistida y embarazos múltiples.
+- **España**: en torno al **7 %** de los nacidos vivos son prematuros (orden de magnitud de la estadística de nacimientos del INE; la cifra varía ligeramente de un año a otro), en un contexto de natalidad baja y de madres de mayor edad, con más técnicas de reproducción asistida y embarazos múltiples.
 - **Supervivencia**: ha mejorado mucho. En los centros europeos con experiencia, la gran mayoría de los nacidos a partir de las 28 semanas sobrevive; en las semanas 22 a 24 la supervivencia y las secuelas varían mucho entre centros y países, y las decisiones se toman de forma individual con la familia.
 
 ## Causas y factores de riesgo
@@ -111,7 +111,7 @@ El pediatra y la enfermera de atención primaria son el **eje del seguimiento** 
 
 - **Crecimiento** con la edad corregida en [curvas adecuadas](../../nino-sano/curvas-de-crecimiento-y-percentiles/) y **desarrollo** con escalas, detectando pronto los signos de alarma.
 - **Vacunación según la edad cronológica**, sin retrasos: el bebé prematuro responde bien y tiene más riesgo de infecciones graves. Ver [calendario de vacunación](../../nino-sano/calendario-de-vacunacion-infantil/).
-- **Prevención del VRS**: los prematuros tienen indicación de [nirsevimab](../../nino-sano/nirsevimab-y-prevencion-del-vrs/), con criterios ampliados según las recomendaciones de Sanidad y del CAV-AEP de 2026; la [bronquiolitis](../../enfermedades/bronquiolitis/) es más grave en ellos. Gripe desde los 6 meses.
+- **Prevención del VRS**: los prematuros tienen indicación de [nirsevimab](../../nino-sano/nirsevimab-y-prevencion-del-vrs/), según los criterios vigentes de Sanidad y del CAV-AEP para cada temporada; la [bronquiolitis](../../enfermedades/bronquiolitis/) es más grave en ellos. Gripe desde los 6 meses.
 - **Enfermería pediátrica**: apoyo a la lactancia, técnica de suplementos, educación en signos de alarma, apoyo emocional y coordinación con [atención temprana](../../tratamientos/atencion-temprana-y-rehabilitacion/).
 
 | Situación | Derivar a |
@@ -147,7 +147,7 @@ La mayoría de los prematuros, sobre todo los moderados y tardíos, crecen sanos
 
 1. Ohuma EO, et al. National, regional, and global estimates of preterm birth in 2020, with trends from 2010: a systematic analysis. *Lancet*. 2023;402:1261-71.
 2. World Health Organization, UNICEF, PMNCH. *Born too soon: decade of action on preterm birth*. Ginebra: WHO; 2023.
-3. European Resuscitation Council. ERC Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025.
+3. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025;215(Suppl 1).
 4. Comité Asesor de Vacunas de la AEP. [Calendario de vacunaciones e inmunizaciones de la AEP 2026](https://vacunasaep.org/).
 5. Ministerio de Sanidad. [Calendario común de vacunación e inmunización a lo largo de toda la vida 2026](https://www.sanidad.gob.es/).
 6. WHO Immediate KMC Study Group (Arya S, et al.). Immediate «kangaroo mother care» and survival of infants with low birth weight. *N Engl J Med*. 2021;384:2028-38.

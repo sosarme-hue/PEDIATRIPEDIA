@@ -24,8 +24,8 @@ Cuando la tiroides produce poca hormona, la hipófisis responde aumentando la TS
 
 ## Cuánto afecta
 
-- **Hipotiroidismo congénito**: antes del cribado se estimaba en 1 de cada 7.000 recién nacidos; con el cribado se detecta en torno a **1 de cada 2.000-3.000**, y en algunos países su incidencia se ha duplicado en dos décadas (revisión en *Frontiers in Endocrinology*, 2025; datos de Chile 1997-2023 publicados en 2025). Es más frecuente en niñas, en prematuros, en gemelos y en niños con [síndrome de Down](../../neonatologia/sindrome-de-down/).
-- **España**: el cribado comenzó de forma escalonada en 1978 y hoy alcanza prácticamente al 100 % de los recién nacidos. Forma parte de la **cartera común de cribado neonatal** del Sistema Nacional de Salud.
+- **Hipotiroidismo congénito**: antes del cribado se estimaba en 1 de cada 7.000 recién nacidos; con el cribado se detecta en torno a **1 de cada 2.000-3.000**, y en algunos países su incidencia se ha duplicado en dos décadas (datos de Chile 1997-2023 publicados en 2025). Es más frecuente en niñas, en prematuros, en gemelos y en niños con [síndrome de Down](../../neonatologia/sindrome-de-down/).
+- **España**: el cribado comenzó de forma escalonada a finales de los años setenta y hoy alcanza prácticamente al 100 % de los recién nacidos. Forma parte de la **cartera común de cribado neonatal** del Sistema Nacional de Salud.
 - **Tiroiditis de Hashimoto**: es la causa más frecuente de hipotiroidismo adquirido en niños y adolescentes en países con suficiente yodo, más en chicas y en la adolescencia, y es especialmente frecuente en niños con [diabetes tipo 1](../diabetes-tipo-1-en-la-infancia/), [celiaquía](../enfermedad-celiaca/), síndrome de Down o síndrome de Turner.
 - **Mundo**: la **deficiencia de yodo** sigue siendo, según la OMS, la principal causa prevenible de daño cerebral en la infancia.
 
@@ -166,13 +166,12 @@ La tiroiditis de Hashimoto puede progresar a hipotiroidismo con los años, por l
 ## Fuentes
 
 1. van Trotsenburg P, et al. Congenital hypothyroidism: a 2020-2021 consensus guidelines update. An ENDO-European Reference Network initiative endorsed by the European Society for Pediatric Endocrinology and the European Society for Endocrinology. *Thyroid*. 2021;31:387-419.
-2. Revisión clínica sobre el hipotiroidismo congénito. *Front Endocrinol*. 2025;16:1592655.
-3. Incidence of congenital hypothyroidism is increasing in Chile. 2025. [PMC12372009](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12372009/).
-4. International Society for Pediatric and Adolescent Diabetes. ISPAD Clinical Practice Consensus Guidelines 2024: other complications and associated conditions. *Horm Res Paediatr*. 2024.
-5. Gravholt CH, et al. Clinical practice guidelines for the care of girls and women with Turner syndrome. *Eur J Endocrinol*. 2024;190:G53-G151.
-6. Ministerio de Sanidad. [Programa de cribado neonatal del Sistema Nacional de Salud](https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/cribadoNeonatal/home.htm).
-7. Mooij CF, et al. 2022 European Thyroid Association guideline for the management of pediatric Graves' disease. *Eur Thyroid J*. 2022;11:e210073.
-8. Organización Mundial de la Salud. [Yodo: deficiencia y yodación universal de la sal](https://www.who.int/health-topics/iodine-deficiency).
-9. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas de levotiroxina](https://cima.aemps.es/).
+2. Incidence of congenital hypothyroidism is increasing in Chile. 2025. [PMC12372009](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12372009/).
+3. International Society for Pediatric and Adolescent Diabetes. ISPAD Clinical Practice Consensus Guidelines 2024: other complications and associated conditions. *Horm Res Paediatr*. 2024.
+4. Gravholt CH, et al. Clinical practice guidelines for the care of girls and women with Turner syndrome. *Eur J Endocrinol*. 2024;190:G53-G151.
+5. Ministerio de Sanidad. [Programa de cribado neonatal del Sistema Nacional de Salud](https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/cribadoNeonatal/home.htm).
+6. Mooij CF, et al. 2022 European Thyroid Association guideline for the management of pediatric Graves' disease. *Eur Thyroid J*. 2022;11:e210073.
+7. Organización Mundial de la Salud. [Yodo: deficiencia y yodación universal de la sal](https://www.who.int/health-topics/iodine-deficiency).
+8. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas de levotiroxina](https://cima.aemps.es/).
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

@@ -40,7 +40,7 @@ Spain, along with Luxembourg and France, was one of the first countries to give 
 
 - **Galicia (NIRSE-GAL)**: Ares-Gómez and colleagues, *Lancet Infectious Diseases*, 2024. With uptake above 90%, effectiveness against hospital admission for RSV lower respiratory infection was around **82%**, and RSV admissions in under-6-month-olds were the lowest on record.
 - **Catalonia**: Coma and colleagues, *Archives of Disease in Childhood*, 2024. A cohort of infants with hospital and primary care data: a reduction in RSV admissions of close to **88%**, with falls in emergency visits and in primary care consultations for bronchiolitis too.
-- **France (ENVIE study)**: Assad and colleagues, *New England Journal of Medicine*, 2024. A case-control study: effectiveness of around **83%** against hospital admission for RSV bronchiolitis, and somewhat higher against intensive care admission.
+- **France (ENVIE study)**: Assad and colleagues, *New England Journal of Medicine*, 2024. A case-control study: effectiveness of around **83%** against hospital admission for RSV bronchiolitis, and somewhat lower, around 70%, against intensive care admission.
 
 The following seasons (2024-2025 and 2025-2026) kept uptake high, with effectiveness of the same order according to surveillance reports from the Spanish regions and the Ministry of Health. An expected effect was also seen: **children admitted with RSV are now somewhat older**, because the most vulnerable group (under-6-month-olds) is protected.
 
@@ -51,7 +51,7 @@ The following seasons (2024-2025 and 2025-2026) kept uptake high, with effective
 - **Who receives it**: according to the recommendations of the Spanish Ministry of Health and the [Vaccine Advisory Committee of the Spanish Paediatric Association (CAV-AEP)](../../guias/comite-asesor-de-vacunas-de-la-aep/), all infants **born during the season** (usually October to March), all infants **under 6 months** at the start of the campaign, and children up to 24 months at **high risk** of severe disease in their second season (heart disease, chronic lung disease, immunosuppression, some neuromuscular conditions, among others). The details change slightly each year: see the [childhood immunisation schedule](../../nino-sano/calendario-de-vacunacion-infantil/) and the page on [nirsevimab and RSV prevention](../../nino-sano/nirsevimab-y-prevencion-del-vrs/).
 - **Where**: on the maternity ward for babies born in season and at the primary care centre for the rest, usually by the **paediatric nurse**, who also explains to the family what to expect and records it.
 - **Maternal vaccine**: the RSV vaccine in pregnancy is an authorised **alternative**; in general the two are **not both used** in the same child except in specific situations (see [maternal RSV vaccination](../vacuna-materna-frente-al-vrs/)).
-- **New antibodies**: in **2025** the FDA approved a second single-dose antibody, **clesrovimab** (MSD). At the time of writing its role in Europe depends on decisions by the EMA and national authorities.
+- **New antibodies**: in **2025** the FDA approved a second single-dose antibody, **clesrovimab** (MSD). Its authorisation and role in Europe depend on decisions by the EMA and national authorities.
 
 In the **United Kingdom**, the initial strategy was the **maternal vaccine** (from September 2024), with antibodies kept for high-risk infants.
 
@@ -80,6 +80,6 @@ In the **United Kingdom**, the initial strategy was the **maternal vaccine** (fr
 4. Ares-Gómez S, Mallah N, Santiago-Pérez MI, et al. Effectiveness and impact of universal prophylaxis with nirsevimab in infants against hospitalisation for respiratory syncytial virus in Galicia, Spain (NIRSE-GAL). *Lancet Infect Dis*. 2024.
 5. Coma E, Martínez-Marcos M, Hermosilla E, et al. Effectiveness of nirsevimab immunoprophylaxis against respiratory syncytial virus-related outcomes in hospital and primary care settings in Catalonia. *Arch Dis Child*. 2024.
 6. Assad Z, Romain AS, Aupiais C, et al. Nirsevimab and hospitalization for RSV bronchiolitis. *N Engl J Med*. 2024;391:144-154.
-7. Spanish Ministry of Health. Recommendations on the use of nirsevimab against respiratory syncytial virus for the 2024-2025 and 2025-2026 seasons. sanidad.gob.es
+7. Spanish Ministry of Health. Recomendaciones de inmunización pasiva para la prevención de enfermedad grave por VRS en la población infantil a partir de la temporada 2025-2026 [Recommendations on passive immunisation to prevent severe RSV disease in children from the 2025-2026 season] (Public Health Commission, November 2024). sanidad.gob.es
 8. Vaccine Advisory Committee of the Spanish Paediatric Association (CAV-AEP). AEP immunisation schedule 2026. vacunasaep.org
 9. European Medicines Agency (EMA). Beyfortus (nirsevimab): product information (EPAR). ema.europa.eu

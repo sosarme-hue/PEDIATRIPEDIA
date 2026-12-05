@@ -108,7 +108,7 @@ España es uno de los pocos países europeos donde la atención primaria de los 
 ## Fuentes
 
 1. Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida. Consejo Interterritorial del SNS. 2026.
-2. Comité Asesor de Vacunas de la AEP. Calendario de inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026. *An Pediatr (Barc)*. 2026.
+2. Comité Asesor de Vacunas e Inmunizaciones de la AEP. Calendario de vacunaciones e inmunizaciones de la Asociación Española de Pediatría: recomendaciones 2026. *An Pediatr (Barc)*. 2026;104(1).
 3. PrevInfad/PAPPS. Recomendaciones de actividades preventivas en la infancia y la adolescencia. AEPap; actualizaciones 2024-2025. [previnfad.aepap.org](https://previnfad.aepap.org/).
 4. Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud. BOE.
 5. Ley Orgánica 8/2021, de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia. BOE.

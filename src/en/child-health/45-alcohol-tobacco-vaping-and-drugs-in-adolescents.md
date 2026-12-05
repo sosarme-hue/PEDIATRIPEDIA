@@ -35,7 +35,7 @@ During [puberty](../pubertad-normal/) and the years that follow, the brain's **r
 
 ## How common it is
 
-- **Spain.** The **ESTUDES** survey by the Spanish Ministry of Health (Spanish Observatory on Drugs and Addictions), which questions students aged 14 to 18 every two years, found in its 2023 round (report published in 2024) that **alcohol** is the most widespread substance: around **three in four** students have tried it and more than half drank in the previous month; a sizeable proportion report recent **binge drinking** or drunkenness. The **e-cigarette** has become the second most tried substance, ahead of conventional tobacco: more than half of students have used one at some point. **Cannabis** remains the most used illegal drug, and non-prescribed **hypnotics and sedatives** (tranquillisers and sleeping pills) show worrying levels of use, more often among girls. Girls now match or exceed boys for alcohol and tobacco.
+- **Spain.** The **ESTUDES** survey by the Spanish Ministry of Health (Spanish Observatory on Drugs and Addictions), which questions students aged 14 to 18 every two years, found in its 2025 round (results published in November 2025) that **alcohol** is the most widespread substance: around **three in four** students have tried it and more than half drank in the previous month; a sizeable proportion report recent **binge drinking** or drunkenness. The **e-cigarette** has become the second most tried substance, ahead of conventional tobacco: almost half of students have used one at some point (49.5%), although tobacco and cannabis use are at record lows. **Cannabis** remains the most used illegal drug, and non-prescribed **hypnotics and sedatives** (tranquillisers and sleeping pills) show worrying levels of use, more often among girls. Girls now match or exceed boys for alcohol and tobacco.
 - **Europe.** The **ESPAD 2024** report (published in 2025) and the WHO Regional Office for Europe's **HBSC** study (2024) describe a long-term fall in conventional smoking and drinking among schoolchildren, but a **rise in vaping**, particularly among girls, and the arrival of new products (nicotine pouches, flavoured disposable vapes).
 - **United Kingdom.** NHS England's survey *Smoking, Drinking and Drug Use among Young People* shows a marked increase in vaping among 11-15-year-olds since 2018, while smoking has fallen to historically low levels.
 
@@ -118,7 +118,7 @@ The [psychological interventions](../../tratamientos/intervenciones-psicologicas
 
 ## Prevention
 
-The most effective measures are **population-wide**: restricting access for minors, raising prices, banning advertising aimed at young people and attractive flavours, and school-based life-skills programmes. Spain has had a **National Strategy on Addictions 2017-2024**, and a specific law on preventing alcohol use in minors has been going through the legislative process in recent years. In the UK, **single-use disposable vapes were banned in June 2025**, and further legislation on tobacco and vapes has been under way. PrevInfad and PAPPS recommend screening and brief advice in primary care; [AEPap](../../guias/aepap-y-la-pediatria-de-atencion-primaria/) provides materials for families and professionals. In England, NICE guidance on tobacco (NG209) and on alcohol interventions in schools covers young people.
+The most effective measures are **population-wide**: restricting access for minors, raising prices, banning advertising aimed at young people and attractive flavours, and school-based life-skills programmes. Spain has had a **National Strategy on Addictions 2017-2024**, and in 2025 the government approved a bill on preventing alcohol use in minors, which is going through Parliament. In the UK, **single-use disposable vapes were banned in June 2025**, and further legislation on tobacco and vapes has been under way. PrevInfad and PAPPS recommend screening and brief advice in primary care; [AEPap](../../guias/aepap-y-la-pediatria-de-atencion-primaria/) provides materials for families and professionals. In England, NICE guidance on tobacco (NG209) and on alcohol interventions in schools covers young people.
 
 **Important:** alcohol, tobacco and drug use during pregnancy affects the baby (fetal alcohol spectrum disorder, [neonatal abstinence syndrome](../../neonatologia/sindrome-de-abstinencia-neonatal/)); pregnant adolescents should be prioritised for support.
 
@@ -139,14 +139,14 @@ The most effective measures are **population-wide**: restricting access for mino
 
 ## Sources
 
-1. Observatorio Español de las Drogas y las Adicciones. Encuesta sobre uso de drogas en Enseñanzas Secundarias en España (ESTUDES) 2023. Madrid: Ministerio de Sanidad; 2024.
+1. Observatorio Español de las Drogas y las Adicciones. Encuesta sobre uso de drogas en Enseñanzas Secundarias en España (ESTUDES) 2025. Madrid: Ministerio de Sanidad; 2025.
 2. ESPAD Group. *ESPAD Report 2024: results from the European School Survey Project on Alcohol and Other Drugs*. Lisbon: EUDA; 2025.
 3. WHO Regional Office for Europe. *A focus on adolescent substance use in Europe, central Asia and Canada. Health Behaviour in School-aged Children international report from the 2021/2022 survey*. Copenhagen: WHO; 2024.
 4. World Health Organization. *WHO global report on trends in prevalence of tobacco use 2000–2030*. Geneva: WHO; 2024.
 5. NHS England. *Smoking, Drinking and Drug Use among Young People in England* (latest edition, consulted 2026).
 6. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Philadelphia: Elsevier; 2024 (chapters on adolescent substance use).
 7. Levy SJL, Williams JF; Committee on Substance Use and Prevention. Substance use screening, brief intervention, and referral to treatment. *Pediatrics*. 2016;138(1):e20161211.
-8. National Institute for Health and Care Excellence. Tobacco: preventing uptake, promoting quitting and treating dependence (NG209). London: NICE; 2021, updated 2023.
+8. National Institute for Health and Care Excellence. Tobacco: preventing uptake, promoting quitting and treating dependence (NG209). London: NICE; 2021.
 9. PrevInfad (AEPap) / PAPPS. Recommendations on preventing tobacco, alcohol and other drug use in childhood and adolescence. Available at [previnfad.aepap.org](https://previnfad.aepap.org/) (consulted 2026).
 
 *Sources reviewed in December 2026.*

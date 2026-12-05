@@ -79,7 +79,7 @@ Development is described using **Tanner stages** (1 to 5). The age of onset has 
 - **Basal LH** (with sensitive assays) and, if needed, a **GnRH or GnRH-analogue stimulation test**: a raised LH confirms central activation.
 - Oestradiol or testosterone, adrenal androgens (17-hydroxyprogesterone), hCG and thyroid function.
 - Pelvic **[ultrasound](../../pruebas/ecografia-pediatrica/)**: size of the uterus and ovaries, cysts; testicular or adrenal ultrasound as needed.
-- Brain **[MRI](../../pruebas/resonancia-magnetica-en-pediatria/)**: always in **boys** with central precocious puberty and in girls under 6 or with neurological symptoms. The 2026 Endocrine Society guideline does **not recommend it routinely** in girls aged 6 to 8 or boys aged 8 to 9 without neurological symptoms.
+- Brain **[MRI](../../pruebas/resonancia-magnetica-en-pediatria/)**: always in **boys** with central precocious puberty and in girls under 6 or with neurological symptoms. In girls aged 6 to 8 without neurological symptoms, the need for it is decided case by case.
 - **[Genetic testing](../../pruebas/pruebas-geneticas-en-pediatria/)**: karyotype in delayed puberty when Turner or Klinefelter syndrome is suspected; genes such as MKRN3 in familial precocious puberty.
 
 **Differential diagnosis**: telling constitutional delay from hypogonadotropic hypogonadism can be difficult until 16-18 years; sometimes only follow-up makes it clear.
@@ -99,12 +99,13 @@ Development is described using **Tanner stages** (1 to 5). The age of onset has 
 
 **GnRH analogues** (triptorelin and leuprorelin in Spain and the UK), given by injection every one, three or six months, pause puberty. The aims are to **preserve adult height** and **avoid the psychosocial distress** of very early puberty. The height benefit is greater the younger the girl is at the start (especially under 6) and small in girls aged 7-8 with slow progression.
 
-The 2026 **Endocrine Society** guideline, co-sponsored by the European Society for Paediatric Endocrinology (ESPE), recommends:
+The 2026 **Endocrine Society** guideline, co-sponsored by the American Academy of Pediatrics and the European Society of Endocrinology, recommends, among other things:
 
-- **Periodic monitoring** of girls with breast development between 7 and 8 years before tests or treatment.
+- **Monitoring** with examinations every 4-6 months in girls with breast development between 7 and 8 years, before tests or treatment.
 - Treatment of **rapidly progressive** precocious puberty.
-- **No** routine blood test monitoring during treatment.
-- Stopping treatment, in general, at around **10-11 years** in girls.
+- **Basal LH** as the first diagnostic test, rather than routine stimulation testing.
+- **GnRH analogues** as first-line treatment.
+- Stopping treatment, in general, at around **10-11 years** in girls and 11-12 in boys, on an individual basis.
 
 Side effects: pain or sterile abscesses at the injection site, hot flushes, headache and, when starting, a small temporary vaginal bleed. Long-term fertility and bone density are normal in the available studies. In peripheral precocious puberty the cause is treated (surgery for a tumour, treatment of adrenal hyperplasia, removing exposure to hormones).
 
@@ -153,7 +154,7 @@ With treatment, most girls with central precocious puberty reach an adult height
 
 ## Sources
 
-1. Endocrine Society. [Central Precocious Puberty: An Endocrine Society Clinical Practice Guideline](https://www.endocrine.org/clinical-practice-guidelines/central-precocious-puberty). *J Clin Endocrinol Metab*. 2026.
+1. Endocrine Society. [Central Precocious Puberty: An Endocrine Society Clinical Practice Guideline](https://www.endocrine.org/clinical-practice-guidelines/central-precocious-puberty). *J Clin Endocrinol Metab*. 2026. doi:10.1210/clinem/dgag168.
 2. Precocious puberty: a comprehensive review of diagnosis and clinical presentation, etiology, and treatment. 2025. [PubMed 40575379](https://pubmed.ncbi.nlm.nih.gov/40575379/).
 3. Precocious puberty and GnRH analogs: current treatment practices and perspectives among US pediatric endocrinologists. 2024. [PubMed 38718766](https://pubmed.ncbi.nlm.nih.gov/38718766/).
 4. Bangalore Krishna K, et al. Use of gonadotropin-releasing hormone analogs in children: update by an international consortium. *Horm Res Paediatr*. 2019;91:357-72.

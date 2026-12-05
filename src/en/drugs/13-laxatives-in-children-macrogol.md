@@ -32,7 +32,7 @@ Unlike **lactulose**, macrogol is not fermented in the colon, so it causes **les
 
 [Constipation in children](../../enfermedades/estrenimiento-infantil/) is one of the most common reasons for primary care visits: systematic reviews put it at around **1 in 10 children** worldwide, with wide variation between studies, and in more than 90% of cases it is **functional**, meaning there is no underlying organic disease. It is diagnosed with the **Rome IV criteria** (2016): two or more of the following for at least a month, such as two or fewer stools a week, withholding behaviour, painful defecation or hard stools, very large stools that may block the toilet, a large faecal mass in the rectum, or faecal soiling (encopresis) in a child who is already toilet trained.
 
-The **ESPGHAN/NASPGHAN (2014)** guideline and **NICE CG99** recommend macrogol as **first line** in children, in two phases:
+The **ESPGHAN/NASPGHAN (2014)** guideline (updated in 2026) and **NICE CG99** recommend macrogol as **first line** in children, in two phases:
 
 1. **Disimpaction**: when stools are held back (found on abdominal or rectal examination, or suggested by the history), a larger amount of oral macrogol is given for a few days until the rectum empties. The oral route works as well as enemas and is much better tolerated, which is why the guidelines prefer it.
 2. **Maintenance**: a smaller amount is then continued, adjusted to achieve **soft stools daily or almost daily**, for **at least two months** and until the child has been **symptom-free for at least a month**. Treatment often lasts **six months or longer** and is stopped **gradually**.
@@ -108,11 +108,12 @@ In Spain, macrogol is dispensed in pharmacies with or without a prescription dep
 ## Sources
 
 1. Tabbers MM, et al. Evaluation and treatment of functional constipation in infants and children: evidence-based recommendations from ESPGHAN and NASPGHAN. *J Pediatr Gastroenterol Nutr*. 2014;58:258-74.
-2. National Institute for Health and Care Excellence. [Constipation in children and young people: diagnosis and management (CG99)](https://www.nice.org.uk/guidance/cg99). 2010, updated 2017.
-3. Hyams JS, et al. Childhood functional gastrointestinal disorders: child/adolescent (Rome IV). *Gastroenterology*. 2016;150:1456-68.
-4. Gordon M, et al. Osmotic and stimulant laxatives for the management of childhood constipation. *Cochrane Database Syst Rev*. 2016.
-5. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Elsevier; 2024.
-6. Paediatric Formulary Committee. *BNF for Children 2024-2025*. BMJ Group, Pharmaceutical Press and RCPCH Publications; 2024.
-7. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: macrogol product information](https://cima.aemps.es/). Version current in 2026.
+2. Gordon M, et al. ESPGHAN/NASPGHAN guidelines for treatment of functional constipation in children aged 0-18 years. *J Pediatr Gastroenterol Nutr*. 2026. doi:10.1002/jpn3.70447.
+3. National Institute for Health and Care Excellence. [Constipation in children and young people: diagnosis and management (CG99)](https://www.nice.org.uk/guidance/cg99). 2010, updated 2017.
+4. Hyams JS, et al. Childhood functional gastrointestinal disorders: child/adolescent (Rome IV). *Gastroenterology*. 2016;150:1456-68.
+5. Gordon M, et al. Osmotic and stimulant laxatives for the management of childhood constipation. *Cochrane Database Syst Rev*. 2016.
+6. Kliegman RM, St Geme JW, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Elsevier; 2024.
+7. Paediatric Formulary Committee. *BNF for Children 2024-2025*. BMJ Group, Pharmaceutical Press and RCPCH Publications; 2024.
+8. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: macrogol product information](https://cima.aemps.es/). Version current in 2026.
 
 *Sources reviewed in December 2026.*
