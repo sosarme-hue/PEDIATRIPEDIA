@@ -5,7 +5,7 @@ img: enferm-fibrosis-quistica
 img_alt: Ilustración de unos pulmones y del páncreas de un niño
 img_pie: La fibrosis quística afecta sobre todo a los pulmones y al aparato digestivo.
 health: si
-grupo: Respiratorio y alergia
+grupo: Respiratorio, alergia e inmunidad
 rel: pruebas/prueba-del-sudor, neonatologia/cribado-neonatal-de-metabolopatias, novedades/moduladores-de-cftr-en-ninos-con-fibrosis-quistica, pruebas/pruebas-geneticas-en-pediatria, enfermedades/tos-cronica-en-la-infancia, nino-sano/transicion-a-la-atencion-de-adultos
 ---
 **En resumen**

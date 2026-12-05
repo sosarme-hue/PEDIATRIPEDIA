@@ -5,7 +5,7 @@ img: enferm-tos-cronica-en-la-infancia
 img_alt: Illustration of a child coughing into their elbow
 img_pie: A cough lasting more than four weeks in a child deserves a structured assessment by the doctor.
 health: si
-grupo: Respiratory and allergy
+grupo: Respiratory, allergy and immunity
 rel: enfermedades/asma-infantil, enfermedades/tos-ferina, pruebas/espirometria-infantil, pruebas/radiografia-en-pediatria, enfermedades/fibrosis-quistica, farmacos/amoxicilina-y-amoxicilina-clavulanico
 ---
 **In brief**

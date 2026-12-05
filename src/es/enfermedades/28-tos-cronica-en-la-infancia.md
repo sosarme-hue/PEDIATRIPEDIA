@@ -5,7 +5,7 @@ img: enferm-tos-cronica-en-la-infancia
 img_alt: Ilustración de un niño tosiendo tapándose la boca con el codo
 img_pie: La tos que dura más de cuatro semanas en un niño merece una valoración ordenada por el pediatra.
 health: si
-grupo: Respiratorio y alergia
+grupo: Respiratorio, alergia e inmunidad
 rel: enfermedades/asma-infantil, enfermedades/tos-ferina, pruebas/espirometria-infantil, pruebas/radiografia-en-pediatria, enfermedades/fibrosis-quistica, farmacos/amoxicilina-y-amoxicilina-clavulanico
 ---
 **En resumen**

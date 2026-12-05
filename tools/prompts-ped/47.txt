@@ -3,10 +3,9 @@ Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe d
 1. Lee entera la guía de redacción /home/user/pediatripedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/pediatripedia/CATALOGO.txt, fuentes 2024-2026, inglés británico).
 2. Lee los modelos de formato que cita la guía en /home/user/pediatripedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
 3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
-nino-sano|child-health|33|prevencion-de-accidentes-en-casa|preventing-accidents-at-home|Prevención de accidentes en casa|Preventing accidents at home
-nino-sano|child-health|34|seguridad-vial-infantil-y-sillas-de-coche|child-car-seats-and-road-safety|Seguridad vial infantil y sillas de coche|Child car seats and road safety
-nino-sano|child-health|35|proteccion-solar-en-la-infancia|sun-protection-in-childhood|Protección solar en la infancia|Sun protection in childhood
-nino-sano|child-health|36|cribado-de-la-vision-infantil|childrens-vision-screening|Cribado de la visión infantil|Children's vision screening
+urgencias|emergencies|17|abdomen-agudo|acute-abdomen|Abdomen agudo|Acute abdomen
+urgencias|emergencies|18|shock-pediatrico|shock-in-children|Shock pediátrico|Shock in children
+urgencias|emergencies|19|cuidados-intensivos-pediatricos|paediatric-intensive-care|Cuidados intensivos pediátricos|Paediatric intensive care
 4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.

@@ -3,10 +3,10 @@ Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe d
 1. Lee entera la guía de redacción /home/user/pediatripedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/pediatripedia/CATALOGO.txt, fuentes 2024-2026, inglés británico).
 2. Lee los modelos de formato que cita la guía en /home/user/pediatripedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
 3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
-preguntas-frecuentes|faq|09|necesita-antibiotico|does-my-child-need-antibiotics|¿Necesita antibiótico?|Does my child need antibiotics?
-preguntas-frecuentes|faq|10|cuantas-pantallas-son-demasiadas|how-much-screen-time-is-too-much|¿Cuántas pantallas son demasiadas?|How much screen time is too much?
-preguntas-frecuentes|faq|11|mi-hijo-tiene-sobrepeso|is-my-child-overweight|¿Mi hijo tiene sobrepeso?|Is my child overweight?
-preguntas-frecuentes|faq|12|que-hacer-si-se-da-un-golpe-en-la-cabeza|what-to-do-after-a-bump-on-the-head|¿Qué hacer si se da un golpe en la cabeza?|What to do after a bump on the head?
+historia|history|05|las-gotas-de-leche-y-la-lucha-contra-la-mortalidad-infantil|milk-depots-and-the-fight-against-infant-mortality|Las gotas de leche y la lucha contra la mortalidad infantil|Milk depots and the fight against infant mortality
+historia|history|06|la-difteria-y-la-antitoxina|diphtheria-and-antitoxin|La difteria y la antitoxina|Diphtheria and antitoxin
+historia|history|07|la-poliomielitis-y-sus-vacunas|polio-and-its-vaccines|La poliomielitis y sus vacunas|Polio and its vaccines
+historia|history|08|las-incubadoras-y-el-nacimiento-de-la-neonatologia|incubators-and-the-birth-of-neonatology|Las incubadoras y el nacimiento de la neonatología|Incubators and the birth of neonatology
 4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.

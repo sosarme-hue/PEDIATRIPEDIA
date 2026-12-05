@@ -5,8 +5,8 @@ Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe d
 3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
 enfermedades|conditions|33|alergia-a-las-proteinas-de-la-leche-de-vaca|cows-milk-protein-allergy|Alergia a las proteínas de la leche de vaca|Cow's milk protein allergy
 enfermedades|conditions|34|anafilaxia-en-la-infancia|anaphylaxis-in-children|Anafilaxia en la infancia|Anaphylaxis in children
-enfermedades|conditions|35|reflujo-gastroesofagico-del-lactante|gastro-oesophageal-reflux-in-infants|Reflujo gastroesofágico del lactante|Gastro-oesophageal reflux in infants
-enfermedades|conditions|36|estrenimiento-infantil|constipation-in-children|Estreñimiento infantil|Constipation in children
+enfermedades|conditions|35|discinesia-ciliar-primaria|primary-ciliary-dyskinesia|Discinesia ciliar primaria|Primary ciliary dyskinesia
+enfermedades|conditions|36|alergia-a-medicamentos-en-la-infancia|drug-allergy-in-children|Alergia a medicamentos en la infancia|Drug allergy in children
 4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.

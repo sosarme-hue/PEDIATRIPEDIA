@@ -5,7 +5,7 @@ img: enferm-asma-infantil
 img_alt: Illustration of a child using an inhaler with a spacer
 img_pie: An inhaler with a spacer is the most effective way to give asthma medicines to children.
 health: si
-grupo: Respiratory and allergy
+grupo: Respiratory, allergy and immunity
 rel: urgencias/crisis-de-asma, tratamientos/inhaladores-y-camaras-espaciadoras, farmacos/corticoides-inhalados, pruebas/espirometria-infantil, enfermedades/sibilancias-recurrentes-del-preescolar, farmacos/salbutamol
 ---
 **In brief**

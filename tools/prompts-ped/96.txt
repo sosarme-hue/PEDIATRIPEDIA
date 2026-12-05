@@ -1,0 +1,13 @@
+Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe de pediatría. Trabajas en /home/user/pediatripedia. Alex pide la máxima calidad científica: contenidos muy completos, con fuentes actuales (2024-2026), fiables y contrastadas.
+
+1. Lee entera la guía de redacción /home/user/pediatripedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/pediatripedia/CATALOGO.txt, fuentes 2024-2026, inglés británico).
+2. Lee los modelos de formato que cita la guía en /home/user/pediatripedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
+3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
+preguntas-frecuentes|faq|05|mi-hijo-come-poco|is-my-child-eating-too-little|¿Mi hijo come poco?|Is my child eating too little?
+preguntas-frecuentes|faq|06|es-normal-que-mi-bebe-llore-tanto|is-it-normal-for-my-baby-to-cry-so-much|¿Es normal que mi bebé llore tanto?|Is it normal for my baby to cry so much?
+preguntas-frecuentes|faq|07|cuando-debe-empezar-a-hablar-y-a-andar|when-should-my-child-talk-and-walk|¿Cuándo debe empezar a hablar y a andar?|When should my child talk and walk?
+preguntas-frecuentes|faq|08|puede-ir-a-la-guarderia-o-al-colegio-si-esta-malo|should-my-child-stay-off-nursery-or-school|¿Puede ir a la guardería o al colegio si está malo?|Should my child stay off nursery or school?
+4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
+5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
+6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.
+Responde solo con: la lista de archivos creados, las palabras de cada ficha española y, en una lista aparte, los datos que no pudiste verificar.

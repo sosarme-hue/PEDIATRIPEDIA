@@ -3,10 +3,10 @@ Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe d
 1. Lee entera la guía de redacción /home/user/pediatripedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/pediatripedia/CATALOGO.txt, fuentes 2024-2026, inglés británico).
 2. Lee los modelos de formato que cita la guía en /home/user/pediatripedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
 3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
-neonatologia|neonatology|17|infecciones-congenitas|congenital-infections|Infecciones congénitas (TORCH y citomegalovirus)|Congenital infections (TORCH and cytomegalovirus)
-neonatologia|neonatology|18|encefalopatia-hipoxico-isquemica|hypoxic-ischaemic-encephalopathy|Encefalopatía hipóxico-isquémica|Hypoxic-ischaemic encephalopathy
-neonatologia|neonatology|19|prematuridad|preterm-birth-and-the-preterm-baby|Prematuridad|Preterm birth and the preterm baby
-neonatologia|neonatology|20|sindrome-de-dificultad-respiratoria-del-prematuro|respiratory-distress-syndrome-in-preterm-babies|Síndrome de dificultad respiratoria del prematuro|Respiratory distress syndrome in preterm babies
+enfermedades|conditions|117|dolores-de-crecimiento|growing-pains|Dolores de crecimiento|Growing pains
+enfermedades|conditions|118|escoliosis|scoliosis|Escoliosis|Scoliosis
+enfermedades|conditions|119|pie-plano-y-alteraciones-de-la-marcha|flat-feet-and-gait-variations|Pie plano y alteraciones de la marcha|Flat feet and gait variations
+enfermedades|conditions|120|artritis-idiopatica-juvenil|juvenile-idiopathic-arthritis|Artritis idiopática juvenil|Juvenile idiopathic arthritis
 4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.

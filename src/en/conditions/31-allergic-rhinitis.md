@@ -5,7 +5,7 @@ img: enferm-rinitis-alergica
 img_alt: Illustration of a child sneezing in spring
 img_pie: Pollen and house dust mites are the commonest causes of allergic rhinitis.
 health: si
-grupo: Respiratory and allergy
+grupo: Respiratory, allergy and immunity
 rel: pruebas/pruebas-de-alergia, tratamientos/inmunoterapia-con-alergenos, farmacos/antihistaminicos-en-la-infancia, enfermedades/asma-infantil, enfermedades/conjuntivitis, enfermedades/dermatitis-atopica
 ---
 **In brief**

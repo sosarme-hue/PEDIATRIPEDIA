@@ -3,10 +3,10 @@ Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe d
 1. Lee entera la guía de redacción /home/user/pediatripedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/pediatripedia/CATALOGO.txt, fuentes 2024-2026, inglés británico).
 2. Lee los modelos de formato que cita la guía en /home/user/pediatripedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
 3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
-neonatologia|neonatology|25|ductus-arterioso-persistente|patent-ductus-arteriosus|Ductus arterioso persistente|Patent ductus arteriosus
-neonatologia|neonatology|26|seguimiento-del-prematuro-tras-el-alta|follow-up-of-preterm-babies-after-discharge|Seguimiento del prematuro tras el alta|Follow-up of preterm babies after discharge
-neonatologia|neonatology|27|la-unidad-neonatal-y-los-cuidados-centrados-en-la-familia|the-neonatal-unit-and-family-centred-care|La unidad neonatal y los cuidados centrados en la familia|The neonatal unit and family-centred care
-neonatologia|neonatology|28|cardiopatias-congenitas|congenital-heart-disease|Cardiopatías congénitas|Congenital heart disease
+enfermedades|conditions|125|el-nino-con-enfermedad-cronica-y-cuidados-paliativos-pediatricos|children-with-long-term-conditions-and-paediatric-palliative-care|El niño con enfermedad crónica y cuidados paliativos pediátricos|Children with long-term conditions and paediatric palliative care
+enfermedades|conditions|126|molusco-contagioso|molluscum-contagiosum|Molusco contagioso|Molluscum contagiosum
+enfermedades|conditions|127|escabiosis|scabies|Escabiosis (sarna)|Scabies
+enfermedades|conditions|128|psoriasis-infantil|childhood-psoriasis|Psoriasis infantil|Childhood psoriasis
 4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.

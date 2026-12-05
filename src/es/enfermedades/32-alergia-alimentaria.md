@@ -5,7 +5,7 @@ img: enferm-alergia-alimentaria
 img_alt: Ilustración de alimentos frecuentes en la alergia infantil
 img_pie: La leche, el huevo, los frutos secos y el pescado causan muchas de las alergias alimentarias infantiles.
 health: si
-grupo: Respiratorio y alergia
+grupo: Respiratorio, alergia e inmunidad
 rel: enfermedades/anafilaxia-en-la-infancia, farmacos/adrenalina-autoinyectable, pruebas/pruebas-de-alergia, enfermedades/alergia-a-las-proteinas-de-la-leche-de-vaca, novedades/introduccion-precoz-de-alergenos, nino-sano/alimentacion-complementaria
 ---
 **En resumen**

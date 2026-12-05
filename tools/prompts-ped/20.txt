@@ -3,10 +3,10 @@ Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe d
 1. Lee entera la guía de redacción /home/user/pediatripedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/pediatripedia/CATALOGO.txt, fuentes 2024-2026, inglés británico).
 2. Lee los modelos de formato que cita la guía en /home/user/pediatripedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
 3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
-enfermedades|conditions|77|anemia-ferropenica|iron-deficiency-anaemia|Anemia ferropénica|Iron deficiency anaemia
-enfermedades|conditions|78|drepanocitosis|sickle-cell-disease|Drepanocitosis|Sickle cell disease
-enfermedades|conditions|79|purpura-trombocitopenica-inmune|immune-thrombocytopenia|Púrpura trombocitopénica inmune|Immune thrombocytopenia
-enfermedades|conditions|80|leucemia-en-la-infancia|childhood-leukaemia|Leucemia en la infancia|Childhood leukaemia
+enfermedades|conditions|77|paralisis-cerebral|cerebral-palsy|Parálisis cerebral|Cerebral palsy
+enfermedades|conditions|78|trastorno-del-espectro-autista|autism-spectrum-disorder|Trastorno del espectro autista|Autism spectrum disorder
+enfermedades|conditions|79|tdah|adhd|TDAH|ADHD
+enfermedades|conditions|80|retraso-del-desarrollo-y-discapacidad-intelectual|developmental-delay-and-intellectual-disability|Retraso del desarrollo y discapacidad intelectual|Developmental delay and intellectual disability
 4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.

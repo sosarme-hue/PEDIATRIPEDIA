@@ -3,10 +3,10 @@ Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe d
 1. Lee entera la guía de redacción /home/user/pediatripedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/pediatripedia/CATALOGO.txt, fuentes 2024-2026, inglés británico).
 2. Lee los modelos de formato que cita la guía en /home/user/pediatripedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
 3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
-personajes|people|21|mary-ellen-avery|mary-ellen-avery|Mary Ellen Avery|Mary Ellen Avery
-personajes|people|22|henry-kempe|henry-kempe|Henry Kempe|Henry Kempe
-personajes|people|23|tomisaku-kawasaki|tomisaku-kawasaki|Tomisaku Kawasaki|Tomisaku Kawasaki
-personajes|people|24|dilip-mahalanabis|dilip-mahalanabis|Dilip Mahalanabis|Dilip Mahalanabis
+novedades|advances|01|nirsevimab-primeros-anos-de-inmunizacion-frente-al-vrs|nirsevimab-the-first-seasons-of-rsv-immunisation|Nirsevimab: primeros años de inmunización frente al VRS|Nirsevimab: the first seasons of RSV immunisation
+novedades|advances|02|vacuna-materna-frente-al-vrs|maternal-rsv-vaccination|Vacuna materna frente al VRS|Maternal RSV vaccination
+novedades|advances|03|terapia-genica-en-la-atrofia-muscular-espinal|gene-therapy-for-spinal-muscular-atrophy|Terapia génica en la atrofia muscular espinal|Gene therapy for spinal muscular atrophy
+novedades|advances|04|moduladores-de-cftr-en-ninos-con-fibrosis-quistica|cftr-modulators-in-children-with-cystic-fibrosis|Moduladores de CFTR en niños con fibrosis quística|CFTR modulators in children with cystic fibrosis
 4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.

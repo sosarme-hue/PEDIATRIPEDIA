@@ -5,7 +5,7 @@ img: enferm-sibilancias-recurrentes-del
 img_alt: Illustration of a young child with a cold and breathing difficulty in their mother's arms
 img_pie: Wheeze in young children usually appears with viral infections.
 health: si
-grupo: Respiratory and allergy
+grupo: Respiratory, allergy and immunity
 rel: enfermedades/asma-infantil, enfermedades/bronquiolitis, tratamientos/inhaladores-y-camaras-espaciadoras, farmacos/salbutamol, farmacos/corticoides-inhalados, urgencias/crisis-de-asma
 ---
 **In brief**

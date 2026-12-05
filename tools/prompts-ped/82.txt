@@ -3,8 +3,10 @@ Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe d
 1. Lee entera la guía de redacción /home/user/pediatripedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/pediatripedia/CATALOGO.txt, fuentes 2024-2026, inglés británico).
 2. Lee los modelos de formato que cita la guía en /home/user/pediatripedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
 3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
-personajes|people|25|ignacio-ponseti|ignacio-ponseti|Ignacio Ponseti|Ignacio Ponseti
-personajes|people|26|maurice-hilleman|maurice-hilleman|Maurice Hilleman|Maurice Hilleman
+novedades|advances|05|teplizumab-y-prevencion-de-la-diabetes-tipo-1|teplizumab-and-delaying-type-1-diabetes|Teplizumab y prevención de la diabetes tipo 1|Teplizumab and delaying type 1 diabetes
+novedades|advances|06|pancreas-artificial-en-ninos|closed-loop-insulin-delivery-in-children|Páncreas artificial en niños|Closed-loop insulin delivery in children
+novedades|advances|07|cribado-neonatal-genomico|genomic-newborn-screening|Cribado neonatal genómico|Genomic newborn screening
+novedades|advances|08|introduccion-precoz-de-alergenos|early-allergen-introduction|Introducción precoz de alérgenos|Early allergen introduction
 4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.

@@ -3,10 +3,10 @@ Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe d
 1. Lee entera la guía de redacción /home/user/pediatripedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/pediatripedia/CATALOGO.txt, fuentes 2024-2026, inglés británico).
 2. Lee los modelos de formato que cita la guía en /home/user/pediatripedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
 3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
-historia|history|09|la-insulina-y-los-ninos-con-diabetes|insulin-and-children-with-diabetes|La insulina y los niños con diabetes|Insulin and children with diabetes
-historia|history|10|la-rehidratacion-oral-el-gran-avance-del-siglo|oral-rehydration-the-breakthrough-of-the-century|La rehidratación oral, el gran avance del siglo|Oral rehydration, the breakthrough of the century
-historia|history|11|del-cancer-infantil-incurable-a-la-curacion|childhood-cancer-from-incurable-to-curable|Del cáncer infantil incurable a la curación|Childhood cancer: from incurable to curable
-historia|history|12|la-talidomida-y-la-seguridad-de-los-medicamentos|thalidomide-and-medicine-safety|La talidomida y la seguridad de los medicamentos|Thalidomide and medicine safety
+tratamientos|treatments|09|insulina-y-tecnologia-en-la-diabetes-infantil|insulin-and-diabetes-technology-in-children|Insulina y tecnología en la diabetes infantil|Insulin and diabetes technology in children
+tratamientos|treatments|10|inmunoterapia-con-alergenos|allergen-immunotherapy|Inmunoterapia con alérgenos|Allergen immunotherapy
+tratamientos|treatments|11|tratamiento-del-tdah|adhd-treatment|Tratamiento del TDAH|ADHD treatment
+tratamientos|treatments|12|atencion-temprana-y-rehabilitacion|early-intervention-and-rehabilitation|Atención temprana y rehabilitación|Early intervention and rehabilitation
 4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.

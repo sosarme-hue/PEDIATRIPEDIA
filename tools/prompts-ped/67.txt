@@ -3,10 +3,10 @@ Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe d
 1. Lee entera la guía de redacción /home/user/pediatripedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/pediatripedia/CATALOGO.txt, fuentes 2024-2026, inglés británico).
 2. Lee los modelos de formato que cita la guía en /home/user/pediatripedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
 3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
-guias|guidelines|05|royal-college-of-paediatrics-and-child-health|royal-college-of-paediatrics-and-child-health|Royal College of Paediatrics and Child Health (RCPCH)|Royal College of Paediatrics and Child Health (RCPCH)
-guias|guidelines|06|guias-nice-de-pediatria|nice-guidance-for-children|Guías NICE de pediatría|NICE guidance for children
-guias|guidelines|07|oms-y-unicef-salud-infantil|who-and-unicef-child-health|OMS y UNICEF: salud infantil|WHO and UNICEF: child health
-guias|guidelines|08|european-academy-of-paediatrics-y-espghan|european-academy-of-paediatrics-and-espghan|European Academy of Paediatrics y ESPGHAN|European Academy of Paediatrics and ESPGHAN
+pruebas|tests|05|proteina-c-reactiva-y-procalcitonina|c-reactive-protein-and-procalcitonin|Proteína C reactiva y procalcitonina|C-reactive protein and procalcitonin
+pruebas|tests|06|pulsioximetria|pulse-oximetry|Pulsioximetría|Pulse oximetry
+pruebas|tests|07|radiografia-en-pediatria|x-rays-in-children|Radiografía en pediatría|X-rays in children
+pruebas|tests|08|ecografia-pediatrica|ultrasound-in-children|Ecografía pediátrica|Ultrasound in children
 4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.

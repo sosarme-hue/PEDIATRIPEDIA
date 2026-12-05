@@ -3,10 +3,10 @@ Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe d
 1. Lee entera la guía de redacción /home/user/pediatripedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/pediatripedia/CATALOGO.txt, fuentes 2024-2026, inglés británico).
 2. Lee los modelos de formato que cita la guía en /home/user/pediatripedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
 3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
-pruebas|tests|01|exploracion-fisica-del-nino|examining-a-child|Exploración física del niño|Examining a child
-pruebas|tests|02|analisis-de-sangre-en-la-infancia|blood-tests-in-children|Análisis de sangre en la infancia|Blood tests in children
-pruebas|tests|03|analisis-de-orina-y-urocultivo|urine-tests-and-culture|Análisis de orina y urocultivo|Urine tests and culture
-pruebas|tests|04|pruebas-rapidas-de-estreptococo-gripe-y-vrs|rapid-strep-flu-and-rsv-tests|Pruebas rápidas de estreptococo, gripe y VRS|Rapid strep, flu and RSV tests
+nino-sano|child-health|33|seguridad-de-las-vacunas-y-dudas-de-las-familias|vaccine-safety-and-parents-questions|Seguridad de las vacunas y dudas de las familias|Vaccine safety and parents' questions
+nino-sano|child-health|34|programa-del-nino-sano|well-child-check-ups|Programa del niño sano|Well-child check-ups
+nino-sano|child-health|35|muerte-subita-del-lactante-y-sueno-seguro|sudden-infant-death-and-safe-sleep|Muerte súbita del lactante y sueño seguro|Sudden infant death and safe sleep
+nino-sano|child-health|36|prevencion-de-accidentes-en-casa|preventing-accidents-at-home|Prevención de accidentes en casa|Preventing accidents at home
 4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.

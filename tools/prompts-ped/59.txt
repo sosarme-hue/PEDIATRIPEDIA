@@ -3,10 +3,10 @@ Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe d
 1. Lee entera la guía de redacción /home/user/pediatripedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/pediatripedia/CATALOGO.txt, fuentes 2024-2026, inglés británico).
 2. Lee los modelos de formato que cita la guía en /home/user/pediatripedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
 3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
-pruebas|tests|13|pruebas-de-alergia|allergy-tests|Pruebas de alergia|Allergy tests
-pruebas|tests|14|prueba-del-sudor|sweat-test|Prueba del sudor|Sweat test
-pruebas|tests|15|edad-osea|bone-age|Edad ósea|Bone age
-pruebas|tests|16|pruebas-geneticas-en-pediatria|genetic-testing-in-children|Pruebas genéticas en pediatría|Genetic testing in children
+nino-sano|child-health|45|consumo-de-alcohol-tabaco-vapeo-y-drogas-en-adolescentes|alcohol-tobacco-vaping-and-drugs-in-adolescents|Consumo de alcohol, tabaco, vapeo y drogas en adolescentes|Alcohol, tobacco, vaping and drugs in adolescents
+nino-sano|child-health|46|salud-sexual-y-anticoncepcion-en-la-adolescencia|sexual-health-and-contraception-in-adolescence|Salud sexual y anticoncepción en la adolescencia|Sexual health and contraception in adolescence
+nino-sano|child-health|47|acoso-escolar-y-ciberacoso|bullying-and-cyberbullying|Acoso escolar y ciberacoso|Bullying and cyberbullying
+nino-sano|child-health|48|acne|acne|Acné|Acne
 4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.

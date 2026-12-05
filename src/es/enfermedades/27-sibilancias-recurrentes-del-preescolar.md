@@ -5,7 +5,7 @@ img: enferm-sibilancias-recurrentes-del
 img_alt: Ilustración de un niño pequeño con catarro y dificultad para respirar en brazos de su madre
 img_pie: Las sibilancias en los niños pequeños suelen aparecer con las infecciones víricas.
 health: si
-grupo: Respiratorio y alergia
+grupo: Respiratorio, alergia e inmunidad
 rel: enfermedades/asma-infantil, enfermedades/bronquiolitis, tratamientos/inhaladores-y-camaras-espaciadoras, farmacos/salbutamol, farmacos/corticoides-inhalados, urgencias/crisis-de-asma
 ---
 **En resumen**

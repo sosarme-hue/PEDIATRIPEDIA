@@ -3,10 +3,10 @@ Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe d
 1. Lee entera la guía de redacción /home/user/pediatripedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/pediatripedia/CATALOGO.txt, fuentes 2024-2026, inglés británico).
 2. Lee los modelos de formato que cita la guía en /home/user/pediatripedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
 3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
-nino-sano|child-health|25|vacuna-de-la-varicela|varicella-vaccine|Vacuna de la varicela|Varicella vaccine
-nino-sano|child-health|26|vacuna-del-rotavirus|rotavirus-vaccine|Vacuna del rotavirus|Rotavirus vaccine
-nino-sano|child-health|27|vacuna-del-virus-del-papiloma-humano|hpv-vaccine|Vacuna del virus del papiloma humano|HPV vaccine
-nino-sano|child-health|28|vacuna-de-la-gripe-en-la-infancia|flu-vaccine-in-childhood|Vacuna de la gripe en la infancia|Flu vaccine in childhood
+urgencias|emergencies|09|quemaduras|burns-and-scalds|Quemaduras|Burns and scalds
+urgencias|emergencies|10|ahogamiento|drowning|Ahogamiento|Drowning
+urgencias|emergencies|11|heridas-mordeduras-y-picaduras|cuts-bites-and-stings|Heridas, mordeduras y picaduras|Cuts, bites and stings
+urgencias|emergencies|12|fracturas-y-esguinces|fractures-and-sprains|Fracturas y esguinces|Fractures and sprains
 4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.

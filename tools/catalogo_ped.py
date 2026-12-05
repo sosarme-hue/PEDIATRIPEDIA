@@ -41,6 +41,7 @@ S.append(("neonatologia", "neonatology", [
   ("Hemorragia intraventricular y leucomalacia", "Intraventricular haemorrhage and leukomalacia"),
   ("Ductus arterioso persistente", "Patent ductus arteriosus"),
   ("Seguimiento del prematuro tras el alta", "Follow-up of preterm babies after discharge"),
+  ("Bajo peso al nacer y crecimiento intrauterino restringido", "Low birth weight and fetal growth restriction"),
   ("La unidad neonatal y los cuidados centrados en la familia", "The neonatal unit and family-centred care")]),
  ("Malformaciones y anomalías congénitas", "Congenital anomalies", [
   ("Cardiopatías congénitas", "Congenital heart disease"),
@@ -61,7 +62,8 @@ S.append(("nino-sano", "child-health", [
   ("Alimentación saludable en la infancia y la adolescencia", "Healthy eating in childhood and adolescence"),
   ("Vitamina D, hierro y otros suplementos en la infancia", "Vitamin D, iron and other supplements in childhood"),
   ("Dietas vegetarianas y veganas en la infancia", "Vegetarian and vegan diets in childhood"),
-  ("El niño que no come", "The child who won't eat")]),
+  ("El niño que no come", "The child who won't eat"),
+  ("Desnutrición infantil", "Child undernutrition")]),
  ("Crecimiento y desarrollo", "Growth and development", [
   ("Curvas de crecimiento y percentiles", "Growth charts and centiles"),
   ("Desarrollo psicomotor", "Motor and cognitive development milestones"),
@@ -72,7 +74,9 @@ S.append(("nino-sano", "child-health", [
   ("Dentición y salud bucodental", "Teething and oral health"),
   ("Pantallas y medios digitales en la infancia", "Screens and digital media in childhood"),
   ("Actividad física y juego", "Physical activity and play"),
-  ("Crianza positiva y rabietas", "Positive parenting and tantrums")]),
+  ("Crianza positiva y rabietas", "Positive parenting and tantrums"),
+  ("Microcefalia y macrocefalia", "Microcephaly and macrocephaly"),
+  ("Regresión del desarrollo", "Developmental regression")]),
  ("Vacunas", "Vaccines", [
   ("Calendario de vacunación infantil", "Childhood immunisation schedule"),
   ("Vacuna hexavalente", "Hexavalent vaccine"),
@@ -92,7 +96,8 @@ S.append(("nino-sano", "child-health", [
   ("Protección solar en la infancia", "Sun protection in childhood"),
   ("Cribado de la visión infantil", "Children's vision screening"),
   ("Maltrato infantil: detección y protección", "Child abuse: recognition and protection"),
-  ("Viajar con niños", "Travelling with children")]),
+  ("Viajar con niños", "Travelling with children"),
+  ("Salud ambiental infantil", "Children's environmental health")]),
  ("Adolescencia", "Adolescence", [
   ("Pubertad normal", "Normal puberty"),
   ("Salud mental en la adolescencia", "Adolescent mental health"),
@@ -130,7 +135,7 @@ S.append(("enfermedades", "conditions", [
   ("Piojos y oxiuros", "Head lice and threadworms"),
   ("Tuberculosis en la infancia", "Tuberculosis in children"),
   ("Mononucleosis infecciosa", "Infectious mononucleosis")]),
- ("Respiratorio y alergia", "Respiratory and allergy", [
+ ("Respiratorio, alergia e inmunidad", "Respiratory, allergy and immunity", [
   ("Asma infantil", "Childhood asthma"),
   ("Sibilancias recurrentes del preescolar", "Preschool wheeze"),
   ("Tos crónica en la infancia", "Chronic cough in children"),
@@ -139,7 +144,11 @@ S.append(("enfermedades", "conditions", [
   ("Rinitis alérgica", "Allergic rhinitis"),
   ("Alergia alimentaria", "Food allergy"),
   ("Alergia a las proteínas de la leche de vaca", "Cow's milk protein allergy"),
-  ("Anafilaxia en la infancia", "Anaphylaxis in children")]),
+  ("Anafilaxia en la infancia", "Anaphylaxis in children"),
+  ("Discinesia ciliar primaria", "Primary ciliary dyskinesia"),
+  ("Alergia a medicamentos en la infancia", "Drug allergy in children"),
+  ("Errores innatos de la inmunidad", "Inborn errors of immunity"),
+  ("Infecciones recurrentes en la infancia", "Recurrent infections in children")]),
  ("Digestivo y nutrición", "Digestive system and nutrition", [
   ("Reflujo gastroesofágico del lactante", "Gastro-oesophageal reflux in infants"),
   ("Estreñimiento infantil", "Constipation in children"),
@@ -153,7 +162,9 @@ S.append(("enfermedades", "conditions", [
   ("Hernias inguinal y umbilical", "Inguinal and umbilical hernias"),
   ("Fallo de medro", "Faltering growth"),
   ("Obesidad infantil", "Childhood obesity"),
-  ("Deshidratación", "Dehydration")]),
+  ("Deshidratación", "Dehydration"),
+  ("Atresia biliar", "Biliary atresia"),
+  ("Hepatitis en la infancia", "Hepatitis in children")]),
  ("Corazón, riñón y genitales", "Heart, kidney and genitals", [
   ("Soplos cardíacos en la infancia", "Heart murmurs in children"),
   ("Enfermedad de Kawasaki", "Kawasaki disease"),
@@ -166,7 +177,15 @@ S.append(("enfermedades", "conditions", [
   ("Hematuria y proteinuria en la infancia", "Blood and protein in children's urine"),
   ("Criptorquidia", "Undescended testis"),
   ("Fimosis y cuidados del pene", "Phimosis and foreskin care"),
-  ("Escroto agudo y torsión testicular", "Acute scrotum and testicular torsion")]),
+  ("Escroto agudo y torsión testicular", "Acute scrotum and testicular torsion"),
+  ("Comunicación interventricular", "Ventricular septal defect"),
+  ("Comunicación interauricular", "Atrial septal defect"),
+  ("Tetralogía de Fallot", "Tetralogy of Fallot"),
+  ("Coartación de aorta", "Coarctation of the aorta"),
+  ("Arritmias en la infancia", "Arrhythmias in children"),
+  ("Miocarditis en la infancia", "Myocarditis in children"),
+  ("Glomerulonefritis", "Glomerulonephritis"),
+  ("Enfermedad renal crónica en la infancia", "Chronic kidney disease in children")]),
  ("Neurología, desarrollo y salud mental", "Neurology, development and mental health", [
   ("Convulsiones febriles", "Febrile seizures"),
   ("Epilepsia infantil", "Childhood epilepsy"),
@@ -180,7 +199,13 @@ S.append(("enfermedades", "conditions", [
   ("Ansiedad y depresión en la infancia", "Anxiety and depression in children"),
   ("Trastornos de la conducta alimentaria", "Eating disorders"),
   ("Autolesiones y riesgo de suicidio en adolescentes", "Self-harm and suicide risk in adolescents"),
-  ("Trastornos del sueño en la infancia", "Sleep disorders in children")]),
+  ("Trastornos del sueño en la infancia", "Sleep disorders in children"),
+  ("Hipotonía", "Hypotonia (floppy infant)"),
+  ("Distrofias musculares", "Muscular dystrophies"),
+  ("Atrofia muscular espinal", "Spinal muscular atrophy"),
+  ("Trastornos del movimiento en la infancia", "Movement disorders in children"),
+  ("Trastorno del desarrollo de la coordinación", "Developmental coordination disorder"),
+  ("Tics y síndrome de Tourette", "Tics and Tourette syndrome")]),
  ("Endocrino, sangre y cáncer", "Endocrine, blood and cancer", [
   ("Diabetes tipo 1 en la infancia", "Type 1 diabetes in children"),
   ("Talla baja", "Short stature"),
@@ -191,7 +216,15 @@ S.append(("enfermedades", "conditions", [
   ("Púrpura trombocitopénica inmune", "Immune thrombocytopenia"),
   ("Leucemia en la infancia", "Childhood leukaemia"),
   ("Tumores cerebrales infantiles", "Childhood brain tumours"),
-  ("Neuroblastoma y tumor de Wilms", "Neuroblastoma and Wilms tumour")]),
+  ("Neuroblastoma y tumor de Wilms", "Neuroblastoma and Wilms tumour"),
+  ("Hipertiroidismo en la infancia", "Hyperthyroidism in children"),
+  ("Insuficiencia suprarrenal", "Adrenal insufficiency"),
+  ("Hiperplasia suprarrenal congénita", "Congenital adrenal hyperplasia"),
+  ("Errores innatos del metabolismo", "Inborn errors of metabolism"),
+  ("Raquitismo", "Rickets"),
+  ("Hemofilia", "Haemophilia"),
+  ("Linfoma infantil", "Childhood lymphoma"),
+  ("Seguimiento de los supervivientes de cáncer infantil", "Long-term follow-up of childhood cancer survivors")]),
  ("Piel, huesos y otros", "Skin, bones and more", [
   ("Dermatitis atópica", "Atopic eczema"),
   ("Dermatitis del pañal", "Nappy rash"),
@@ -207,7 +240,13 @@ S.append(("enfermedades", "conditions", [
   ("Estrabismo y ambliopía", "Squint and lazy eye"),
   ("Hipoacusia infantil", "Hearing loss in children"),
   ("Enfermedades raras en pediatría", "Rare diseases in children"),
-  ("El niño con enfermedad crónica y cuidados paliativos pediátricos", "Children with long-term conditions and paediatric palliative care")]),
+  ("El niño con enfermedad crónica y cuidados paliativos pediátricos", "Children with long-term conditions and paediatric palliative care"),
+  ("Molusco contagioso", "Molluscum contagiosum"),
+  ("Escabiosis (sarna)", "Scabies"),
+  ("Psoriasis infantil", "Childhood psoriasis"),
+  ("Lupus pediátrico", "Childhood lupus"),
+  ("Artritis séptica y osteomielitis", "Septic arthritis and osteomyelitis"),
+  ("Errores de refracción", "Refractive errors")]),
 ]))
 S.append(("urgencias", "emergencies", [
  ("Urgencias y accidentes", "Emergencies and accidents", [
@@ -226,7 +265,10 @@ S.append(("urgencias", "emergencies", [
   ("Sepsis en la infancia", "Sepsis in children"),
   ("Cetoacidosis diabética", "Diabetic ketoacidosis"),
   ("Episodio breve resuelto inexplicado (BRUE)", "Brief resolved unexplained event (BRUE)"),
-  ("Dolor en el niño: valoración y alivio", "Pain in children: assessment and relief")]),
+  ("Dolor en el niño: valoración y alivio", "Pain in children: assessment and relief"),
+  ("Abdomen agudo", "Acute abdomen"),
+  ("Shock pediátrico", "Shock in children"),
+  ("Cuidados intensivos pediátricos", "Paediatric intensive care")]),
 ]))
 S.append(("pruebas", "tests", [
  ("Pruebas", "Tests", [
@@ -247,7 +289,11 @@ S.append(("pruebas", "tests", [
   ("Edad ósea", "Bone age"),
   ("Pruebas genéticas en pediatría", "Genetic testing in children"),
   ("Escalas de desarrollo y cribado del autismo", "Developmental and autism screening tools"),
-  ("Cribado de la audición y la visión", "Hearing and vision tests")]),
+  ("Cribado de la audición y la visión", "Hearing and vision tests"),
+  ("Pruebas microbiológicas", "Microbiology tests"),
+  ("Resonancia magnética en pediatría", "MRI in children"),
+  ("Electrocardiograma", "Electrocardiogram (ECG)"),
+  ("Endoscopia digestiva pediátrica", "Paediatric endoscopy")]),
 ]))
 S.append(("tratamientos", "treatments", [
  ("Tratamientos", "Treatments", [
@@ -268,7 +314,13 @@ S.append(("tratamientos", "treatments", [
   ("Sedación y analgesia para procedimientos", "Procedural sedation and analgesia"),
   ("Terapias génicas en pediatría", "Gene therapies in children"),
   ("Trasplante en la infancia", "Transplantation in children"),
-  ("Hospitalización pediátrica y hospital de día", "Children's hospital stays and day care")]),
+  ("Hospitalización pediátrica y hospital de día", "Children's hospital stays and day care"),
+  ("Fluidoterapia intravenosa", "Intravenous fluids"),
+  ("Tratamiento del asma", "Asthma treatment"),
+  ("Nutrición enteral y parenteral", "Enteral and parenteral nutrition"),
+  ("Logopedia y apoyos al desarrollo", "Speech and language therapy and developmental support"),
+  ("Intervenciones psicológicas", "Psychological therapies"),
+  ("Tratamientos del cáncer infantil", "Treatments for childhood cancer")]),
 ]))
 S.append(("farmacos", "drugs", [
  ("Fármacos", "Drugs", [

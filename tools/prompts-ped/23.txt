@@ -3,10 +3,10 @@ Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe d
 1. Lee entera la guía de redacción /home/user/pediatripedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/pediatripedia/CATALOGO.txt, fuentes 2024-2026, inglés británico).
 2. Lee los modelos de formato que cita la guía en /home/user/pediatripedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
 3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
-enfermedades|conditions|89|dolores-de-crecimiento|growing-pains|Dolores de crecimiento|Growing pains
-enfermedades|conditions|90|escoliosis|scoliosis|Escoliosis|Scoliosis
-enfermedades|conditions|91|pie-plano-y-alteraciones-de-la-marcha|flat-feet-and-gait-variations|Pie plano y alteraciones de la marcha|Flat feet and gait variations
-enfermedades|conditions|92|artritis-idiopatica-juvenil|juvenile-idiopathic-arthritis|Artritis idiopática juvenil|Juvenile idiopathic arthritis
+enfermedades|conditions|89|atrofia-muscular-espinal|spinal-muscular-atrophy|Atrofia muscular espinal|Spinal muscular atrophy
+enfermedades|conditions|90|trastornos-del-movimiento-en-la-infancia|movement-disorders-in-children|Trastornos del movimiento en la infancia|Movement disorders in children
+enfermedades|conditions|91|trastorno-del-desarrollo-de-la-coordinacion|developmental-coordination-disorder|Trastorno del desarrollo de la coordinación|Developmental coordination disorder
+enfermedades|conditions|92|tics-y-sindrome-de-tourette|tics-and-tourette-syndrome|Tics y síndrome de Tourette|Tics and Tourette syndrome
 4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.

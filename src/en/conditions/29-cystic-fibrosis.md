@@ -5,7 +5,7 @@ img: enferm-fibrosis-quistica
 img_alt: Illustration of a child's lungs and pancreas
 img_pie: Cystic fibrosis mainly affects the lungs and the digestive system.
 health: si
-grupo: Respiratory and allergy
+grupo: Respiratory, allergy and immunity
 rel: pruebas/prueba-del-sudor, neonatologia/cribado-neonatal-de-metabolopatias, novedades/moduladores-de-cftr-en-ninos-con-fibrosis-quistica, pruebas/pruebas-geneticas-en-pediatria, enfermedades/tos-cronica-en-la-infancia, nino-sano/transicion-a-la-atencion-de-adultos
 ---
 **In brief**

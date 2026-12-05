@@ -3,10 +3,10 @@ Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe d
 1. Lee entera la guía de redacción /home/user/pediatripedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/pediatripedia/CATALOGO.txt, fuentes 2024-2026, inglés británico).
 2. Lee los modelos de formato que cita la guía en /home/user/pediatripedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
 3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
-enfermedades|conditions|09|neumonia-en-la-infancia|pneumonia-in-children|Neumonía en la infancia|Pneumonia in children
-enfermedades|conditions|10|tos-ferina|whooping-cough|Tos ferina|Whooping cough (pertussis)
-enfermedades|conditions|11|gripe-y-covid-19-en-la-infancia|flu-and-covid-19-in-children|Gripe y COVID-19 en la infancia|Flu and COVID-19 in children
-enfermedades|conditions|12|gastroenteritis-aguda|acute-gastroenteritis|Gastroenteritis aguda|Acute gastroenteritis
+personajes|people|13|martin-couney|martin-couney|Martin Couney|Martin Couney
+personajes|people|14|helen-taussig|helen-taussig|Helen Taussig|Helen Taussig
+personajes|people|15|virginia-apgar|virginia-apgar|Virginia Apgar|Virginia Apgar
+personajes|people|16|jonas-salk-y-albert-sabin|jonas-salk-and-albert-sabin|Jonas Salk y Albert Sabin|Jonas Salk and Albert Sabin
 4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.

@@ -3,10 +3,10 @@ Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe d
 1. Lee entera la guía de redacción /home/user/pediatripedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/pediatripedia/CATALOGO.txt, fuentes 2024-2026, inglés británico).
 2. Lee los modelos de formato que cita la guía en /home/user/pediatripedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
 3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
-enfermedades|conditions|93|purpura-de-schonlein-henoch|henoch-schonlein-purpura|Púrpura de Schönlein-Henoch (vasculitis IgA)|Henoch-Schönlein purpura (IgA vasculitis)
-enfermedades|conditions|94|estrabismo-y-ambliopia|squint-and-lazy-eye|Estrabismo y ambliopía|Squint and lazy eye
-enfermedades|conditions|95|hipoacusia-infantil|hearing-loss-in-children|Hipoacusia infantil|Hearing loss in children
-enfermedades|conditions|96|enfermedades-raras-en-pediatria|rare-diseases-in-children|Enfermedades raras en pediatría|Rare diseases in children
+enfermedades|conditions|93|diabetes-tipo-1-en-la-infancia|type-1-diabetes-in-children|Diabetes tipo 1 en la infancia|Type 1 diabetes in children
+enfermedades|conditions|94|talla-baja|short-stature|Talla baja|Short stature
+enfermedades|conditions|95|pubertad-precoz-y-retrasada|early-and-delayed-puberty|Pubertad precoz y retrasada|Early and delayed puberty
+enfermedades|conditions|96|hipotiroidismo-congenito-y-tiroides-en-la-infancia|congenital-hypothyroidism-and-thyroid-disease-in-children|Hipotiroidismo congénito y tiroides en la infancia|Congenital hypothyroidism and thyroid disease in children
 4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.

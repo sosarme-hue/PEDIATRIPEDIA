@@ -5,7 +5,7 @@ img: enferm-hipertrofia-de-amigdalas-y-
 img_alt: Ilustración de un niño dormido con la boca abierta
 img_pie: El ronquido habitual y las pausas respiratorias durante el sueño merecen una consulta.
 health: si
-grupo: Respiratorio y alergia
+grupo: Respiratorio, alergia e inmunidad
 rel: tratamientos/amigdalectomia-y-drenajes-timpanicos, enfermedades/trastornos-del-sueno-en-la-infancia, enfermedades/faringoamigdalitis, enfermedades/obesidad-infantil, neonatologia/sindrome-de-down, pruebas/pulsioximetria
 ---
 **En resumen**

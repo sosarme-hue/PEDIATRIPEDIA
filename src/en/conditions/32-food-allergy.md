@@ -5,7 +5,7 @@ img: enferm-alergia-alimentaria
 img_alt: Illustration of foods commonly involved in childhood allergy
 img_pie: Milk, egg, nuts and fish cause many childhood food allergies.
 health: si
-grupo: Respiratory and allergy
+grupo: Respiratory, allergy and immunity
 rel: enfermedades/anafilaxia-en-la-infancia, farmacos/adrenalina-autoinyectable, pruebas/pruebas-de-alergia, enfermedades/alergia-a-las-proteinas-de-la-leche-de-vaca, novedades/introduccion-precoz-de-alergenos, nino-sano/alimentacion-complementaria
 ---
 **In brief**

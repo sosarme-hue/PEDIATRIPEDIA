@@ -5,7 +5,7 @@ img: enferm-hipertrofia-de-amigdalas-y-
 img_alt: Illustration of a sleeping child breathing through an open mouth
 img_pie: Regular snoring and pauses in breathing during sleep deserve a check-up.
 health: si
-grupo: Respiratory and allergy
+grupo: Respiratory, allergy and immunity
 rel: tratamientos/amigdalectomia-y-drenajes-timpanicos, enfermedades/trastornos-del-sueno-en-la-infancia, enfermedades/faringoamigdalitis, enfermedades/obesidad-infantil, neonatologia/sindrome-de-down, pruebas/pulsioximetria
 ---
 **In brief**

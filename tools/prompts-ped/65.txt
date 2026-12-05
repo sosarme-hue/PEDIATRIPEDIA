@@ -3,8 +3,10 @@ Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe d
 1. Lee entera la guía de redacción /home/user/pediatripedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/pediatripedia/CATALOGO.txt, fuentes 2024-2026, inglés británico).
 2. Lee los modelos de formato que cita la guía en /home/user/pediatripedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
 3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
-tratamientos|treatments|17|trasplante-en-la-infancia|transplantation-in-children|Trasplante en la infancia|Transplantation in children
-tratamientos|treatments|18|hospitalizacion-pediatrica-y-hospital-de-dia|childrens-hospital-stays-and-day-care|Hospitalización pediátrica y hospital de día|Children's hospital stays and day care
+farmacos|drugs|17|antiepilepticos-en-la-infancia|antiseizure-medicines-in-children|Antiepilépticos en la infancia|Antiseizure medicines in children
+farmacos|drugs|18|midazolam-bucal-e-intranasal|buccal-and-intranasal-midazolam|Midazolam bucal e intranasal|Buccal and intranasal midazolam
+farmacos|drugs|19|emolientes-y-corticoides-topicos|emollients-and-topical-corticosteroids|Emolientes y corticoides tópicos|Emollients and topical corticosteroids
+farmacos|drugs|20|dosificacion-de-farmacos-en-pediatria|dosing-medicines-in-children|Dosificación de fármacos en pediatría|Dosing medicines in children
 4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.

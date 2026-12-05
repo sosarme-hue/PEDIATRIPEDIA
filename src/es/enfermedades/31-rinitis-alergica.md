@@ -5,7 +5,7 @@ img: enferm-rinitis-alergica
 img_alt: Ilustración de un niño estornudando en primavera
 img_pie: Los pólenes y los ácaros del polvo son las causas más frecuentes de rinitis alérgica.
 health: si
-grupo: Respiratorio y alergia
+grupo: Respiratorio, alergia e inmunidad
 rel: pruebas/pruebas-de-alergia, tratamientos/inmunoterapia-con-alergenos, farmacos/antihistaminicos-en-la-infancia, enfermedades/asma-infantil, enfermedades/conjuntivitis, enfermedades/dermatitis-atopica
 ---
 **En resumen**

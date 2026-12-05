@@ -3,10 +3,10 @@ Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe d
 1. Lee entera la guía de redacción /home/user/pediatripedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/pediatripedia/CATALOGO.txt, fuentes 2024-2026, inglés británico).
 2. Lee los modelos de formato que cita la guía en /home/user/pediatripedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
 3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
-urgencias|emergencies|01|signos-de-alarma-en-el-nino-enfermo|red-flags-in-the-unwell-child|Signos de alarma en el niño enfermo|Red flags in the unwell child
-urgencias|emergencies|02|reanimacion-cardiopulmonar-pediatrica|paediatric-cpr|Reanimación cardiopulmonar pediátrica|Paediatric CPR
-urgencias|emergencies|03|atragantamiento-y-cuerpo-extrano|choking-and-foreign-bodies|Atragantamiento y cuerpo extraño|Choking and foreign bodies
-urgencias|emergencies|04|crisis-de-asma|asthma-attack|Crisis de asma|Asthma attack
+neonatologia|neonatology|05|cribado-auditivo-neonatal|newborn-hearing-screening|Cribado auditivo neonatal|Newborn hearing screening
+neonatologia|neonatology|06|cordon-umbilical-y-cuidados-del-ombligo|umbilical-cord-care|Cordón umbilical y cuidados del ombligo|Umbilical cord care
+neonatologia|neonatology|07|lesiones-benignas-de-la-piel-del-recien-nacido|benign-skin-findings-in-the-newborn|Lesiones benignas de la piel del recién nacido|Benign skin findings in the newborn
+neonatologia|neonatology|08|perdida-de-peso-y-deposiciones-del-recien-nacido|newborn-weight-loss-and-stools|Pérdida de peso y deposiciones del recién nacido|Newborn weight loss and stools
 4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.

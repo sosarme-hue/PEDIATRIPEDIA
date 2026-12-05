@@ -3,10 +3,10 @@ Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe d
 1. Lee entera la guía de redacción /home/user/pediatripedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/pediatripedia/CATALOGO.txt, fuentes 2024-2026, inglés británico).
 2. Lee los modelos de formato que cita la guía en /home/user/pediatripedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
 3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
-enfermedades|conditions|45|fallo-de-medro|faltering-growth|Fallo de medro|Faltering growth
-enfermedades|conditions|46|obesidad-infantil|childhood-obesity|Obesidad infantil|Childhood obesity
-enfermedades|conditions|47|deshidratacion|dehydration|Deshidratación|Dehydration
-enfermedades|conditions|48|soplos-cardiacos-en-la-infancia|heart-murmurs-in-children|Soplos cardíacos en la infancia|Heart murmurs in children
+enfermedades|conditions|45|estenosis-hipertrofica-de-piloro|pyloric-stenosis|Estenosis hipertrófica de píloro|Pyloric stenosis
+enfermedades|conditions|46|invaginacion-intestinal|intussusception|Invaginación intestinal|Intussusception
+enfermedades|conditions|47|apendicitis-en-la-infancia|appendicitis-in-children|Apendicitis en la infancia|Appendicitis in children
+enfermedades|conditions|48|hernias-inguinal-y-umbilical|inguinal-and-umbilical-hernias|Hernias inguinal y umbilical|Inguinal and umbilical hernias
 4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.

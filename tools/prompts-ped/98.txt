@@ -3,10 +3,8 @@ Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe d
 1. Lee entera la guía de redacción /home/user/pediatripedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/pediatripedia/CATALOGO.txt, fuentes 2024-2026, inglés británico).
 2. Lee los modelos de formato que cita la guía en /home/user/pediatripedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
 3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
-enfermedades|conditions|13|infeccion-urinaria-en-la-infancia|urinary-tract-infection-in-children|Infección urinaria en la infancia|Urinary tract infection in children
-enfermedades|conditions|14|meningitis|meningitis|Meningitis|Meningitis
-enfermedades|conditions|15|enfermedad-meningococica|meningococcal-disease|Enfermedad meningocócica|Meningococcal disease
-enfermedades|conditions|16|varicela|chickenpox|Varicela|Chickenpox
+preguntas-frecuentes|faq|13|que-debe-tener-el-botiquin-de-casa|what-should-be-in-the-home-medicine-cabinet|¿Qué debe tener el botiquín de casa?|What should be in the home medicine cabinet?
+preguntas-frecuentes|faq|14|cuando-hay-que-ir-al-pediatra-y-cuando-a-urgencias|when-to-see-the-paediatrician-and-when-to-go-to-a-e|¿Cuándo hay que ir al pediatra y cuándo a urgencias?|When to see the paediatrician and when to go to A&E?
 4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.

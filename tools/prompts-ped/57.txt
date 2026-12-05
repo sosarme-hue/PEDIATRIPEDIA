@@ -3,10 +3,10 @@ Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe d
 1. Lee entera la guía de redacción /home/user/pediatripedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/pediatripedia/CATALOGO.txt, fuentes 2024-2026, inglés británico).
 2. Lee los modelos de formato que cita la guía en /home/user/pediatripedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
 3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
-pruebas|tests|05|proteina-c-reactiva-y-procalcitonina|c-reactive-protein-and-procalcitonin|Proteína C reactiva y procalcitonina|C-reactive protein and procalcitonin
-pruebas|tests|06|pulsioximetria|pulse-oximetry|Pulsioximetría|Pulse oximetry
-pruebas|tests|07|radiografia-en-pediatria|x-rays-in-children|Radiografía en pediatría|X-rays in children
-pruebas|tests|08|ecografia-pediatrica|ultrasound-in-children|Ecografía pediátrica|Ultrasound in children
+nino-sano|child-health|37|seguridad-vial-infantil-y-sillas-de-coche|child-car-seats-and-road-safety|Seguridad vial infantil y sillas de coche|Child car seats and road safety
+nino-sano|child-health|38|proteccion-solar-en-la-infancia|sun-protection-in-childhood|Protección solar en la infancia|Sun protection in childhood
+nino-sano|child-health|39|cribado-de-la-vision-infantil|childrens-vision-screening|Cribado de la visión infantil|Children's vision screening
+nino-sano|child-health|40|maltrato-infantil-deteccion-y-proteccion|child-abuse-recognition-and-protection|Maltrato infantil: detección y protección|Child abuse: recognition and protection
 4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.

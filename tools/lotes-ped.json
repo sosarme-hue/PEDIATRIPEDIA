@@ -1,150 +1,152 @@
 [
 [
-"enfermedades|conditions|01|fiebre-en-el-nino|fever-in-children|Fiebre en el niño|Fever in children",
-"enfermedades|conditions|02|fiebre-sin-foco-en-el-lactante|fever-without-a-source-in-infants|Fiebre sin foco en el lactante|Fever without a source in infants",
-"enfermedades|conditions|03|resfriado-comun|common-cold|Resfriado común|Common cold",
-"enfermedades|conditions|04|faringoamigdalitis|tonsillitis-and-sore-throat|Faringoamigdalitis|Tonsillitis and sore throat"
-],
-[
-"enfermedades|conditions|05|otitis-media-aguda|acute-otitis-media|Otitis media aguda|Acute otitis media",
-"enfermedades|conditions|06|sinusitis-en-la-infancia|sinusitis-in-children|Sinusitis en la infancia|Sinusitis in children",
-"enfermedades|conditions|07|laringitis-aguda|croup|Laringitis aguda (crup)|Croup",
-"enfermedades|conditions|08|bronquiolitis|bronchiolitis|Bronquiolitis|Bronchiolitis"
-],
-[
-"enfermedades|conditions|09|neumonia-en-la-infancia|pneumonia-in-children|Neumonía en la infancia|Pneumonia in children",
-"enfermedades|conditions|10|tos-ferina|whooping-cough|Tos ferina|Whooping cough (pertussis)",
-"enfermedades|conditions|11|gripe-y-covid-19-en-la-infancia|flu-and-covid-19-in-children|Gripe y COVID-19 en la infancia|Flu and COVID-19 in children",
-"enfermedades|conditions|12|gastroenteritis-aguda|acute-gastroenteritis|Gastroenteritis aguda|Acute gastroenteritis"
-],
-[
-"enfermedades|conditions|13|infeccion-urinaria-en-la-infancia|urinary-tract-infection-in-children|Infección urinaria en la infancia|Urinary tract infection in children",
-"enfermedades|conditions|14|meningitis|meningitis|Meningitis|Meningitis",
-"enfermedades|conditions|15|enfermedad-meningococica|meningococcal-disease|Enfermedad meningocócica|Meningococcal disease",
-"enfermedades|conditions|16|varicela|chickenpox|Varicela|Chickenpox"
-],
-[
-"enfermedades|conditions|17|sarampion|measles|Sarampión|Measles",
-"enfermedades|conditions|18|exantemas-de-la-infancia|childhood-rashes|Exantemas de la infancia|Childhood rashes",
-"enfermedades|conditions|19|enfermedad-mano-boca-pie|hand-foot-and-mouth-disease|Enfermedad mano-boca-pie|Hand, foot and mouth disease",
-"enfermedades|conditions|20|escarlatina-y-estreptococo-del-grupo-a|scarlet-fever-and-group-a-streptococcus|Escarlatina y estreptococo del grupo A|Scarlet fever and group A streptococcus"
-],
-[
-"enfermedades|conditions|21|conjuntivitis|conjunctivitis|Conjuntivitis|Conjunctivitis",
-"enfermedades|conditions|22|impetigo-y-otras-infecciones-de-la-piel|impetigo-and-other-skin-infections|Impétigo y otras infecciones de la piel|Impetigo and other skin infections",
-"enfermedades|conditions|23|piojos-y-oxiuros|head-lice-and-threadworms|Piojos y oxiuros|Head lice and threadworms",
-"enfermedades|conditions|24|tuberculosis-en-la-infancia|tuberculosis-in-children|Tuberculosis en la infancia|Tuberculosis in children"
-],
-[
-"enfermedades|conditions|25|mononucleosis-infecciosa|infectious-mononucleosis|Mononucleosis infecciosa|Infectious mononucleosis",
-"enfermedades|conditions|26|asma-infantil|childhood-asthma|Asma infantil|Childhood asthma",
-"enfermedades|conditions|27|sibilancias-recurrentes-del-preescolar|preschool-wheeze|Sibilancias recurrentes del preescolar|Preschool wheeze",
-"enfermedades|conditions|28|tos-cronica-en-la-infancia|chronic-cough-in-children|Tos crónica en la infancia|Chronic cough in children"
-],
-[
-"enfermedades|conditions|29|fibrosis-quistica|cystic-fibrosis|Fibrosis quística|Cystic fibrosis",
-"enfermedades|conditions|30|hipertrofia-de-amigdalas-y-adenoides-y-apnea-del-sueno|enlarged-tonsils-and-adenoids-and-sleep-apnoea|Hipertrofia de amígdalas y adenoides y apnea del sueño|Enlarged tonsils and adenoids and sleep apnoea",
-"enfermedades|conditions|31|rinitis-alergica|allergic-rhinitis|Rinitis alérgica|Allergic rhinitis",
-"enfermedades|conditions|32|alergia-alimentaria|food-allergy|Alergia alimentaria|Food allergy"
-],
-[
 "enfermedades|conditions|33|alergia-a-las-proteinas-de-la-leche-de-vaca|cows-milk-protein-allergy|Alergia a las proteínas de la leche de vaca|Cow's milk protein allergy",
 "enfermedades|conditions|34|anafilaxia-en-la-infancia|anaphylaxis-in-children|Anafilaxia en la infancia|Anaphylaxis in children",
-"enfermedades|conditions|35|reflujo-gastroesofagico-del-lactante|gastro-oesophageal-reflux-in-infants|Reflujo gastroesofágico del lactante|Gastro-oesophageal reflux in infants",
-"enfermedades|conditions|36|estrenimiento-infantil|constipation-in-children|Estreñimiento infantil|Constipation in children"
+"enfermedades|conditions|35|discinesia-ciliar-primaria|primary-ciliary-dyskinesia|Discinesia ciliar primaria|Primary ciliary dyskinesia",
+"enfermedades|conditions|36|alergia-a-medicamentos-en-la-infancia|drug-allergy-in-children|Alergia a medicamentos en la infancia|Drug allergy in children"
 ],
 [
-"enfermedades|conditions|37|dolor-abdominal-en-la-infancia|abdominal-pain-in-children|Dolor abdominal en la infancia|Abdominal pain in children",
-"enfermedades|conditions|38|dolor-abdominal-funcional|functional-abdominal-pain|Dolor abdominal funcional|Functional abdominal pain",
-"enfermedades|conditions|39|enfermedad-celiaca|coeliac-disease|Enfermedad celíaca|Coeliac disease",
-"enfermedades|conditions|40|enfermedad-inflamatoria-intestinal-pediatrica|paediatric-inflammatory-bowel-disease|Enfermedad inflamatoria intestinal pediátrica|Paediatric inflammatory bowel disease"
+"enfermedades|conditions|37|errores-innatos-de-la-inmunidad|inborn-errors-of-immunity|Errores innatos de la inmunidad|Inborn errors of immunity",
+"enfermedades|conditions|38|infecciones-recurrentes-en-la-infancia|recurrent-infections-in-children|Infecciones recurrentes en la infancia|Recurrent infections in children",
+"enfermedades|conditions|39|reflujo-gastroesofagico-del-lactante|gastro-oesophageal-reflux-in-infants|Reflujo gastroesofágico del lactante|Gastro-oesophageal reflux in infants",
+"enfermedades|conditions|40|estrenimiento-infantil|constipation-in-children|Estreñimiento infantil|Constipation in children"
 ],
 [
-"enfermedades|conditions|41|estenosis-hipertrofica-de-piloro|pyloric-stenosis|Estenosis hipertrófica de píloro|Pyloric stenosis",
-"enfermedades|conditions|42|invaginacion-intestinal|intussusception|Invaginación intestinal|Intussusception",
-"enfermedades|conditions|43|apendicitis-en-la-infancia|appendicitis-in-children|Apendicitis en la infancia|Appendicitis in children",
-"enfermedades|conditions|44|hernias-inguinal-y-umbilical|inguinal-and-umbilical-hernias|Hernias inguinal y umbilical|Inguinal and umbilical hernias"
+"enfermedades|conditions|41|dolor-abdominal-en-la-infancia|abdominal-pain-in-children|Dolor abdominal en la infancia|Abdominal pain in children",
+"enfermedades|conditions|42|dolor-abdominal-funcional|functional-abdominal-pain|Dolor abdominal funcional|Functional abdominal pain",
+"enfermedades|conditions|43|enfermedad-celiaca|coeliac-disease|Enfermedad celíaca|Coeliac disease",
+"enfermedades|conditions|44|enfermedad-inflamatoria-intestinal-pediatrica|paediatric-inflammatory-bowel-disease|Enfermedad inflamatoria intestinal pediátrica|Paediatric inflammatory bowel disease"
 ],
 [
-"enfermedades|conditions|45|fallo-de-medro|faltering-growth|Fallo de medro|Faltering growth",
-"enfermedades|conditions|46|obesidad-infantil|childhood-obesity|Obesidad infantil|Childhood obesity",
-"enfermedades|conditions|47|deshidratacion|dehydration|Deshidratación|Dehydration",
-"enfermedades|conditions|48|soplos-cardiacos-en-la-infancia|heart-murmurs-in-children|Soplos cardíacos en la infancia|Heart murmurs in children"
+"enfermedades|conditions|45|estenosis-hipertrofica-de-piloro|pyloric-stenosis|Estenosis hipertrófica de píloro|Pyloric stenosis",
+"enfermedades|conditions|46|invaginacion-intestinal|intussusception|Invaginación intestinal|Intussusception",
+"enfermedades|conditions|47|apendicitis-en-la-infancia|appendicitis-in-children|Apendicitis en la infancia|Appendicitis in children",
+"enfermedades|conditions|48|hernias-inguinal-y-umbilical|inguinal-and-umbilical-hernias|Hernias inguinal y umbilical|Inguinal and umbilical hernias"
 ],
 [
-"enfermedades|conditions|49|enfermedad-de-kawasaki|kawasaki-disease|Enfermedad de Kawasaki|Kawasaki disease",
-"enfermedades|conditions|50|sindrome-inflamatorio-multisistemico-pediatrico|paediatric-inflammatory-multisystem-syndrome|Síndrome inflamatorio multisistémico pediátrico (SIM-P)|Paediatric inflammatory multisystem syndrome (PIMS-TS)",
-"enfermedades|conditions|51|hipertension-arterial-en-la-infancia|high-blood-pressure-in-children|Hipertensión arterial en la infancia|High blood pressure in children",
-"enfermedades|conditions|52|sincope-y-dolor-toracico-en-el-nino|fainting-and-chest-pain-in-children|Síncope y dolor torácico en el niño|Fainting and chest pain in children"
+"enfermedades|conditions|49|fallo-de-medro|faltering-growth|Fallo de medro|Faltering growth",
+"enfermedades|conditions|50|obesidad-infantil|childhood-obesity|Obesidad infantil|Childhood obesity",
+"enfermedades|conditions|51|deshidratacion|dehydration|Deshidratación|Dehydration",
+"enfermedades|conditions|52|atresia-biliar|biliary-atresia|Atresia biliar|Biliary atresia"
 ],
 [
-"enfermedades|conditions|53|enuresis|bedwetting|Enuresis|Bedwetting (enuresis)",
-"enfermedades|conditions|54|reflujo-vesicoureteral-e-hidronefrosis|vesicoureteral-reflux-and-hydronephrosis|Reflujo vesicoureteral e hidronefrosis|Vesicoureteral reflux and hydronephrosis",
-"enfermedades|conditions|55|sindrome-nefrotico|nephrotic-syndrome|Síndrome nefrótico|Nephrotic syndrome",
-"enfermedades|conditions|56|hematuria-y-proteinuria-en-la-infancia|blood-and-protein-in-childrens-urine|Hematuria y proteinuria en la infancia|Blood and protein in children's urine"
+"enfermedades|conditions|53|hepatitis-en-la-infancia|hepatitis-in-children|Hepatitis en la infancia|Hepatitis in children",
+"enfermedades|conditions|54|soplos-cardiacos-en-la-infancia|heart-murmurs-in-children|Soplos cardíacos en la infancia|Heart murmurs in children",
+"enfermedades|conditions|55|enfermedad-de-kawasaki|kawasaki-disease|Enfermedad de Kawasaki|Kawasaki disease",
+"enfermedades|conditions|56|sindrome-inflamatorio-multisistemico-pediatrico|paediatric-inflammatory-multisystem-syndrome|Síndrome inflamatorio multisistémico pediátrico (SIM-P)|Paediatric inflammatory multisystem syndrome (PIMS-TS)"
 ],
 [
-"enfermedades|conditions|57|criptorquidia|undescended-testis|Criptorquidia|Undescended testis",
-"enfermedades|conditions|58|fimosis-y-cuidados-del-pene|phimosis-and-foreskin-care|Fimosis y cuidados del pene|Phimosis and foreskin care",
-"enfermedades|conditions|59|escroto-agudo-y-torsion-testicular|acute-scrotum-and-testicular-torsion|Escroto agudo y torsión testicular|Acute scrotum and testicular torsion",
-"enfermedades|conditions|60|convulsiones-febriles|febrile-seizures|Convulsiones febriles|Febrile seizures"
+"enfermedades|conditions|57|hipertension-arterial-en-la-infancia|high-blood-pressure-in-children|Hipertensión arterial en la infancia|High blood pressure in children",
+"enfermedades|conditions|58|sincope-y-dolor-toracico-en-el-nino|fainting-and-chest-pain-in-children|Síncope y dolor torácico en el niño|Fainting and chest pain in children",
+"enfermedades|conditions|59|enuresis|bedwetting|Enuresis|Bedwetting (enuresis)",
+"enfermedades|conditions|60|reflujo-vesicoureteral-e-hidronefrosis|vesicoureteral-reflux-and-hydronephrosis|Reflujo vesicoureteral e hidronefrosis|Vesicoureteral reflux and hydronephrosis"
 ],
 [
-"enfermedades|conditions|61|epilepsia-infantil|childhood-epilepsy|Epilepsia infantil|Childhood epilepsy",
-"enfermedades|conditions|62|cefalea-en-la-infancia|headache-in-children|Cefalea en la infancia|Headache in children",
-"enfermedades|conditions|63|paralisis-cerebral|cerebral-palsy|Parálisis cerebral|Cerebral palsy",
-"enfermedades|conditions|64|trastorno-del-espectro-autista|autism-spectrum-disorder|Trastorno del espectro autista|Autism spectrum disorder"
+"enfermedades|conditions|61|sindrome-nefrotico|nephrotic-syndrome|Síndrome nefrótico|Nephrotic syndrome",
+"enfermedades|conditions|62|hematuria-y-proteinuria-en-la-infancia|blood-and-protein-in-childrens-urine|Hematuria y proteinuria en la infancia|Blood and protein in children's urine",
+"enfermedades|conditions|63|criptorquidia|undescended-testis|Criptorquidia|Undescended testis",
+"enfermedades|conditions|64|fimosis-y-cuidados-del-pene|phimosis-and-foreskin-care|Fimosis y cuidados del pene|Phimosis and foreskin care"
 ],
 [
-"enfermedades|conditions|65|tdah|adhd|TDAH|ADHD",
-"enfermedades|conditions|66|retraso-del-desarrollo-y-discapacidad-intelectual|developmental-delay-and-intellectual-disability|Retraso del desarrollo y discapacidad intelectual|Developmental delay and intellectual disability",
-"enfermedades|conditions|67|trastornos-del-lenguaje-y-dislexia|language-disorders-and-dyslexia|Trastornos del lenguaje y dislexia|Language disorders and dyslexia",
-"enfermedades|conditions|68|plagiocefalia|plagiocephaly|Plagiocefalia|Plagiocephaly (flat head)"
+"enfermedades|conditions|65|escroto-agudo-y-torsion-testicular|acute-scrotum-and-testicular-torsion|Escroto agudo y torsión testicular|Acute scrotum and testicular torsion",
+"enfermedades|conditions|66|comunicacion-interventricular|ventricular-septal-defect|Comunicación interventricular|Ventricular septal defect",
+"enfermedades|conditions|67|comunicacion-interauricular|atrial-septal-defect|Comunicación interauricular|Atrial septal defect",
+"enfermedades|conditions|68|tetralogia-de-fallot|tetralogy-of-fallot|Tetralogía de Fallot|Tetralogy of Fallot"
 ],
 [
-"enfermedades|conditions|69|ansiedad-y-depresion-en-la-infancia|anxiety-and-depression-in-children|Ansiedad y depresión en la infancia|Anxiety and depression in children",
-"enfermedades|conditions|70|trastornos-de-la-conducta-alimentaria|eating-disorders|Trastornos de la conducta alimentaria|Eating disorders",
-"enfermedades|conditions|71|autolesiones-y-riesgo-de-suicidio-en-adolescentes|self-harm-and-suicide-risk-in-adolescents|Autolesiones y riesgo de suicidio en adolescentes|Self-harm and suicide risk in adolescents",
-"enfermedades|conditions|72|trastornos-del-sueno-en-la-infancia|sleep-disorders-in-children|Trastornos del sueño en la infancia|Sleep disorders in children"
+"enfermedades|conditions|69|coartacion-de-aorta|coarctation-of-the-aorta|Coartación de aorta|Coarctation of the aorta",
+"enfermedades|conditions|70|arritmias-en-la-infancia|arrhythmias-in-children|Arritmias en la infancia|Arrhythmias in children",
+"enfermedades|conditions|71|miocarditis-en-la-infancia|myocarditis-in-children|Miocarditis en la infancia|Myocarditis in children",
+"enfermedades|conditions|72|glomerulonefritis|glomerulonephritis|Glomerulonefritis|Glomerulonephritis"
 ],
 [
-"enfermedades|conditions|73|diabetes-tipo-1-en-la-infancia|type-1-diabetes-in-children|Diabetes tipo 1 en la infancia|Type 1 diabetes in children",
-"enfermedades|conditions|74|talla-baja|short-stature|Talla baja|Short stature",
-"enfermedades|conditions|75|pubertad-precoz-y-retrasada|early-and-delayed-puberty|Pubertad precoz y retrasada|Early and delayed puberty",
-"enfermedades|conditions|76|hipotiroidismo-congenito-y-tiroides-en-la-infancia|congenital-hypothyroidism-and-thyroid-disease-in-children|Hipotiroidismo congénito y tiroides en la infancia|Congenital hypothyroidism and thyroid disease in children"
+"enfermedades|conditions|73|enfermedad-renal-cronica-en-la-infancia|chronic-kidney-disease-in-children|Enfermedad renal crónica en la infancia|Chronic kidney disease in children",
+"enfermedades|conditions|74|convulsiones-febriles|febrile-seizures|Convulsiones febriles|Febrile seizures",
+"enfermedades|conditions|75|epilepsia-infantil|childhood-epilepsy|Epilepsia infantil|Childhood epilepsy",
+"enfermedades|conditions|76|cefalea-en-la-infancia|headache-in-children|Cefalea en la infancia|Headache in children"
 ],
 [
-"enfermedades|conditions|77|anemia-ferropenica|iron-deficiency-anaemia|Anemia ferropénica|Iron deficiency anaemia",
-"enfermedades|conditions|78|drepanocitosis|sickle-cell-disease|Drepanocitosis|Sickle cell disease",
-"enfermedades|conditions|79|purpura-trombocitopenica-inmune|immune-thrombocytopenia|Púrpura trombocitopénica inmune|Immune thrombocytopenia",
-"enfermedades|conditions|80|leucemia-en-la-infancia|childhood-leukaemia|Leucemia en la infancia|Childhood leukaemia"
+"enfermedades|conditions|77|paralisis-cerebral|cerebral-palsy|Parálisis cerebral|Cerebral palsy",
+"enfermedades|conditions|78|trastorno-del-espectro-autista|autism-spectrum-disorder|Trastorno del espectro autista|Autism spectrum disorder",
+"enfermedades|conditions|79|tdah|adhd|TDAH|ADHD",
+"enfermedades|conditions|80|retraso-del-desarrollo-y-discapacidad-intelectual|developmental-delay-and-intellectual-disability|Retraso del desarrollo y discapacidad intelectual|Developmental delay and intellectual disability"
 ],
 [
-"enfermedades|conditions|81|tumores-cerebrales-infantiles|childhood-brain-tumours|Tumores cerebrales infantiles|Childhood brain tumours",
-"enfermedades|conditions|82|neuroblastoma-y-tumor-de-wilms|neuroblastoma-and-wilms-tumour|Neuroblastoma y tumor de Wilms|Neuroblastoma and Wilms tumour",
-"enfermedades|conditions|83|dermatitis-atopica|atopic-eczema|Dermatitis atópica|Atopic eczema",
-"enfermedades|conditions|84|dermatitis-del-panal|nappy-rash|Dermatitis del pañal|Nappy rash"
+"enfermedades|conditions|81|trastornos-del-lenguaje-y-dislexia|language-disorders-and-dyslexia|Trastornos del lenguaje y dislexia|Language disorders and dyslexia",
+"enfermedades|conditions|82|plagiocefalia|plagiocephaly|Plagiocefalia|Plagiocephaly (flat head)",
+"enfermedades|conditions|83|ansiedad-y-depresion-en-la-infancia|anxiety-and-depression-in-children|Ansiedad y depresión en la infancia|Anxiety and depression in children",
+"enfermedades|conditions|84|trastornos-de-la-conducta-alimentaria|eating-disorders|Trastornos de la conducta alimentaria|Eating disorders"
 ],
 [
-"enfermedades|conditions|85|costra-lactea-y-dermatitis-seborreica|cradle-cap-and-seborrhoeic-dermatitis|Costra láctea y dermatitis seborreica|Cradle cap and seborrhoeic dermatitis",
-"enfermedades|conditions|86|urticaria|urticaria|Urticaria|Urticaria (hives)",
-"enfermedades|conditions|87|hemangiomas-infantiles|infantile-haemangiomas|Hemangiomas infantiles|Infantile haemangiomas",
-"enfermedades|conditions|88|cojera-en-el-nino|limping-child|Cojera en el niño|Limping child"
+"enfermedades|conditions|85|autolesiones-y-riesgo-de-suicidio-en-adolescentes|self-harm-and-suicide-risk-in-adolescents|Autolesiones y riesgo de suicidio en adolescentes|Self-harm and suicide risk in adolescents",
+"enfermedades|conditions|86|trastornos-del-sueno-en-la-infancia|sleep-disorders-in-children|Trastornos del sueño en la infancia|Sleep disorders in children",
+"enfermedades|conditions|87|hipotonia|hypotonia|Hipotonía|Hypotonia (floppy infant)",
+"enfermedades|conditions|88|distrofias-musculares|muscular-dystrophies|Distrofias musculares|Muscular dystrophies"
 ],
 [
-"enfermedades|conditions|89|dolores-de-crecimiento|growing-pains|Dolores de crecimiento|Growing pains",
-"enfermedades|conditions|90|escoliosis|scoliosis|Escoliosis|Scoliosis",
-"enfermedades|conditions|91|pie-plano-y-alteraciones-de-la-marcha|flat-feet-and-gait-variations|Pie plano y alteraciones de la marcha|Flat feet and gait variations",
-"enfermedades|conditions|92|artritis-idiopatica-juvenil|juvenile-idiopathic-arthritis|Artritis idiopática juvenil|Juvenile idiopathic arthritis"
+"enfermedades|conditions|89|atrofia-muscular-espinal|spinal-muscular-atrophy|Atrofia muscular espinal|Spinal muscular atrophy",
+"enfermedades|conditions|90|trastornos-del-movimiento-en-la-infancia|movement-disorders-in-children|Trastornos del movimiento en la infancia|Movement disorders in children",
+"enfermedades|conditions|91|trastorno-del-desarrollo-de-la-coordinacion|developmental-coordination-disorder|Trastorno del desarrollo de la coordinación|Developmental coordination disorder",
+"enfermedades|conditions|92|tics-y-sindrome-de-tourette|tics-and-tourette-syndrome|Tics y síndrome de Tourette|Tics and Tourette syndrome"
 ],
 [
-"enfermedades|conditions|93|purpura-de-schonlein-henoch|henoch-schonlein-purpura|Púrpura de Schönlein-Henoch (vasculitis IgA)|Henoch-Schönlein purpura (IgA vasculitis)",
-"enfermedades|conditions|94|estrabismo-y-ambliopia|squint-and-lazy-eye|Estrabismo y ambliopía|Squint and lazy eye",
-"enfermedades|conditions|95|hipoacusia-infantil|hearing-loss-in-children|Hipoacusia infantil|Hearing loss in children",
-"enfermedades|conditions|96|enfermedades-raras-en-pediatria|rare-diseases-in-children|Enfermedades raras en pediatría|Rare diseases in children"
+"enfermedades|conditions|93|diabetes-tipo-1-en-la-infancia|type-1-diabetes-in-children|Diabetes tipo 1 en la infancia|Type 1 diabetes in children",
+"enfermedades|conditions|94|talla-baja|short-stature|Talla baja|Short stature",
+"enfermedades|conditions|95|pubertad-precoz-y-retrasada|early-and-delayed-puberty|Pubertad precoz y retrasada|Early and delayed puberty",
+"enfermedades|conditions|96|hipotiroidismo-congenito-y-tiroides-en-la-infancia|congenital-hypothyroidism-and-thyroid-disease-in-children|Hipotiroidismo congénito y tiroides en la infancia|Congenital hypothyroidism and thyroid disease in children"
 ],
 [
-"enfermedades|conditions|97|el-nino-con-enfermedad-cronica-y-cuidados-paliativos-pediatricos|children-with-long-term-conditions-and-paediatric-palliative-care|El niño con enfermedad crónica y cuidados paliativos pediátricos|Children with long-term conditions and paediatric palliative care"
+"enfermedades|conditions|97|anemia-ferropenica|iron-deficiency-anaemia|Anemia ferropénica|Iron deficiency anaemia",
+"enfermedades|conditions|98|drepanocitosis|sickle-cell-disease|Drepanocitosis|Sickle cell disease",
+"enfermedades|conditions|99|purpura-trombocitopenica-inmune|immune-thrombocytopenia|Púrpura trombocitopénica inmune|Immune thrombocytopenia",
+"enfermedades|conditions|100|leucemia-en-la-infancia|childhood-leukaemia|Leucemia en la infancia|Childhood leukaemia"
+],
+[
+"enfermedades|conditions|101|tumores-cerebrales-infantiles|childhood-brain-tumours|Tumores cerebrales infantiles|Childhood brain tumours",
+"enfermedades|conditions|102|neuroblastoma-y-tumor-de-wilms|neuroblastoma-and-wilms-tumour|Neuroblastoma y tumor de Wilms|Neuroblastoma and Wilms tumour",
+"enfermedades|conditions|103|hipertiroidismo-en-la-infancia|hyperthyroidism-in-children|Hipertiroidismo en la infancia|Hyperthyroidism in children",
+"enfermedades|conditions|104|insuficiencia-suprarrenal|adrenal-insufficiency|Insuficiencia suprarrenal|Adrenal insufficiency"
+],
+[
+"enfermedades|conditions|105|hiperplasia-suprarrenal-congenita|congenital-adrenal-hyperplasia|Hiperplasia suprarrenal congénita|Congenital adrenal hyperplasia",
+"enfermedades|conditions|106|errores-innatos-del-metabolismo|inborn-errors-of-metabolism|Errores innatos del metabolismo|Inborn errors of metabolism",
+"enfermedades|conditions|107|raquitismo|rickets|Raquitismo|Rickets",
+"enfermedades|conditions|108|hemofilia|haemophilia|Hemofilia|Haemophilia"
+],
+[
+"enfermedades|conditions|109|linfoma-infantil|childhood-lymphoma|Linfoma infantil|Childhood lymphoma",
+"enfermedades|conditions|110|seguimiento-de-los-supervivientes-de-cancer-infantil|long-term-follow-up-of-childhood-cancer-survivors|Seguimiento de los supervivientes de cáncer infantil|Long-term follow-up of childhood cancer survivors",
+"enfermedades|conditions|111|dermatitis-atopica|atopic-eczema|Dermatitis atópica|Atopic eczema",
+"enfermedades|conditions|112|dermatitis-del-panal|nappy-rash|Dermatitis del pañal|Nappy rash"
+],
+[
+"enfermedades|conditions|113|costra-lactea-y-dermatitis-seborreica|cradle-cap-and-seborrhoeic-dermatitis|Costra láctea y dermatitis seborreica|Cradle cap and seborrhoeic dermatitis",
+"enfermedades|conditions|114|urticaria|urticaria|Urticaria|Urticaria (hives)",
+"enfermedades|conditions|115|hemangiomas-infantiles|infantile-haemangiomas|Hemangiomas infantiles|Infantile haemangiomas",
+"enfermedades|conditions|116|cojera-en-el-nino|limping-child|Cojera en el niño|Limping child"
+],
+[
+"enfermedades|conditions|117|dolores-de-crecimiento|growing-pains|Dolores de crecimiento|Growing pains",
+"enfermedades|conditions|118|escoliosis|scoliosis|Escoliosis|Scoliosis",
+"enfermedades|conditions|119|pie-plano-y-alteraciones-de-la-marcha|flat-feet-and-gait-variations|Pie plano y alteraciones de la marcha|Flat feet and gait variations",
+"enfermedades|conditions|120|artritis-idiopatica-juvenil|juvenile-idiopathic-arthritis|Artritis idiopática juvenil|Juvenile idiopathic arthritis"
+],
+[
+"enfermedades|conditions|121|purpura-de-schonlein-henoch|henoch-schonlein-purpura|Púrpura de Schönlein-Henoch (vasculitis IgA)|Henoch-Schönlein purpura (IgA vasculitis)",
+"enfermedades|conditions|122|estrabismo-y-ambliopia|squint-and-lazy-eye|Estrabismo y ambliopía|Squint and lazy eye",
+"enfermedades|conditions|123|hipoacusia-infantil|hearing-loss-in-children|Hipoacusia infantil|Hearing loss in children",
+"enfermedades|conditions|124|enfermedades-raras-en-pediatria|rare-diseases-in-children|Enfermedades raras en pediatría|Rare diseases in children"
+],
+[
+"enfermedades|conditions|125|el-nino-con-enfermedad-cronica-y-cuidados-paliativos-pediatricos|children-with-long-term-conditions-and-paediatric-palliative-care|El niño con enfermedad crónica y cuidados paliativos pediátricos|Children with long-term conditions and paediatric palliative care",
+"enfermedades|conditions|126|molusco-contagioso|molluscum-contagiosum|Molusco contagioso|Molluscum contagiosum",
+"enfermedades|conditions|127|escabiosis|scabies|Escabiosis (sarna)|Scabies",
+"enfermedades|conditions|128|psoriasis-infantil|childhood-psoriasis|Psoriasis infantil|Childhood psoriasis"
+],
+[
+"enfermedades|conditions|129|lupus-pediatrico|childhood-lupus|Lupus pediátrico|Childhood lupus",
+"enfermedades|conditions|130|artritis-septica-y-osteomielitis|septic-arthritis-and-osteomyelitis|Artritis séptica y osteomielitis|Septic arthritis and osteomyelitis",
+"enfermedades|conditions|131|errores-de-refraccion|refractive-errors|Errores de refracción|Refractive errors"
 ],
 [
 "neonatologia|neonatology|01|el-recien-nacido-sano-primeros-dias|the-healthy-newborn-the-first-days|El recién nacido sano: primeros días|The healthy newborn: the first days",
@@ -185,17 +187,18 @@
 [
 "neonatologia|neonatology|25|ductus-arterioso-persistente|patent-ductus-arteriosus|Ductus arterioso persistente|Patent ductus arteriosus",
 "neonatologia|neonatology|26|seguimiento-del-prematuro-tras-el-alta|follow-up-of-preterm-babies-after-discharge|Seguimiento del prematuro tras el alta|Follow-up of preterm babies after discharge",
-"neonatologia|neonatology|27|la-unidad-neonatal-y-los-cuidados-centrados-en-la-familia|the-neonatal-unit-and-family-centred-care|La unidad neonatal y los cuidados centrados en la familia|The neonatal unit and family-centred care",
-"neonatologia|neonatology|28|cardiopatias-congenitas|congenital-heart-disease|Cardiopatías congénitas|Congenital heart disease"
+"neonatologia|neonatology|27|bajo-peso-al-nacer-y-crecimiento-intrauterino-restringido|low-birth-weight-and-fetal-growth-restriction|Bajo peso al nacer y crecimiento intrauterino restringido|Low birth weight and fetal growth restriction",
+"neonatologia|neonatology|28|la-unidad-neonatal-y-los-cuidados-centrados-en-la-familia|the-neonatal-unit-and-family-centred-care|La unidad neonatal y los cuidados centrados en la familia|The neonatal unit and family-centred care"
 ],
 [
-"neonatologia|neonatology|29|labio-leporino-y-fisura-palatina|cleft-lip-and-palate|Labio leporino y fisura palatina|Cleft lip and palate",
-"neonatologia|neonatology|30|atresia-de-esofago|oesophageal-atresia|Atresia de esófago|Oesophageal atresia",
-"neonatologia|neonatology|31|hernia-diafragmatica-congenita|congenital-diaphragmatic-hernia|Hernia diafragmática congénita|Congenital diaphragmatic hernia",
-"neonatologia|neonatology|32|defectos-del-tubo-neural-y-espina-bifida|neural-tube-defects-and-spina-bifida|Defectos del tubo neural y espina bífida|Neural tube defects and spina bifida"
+"neonatologia|neonatology|29|cardiopatias-congenitas|congenital-heart-disease|Cardiopatías congénitas|Congenital heart disease",
+"neonatologia|neonatology|30|labio-leporino-y-fisura-palatina|cleft-lip-and-palate|Labio leporino y fisura palatina|Cleft lip and palate",
+"neonatologia|neonatology|31|atresia-de-esofago|oesophageal-atresia|Atresia de esófago|Oesophageal atresia",
+"neonatologia|neonatology|32|hernia-diafragmatica-congenita|congenital-diaphragmatic-hernia|Hernia diafragmática congénita|Congenital diaphragmatic hernia"
 ],
 [
-"neonatologia|neonatology|33|sindrome-de-down|down-syndrome|Síndrome de Down|Down syndrome"
+"neonatologia|neonatology|33|defectos-del-tubo-neural-y-espina-bifida|neural-tube-defects-and-spina-bifida|Defectos del tubo neural y espina bífida|Neural tube defects and spina bifida",
+"neonatologia|neonatology|34|sindrome-de-down|down-syndrome|Síndrome de Down|Down syndrome"
 ],
 [
 "urgencias|emergencies|01|signos-de-alarma-en-el-nino-enfermo|red-flags-in-the-unwell-child|Signos de alarma en el niño enfermo|Red flags in the unwell child",
@@ -222,6 +225,11 @@
 "urgencias|emergencies|16|dolor-en-el-nino-valoracion-y-alivio|pain-in-children-assessment-and-relief|Dolor en el niño: valoración y alivio|Pain in children: assessment and relief"
 ],
 [
+"urgencias|emergencies|17|abdomen-agudo|acute-abdomen|Abdomen agudo|Acute abdomen",
+"urgencias|emergencies|18|shock-pediatrico|shock-in-children|Shock pediátrico|Shock in children",
+"urgencias|emergencies|19|cuidados-intensivos-pediatricos|paediatric-intensive-care|Cuidados intensivos pediátricos|Paediatric intensive care"
+],
+[
 "nino-sano|child-health|01|lactancia-materna|breastfeeding|Lactancia materna|Breastfeeding",
 "nino-sano|child-health|02|problemas-frecuentes-de-la-lactancia|common-breastfeeding-problems|Problemas frecuentes de la lactancia|Common breastfeeding problems",
 "nino-sano|child-health|03|lactancia-artificial-y-formulas-infantiles|formula-feeding-and-infant-formulas|Lactancia artificial y fórmulas infantiles|Formula feeding and infant formulas",
@@ -236,60 +244,66 @@
 [
 "nino-sano|child-health|09|dietas-vegetarianas-y-veganas-en-la-infancia|vegetarian-and-vegan-diets-in-childhood|Dietas vegetarianas y veganas en la infancia|Vegetarian and vegan diets in childhood",
 "nino-sano|child-health|10|el-nino-que-no-come|the-child-who-wont-eat|El niño que no come|The child who won't eat",
-"nino-sano|child-health|11|curvas-de-crecimiento-y-percentiles|growth-charts-and-centiles|Curvas de crecimiento y percentiles|Growth charts and centiles",
-"nino-sano|child-health|12|desarrollo-psicomotor|motor-and-cognitive-development-milestones|Desarrollo psicomotor|Motor and cognitive development milestones"
+"nino-sano|child-health|11|desnutricion-infantil|child-undernutrition|Desnutrición infantil|Child undernutrition",
+"nino-sano|child-health|12|curvas-de-crecimiento-y-percentiles|growth-charts-and-centiles|Curvas de crecimiento y percentiles|Growth charts and centiles"
 ],
 [
-"nino-sano|child-health|13|desarrollo-del-lenguaje|language-development|Desarrollo del lenguaje|Language development",
-"nino-sano|child-health|14|sueno-infantil|childrens-sleep|Sueño infantil|Children's sleep",
-"nino-sano|child-health|15|llanto-del-lactante-y-colico|infant-crying-and-colic|Llanto del lactante y cólico|Infant crying and colic",
-"nino-sano|child-health|16|control-de-esfinteres|toilet-training|Control de esfínteres|Toilet training"
+"nino-sano|child-health|13|desarrollo-psicomotor|motor-and-cognitive-development-milestones|Desarrollo psicomotor|Motor and cognitive development milestones",
+"nino-sano|child-health|14|desarrollo-del-lenguaje|language-development|Desarrollo del lenguaje|Language development",
+"nino-sano|child-health|15|sueno-infantil|childrens-sleep|Sueño infantil|Children's sleep",
+"nino-sano|child-health|16|llanto-del-lactante-y-colico|infant-crying-and-colic|Llanto del lactante y cólico|Infant crying and colic"
 ],
 [
-"nino-sano|child-health|17|denticion-y-salud-bucodental|teething-and-oral-health|Dentición y salud bucodental|Teething and oral health",
-"nino-sano|child-health|18|pantallas-y-medios-digitales-en-la-infancia|screens-and-digital-media-in-childhood|Pantallas y medios digitales en la infancia|Screens and digital media in childhood",
-"nino-sano|child-health|19|actividad-fisica-y-juego|physical-activity-and-play|Actividad física y juego|Physical activity and play",
-"nino-sano|child-health|20|crianza-positiva-y-rabietas|positive-parenting-and-tantrums|Crianza positiva y rabietas|Positive parenting and tantrums"
+"nino-sano|child-health|17|control-de-esfinteres|toilet-training|Control de esfínteres|Toilet training",
+"nino-sano|child-health|18|denticion-y-salud-bucodental|teething-and-oral-health|Dentición y salud bucodental|Teething and oral health",
+"nino-sano|child-health|19|pantallas-y-medios-digitales-en-la-infancia|screens-and-digital-media-in-childhood|Pantallas y medios digitales en la infancia|Screens and digital media in childhood",
+"nino-sano|child-health|20|actividad-fisica-y-juego|physical-activity-and-play|Actividad física y juego|Physical activity and play"
 ],
 [
-"nino-sano|child-health|21|calendario-de-vacunacion-infantil|childhood-immunisation-schedule|Calendario de vacunación infantil|Childhood immunisation schedule",
-"nino-sano|child-health|22|vacuna-hexavalente|hexavalent-vaccine|Vacuna hexavalente|Hexavalent vaccine",
-"nino-sano|child-health|23|vacuna-triple-virica|mmr-vaccine|Vacuna triple vírica|MMR vaccine",
-"nino-sano|child-health|24|vacunas-frente-al-neumococo-y-el-meningococo|pneumococcal-and-meningococcal-vaccines|Vacunas frente al neumococo y el meningococo|Pneumococcal and meningococcal vaccines"
+"nino-sano|child-health|21|crianza-positiva-y-rabietas|positive-parenting-and-tantrums|Crianza positiva y rabietas|Positive parenting and tantrums",
+"nino-sano|child-health|22|microcefalia-y-macrocefalia|microcephaly-and-macrocephaly|Microcefalia y macrocefalia|Microcephaly and macrocephaly",
+"nino-sano|child-health|23|regresion-del-desarrollo|developmental-regression|Regresión del desarrollo|Developmental regression",
+"nino-sano|child-health|24|calendario-de-vacunacion-infantil|childhood-immunisation-schedule|Calendario de vacunación infantil|Childhood immunisation schedule"
 ],
 [
-"nino-sano|child-health|25|vacuna-de-la-varicela|varicella-vaccine|Vacuna de la varicela|Varicella vaccine",
-"nino-sano|child-health|26|vacuna-del-rotavirus|rotavirus-vaccine|Vacuna del rotavirus|Rotavirus vaccine",
-"nino-sano|child-health|27|vacuna-del-virus-del-papiloma-humano|hpv-vaccine|Vacuna del virus del papiloma humano|HPV vaccine",
-"nino-sano|child-health|28|vacuna-de-la-gripe-en-la-infancia|flu-vaccine-in-childhood|Vacuna de la gripe en la infancia|Flu vaccine in childhood"
+"nino-sano|child-health|25|vacuna-hexavalente|hexavalent-vaccine|Vacuna hexavalente|Hexavalent vaccine",
+"nino-sano|child-health|26|vacuna-triple-virica|mmr-vaccine|Vacuna triple vírica|MMR vaccine",
+"nino-sano|child-health|27|vacunas-frente-al-neumococo-y-el-meningococo|pneumococcal-and-meningococcal-vaccines|Vacunas frente al neumococo y el meningococo|Pneumococcal and meningococcal vaccines",
+"nino-sano|child-health|28|vacuna-de-la-varicela|varicella-vaccine|Vacuna de la varicela|Varicella vaccine"
 ],
 [
-"nino-sano|child-health|29|nirsevimab-y-prevencion-del-vrs|nirsevimab-and-rsv-prevention|Nirsevimab y prevención del VRS|Nirsevimab and RSV prevention",
-"nino-sano|child-health|30|seguridad-de-las-vacunas-y-dudas-de-las-familias|vaccine-safety-and-parents-questions|Seguridad de las vacunas y dudas de las familias|Vaccine safety and parents' questions",
-"nino-sano|child-health|31|programa-del-nino-sano|well-child-check-ups|Programa del niño sano|Well-child check-ups",
-"nino-sano|child-health|32|muerte-subita-del-lactante-y-sueno-seguro|sudden-infant-death-and-safe-sleep|Muerte súbita del lactante y sueño seguro|Sudden infant death and safe sleep"
+"nino-sano|child-health|29|vacuna-del-rotavirus|rotavirus-vaccine|Vacuna del rotavirus|Rotavirus vaccine",
+"nino-sano|child-health|30|vacuna-del-virus-del-papiloma-humano|hpv-vaccine|Vacuna del virus del papiloma humano|HPV vaccine",
+"nino-sano|child-health|31|vacuna-de-la-gripe-en-la-infancia|flu-vaccine-in-childhood|Vacuna de la gripe en la infancia|Flu vaccine in childhood",
+"nino-sano|child-health|32|nirsevimab-y-prevencion-del-vrs|nirsevimab-and-rsv-prevention|Nirsevimab y prevención del VRS|Nirsevimab and RSV prevention"
 ],
 [
-"nino-sano|child-health|33|prevencion-de-accidentes-en-casa|preventing-accidents-at-home|Prevención de accidentes en casa|Preventing accidents at home",
-"nino-sano|child-health|34|seguridad-vial-infantil-y-sillas-de-coche|child-car-seats-and-road-safety|Seguridad vial infantil y sillas de coche|Child car seats and road safety",
-"nino-sano|child-health|35|proteccion-solar-en-la-infancia|sun-protection-in-childhood|Protección solar en la infancia|Sun protection in childhood",
-"nino-sano|child-health|36|cribado-de-la-vision-infantil|childrens-vision-screening|Cribado de la visión infantil|Children's vision screening"
+"nino-sano|child-health|33|seguridad-de-las-vacunas-y-dudas-de-las-familias|vaccine-safety-and-parents-questions|Seguridad de las vacunas y dudas de las familias|Vaccine safety and parents' questions",
+"nino-sano|child-health|34|programa-del-nino-sano|well-child-check-ups|Programa del niño sano|Well-child check-ups",
+"nino-sano|child-health|35|muerte-subita-del-lactante-y-sueno-seguro|sudden-infant-death-and-safe-sleep|Muerte súbita del lactante y sueño seguro|Sudden infant death and safe sleep",
+"nino-sano|child-health|36|prevencion-de-accidentes-en-casa|preventing-accidents-at-home|Prevención de accidentes en casa|Preventing accidents at home"
 ],
 [
-"nino-sano|child-health|37|maltrato-infantil-deteccion-y-proteccion|child-abuse-recognition-and-protection|Maltrato infantil: detección y protección|Child abuse: recognition and protection",
-"nino-sano|child-health|38|viajar-con-ninos|travelling-with-children|Viajar con niños|Travelling with children",
-"nino-sano|child-health|39|pubertad-normal|normal-puberty|Pubertad normal|Normal puberty",
-"nino-sano|child-health|40|salud-mental-en-la-adolescencia|adolescent-mental-health|Salud mental en la adolescencia|Adolescent mental health"
+"nino-sano|child-health|37|seguridad-vial-infantil-y-sillas-de-coche|child-car-seats-and-road-safety|Seguridad vial infantil y sillas de coche|Child car seats and road safety",
+"nino-sano|child-health|38|proteccion-solar-en-la-infancia|sun-protection-in-childhood|Protección solar en la infancia|Sun protection in childhood",
+"nino-sano|child-health|39|cribado-de-la-vision-infantil|childrens-vision-screening|Cribado de la visión infantil|Children's vision screening",
+"nino-sano|child-health|40|maltrato-infantil-deteccion-y-proteccion|child-abuse-recognition-and-protection|Maltrato infantil: detección y protección|Child abuse: recognition and protection"
 ],
 [
-"nino-sano|child-health|41|consumo-de-alcohol-tabaco-vapeo-y-drogas-en-adolescentes|alcohol-tobacco-vaping-and-drugs-in-adolescents|Consumo de alcohol, tabaco, vapeo y drogas en adolescentes|Alcohol, tobacco, vaping and drugs in adolescents",
-"nino-sano|child-health|42|salud-sexual-y-anticoncepcion-en-la-adolescencia|sexual-health-and-contraception-in-adolescence|Salud sexual y anticoncepción en la adolescencia|Sexual health and contraception in adolescence",
-"nino-sano|child-health|43|acoso-escolar-y-ciberacoso|bullying-and-cyberbullying|Acoso escolar y ciberacoso|Bullying and cyberbullying",
-"nino-sano|child-health|44|acne|acne|Acné|Acne"
+"nino-sano|child-health|41|viajar-con-ninos|travelling-with-children|Viajar con niños|Travelling with children",
+"nino-sano|child-health|42|salud-ambiental-infantil|childrens-environmental-health|Salud ambiental infantil|Children's environmental health",
+"nino-sano|child-health|43|pubertad-normal|normal-puberty|Pubertad normal|Normal puberty",
+"nino-sano|child-health|44|salud-mental-en-la-adolescencia|adolescent-mental-health|Salud mental en la adolescencia|Adolescent mental health"
 ],
 [
-"nino-sano|child-health|45|la-consulta-con-el-adolescente-confidencialidad|seeing-adolescents-confidentiality|La consulta con el adolescente: confidencialidad|Seeing adolescents: confidentiality",
-"nino-sano|child-health|46|transicion-a-la-atencion-de-adultos|transition-to-adult-care|Transición a la atención de adultos|Transition to adult care"
+"nino-sano|child-health|45|consumo-de-alcohol-tabaco-vapeo-y-drogas-en-adolescentes|alcohol-tobacco-vaping-and-drugs-in-adolescents|Consumo de alcohol, tabaco, vapeo y drogas en adolescentes|Alcohol, tobacco, vaping and drugs in adolescents",
+"nino-sano|child-health|46|salud-sexual-y-anticoncepcion-en-la-adolescencia|sexual-health-and-contraception-in-adolescence|Salud sexual y anticoncepción en la adolescencia|Sexual health and contraception in adolescence",
+"nino-sano|child-health|47|acoso-escolar-y-ciberacoso|bullying-and-cyberbullying|Acoso escolar y ciberacoso|Bullying and cyberbullying",
+"nino-sano|child-health|48|acne|acne|Acné|Acne"
+],
+[
+"nino-sano|child-health|49|la-consulta-con-el-adolescente-confidencialidad|seeing-adolescents-confidentiality|La consulta con el adolescente: confidencialidad|Seeing adolescents: confidentiality",
+"nino-sano|child-health|50|transicion-a-la-atencion-de-adultos|transition-to-adult-care|Transición a la atención de adultos|Transition to adult care"
 ],
 [
 "farmacos|drugs|01|paracetamol-en-la-infancia|paracetamol-in-children|Paracetamol en la infancia|Paracetamol in children",
@@ -347,7 +361,13 @@
 ],
 [
 "pruebas|tests|17|escalas-de-desarrollo-y-cribado-del-autismo|developmental-and-autism-screening-tools|Escalas de desarrollo y cribado del autismo|Developmental and autism screening tools",
-"pruebas|tests|18|cribado-de-la-audicion-y-la-vision|hearing-and-vision-tests|Cribado de la audición y la visión|Hearing and vision tests"
+"pruebas|tests|18|cribado-de-la-audicion-y-la-vision|hearing-and-vision-tests|Cribado de la audición y la visión|Hearing and vision tests",
+"pruebas|tests|19|pruebas-microbiologicas|microbiology-tests|Pruebas microbiológicas|Microbiology tests",
+"pruebas|tests|20|resonancia-magnetica-en-pediatria|mri-in-children|Resonancia magnética en pediatría|MRI in children"
+],
+[
+"pruebas|tests|21|electrocardiograma|electrocardiogram|Electrocardiograma|Electrocardiogram (ECG)",
+"pruebas|tests|22|endoscopia-digestiva-pediatrica|paediatric-endoscopy|Endoscopia digestiva pediátrica|Paediatric endoscopy"
 ],
 [
 "tratamientos|treatments|01|antitermicos-y-manejo-de-la-fiebre|treating-fever|Antitérmicos y manejo de la fiebre|Treating fever",
@@ -375,7 +395,15 @@
 ],
 [
 "tratamientos|treatments|17|trasplante-en-la-infancia|transplantation-in-children|Trasplante en la infancia|Transplantation in children",
-"tratamientos|treatments|18|hospitalizacion-pediatrica-y-hospital-de-dia|childrens-hospital-stays-and-day-care|Hospitalización pediátrica y hospital de día|Children's hospital stays and day care"
+"tratamientos|treatments|18|hospitalizacion-pediatrica-y-hospital-de-dia|childrens-hospital-stays-and-day-care|Hospitalización pediátrica y hospital de día|Children's hospital stays and day care",
+"tratamientos|treatments|19|fluidoterapia-intravenosa|intravenous-fluids|Fluidoterapia intravenosa|Intravenous fluids",
+"tratamientos|treatments|20|tratamiento-del-asma|asthma-treatment|Tratamiento del asma|Asthma treatment"
+],
+[
+"tratamientos|treatments|21|nutricion-enteral-y-parenteral|enteral-and-parenteral-nutrition|Nutrición enteral y parenteral|Enteral and parenteral nutrition",
+"tratamientos|treatments|22|logopedia-y-apoyos-al-desarrollo|speech-and-language-therapy-and-developmental-support|Logopedia y apoyos al desarrollo|Speech and language therapy and developmental support",
+"tratamientos|treatments|23|intervenciones-psicologicas|psychological-therapies|Intervenciones psicológicas|Psychological therapies",
+"tratamientos|treatments|24|tratamientos-del-cancer-infantil|treatments-for-childhood-cancer|Tratamientos del cáncer infantil|Treatments for childhood cancer"
 ],
 [
 "guias|guidelines|01|asociacion-espanola-de-pediatria|spanish-paediatric-association|Asociación Española de Pediatría (AEP)|Spanish Paediatric Association (AEP)",

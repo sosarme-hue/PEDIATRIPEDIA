@@ -3,10 +3,10 @@ Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe d
 1. Lee entera la guía de redacción /home/user/pediatripedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/pediatripedia/CATALOGO.txt, fuentes 2024-2026, inglés británico).
 2. Lee los modelos de formato que cita la guía en /home/user/pediatripedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
 3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
-enfermedades|conditions|21|conjuntivitis|conjunctivitis|Conjuntivitis|Conjunctivitis
-enfermedades|conditions|22|impetigo-y-otras-infecciones-de-la-piel|impetigo-and-other-skin-infections|Impétigo y otras infecciones de la piel|Impetigo and other skin infections
-enfermedades|conditions|23|piojos-y-oxiuros|head-lice-and-threadworms|Piojos y oxiuros|Head lice and threadworms
-enfermedades|conditions|24|tuberculosis-en-la-infancia|tuberculosis-in-children|Tuberculosis en la infancia|Tuberculosis in children
+personajes|people|05|nils-rosen-von-rosenstein|nils-rosen-von-rosenstein|Nils Rosén von Rosenstein|Nils Rosén von Rosenstein
+personajes|people|06|edward-jenner|edward-jenner|Edward Jenner|Edward Jenner
+personajes|people|07|abraham-jacobi|abraham-jacobi|Abraham Jacobi|Abraham Jacobi
+personajes|people|08|pierre-budin|pierre-budin|Pierre Budin|Pierre Budin
 4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.

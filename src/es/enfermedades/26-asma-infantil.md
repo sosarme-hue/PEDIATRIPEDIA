@@ -5,7 +5,7 @@ img: enferm-asma-infantil
 img_alt: Ilustración de un niño usando un inhalador con cámara espaciadora
 img_pie: El inhalador con cámara espaciadora es la forma más eficaz de administrar los fármacos del asma en los niños.
 health: si
-grupo: Respiratorio y alergia
+grupo: Respiratorio, alergia e inmunidad
 rel: urgencias/crisis-de-asma, tratamientos/inhaladores-y-camaras-espaciadoras, farmacos/corticoides-inhalados, pruebas/espirometria-infantil, enfermedades/sibilancias-recurrentes-del-preescolar, farmacos/salbutamol
 ---
 **En resumen**

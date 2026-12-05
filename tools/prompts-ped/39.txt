@@ -3,10 +3,10 @@ Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe d
 1. Lee entera la guía de redacción /home/user/pediatripedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/pediatripedia/CATALOGO.txt, fuentes 2024-2026, inglés británico).
 2. Lee los modelos de formato que cita la guía en /home/user/pediatripedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
 3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
-nino-sano|child-health|01|lactancia-materna|breastfeeding|Lactancia materna|Breastfeeding
-nino-sano|child-health|02|problemas-frecuentes-de-la-lactancia|common-breastfeeding-problems|Problemas frecuentes de la lactancia|Common breastfeeding problems
-nino-sano|child-health|03|lactancia-artificial-y-formulas-infantiles|formula-feeding-and-infant-formulas|Lactancia artificial y fórmulas infantiles|Formula feeding and infant formulas
-nino-sano|child-health|04|alimentacion-complementaria|complementary-feeding|Alimentación complementaria|Complementary feeding (starting solids)
+neonatologia|neonatology|21|displasia-broncopulmonar|bronchopulmonary-dysplasia|Displasia broncopulmonar|Bronchopulmonary dysplasia
+neonatologia|neonatology|22|enterocolitis-necrotizante|necrotising-enterocolitis|Enterocolitis necrotizante|Necrotising enterocolitis
+neonatologia|neonatology|23|retinopatia-del-prematuro|retinopathy-of-prematurity|Retinopatía del prematuro|Retinopathy of prematurity
+neonatologia|neonatology|24|hemorragia-intraventricular-y-leucomalacia|intraventricular-haemorrhage-and-leukomalacia|Hemorragia intraventricular y leucomalacia|Intraventricular haemorrhage and leukomalacia
 4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.

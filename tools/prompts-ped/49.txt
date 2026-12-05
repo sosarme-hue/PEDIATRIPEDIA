@@ -3,10 +3,10 @@ Eres redactor de Pediatripedia (pediatripedia.com), una enciclopedia bilingüe d
 1. Lee entera la guía de redacción /home/user/pediatripedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/pediatripedia/CATALOGO.txt, fuentes 2024-2026, inglés británico).
 2. Lee los modelos de formato que cita la guía en /home/user/pediatripedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
 3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
-nino-sano|child-health|41|consumo-de-alcohol-tabaco-vapeo-y-drogas-en-adolescentes|alcohol-tobacco-vaping-and-drugs-in-adolescents|Consumo de alcohol, tabaco, vapeo y drogas en adolescentes|Alcohol, tobacco, vaping and drugs in adolescents
-nino-sano|child-health|42|salud-sexual-y-anticoncepcion-en-la-adolescencia|sexual-health-and-contraception-in-adolescence|Salud sexual y anticoncepción en la adolescencia|Sexual health and contraception in adolescence
-nino-sano|child-health|43|acoso-escolar-y-ciberacoso|bullying-and-cyberbullying|Acoso escolar y ciberacoso|Bullying and cyberbullying
-nino-sano|child-health|44|acne|acne|Acné|Acne
+nino-sano|child-health|05|baby-led-weaning|baby-led-weaning|Baby-led weaning|Baby-led weaning
+nino-sano|child-health|06|alimentacion-del-nino-de-1-a-3-anos|feeding-toddlers-aged-1-to-3|Alimentación del niño de 1 a 3 años|Feeding toddlers aged 1 to 3
+nino-sano|child-health|07|alimentacion-saludable-en-la-infancia-y-la-adolescencia|healthy-eating-in-childhood-and-adolescence|Alimentación saludable en la infancia y la adolescencia|Healthy eating in childhood and adolescence
+nino-sano|child-health|08|vitamina-d-hierro-y-otros-suplementos-en-la-infancia|vitamin-d-iron-and-other-supplements-in-childhood|Vitamina D, hierro y otros suplementos en la infancia|Vitamin D, iron and other supplements in childhood
 4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
 5. Al terminar, ejecuta python3 /home/user/pediatripedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
 6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.
