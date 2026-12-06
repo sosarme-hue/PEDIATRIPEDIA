@@ -823,3 +823,4 @@ details.box p{font-size:14.5px;color:var(--mute);margin:0;padding-bottom:16px}
 .pdh .ptopics.tr .ptopic{opacity:.8}
 .pdh .ptopics.tr:empty{display:none}
 .pdh [hidden]{display:none!important}
+.prose a.fa{text-decoration-style:dotted}.prose a.fa::after{content:"↗";font-size:.7em;margin-left:1px;vertical-align:super}
