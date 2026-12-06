@@ -546,6 +546,86 @@ def related(item, allitems, lang, base):
             + "".join(f'<li><a href="{base}{o["sec"]}/{o["slug"]}/">{esc(o["title"])}</a></li>' for o in out) + "</ul></div>")
 
 
+
+# ---------- Farmacos.ai: enlaces en línea a los fármacos mencionados ----------
+_FA_PAIRS = []
+_fl = os.path.join(ROOT, "tools", "links")
+if os.path.exists(os.path.join(_fl, "fa_es.txt")):
+    _FA_PAIRS = list(zip(open(os.path.join(_fl, "fa_es.txt")).read().split(), open(os.path.join(_fl, "fa_en.txt")).read().split()))
+FA_EN_OF = dict(_FA_PAIRS)
+# términos que no se enlazan (hormonas o sustancias que en pediatría casi siempre aparecen en otro sentido)
+FA_SKIP = {"nicotina", "testosterona", "estradiol", "progesterona", "oxitocina", "estriol", "insulina-humana", "carbonato-calcico", "cloruro-potasico",
+           "glucagon", "tiamina", "cianocobalamina", "litio", "eritropoyetina", "esteres-etilicos-omega-3", "senosidos", "simeticona", "pancreatina", "toxina-botulinica", "urea"}
+FA_SUFFIX = ("-topico", "-topical", "-oftalmico", "-oftalmica", "-ophthalmic")
+FA_ALIAS = {"es": {"amoxicilina-acido-clavulanico": ["amoxicilina-clavulánico", "amoxicilina/ácido clavulánico", "amoxicilina con ácido clavulánico", "amoxicilina y ácido clavulánico", "amoxicilina-ácido clavulánico"],
+                   "acido-acetilsalicilico": ["ácido acetilsalicílico", "aspirina"], "macrogol": ["polietilenglicol"], "metamizol": ["metamizol"], "cotrimoxazol": ["cotrimoxazol", "trimetoprim-sulfametoxazol"]},
+            "en": {"adrenaline": ["adrenaline", "epinephrine"], "salbutamol": ["salbutamol", "albuterol"], "paracetamol": ["paracetamol", "acetaminophen"],
+                   "amoxicillin-clavulanate": ["co-amoxiclav", "amoxicillin-clavulanate", "amoxicillin–clavulanate", "amoxicillin/clavulanate", "amoxicillin with clavulanic acid"],
+                   "macrogol": ["macrogol", "polyethylene glycol"], "ferrous-sulfate": ["ferrous sulfate", "ferrous sulphate"], "cotrimoxazole": ["co-trimoxazole", "cotrimoxazole", "trimethoprim-sulfamethoxazole"]}}
+_ACC = {"a": "[aáà]", "e": "[eéè]", "i": "[iíï]", "o": "[oóò]", "u": "[uúü]", "n": "[nñ]"}
+_FA_RX = {}
+
+
+def _fa_terms(lang):
+    if lang in _FA_RX:
+        return _FA_RX[lang]
+    out = []
+    for es_s, en_s in _FA_PAIRS:
+        if es_s in FA_SKIP:
+            continue
+        slug = es_s if lang == "es" else en_s
+        names = list(FA_ALIAS[lang].get(slug, []))
+        base = slug
+        for suf in FA_SUFFIX:
+            if base.endswith(suf): base = base[: -len(suf)]
+        base = base.replace("topical-", "")
+        names.append(base.replace("-", " "))
+        for nm in names:
+            pat = "".join(_ACC.get(c, re.escape(c)) if c not in " -/" else r"[\s\-/–]+" for c in nm.lower())
+            out.append((len(nm), re.compile(r"(?<![\w-])(" + pat + r")(?![\w-])", re.I), es_s))
+    out.sort(key=lambda x: -x[0])
+    _FA_RX[lang] = [(rx, s) for _, rx, s in out]
+    return _FA_RX[lang]
+
+
+def fa_link(h, lang, maxn=30):
+    """Enlaza la primera aparición de cada fármaco que tiene ficha en Farmacos.ai. Devuelve (html, {slug_es: texto})."""
+    terms = _fa_terms(lang)
+    found = {}
+    if not terms:
+        return h, found
+    base = "https://farmacos.ai/es/farmacos/" if lang == "es" else "https://farmacos.ai/en/drugs/"
+    parts = re.split(r"(<[^>]+>)", h)
+    blk = {"a": 0, "h": 0, "skip": 0}
+    sources = False
+    for i, part in enumerate(parts):
+        if part.startswith("<"):
+            m = re.match(r"</?\s*([a-zA-Z0-9]+)", part)
+            tag = m.group(1).lower() if m else ""
+            dlt = -1 if part.startswith("</") else 1
+            if tag == "a": blk["a"] += dlt
+            elif tag in ("h1", "h2", "h3", "h4", "h5", "h6"): blk["h"] += dlt
+            elif tag in ("figcaption", "code", "pre", "summary"): blk["skip"] += dlt
+            if tag == "h2" and dlt == 1 and re.search(r'id="(fuentes|sources|referencias|references)"', part):
+                sources = True
+            continue
+        if sources or len(found) >= maxn or any(v > 0 for v in blk.values()) or not part.strip():
+            continue
+        reps = []
+        for rx, s in terms:
+            if s in found:
+                continue
+            mm = rx.search(part)
+            if not mm or "\x00" in part[mm.start():mm.end()]:
+                continue
+            slug = s if lang == "es" else FA_EN_OF[s]
+            reps.append(f'<a class="fa" href="{base}{slug}" target="_blank" rel="noopener" title="{"Ficha en Farmacos.ai" if lang == "es" else "Drug page on Farmacos.ai"}">{mm.group(1)}</a>')
+            part = part[:mm.start()] + f"\x00{len(reps)-1}\x00" + part[mm.end():]
+            found[s] = mm.group(1)
+            if len(found) >= maxn: break
+        parts[i] = re.sub(r"\x00(\d+)\x00", lambda m2: reps[int(m2.group(1))], part)
+    return "".join(parts), found
+
 ENL = runpy.run_path(os.path.join(SRC, "enlaces.py")) if os.path.exists(os.path.join(SRC, "enlaces.py")) else {}
 
 
@@ -577,15 +657,22 @@ def red_links(lang, sec, item):
         box += f'<div class="box red-med"><h4>Historia de los fármacos</h4><ul>{lis}</ul></div>'
         callout += (f'<section class="redbox med"><p class="red-ey">Historia · Medicapedia</p><h2 class="red-h">La historia de estos fármacos</h2>'
                     f'<p>Cómo se descubrió cada medicamento y cómo cambió el tratamiento, en Medicapedia, nuestra enciclopedia hermana de historia de la medicina.</p><ul class="red-list">{lis}</ul></section>')
-    fa = ENL["FARMA"].get(k, [])
+    fa = list(ENL["FARMA"].get(k, []))
+    det = item.get("_fa", {})
+    fa += [x for x in det if x not in fa]
+    def _fa_es_t(m):
+        return ENL["DRUG"].get(m) or (det[m][:1].upper() + det[m][1:] if m in det else m.replace("-", " ").capitalize())
+    def _fa_en_t(m):
+        e = FA_EN_OF.get(m, m)
+        return ENL["DRUG_EN_T"].get(e) or (det[m][:1].upper() + det[m][1:] if m in det else e.replace("-", " ").capitalize())
     if fa:
         if en:
-            lis = "".join(f'<li><a href="https://farmacos.ai/en/drugs/{ENL["DRUG_EN"][m]}" target="_blank" rel="noopener">{esc(ENL["DRUG_EN_T"][ENL["DRUG_EN"][m]])}</a> ↗</li>' for m in fa)
+            lis = "".join(f'<li><a href="https://farmacos.ai/en/drugs/{FA_EN_OF.get(m, m)}" target="_blank" rel="noopener">{esc(_fa_en_t(m))}</a> ↗</li>' for m in fa)
             box += f'<div class="box red-fa"><h4>Drug pages on Farmacos.ai</h4><ul>{lis}</ul></div>'
             callout += (f'<section class="redbox fa"><p class="red-ey">Medicines · Farmacos.ai</p><h2 class="red-h">Drug information pages</h2>'
                         f'<p>What each medicine is for, how to take it, side effects and interactions, based on the official product information, on Farmacos.ai.</p><ul class="red-list">{lis}</ul></section>')
         else:
-            lis = "".join(f'<li><a href="https://farmacos.ai/es/farmacos/{m}" target="_blank" rel="noopener">{esc(ENL["DRUG"][m])}</a> ↗</li>' for m in fa)
+            lis = "".join(f'<li><a href="https://farmacos.ai/es/farmacos/{m}" target="_blank" rel="noopener">{esc(_fa_es_t(m))}</a> ↗</li>' for m in fa)
             box += f'<div class="box red-fa"><h4>Fichas en Farmacos.ai</h4><ul>{lis}</ul></div>'
             callout += (f'<section class="redbox fa"><p class="red-ey">Medicamentos · Farmacos.ai</p><h2 class="red-h">Fichas de los fármacos</h2>'
                         f'<p>Para qué sirve cada medicamento, cómo se toma, efectos adversos e interacciones, con la ficha técnica oficial, en Farmacos.ai.</p><ul class="red-list">{lis}</ul></section>')
@@ -663,6 +750,8 @@ def article_page(lang, sec, item, siblings, search, allitems):
     r = prefix(path)
     base = r + lp
     body_html = glos_link(md(item["body"], lang), lang, r + lp)
+    body_html, fa_found = fa_link(body_html, lang)
+    item["_fa"] = fa_found
     red_box, red_call = red_links(lang, sec, item)
     if red_call:
         i = body_html.rfind('<h2 id="fuentes"')
