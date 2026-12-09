@@ -12,7 +12,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, "src")
 OUT = os.path.join(ROOT, "dist")
 SITE = "https://pediatripedia.com/"
-TODAY = "2026-12-05"
+TODAY = __import__("datetime").date.today().isoformat()  # fecha del día: el blog publica las entradas con fecha <= hoy
 MAIL = "partenopides@gmail.com"
 V = "2"
 NAME = "Pediatripedia"
