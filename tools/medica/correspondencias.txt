@@ -1,0 +1,142 @@
+neonatologia/ictericia-neonatal ictericia-del-recien-nacido
+neonatologia/hipoglucemia-neonatal hipoglucemia
+neonatologia/sepsis-neonatal sepsis-neonatal
+neonatologia/infeccion-por-estreptococo-del-grupo-b-en-el-recien-nacido infeccion-por-estreptococo-del-grupo-b
+neonatologia/displasia-del-desarrollo-de-la-cadera dislocacion-de-cadera subluxacion-de-cadera
+neonatologia/cefalohematoma-y-traumatismos-del-parto cefalohematoma
+neonatologia/sindrome-de-abstinencia-neonatal sindrome-de-abstinencia-neonatal
+neonatologia/infecciones-congenitas infeccion-congenita-por-citomegalovirus toxoplasmosis sindrome-de-rubeola-congenita sifilis-congenita
+neonatologia/encefalopatia-hipoxico-isquemica asfixia-neonatal
+neonatologia/prematuridad parto-pretermino
+neonatologia/displasia-broncopulmonar displasia-broncopulmonar
+neonatologia/enterocolitis-necrotizante enterocolitis-necrosante
+neonatologia/retinopatia-del-prematuro retinopatia-del-prematuro
+neonatologia/hemorragia-intraventricular-y-leucomalacia intraventricular-hemorrhage
+neonatologia/ductus-arterioso-persistente ductus-arterioso-persistente
+neonatologia/bajo-peso-al-nacer-y-crecimiento-intrauterino-restringido restriccion-del-crecimiento-intrauterino
+neonatologia/cardiopatias-congenitas cardiopatia-congenita
+neonatologia/labio-leporino-y-fisura-palatina labio-leporino fisura-palatina
+neonatologia/atresia-de-esofago atresia-esofagica
+neonatologia/hernia-diafragmatica-congenita hernia-diafragmatica-congenita
+neonatologia/defectos-del-tubo-neural-y-espina-bifida defecto-del-tubo-neural espina-bifida
+neonatologia/sindrome-de-down sindrome-de-down
+enfermedades/resfriado-comun resfriado-comun
+enfermedades/faringoamigdalitis faringitis faringitis-estreptococica amigdalitis
+enfermedades/otitis-media-aguda otitis-media
+enfermedades/sinusitis-en-la-infancia sinusitis
+enfermedades/laringitis-aguda laringotraqueobronquitis
+enfermedades/bronquiolitis bronquiolitis
+enfermedades/neumonia-en-la-infancia neumonia
+enfermedades/tos-ferina tos-ferina
+enfermedades/gripe-y-covid-19-en-la-infancia gripe covid-19
+enfermedades/gastroenteritis-aguda gastroenteritis rotaviral-gastroenteritis
+enfermedades/infeccion-urinaria-en-la-infancia infeccion-urinaria
+enfermedades/meningitis meningitis meningitis-viral
+enfermedades/enfermedad-meningococica meningococcemia
+enfermedades/varicela varicela
+enfermedades/exantemas-de-la-infancia exantema eritema-infeccioso roseola rubeola
+enfermedades/enfermedad-mano-boca-pie enfermedad-mano-pie-boca
+enfermedades/escarlatina-y-estreptococo-del-grupo-a escarlatina infeccion-estreptococica-de-grupo-a
+enfermedades/conjuntivitis conjuntivitis
+enfermedades/impetigo-y-otras-infecciones-de-la-piel impetigo
+enfermedades/piojos-y-oxiuros pediculosis-de-la-cabeza enterobiasis
+enfermedades/tuberculosis-en-la-infancia tuberculosis
+enfermedades/mononucleosis-infecciosa mononucleosis-infecciosa
+enfermedades/asma-infantil asma
+enfermedades/fibrosis-quistica fibrosis-quistica
+enfermedades/hipertrofia-de-amigdalas-y-adenoides-y-apnea-del-sueno hipertrofia-adenoidea apnea-obstructiva-del-sueno
+enfermedades/rinitis-alergica rinitis-alergica
+enfermedades/alergia-alimentaria alergia-a-alimentos
+enfermedades/alergia-a-las-proteinas-de-la-leche-de-vaca alergia-a-la-leche
+enfermedades/anafilaxia-en-la-infancia anafilaxia
+enfermedades/discinesia-ciliar-primaria disquinesia-ciliar-primaria
+enfermedades/errores-innatos-de-la-inmunidad inmunodeficiencia-combinada-grave inmunodeficiencia-comun-variable
+enfermedades/reflujo-gastroesofagico-del-lactante enfermedad-por-reflujo-gastroesofagico
+enfermedades/estrenimiento-infantil estrenimiento
+enfermedades/dolor-abdominal-funcional migrana-abdominal
+enfermedades/enfermedad-celiaca celiaquia
+enfermedades/enfermedad-inflamatoria-intestinal-pediatrica enfermedad-inflamatoria-intestinal
+enfermedades/estenosis-hipertrofica-de-piloro estenosis-pilorica
+enfermedades/invaginacion-intestinal invaginacion
+enfermedades/apendicitis-en-la-infancia apendicitis
+enfermedades/hernias-inguinal-y-umbilical hernia-inguinal hernia-umbilical
+enfermedades/obesidad-infantil obesidad-infantil
+enfermedades/deshidratacion deshidratacion
+enfermedades/atresia-biliar atresia-biliar
+enfermedades/hepatitis-en-la-infancia hepatitis-a hepatitis-viral
+enfermedades/enfermedad-de-kawasaki enfermedad-de-kawasaki
+enfermedades/sindrome-inflamatorio-multisistemico-pediatrico sindrome-inflamatorio-multisistemico-pediatrico
+enfermedades/hipertension-arterial-en-la-infancia hipertension-arterial
+enfermedades/enuresis enuresis-nocturna
+enfermedades/reflujo-vesicoureteral-e-hidronefrosis reflujo-vesicoureteral hidronefrosis
+enfermedades/sindrome-nefrotico sindrome-nefrotico
+enfermedades/hematuria-y-proteinuria-en-la-infancia proteinuria
+enfermedades/criptorquidia criptorquidia
+enfermedades/fimosis-y-cuidados-del-pene fimosis
+enfermedades/escroto-agudo-y-torsion-testicular torsion-testicular
+enfermedades/comunicacion-interventricular comunicacion-interventricular
+enfermedades/comunicacion-interauricular comunicacion-interauricular
+enfermedades/tetralogia-de-fallot tetralogia-de-fallot
+enfermedades/coartacion-de-aorta coartacion-aortica
+enfermedades/miocarditis-en-la-infancia miocarditis
+enfermedades/glomerulonefritis glomerulonefritis glomerulonefritis-postestreptococica
+enfermedades/enfermedad-renal-cronica-en-la-infancia enfermedad-renal-cronica
+enfermedades/convulsiones-febriles convulsion-febril
+enfermedades/epilepsia-infantil epilepsia
+enfermedades/cefalea-en-la-infancia cefalea-tensional
+enfermedades/paralisis-cerebral paralisis-cerebral
+enfermedades/trastorno-del-espectro-autista trastorno-del-espectro-autista
+enfermedades/tdah trastorno-por-deficit-de-atencion-con-hiperactividad
+enfermedades/retraso-del-desarrollo-y-discapacidad-intelectual discapacidad-cognitiva trastorno-del-desarrollo
+enfermedades/trastornos-del-lenguaje-y-dislexia trastorno-del-lenguaje dislexia
+enfermedades/plagiocefalia plagiocefalia
+enfermedades/ansiedad-y-depresion-en-la-infancia trastorno-de-ansiedad depresion
+enfermedades/trastornos-de-la-conducta-alimentaria trastorno-de-la-conducta-alimentaria
+enfermedades/trastornos-del-sueno-en-la-infancia trastorno-del-sueno
+enfermedades/distrofias-musculares distrofia-muscular distrofia-muscular-de-duchenne
+enfermedades/atrofia-muscular-espinal atrofia-muscular-espinal
+enfermedades/tics-y-sindrome-de-tourette sindrome-de-tourette
+enfermedades/diabetes-tipo-1-en-la-infancia diabetes-mellitus-tipo-1
+enfermedades/pubertad-precoz-y-retrasada pubertad-precoz pubertad-tardia
+enfermedades/hipotiroidismo-congenito-y-tiroides-en-la-infancia hipotiroidismo-congenito
+enfermedades/anemia-ferropenica anemia-ferropenica
+enfermedades/drepanocitosis anemia-falciforme
+enfermedades/purpura-trombocitopenica-inmune trombocitopenia purpura
+enfermedades/leucemia-en-la-infancia leucemia-linfoide-aguda leucemia
+enfermedades/tumores-cerebrales-infantiles tumor-cerebral meduloblastoma
+enfermedades/neuroblastoma-y-tumor-de-wilms neuroblastoma tumor-de-wilms
+enfermedades/hipertiroidismo-en-la-infancia hipertiroidismo
+enfermedades/insuficiencia-suprarrenal enfermedad-de-addison
+enfermedades/hiperplasia-suprarrenal-congenita hiperplasia-suprarrenal-congenita
+enfermedades/errores-innatos-del-metabolismo error-congenito-del-metabolismo
+enfermedades/raquitismo raquitismo
+enfermedades/hemofilia hemofilia
+enfermedades/linfoma-infantil linfoma linfoma-de-burkitt
+enfermedades/dermatitis-atopica dermatitis-atopica
+enfermedades/costra-lactea-y-dermatitis-seborreica dermatitis-seborreica
+enfermedades/urticaria urticaria
+enfermedades/hemangiomas-infantiles hemangioma
+enfermedades/cojera-en-el-nino sinovitis-transitoria-de-cadera sindrome-de-legg-calve-perthes
+enfermedades/escoliosis escoliosis
+enfermedades/pie-plano-y-alteraciones-de-la-marcha pie-plano
+enfermedades/artritis-idiopatica-juvenil artritis-juvenil-idiopatica
+enfermedades/purpura-de-schonlein-henoch purpura-de-schonlein-henoch
+enfermedades/estrabismo-y-ambliopia estrabismo ambliopia
+enfermedades/hipoacusia-infantil perdida-de-audicion
+enfermedades/molusco-contagioso molusco-contagioso
+enfermedades/escabiosis sarna
+enfermedades/psoriasis-infantil psoriasis psoriasis-en-gotas
+enfermedades/lupus-pediatrico lupus-eritematoso
+enfermedades/artritis-septica-y-osteomielitis artritis-septica osteomielitis
+enfermedades/errores-de-refraccion miopia hipermetropia astigmatismo
+urgencias/atragantamiento-y-cuerpo-extrano cuerpo-extrano-en-el-esofago
+urgencias/crisis-de-asma asma
+urgencias/convulsion-en-urgencias status-epilepticus convulsion-febril
+urgencias/traumatismo-craneal traumatismo-craneoencefalico
+urgencias/intoxicaciones-en-la-infancia intoxicacion-por-paracetamol intoxicacion-por-monoxido-de-carbono
+urgencias/ahogamiento ahogamiento
+urgencias/heridas-mordeduras-y-picaduras mordedura-de-perro picadura-de-abeja
+urgencias/fracturas-y-esguinces fractura esguince
+urgencias/cetoacidosis-diabetica cetoacidosis-diabetica
+urgencias/abdomen-agudo abdomen-agudo
+urgencias/reanimacion-cardiopulmonar-pediatrica paro-cardiorrespiratorio
