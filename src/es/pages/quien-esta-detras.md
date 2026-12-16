@@ -21,4 +21,4 @@ Pediatripedia es una enciclopedia divulgativa. **No realiza diagnósticos ni tri
 
 ## Contacto
 
-[partenopides@gmail.com](mailto:partenopides@gmail.com)
+[info@medpedia.net](mailto:info@medpedia.net)

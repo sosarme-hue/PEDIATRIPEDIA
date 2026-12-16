@@ -13,7 +13,7 @@ SRC = os.path.join(ROOT, "src")
 OUT = os.path.join(ROOT, "dist")
 SITE = "https://pediatripedia.com/"
 TODAY = __import__("datetime").date.today().isoformat()  # fecha del día: el blog publica las entradas con fecha <= hoy
-MAIL = "partenopides@gmail.com"
+MAIL = "info@medpedia.net"
 V = "2"
 NAME = "Pediatripedia"
 

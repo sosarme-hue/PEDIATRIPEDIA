@@ -21,4 +21,4 @@ Pediatripedia is an educational encyclopedia. **It does not diagnose or triage**
 
 ## Contact
 
-[partenopides@gmail.com](mailto:partenopides@gmail.com)
+[info@medpedia.net](mailto:info@medpedia.net)
