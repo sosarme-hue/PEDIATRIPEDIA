@@ -18,5 +18,5 @@ git add -A
 git -c user.name="Claude" -c user.email="noreply@anthropic.com" commit -qm "${1:-Pediatripedia: web generada}
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_01MaQ7Sh4qYbjPVWY6zffGrW" || echo "sin cambios"
+Claude-Session: https://claude.ai/code/session_01MaQ7Si5qbpfk9JzhUTP4uu" || echo "sin cambios"
 git push -q -u origin main && echo "main publicada"
